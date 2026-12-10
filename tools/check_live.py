@@ -1,4 +1,3 @@
-"""Read-only HTTP proof; production runs stay pending the deployment gate."""
 import argparse
 import hashlib
 import json
@@ -59,7 +58,7 @@ def check(base, artifacts, old_version=None, smoke_vps=False):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Read-only HTTP proof; production runs stay pending the deployment gate.')
     parser.add_argument('--base', required=True)
     parser.add_argument('--artifacts', type=Path, default=Path('dist'))
     parser.add_argument('--old-version', type=int)

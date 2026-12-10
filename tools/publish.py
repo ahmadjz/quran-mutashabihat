@@ -1,4 +1,3 @@
-"""Publish immutable releases, then atomically advance a fresh version pointer."""
 import argparse
 import fcntl
 import hashlib
@@ -64,11 +63,10 @@ def commit(stage, destination):
     if not destination.is_dir() or stage.parent != destination or not stage.name.startswith('.upload-'):
         raise ValueError('Stage must be directly inside the provisioned destination')
     lock = safe(destination / '.publish.lock')
-    # O_NOFOLLOW also protects the final lock component at open time.
     fd = os.open(lock, os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW, 0o644)
     with os.fdopen(fd, 'w') as stream:
         fcntl.flock(stream, fcntl.LOCK_EX)
-        meta, raw = inspect(stage)  # Runs on the destination host, after transfer.
+        meta, raw = inspect(stage)
         previous = current(destination)
         if previous is not None and meta['version'] < previous:
             raise ValueError('Version regression refused')
@@ -104,7 +102,6 @@ def publish_local(source, destination):
 def publish_remote(source):
     inspect(source)
     stage = DESTINATION + '/.upload-' + uuid.uuid4().hex
-    # Fixed host/path: no arbitrary remote commands or destinations are accepted.
     subprocess.run(['ssh', 'vps', f'python3 - {stage}'], input=(
         'import pathlib,sys\np=pathlib.Path(sys.argv[1])\n'
         'if not p.parent.is_dir() or any(x.is_symlink() for x in [p,*p.parents]):\n'
@@ -123,7 +120,7 @@ def main():
     import sys
     if len(sys.argv) == 4 and sys.argv[1] == '_commit':
         commit(Path(sys.argv[2]), Path(sys.argv[3])); return
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Publish immutable releases, then atomically advance a fresh version pointer.')
     parser.add_argument('source', type=Path)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--local', type=Path); mode.add_argument('--after-gate', action='store_true')

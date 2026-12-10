@@ -49,7 +49,6 @@ def test_interrupted_remote_stage_cannot_replace_pointer(tmp_path):
     with pytest.raises(ValueError): publish.commit(stage, dest)
     assert (dest / 'version.json').read_bytes() == old
     assert not (dest / 'releases/2').exists()
-    # A crash after release install but before pointer replacement is recoverable.
     release = dest / 'releases/2'; release.mkdir()
     (release / 'mutashabihat.json').write_bytes((two / 'mutashabihat.json').read_bytes())
     publish.publish_local(two, dest)
@@ -66,14 +65,12 @@ def test_concurrent_publishers_are_serialized(tmp_path, monkeypatch, versions):
     real_current, real_flock = publish.current, publish.fcntl.flock
 
     def pause_first(destination):
-        # current() is inside the critical section, after lock acquisition.
         if not first_inside.is_set():
             first_inside.set()
             assert release_first.wait(10), 'First publisher was not released'
         return real_current(destination)
 
     def nonblocking_lock(stream, operation):
-        # A competing acquisition must fail while the first publisher is paused.
         return real_flock(stream, operation | publish.fcntl.LOCK_NB)
 
     monkeypatch.setattr(publish, 'current', pause_first)
@@ -89,8 +86,6 @@ def test_concurrent_publishers_are_serialized(tmp_path, monkeypatch, versions):
             release_first.set()
         first.result(timeout=10)
 
-    # Once the lock is released, a newer release succeeds; older or conflicting
-    # same-version bytes are refused, leaving the first release intact.
     if versions[1] > versions[0]:
         publish.publish_local(sources[1], dest)
     else:
@@ -117,7 +112,6 @@ def test_remote_transport_and_remote_byte_verification(tmp_path, monkeypatch):
     real_run = subprocess.run
     corrupt = False
     def transport(args, **kwargs):
-        # Execute the exact SSH command/stdin locally; no SSH or network is invoked.
         if args[0] == 'ssh':
             return real_run(['bash', '-c', ' '.join(args[2:])], **kwargs)
         assert args[0] == 'rsync'

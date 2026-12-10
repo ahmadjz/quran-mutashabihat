@@ -1,4 +1,3 @@
-"""Validate independently curated coordinates against a private QUL Imlaei table."""
 import argparse
 import hashlib
 import json
@@ -39,7 +38,6 @@ def read_words(path):
                         or not 1 <= surah <= 114 or ayah < 1 or word < 1
                         or location != f'{surah}:{ayah}:{word}' or not isinstance(text, str)):
                     raise ValueError('Invalid word table location')
-                # Preserve the original index. A two-token cell still occupies one slot.
                 clean = text.translate(str.maketrans('', '', '\u200f۞۩')).strip()
                 if not clean or clean.isdigit():
                     continue
@@ -152,7 +150,7 @@ def build(entries, words, version, output):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Validate independently curated coordinates against a private QUL Imlaei table.')
     parser.add_argument('action', choices=['validate', 'build'])
     parser.add_argument('--words', required=True, type=Path, help='Private imlaei[-simple].db or its ZIP (not qul.zip)')
     parser.add_argument('--data', type=Path, default=ROOT / 'data')

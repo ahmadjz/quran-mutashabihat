@@ -23,7 +23,6 @@ def db(tmp_path):
             (1, '8:15:1', 8, 15, 1, 'يا ايها'), (2, '8:15:2', 8, 15, 2, 'الذين'),
             (3, '8:15:3', 8, 15, 3, 'امنوا'), (4, '8:15:4', 8, 15, 4, '١٥'),
             (5, '8:20:1', 8, 20, 1, 'يا ايها'), (6, '8:20:2', 8, 20, 2, '٢٠'),
-            # A number row before the final lexical cell must not renumber it.
             (7, '9:1:1', 9, 1, 1, 'اول'), (8, '9:1:2', 9, 1, 2, '١'),
             (9, '9:1:3', 9, 1, 3, 'اخر'), (10, '9:2:1', 9, 2, 1, 'ثان')])
     return path
@@ -100,7 +99,6 @@ def test_build_indexes_verified_only_deterministic(db, entry, tmp_path):
     assert first['url'] == 'releases/1/mutashabihat.json'
 
 
-# Hand-reviewed short phrase fixtures, not a copied QUL table or full-ayah text.
 def test_seed_semantics_and_highlight_evidence():
     entries = dataset.load_entries(ROOT / 'data', WORDS)
     assert len(entries) == 7 and all(e['status'] == 'verified' for e in entries)
@@ -127,4 +125,4 @@ def test_seed_semantics_and_highlight_evidence():
                 assert member['diff'] == [[member['ranges'][0][1]] * 2]
                 assert member['diff_source_ids'] == ['owner'] and 'R183' in member['diff_evidence']
             else:
-                assert 'diff' not in member  # Inclusion alone does not substantiate highlights.
+                assert 'diff' not in member
