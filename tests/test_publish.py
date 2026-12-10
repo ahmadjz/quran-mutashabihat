@@ -56,20 +56,48 @@ def test_interrupted_remote_stage_cannot_replace_pointer(tmp_path):
     assert json.loads((dest / 'version.json').read_text())['version'] == 2
 
 
-def test_concurrent_publishers_are_serialized(tmp_path):
+@pytest.mark.parametrize('versions', [(1, 2), (2, 1), (3, 3)])
+def test_concurrent_publishers_are_serialized(tmp_path, monkeypatch, versions):
     dest = tmp_path / 'served'; dest.mkdir()
-    sources = [artifact(tmp_path / f'v{v}', v) for v in [1, 2]]
-    def run(source):
-        try: publish.publish_local(source, dest); return 'ok'
-        except ValueError: return 'regression'
+    sources = [artifact(tmp_path / f'publisher-{n}', v, str(n))
+               for n, v in enumerate(versions)]
+    first_inside = threading.Event()
+    release_first = threading.Event()
+    real_current, real_flock = publish.current, publish.fcntl.flock
+
+    def pause_first(destination):
+        # current() is inside the critical section, after lock acquisition.
+        if not first_inside.is_set():
+            first_inside.set()
+            assert release_first.wait(10), 'First publisher was not released'
+        return real_current(destination)
+
+    def nonblocking_lock(stream, operation):
+        # A competing acquisition must fail while the first publisher is paused.
+        return real_flock(stream, operation | publish.fcntl.LOCK_NB)
+
+    monkeypatch.setattr(publish, 'current', pause_first)
+    monkeypatch.setattr(publish.fcntl, 'flock', nonblocking_lock)
     with concurrent.futures.ThreadPoolExecutor(2) as pool:
-        results = list(pool.map(run, sources))
-    assert 'ok' in results
-    assert json.loads((dest / 'version.json').read_text())['version'] == 2
-    # Conflicting same-version publishers can never both succeed.
-    sources = [artifact(tmp_path / f'v3-{n}', 3, str(n)) for n in range(2)]
-    with concurrent.futures.ThreadPoolExecutor(2) as pool:
-        assert sorted(pool.map(run, sources)) == ['ok', 'regression']
+        first = pool.submit(publish.publish_local, sources[0], dest)
+        try:
+            assert first_inside.wait(10), 'First publisher did not enter the critical section'
+            competing = pool.submit(publish.publish_local, sources[1], dest)
+            with pytest.raises(BlockingIOError):
+                competing.result(timeout=10)
+        finally:
+            release_first.set()
+        first.result(timeout=10)
+
+    # Once the lock is released, a newer release succeeds; older or conflicting
+    # same-version bytes are refused, leaving the first release intact.
+    if versions[1] > versions[0]:
+        publish.publish_local(sources[1], dest)
+    else:
+        with pytest.raises(ValueError): publish.publish_local(sources[1], dest)
+    assert json.loads((dest / 'version.json').read_text())['version'] == max(versions)
+    assert (dest / f'releases/{versions[0]}/mutashabihat.json').read_bytes() == (
+        sources[0] / 'mutashabihat.json').read_bytes()
 
 
 def test_symlink_and_invalid_version_rejected(tmp_path):
