@@ -1,0 +1,238 @@
+[
+  {
+    "id": "ma-kasabat-amilat",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "owner",
+        "type": "memorizer",
+        "ref": "The owner, a memorizer; recorded decisions in ahmadjz/grey-mushaf",
+        "locator": "docs/rulings.md at 9f36e066d0d1350d795ac8e8f3c125171113e626, R181-R183"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:134",
+        "ranges": [
+          [
+            6,
+            7
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "owner"
+        ],
+        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+      },
+      {
+        "ayah": "2:141",
+        "ranges": [
+          [
+            6,
+            7
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "owner"
+        ],
+        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+      },
+      {
+        "ayah": "2:281",
+        "ranges": [
+          [
+            11,
+            12
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "owner"
+        ],
+        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+      },
+      {
+        "ayah": "2:286",
+        "ranges": [
+          [
+            8,
+            9
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "owner"
+        ],
+        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+      },
+      {
+        "ayah": "3:25",
+        "ranges": [
+          [
+            11,
+            12
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "owner"
+        ],
+        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+      },
+      {
+        "ayah": "3:161",
+        "ranges": [
+          [
+            17,
+            18
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "owner"
+        ],
+        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+      },
+      {
+        "ayah": "14:51",
+        "ranges": [
+          [
+            5,
+            6
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "owner"
+        ],
+        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+      },
+      {
+        "ayah": "3:30",
+        "ranges": [
+          [
+            5,
+            6
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "owner"
+        ],
+        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+      },
+      {
+        "ayah": "16:111",
+        "ranges": [
+          [
+            11,
+            12
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "owner"
+        ],
+        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+      },
+      {
+        "ayah": "39:70",
+        "ranges": [
+          [
+            4,
+            5
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "owner"
+        ],
+        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+      }
+    ],
+    "note": "First release: exactly the ten R183 ayahs, with the first ما عملت span in 3:30. Wider forms are excluded."
+  }
+]

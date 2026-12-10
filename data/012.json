@@ -1,0 +1,42 @@
+[
+  {
+    "id": "yusuf-guardians",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "owner",
+        "type": "memorizer",
+        "ref": "The owner, a memorizer; recorded decisions in ahmadjz/grey-mushaf",
+        "locator": "docs/rulings.md at 9f36e066d0d1350d795ac8e8f3c125171113e626, R181-R183"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:11",
+        "ranges": [
+          [
+            9,
+            11
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      },
+      {
+        "ayah": "12:12",
+        "ranges": [
+          [
+            6,
+            8
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      }
+    ],
+    "note": "Owner-sourced inclusion under R181/R182. No source-specific differing-word spans were named; no diff is asserted."
+  }
+]

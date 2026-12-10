@@ -1,0 +1,142 @@
+[
+  {
+    "id": "anfal-believers",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "owner",
+        "type": "memorizer",
+        "ref": "The owner, a memorizer; recorded decisions in ahmadjz/grey-mushaf",
+        "locator": "docs/rulings.md at 9f36e066d0d1350d795ac8e8f3c125171113e626, R181-R183"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:15",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      },
+      {
+        "ayah": "8:20",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      },
+      {
+        "ayah": "8:24",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      },
+      {
+        "ayah": "8:27",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      },
+      {
+        "ayah": "8:29",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      },
+      {
+        "ayah": "8:45",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      }
+    ],
+    "note": "Owner-sourced inclusion under R181/R182. No source-specific differing-word spans were named; no diff is asserted."
+  },
+  {
+    "id": "anfal-prophet",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "owner",
+        "type": "memorizer",
+        "ref": "The owner, a memorizer; recorded decisions in ahmadjz/grey-mushaf",
+        "locator": "docs/rulings.md at 9f36e066d0d1350d795ac8e8f3c125171113e626, R181-R183"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:64",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      },
+      {
+        "ayah": "8:65",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      },
+      {
+        "ayah": "8:70",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "owner"
+        ]
+      }
+    ],
+    "note": "Owner-sourced inclusion under R181/R182. No source-specific differing-word spans were named; no diff is asserted."
+  }
+]
