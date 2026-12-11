@@ -1,0 +1,730 @@
+[
+  {
+    "id": "durra-al-imran-unfailing-promise",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 358-361; Shamela 1340 page 350-353"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:9",
+        "ranges": [
+          [
+            9,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            10
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 358-360 (Shamela 1340 page 350-352): the author contrasts the explicit divine name and third-person verb with direct second-person address in the two promises."
+      },
+      {
+        "ayah": "3:194",
+        "ranges": [
+          [
+            11,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ],
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 358-360 (Shamela 1340 page 350-352): the author contrasts the explicit divine name and third-person verb with direct second-person address in the two promises."
+      }
+    ],
+    "note": "Discussion 24, question 1: the explicit comparison of 3:9 and 3:194 within the explanation of the change of grammatical person in 3:11."
+  },
+  {
+    "id": "durra-al-imran-pharaoh-divine-name",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 356-365; Shamela 1340 page 348-357"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:11",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 357, 363-365 (Shamela 1340 page 349, 355-357): the author contrasts denial of Our signs with disbelief in the signs of Allah and the change from first-person to explicit divine naming."
+      },
+      {
+        "ayah": "8:52",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 357, 363-365 (Shamela 1340 page 349, 355-357): the author contrasts denial of Our signs with disbelief in the signs of Allah and the change from first-person to explicit divine naming."
+      }
+    ],
+    "note": "Discussion 24, question 3, with the first question supplying the explanation of the first-person suffix. Question 4 expands the comparison to a third place in a separate family."
+  },
+  {
+    "id": "durra-al-imran-pharaoh-signs",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 356-366; Shamela 1340 page 348-358"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:11",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 357, 365-366 (Shamela 1340 page 349, 357-358): the author expressly contrasts Our signs, the signs of Allah, and the signs of their Lord."
+      },
+      {
+        "ayah": "8:52",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 357, 365-366 (Shamela 1340 page 349, 357-358): the author expressly contrasts Our signs, the signs of Allah, and the signs of their Lord."
+      },
+      {
+        "ayah": "8:54",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 357, 365-366 (Shamela 1340 page 349, 357-358): the author expressly contrasts Our signs, the signs of Allah, and the signs of their Lord."
+      }
+    ],
+    "note": "Discussion 24, question 4. Its three-place membership partly overlaps the two-place comparison in question 3."
+  },
+  {
+    "id": "durra-al-imran-clay-birds",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 372-378; Shamela 1340 page 364-370"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:49",
+        "ranges": [
+          [
+            11,
+            30
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            19,
+            19
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            29,
+            30
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 372-374, 375-378 (Shamela 1340 page 364-366, 367-370): the author names the masculine and feminine pronouns after blowing, then compares the two occurrences of divine permission in Al Imran with four in Maidah."
+      },
+      {
+        "ayah": "5:110",
+        "ranges": [
+          [
+            27,
+            46
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            33,
+            33
+          ],
+          [
+            35,
+            35
+          ],
+          [
+            38,
+            38
+          ],
+          [
+            42,
+            42
+          ],
+          [
+            46,
+            46
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 372-374, 375-378 (Shamela 1340 page 364-366, 367-370): the author names the masculine and feminine pronouns after blowing, then compares the two occurrences of divine permission in Al Imran with four in Maidah."
+      }
+    ],
+    "note": "Discussion 25, both questions combined. Only the pronouns after blowing and the explicitly compared divine-permission phrases are highlighted; absent permission receives no cell."
+  },
+  {
+    "id": "durra-al-imran-my-lord",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 379-383; Shamela 1340 page 371-375"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:51",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "19:36",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "43:64",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 379, 382-383 (Shamela 1340 page 371, 374-375): the author explicitly identifies the added emphatic huwa in Zukhruf."
+      }
+    ],
+    "note": "Discussion 26. The added emphatic pronoun alone is highlighted."
+  },
+  {
+    "id": "durra-al-imran-witness-muslims",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 384-386; Shamela 1340 page 376-378"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:52",
+        "ranges": [
+          [
+            18,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 384-386 (Shamela 1340 page 376-378): the author explicitly contrasts the shortened bi-anna with the unshortened bi-annana."
+      },
+      {
+        "ayah": "5:111",
+        "ranges": [
+          [
+            11,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 384-386 (Shamela 1340 page 376-378): the author explicitly contrasts the shortened bi-anna with the unshortened bi-annana."
+      }
+    ],
+    "note": "Discussion 27, first question. The following grammatical appendix is accounted for separately in the report."
+  },
+  {
+    "id": "durra-al-imran-glad-tidings",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 389-395; Shamela 1340 page 381-387"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:126",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            16,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 389-395 (Shamela 1340 page 381-387): the author contrasts the added lakum, the order of bihi and qulubukum, and the adjectival divine attributes with a separate inna Allah statement."
+      },
+      {
+        "ayah": "8:10",
+        "ranges": [
+          [
+            1,
+            18
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            8
+          ],
+          [
+            15,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 389-395 (Shamela 1340 page 381-387): the author contrasts the added lakum, the order of bihi and qulubukum, and the adjectival divine attributes with a separate inna Allah statement."
+      }
+    ],
+    "note": "Discussion 28, three questions combined: the recipient pronoun, word order, and the final divine attributes."
+  },
+  {
+    "id": "durra-al-imran-workers-reward",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 396-400; Shamela 1340 page 388-392"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:136",
+        "ranges": [
+          [
+            7,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 396-400 (Shamela 1340 page 388-392): the author contrasts the waw attached to nima in Al Imran with its absence in Ankabut."
+      },
+      {
+        "ayah": "29:58",
+        "ranges": [
+          [
+            9,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 396-400 (Shamela 1340 page 388-392): the author contrasts the waw attached to nima in Al Imran with its absence in Ankabut."
+      }
+    ],
+    "note": "Discussion 29. The comparison concerns the conjunction, not additional lexical differences in the verse openings."
+  },
+  {
+    "id": "durra-al-imran-messengers-scriptures",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 401-402; Shamela 1340 page 393-394"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:184",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 401-402 (Shamela 1340 page 393-394): the author names the omitted versus repeated preposition on the scriptures and book, and explains it by the past versus present conditional verb and passive versus active rejection clause."
+      },
+      {
+        "ayah": "35:25",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 401-402 (Shamela 1340 page 393-394): the author names the omitted versus repeated preposition on the scriptures and book, and explains it by the past versus present conditional verb and passive versus active rejection clause."
+      }
+    ],
+    "note": "Discussion 30. The author text ends on printed p. 402; the editorial continuation on p. 404 is not used as evidence."
+  },
+  {
+    "id": "durra-anam-living-and-dead",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 526-529; Shamela 1340 page 515-518"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:27",
+        "ranges": [
+          [
+            9,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 526-528 (Shamela 1340 pages 515-517): the author contrasts nominal mukhrij in 6:95 with the verbal expression in the other life-and-death passages."
+      },
+      {
+        "ayah": "6:95",
+        "ranges": [
+          [
+            6,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 526-528 (Shamela 1340 pages 515-517): the author contrasts nominal mukhrij in 6:95 with the verbal expression in the other life-and-death passages."
+      },
+      {
+        "ayah": "10:31",
+        "ranges": [
+          [
+            12,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 526-528 (Shamela 1340 pages 515-517): the author contrasts nominal mukhrij in 6:95 with the verbal expression in the other life-and-death passages."
+      },
+      {
+        "ayah": "30:19",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 526-528 (Shamela 1340 pages 515-517): the author contrasts nominal mukhrij in 6:95 with the verbal expression in the other life-and-death passages."
+      }
+    ],
+    "note": "The author refers to other surahs before and after Anam, rather than only naming Rum. The life/death reversal identifies 3:27, 10:31 and 30:19. The person change in 3:27 is not independently highlighted."
+  }
+]

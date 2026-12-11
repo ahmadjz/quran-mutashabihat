@@ -1,0 +1,66 @@
+[
+  {
+    "id": "durra-kafirun-worship",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1370-1371; Shamela 1340 page 1355-1356"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "109:2",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "109:3",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "109:4",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "109:5",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "The author explains the repeated refusals as different propositions, without naming a lexical contrast for highlighting."
+  }
+]

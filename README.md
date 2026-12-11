@@ -28,7 +28,7 @@ References we learn from and check against (not imported datasets):
 - [Quranic Universal Library (QUL)](https://qul.tarteel.ai/), including its word
   locations and lists. Its original databases, archives, fonts and extracted lists
   stay outside this repository. Its licence is not represented as CC0 here.
-- **درة التنزيل وغرة التأويل**: 25 verified Baqarah entries use the first
+- **درة التنزيل وغرة التأويل**: 288 verified entries, covering the whole book, use the first
   edition, جامعة أم القرى ١٤١٨ هـ, under owner rulings R186–R187.
   Book entries cite the volume, printed page and Shamela page ID.
   Highlights appear only where the author names the differing words.

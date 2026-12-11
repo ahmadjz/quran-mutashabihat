@@ -38,5 +38,328 @@
       }
     ],
     "note": "Owner-sourced inclusion under R181/R182. No source-specific differing-word spans were named; no diff is asserted."
+  },
+  {
+    "id": "durra-yusuf-maturity",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 795-798; Shamela 1340 page 780-783"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:22",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "28:14",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 795-798; Shamela 1340 page 780-783: The author explicitly names the addition of wa-stawa in the account of Moses."
+      }
+    ]
+  },
+  {
+    "id": "durra-yusuf-messengers-before",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 799-802; Shamela 1340 page 784-787"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:109",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj."
+      },
+      {
+        "ayah": "16:43",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj."
+      },
+      {
+        "ayah": "21:7",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "22:52",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj."
+      },
+      {
+        "ayah": "25:20",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "durra-yusuf-travel-conjunction",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 803-807; Shamela 1340 page 788-792"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:109",
+        "ranges": [
+          [
+            12,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+      },
+      {
+        "ayah": "22:46",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+      },
+      {
+        "ayah": "30:9",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+      },
+      {
+        "ayah": "35:44",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+      },
+      {
+        "ayah": "40:21",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+      },
+      {
+        "ayah": "40:82",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+      },
+      {
+        "ayah": "47:10",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+      }
+    ]
   }
 ]

@@ -1,0 +1,201 @@
+[
+  {
+    "id": "durra-qasas-worldly-enjoyment",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 987-991; Shamela 1340 page 972-976"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "28:60",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 987 (Shamela 1340 page 972): the author contrasts the opening waw and fa and names the additional word for adornment in Qasas."
+      },
+      {
+        "ayah": "42:36",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 987 (Shamela 1340 page 972): the author contrasts the opening waw and fa and names the additional word for adornment in Qasas."
+      }
+    ],
+    "note": "Discussion 1 combines its two questions about the same places. The following page, Shamela 977, is blank."
+  },
+  {
+    "id": "durra-qasas-perpetual-night-day",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 993-994; Shamela 1340 page 978-979"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "28:71",
+        "ranges": [
+          [
+            1,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 993 (Shamela 1340 page 978): the author asks why night precedes day in these two passages and explicitly contrasts the concluding hearing and seeing verbs."
+      },
+      {
+        "ayah": "28:72",
+        "ranges": [
+          [
+            1,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 993 (Shamela 1340 page 978): the author asks why night precedes day in these two passages and explicitly contrasts the concluding hearing and seeing verbs."
+      }
+    ],
+    "note": "Discussion 2 combines its question about the sequence of night and day with its question about the concluding verbs."
+  },
+  {
+    "id": "durra-yasin-farthest-city",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1083-1085; Shamela 1340 page 1068-1070"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "28:20",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1083 (Shamela 1340 page 1068): The author explicitly contrasts placing min aqsa al-madinah before rajul with placing it after the subject."
+      },
+      {
+        "ayah": "36:20",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1083 (Shamela 1340 page 1068): The author explicitly contrasts placing min aqsa al-madinah before rajul with placing it after the subject."
+      }
+    ]
+  }
+]

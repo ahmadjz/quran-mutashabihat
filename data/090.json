@@ -1,0 +1,100 @@
+[
+  {
+    "id": "durra-balad-this-city",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1355-1357; Shamela 1340 page 1340-1342"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "90:1",
+        "ranges": [
+          [
+            3,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "90:2",
+        "ranges": [
+          [
+            3,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "durra-balad-human-creation",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1358-1363; Shamela 1340 page 1343-1348"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "90:4",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1358 (Shamela 1340 page 1343): the author explicitly contrasts fi kabad with fi ahsani taqwim after the shared creation clause."
+      },
+      {
+        "ayah": "95:4",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1358 (Shamela 1340 page 1343): the author explicitly contrasts fi kabad with fi ahsani taqwim after the shared creation clause."
+      }
+    ]
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "durra-fath-knowing-mighty",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1190-1194; Shamela 1340 page 1175-1179"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "48:4",
+        "ranges": [
+          [
+            12,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1191 (Shamela 1340 page 1176): the author contrasts the endings aliman hakiman and azizan hakiman."
+      },
+      {
+        "ayah": "48:7",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1191 (Shamela 1340 page 1176): the author contrasts the endings aliman hakiman and azizan hakiman."
+      }
+    ],
+    "note": "The citation of 48:19 illustrates the explanation of might; the compared repeated clause is in 48:4 and 48:7."
+  },
+  {
+    "id": "durra-fath-aware-seeing",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1197-1198; Shamela 1340 page 1182-1183"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "48:11",
+        "ranges": [
+          [
+            32,
+            37
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            37,
+            37
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1197 (Shamela 1340 page 1182): the author contrasts the concluding words khabiran and basiran."
+      },
+      {
+        "ayah": "48:24",
+        "ranges": [
+          [
+            15,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1197 (Shamela 1340 page 1182): the author contrasts the concluding words khabiran and basiran."
+      }
+    ]
+  }
+]

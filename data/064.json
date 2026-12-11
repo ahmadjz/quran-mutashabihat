@@ -1,0 +1,111 @@
+[
+  {
+    "id": "durra-taghabun-repeated-relative",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1278-1280; Shamela 1340 page 1263-1265"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "64:1",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1278 (Shamela 1340 page 1263): the author identifies repetition of ma in the opening and in the secret/open clause, against its omission before the earth in the knowledge clause."
+      },
+      {
+        "ayah": "64:4",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1278 (Shamela 1340 page 1263): the author identifies repetition of ma in the opening and in the secret/open clause, against its omission before the earth in the knowledge clause."
+      }
+    ],
+    "note": "The three compared clauses occupy two ayahs; 64:4 combines its adjacent clauses into one member range."
+  },
+  {
+    "id": "durra-taghabun-remission",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1281-1282; Shamela 1340 page 1266-1267"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "64:9",
+        "ranges": [
+          [
+            8,
+            24
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1281 (Shamela 1340 page 1266): the author explicitly identifies yukaffir anhu sayyiatihi as the addition in al-Taghabun."
+      },
+      {
+        "ayah": "65:11",
+        "ranges": [
+          [
+            16,
+            29
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ]
+  }
+]

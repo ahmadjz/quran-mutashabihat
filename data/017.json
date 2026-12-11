@@ -1,0 +1,243 @@
+[
+  {
+    "id": "durra-bani-israil-varied-examples",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 859-861; Shamela 1340 page 844-846"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "17:41",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "17:89",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 1, pp. 859-861; Shamela 1340 page 844-846: The author contrasts the shorter first statement with the added audience and examples, and the position of lil-nas before or after fi hadha al-Quran."
+      },
+      {
+        "ayah": "18:54",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 1, pp. 859-861; Shamela 1340 page 844-846: The author contrasts the shorter first statement with the added audience and examples, and the position of lil-nas before or after fi hadha al-Quran."
+      }
+    ]
+  },
+  {
+    "id": "durra-bani-israil-no-protector",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 862-866; Shamela 1340 page 847-851"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "17:68",
+        "ranges": [
+          [
+            11,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts."
+      },
+      {
+        "ayah": "17:69",
+        "ranges": [
+          [
+            16,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts."
+      },
+      {
+        "ayah": "17:75",
+        "ranges": [
+          [
+            7,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts."
+      },
+      {
+        "ayah": "17:86",
+        "ranges": [
+          [
+            7,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts."
+      }
+    ]
+  },
+  {
+    "id": "durra-saba-invoke-besides-him",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1077-1079; Shamela 1340 page 1062-1064"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "17:56",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1077 (Shamela 1340 page 1062): The author explicitly contrasts the expressed divine name in min duni Allah with the pronoun in min dunihi."
+      },
+      {
+        "ayah": "34:22",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1077 (Shamela 1340 page 1062): The author explicitly contrasts the expressed divine name in min duni Allah with the pronoun in min dunihi."
+      }
+    ]
+  }
+]

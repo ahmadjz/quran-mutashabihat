@@ -1,0 +1,363 @@
+[
+  {
+    "id": "durra-hajj-escape-distress",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 921-925; Shamela 1340 page 906-910"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:22",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 921 (Shamela 1340 page 906): the author names the added min gham in the Hajj passage."
+      },
+      {
+        "ayah": "32:20",
+        "ranges": [
+          [
+            6,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "durra-hajj-towns-destroyed-respite",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 926-927; Shamela 1340 page 911-912"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:45",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 926 (Shamela 1340 page 911): the author explicitly contrasts ahlaknaha with amlaytu laha."
+      },
+      {
+        "ayah": "22:48",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 926 (Shamela 1340 page 911): the author explicitly contrasts ahlaknaha with amlaytu laha."
+      }
+    ]
+  },
+  {
+    "id": "durra-hajj-believers-reward",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 928-929; Shamela 1340 page 913-914"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:50",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 928 (Shamela 1340 page 913): the author contrasts the promise of forgiveness and generous provision with being in gardens of bliss."
+      },
+      {
+        "ayah": "22:56",
+        "ranges": [
+          [
+            6,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 928 (Shamela 1340 page 913): the author contrasts the promise of forgiveness and generous provision with being in gardens of bliss."
+      }
+    ]
+  },
+  {
+    "id": "durra-hajj-false-deities",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 930-931; Shamela 1340 page 915-916"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:62",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 930-931 (Shamela 1340 pages 915-916): the author names the added emphatic huwa before al-batil in Hajj."
+      },
+      {
+        "ayah": "31:30",
+        "ranges": [
+          [
+            1,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "durra-hajj-rich-praiseworthy",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 932-933; Shamela 1340 page 917-918"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:64",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 932 (Shamela 1340 page 917): the author names the repeated ma before the earth and contrasts la-huwa with huwa in the concluding description."
+      },
+      {
+        "ayah": "31:26",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 932 (Shamela 1340 page 917): the author names the repeated ma before the earth and contrasts la-huwa with huwa in the concluding description."
+      }
+    ],
+    "note": "Discussion 5 combines its two questions about the same pair. Attached particles occupy their entire app cells."
+  },
+  {
+    "id": "durra-sajdah-day-measure",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1060-1064; Shamela 1340 page 1045-1049"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:47",
+        "ranges": [
+          [
+            7,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1060 (Shamela 1340 page 1045): The author explicitly compares a thousand years with fifty thousand years, also naming the thousand-year measure in Hajj."
+      },
+      {
+        "ayah": "32:5",
+        "ranges": [
+          [
+            10,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1060 (Shamela 1340 page 1045): The author explicitly compares a thousand years with fifty thousand years, also naming the thousand-year measure in Hajj."
+      },
+      {
+        "ayah": "70:4",
+        "ranges": [
+          [
+            5,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1060 (Shamela 1340 page 1045): The author explicitly compares a thousand years with fifty thousand years, also naming the thousand-year measure in Hajj."
+      }
+    ]
+  }
+]

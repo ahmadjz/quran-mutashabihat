@@ -1,0 +1,675 @@
+[
+  {
+    "id": "durra-anam-listening-looking",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 506-507; Shamela 1340 page 495-496"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:42",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 506-507 (Shamela 1340 pages 495-496): the objection asks why singular yanzuru is used beside plural yastamiun, and the answer explains their different numbers."
+      },
+      {
+        "ayah": "10:43",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 506-507 (Shamela 1340 pages 495-496): the objection asks why singular yanzuru is used beside plural yastamiun, and the answer explains their different numbers."
+      }
+    ],
+    "note": "Discussion 6, follow-up objection comparing the two Yunus passages."
+  },
+  {
+    "id": "durra-yunus-harm-benefit",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 733-735; Shamela 1340 page 718-720"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:18",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 733-735; Shamela 1340 page 718-720: The author contrasts the order of harm and benefit in the two negations."
+      },
+      {
+        "ayah": "25:55",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 733-735; Shamela 1340 page 718-720: The author contrasts the order of harm and benefit in the two negations."
+      }
+    ]
+  },
+  {
+    "id": "durra-yunus-word-fulfilled",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 736-741; Shamela 1340 page 721-726"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:33",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 736-741; Shamela 1340 page 721-726: The three questions name waw on kadhalika, fasaqu versus kafaru, and the endings la yuminun versus ashab al-nar."
+      },
+      {
+        "ayah": "40:6",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 736-741; Shamela 1340 page 721-726: The three questions name waw on kadhalika, fasaqu versus kafaru, and the endings la yuminun versus ashab al-nar."
+      }
+    ]
+  },
+  {
+    "id": "durra-yunus-heavens-ma-man",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 742-745; Shamela 1340 page 727-730"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:55",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 742-745; Shamela 1340 page 727-730: The first two questions contrast ma with man and explicitly name the repeated wa-man before the earth."
+      },
+      {
+        "ayah": "10:66",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 742-745; Shamela 1340 page 727-730: The first two questions contrast ma with man and explicitly name the repeated wa-man before the earth."
+      }
+    ]
+  },
+  {
+    "id": "durra-yunus-heavens-repeated-ma",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 742-747; Shamela 1340 page 727-732"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:55",
+        "ranges": [
+          [
+            3,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "10:68",
+        "ranges": [
+          [
+            8,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 742-747; Shamela 1340 page 727-732: The third question contrasts omission of the repeated ma with its presence before the earth in 10:68."
+      }
+    ]
+  },
+  {
+    "id": "durra-yunus-commanded-faith",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 748-749; Shamela 1340 page 733-734"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:104",
+        "ranges": [
+          [
+            22,
+            26
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            26,
+            26
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 748-749; Shamela 1340 page 733-734: The author contrasts muminin with muslimin after the command to be among them."
+      },
+      {
+        "ayah": "27:91",
+        "ranges": [
+          [
+            13,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 748-749; Shamela 1340 page 733-734: The author contrasts muminin with muslimin after the command to be among them."
+      }
+    ]
+  },
+  {
+    "id": "durra-yunus-guidance-straying",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 750-752; Shamela 1340 page 735-737"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:108",
+        "ranges": [
+          [
+            9,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            16,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 750-752; Shamela 1340 page 735-737: The author contrasts the warning that straying harms oneself and the denial of guardianship with the statement of being a warner."
+      },
+      {
+        "ayah": "27:92",
+        "ranges": [
+          [
+            4,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 750-752; Shamela 1340 page 735-737: The author contrasts the warning that straying harms oneself and the denial of guardianship with the statement of being a warner."
+      }
+    ]
+  },
+  {
+    "id": "durra-saba-heavens-earth-order",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1074-1076; Shamela 1340 page 1059-1061"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:61",
+        "ranges": [
+          [
+            26,
+            32
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            29,
+            29
+          ],
+          [
+            32,
+            32
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1074-1076 (Shamela 1340 pages 1059-1061): The author explicitly contrasts placing the heavens before the earth in both Saba passages with the reverse order in Yunus."
+      },
+      {
+        "ayah": "34:3",
+        "ranges": [
+          [
+            16,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            19,
+            19
+          ],
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1074-1076 (Shamela 1340 pages 1059-1061): The author explicitly contrasts placing the heavens before the earth in both Saba passages with the reverse order in Yunus."
+      },
+      {
+        "ayah": "34:22",
+        "ranges": [
+          [
+            10,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ],
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1074-1076 (Shamela 1340 pages 1059-1061): The author explicitly contrasts placing the heavens before the earth in both Saba passages with the reverse order in Yunus."
+      }
+    ]
+  },
+  {
+    "id": "durra-mumin-most-people-ungrateful",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1128-1131; Shamela 1340 page 1113-1116"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:60",
+        "ranges": [
+          [
+            10,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1128-1129 (Shamela 1340 pages 1113-1114): The author explicitly contrasts the repeated noun al-nas with the pronoun in aktharuhum."
+      },
+      {
+        "ayah": "40:61",
+        "ranges": [
+          [
+            10,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1128-1129 (Shamela 1340 pages 1113-1114): The author explicitly contrasts the repeated noun al-nas with the pronoun in aktharuhum."
+      }
+    ]
+  },
+  {
+    "id": "durra-jathiyah-israel-disagreement",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1186-1189; Shamela 1340 page 1171-1174"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:93",
+        "ranges": [
+          [
+            1,
+            24
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1187-1189 (Shamela 1340 pages 1172-1174): The author contrasts the concise good settlement with the gifts of scripture, judgment and prophecy, then names hatta versus illa min badi ma and the added baghyan baynahum."
+      },
+      {
+        "ayah": "45:16",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1187-1189 (Shamela 1340 pages 1172-1174): The author contrasts the concise good settlement with the gifts of scripture, judgment and prophecy, then names hatta versus illa min badi ma and the added baghyan baynahum."
+      },
+      {
+        "ayah": "45:17",
+        "ranges": [
+          [
+            1,
+            24
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            10
+          ],
+          [
+            13,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1187-1189 (Shamela 1340 pages 1172-1174): The author contrasts the concise good settlement with the gifts of scripture, judgment and prophecy, then names hatta versus illa min badi ma and the added baghyan baynahum."
+      }
+    ]
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "durra-mumin-most-people-endings",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1132-1134; Shamela 1340 page 1117-1119"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "40:57",
+        "ranges": [
+          [
+            8,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking."
+      },
+      {
+        "ayah": "40:59",
+        "ranges": [
+          [
+            7,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking."
+      },
+      {
+        "ayah": "40:61",
+        "ranges": [
+          [
+            16,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking."
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "durra-sharh-ease",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1364-1365; Shamela 1340 page 1349-1350"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "94:5",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "94:6",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "The author explains repeated definite hardship and indefinite ease; the opening fa is not singled out for a diff."
+  }
+]

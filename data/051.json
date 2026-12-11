@@ -1,0 +1,105 @@
+[
+  {
+    "id": "durra-dhariyat-gardens",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1204-1208; Shamela 1340 page 1189-1193"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "51:15",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "51:16",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "52:17",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "52:18",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "The discussion compares the descriptions in 51:15-16 and 52:17-18 as a whole; no individual differing-word highlight is asserted. Other paradise citations explain these descriptions."
+  },
+  {
+    "id": "durra-dhariyat-clear-warner",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1209-1210; Shamela 1340 page 1194-1195"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "51:50",
+        "ranges": [
+          [
+            4,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "51:51",
+        "ranges": [
+          [
+            7,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ]
+  }
+]

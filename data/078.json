@@ -1,0 +1,100 @@
+[
+  {
+    "id": "durra-naba-repeated-warning",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1328-1328; Shamela 1340 page 1313-1313"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "78:4",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "78:5",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "durra-naba-recompense",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1329-1330; Shamela 1340 page 1314-1315"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "78:26",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1329 (Shamela 1340 page 1314): the author contrasts the descriptions wifaqan and hisaban of the two recompenses."
+      },
+      {
+        "ayah": "78:36",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1329 (Shamela 1340 page 1314): the author contrasts the descriptions wifaqan and hisaban of the two recompenses."
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "durra-mumtahanah-example",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1267-1268; Shamela 1340 page 1252-1253"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "60:4",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "60:6",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "The author explains the distinct purposes of the two exhortations, without singling out a lexical difference."
+  }
+]

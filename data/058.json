@@ -1,0 +1,62 @@
+[
+  {
+    "id": "durra-mujadilah-punishment",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1257-1259; Shamela 1340 page 1242-1244"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "58:4",
+        "ranges": [
+          [
+            24,
+            26
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            26,
+            26
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1257 (Shamela 1340 page 1242): the author contrasts the endings adhabun alim and adhabun muhin."
+      },
+      {
+        "ayah": "58:5",
+        "ranges": [
+          [
+            16,
+            18
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1257 (Shamela 1340 page 1242): the author contrasts the endings adhabun alim and adhabun muhin."
+      }
+    ],
+    "note": "58:16 and 58:20 support the contextual explanation; the question compares 58:4 and 58:5."
+  }
+]

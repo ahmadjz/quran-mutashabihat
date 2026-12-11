@@ -1,0 +1,191 @@
+[
+  {
+    "id": "durra-maryam-differing-factions",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 885-886; Shamela 1340 page 870-871"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "19:37",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 885 (Shamela 1340 page 870): the author explicitly contrasts kafaru with zalamu."
+      },
+      {
+        "ayah": "43:65",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 885 (Shamela 1340 page 870): the author explicitly contrasts kafaru with zalamu."
+      }
+    ]
+  },
+  {
+    "id": "durra-maryam-repentance-deed",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 887-888; Shamela 1340 page 872-873"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "19:60",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "25:70",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 887 (Shamela 1340 page 872): the author names the extra verbal noun after the verb of doing righteous work."
+      }
+    ]
+  },
+  {
+    "id": "durra-yasin-gods-besides-allah",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1086-1088; Shamela 1340 page 1071-1073"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "19:81",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan."
+      },
+      {
+        "ayah": "25:3",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan."
+      },
+      {
+        "ayah": "36:74",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan."
+      }
+    ]
+  }
+]

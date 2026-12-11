@@ -1,0 +1,110 @@
+[
+  {
+    "id": "durra-fussilat-deferred-word",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1150-1152; Shamela 1340 page 1135-1137"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "41:45",
+        "ranges": [
+          [
+            7,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "42:14",
+        "ranges": [
+          [
+            11,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            16,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1150-1151 (Shamela 1340 pages 1135-1136): The author explicitly names the added limit ila ajalin musamman in Shura."
+      }
+    ]
+  },
+  {
+    "id": "durra-fussilat-disbelief-conjunction",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1155-1157; Shamela 1340 page 1140-1142"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "41:52",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1155-1157 (Shamela 1340 pages 1140-1142): The author explicitly contrasts thumma kafartum with wa-kafartum, explaining the two conjunctions."
+      },
+      {
+        "ayah": "46:10",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1155-1157 (Shamela 1340 pages 1140-1142): The author explicitly contrasts thumma kafartum with wa-kafartum, explaining the two conjunctions."
+      }
+    ]
+  }
+]

@@ -1,0 +1,2855 @@
+[
+  {
+    "id": "durra-araf-iblis-refusal",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 571-575; Shamela 1340 page 558-562"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:12",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            5
+          ],
+          [
+            9,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 572-573 (Shamela 559-560) explicitly compares the three questions about refusing prostration and the differently worded replies."
+      },
+      {
+        "ayah": "7:13",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ],
+          [
+            10,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 574 (Shamela 561) compares the command to descend and leave in disgrace with the command to leave as an outcast."
+      },
+      {
+        "ayah": "15:32",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 572 (Shamela 559) expressly contrasts the three formulations of the question about prostration."
+      },
+      {
+        "ayah": "15:33",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 573 (Shamela 560) compares this reply about the human origin with the reply claiming superiority through fire."
+      },
+      {
+        "ayah": "15:34",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 574 (Shamela 561) explicitly compares this expulsion wording with the command to descend and leave in disgrace."
+      },
+      {
+        "ayah": "15:35",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 575 (Shamela 562) explicitly contrasts the definite curse noun with the possessive form in Sad."
+      },
+      {
+        "ayah": "38:75",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 572-573 (Shamela 559-560) compares the question formulas and expressly identifies the additional question in Sad."
+      },
+      {
+        "ayah": "38:76",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 573 (Shamela 560) compares this reply with the differently worded reply in Hijr."
+      },
+      {
+        "ayah": "38:77",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 574 (Shamela 561) explicitly compares this expulsion wording with the command to descend and leave in disgrace."
+      },
+      {
+        "ayah": "38:78",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 575 (Shamela 562) explicitly contrasts the possessive curse noun with the definite form in Hijr."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-iblis-respite",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 576-578; Shamela 1340 page 563-565"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:14",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer."
+      },
+      {
+        "ayah": "7:15",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer."
+      },
+      {
+        "ayah": "15:36",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer."
+      },
+      {
+        "ayah": "15:37",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer."
+      },
+      {
+        "ayah": "38:79",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer."
+      },
+      {
+        "ayah": "38:80",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-iblis-oath",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 579-584; Shamela 1340 page 566-571"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:16",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 580-584 (Shamela 567-571) names the three oath formulas and contrasts fa with the renewed address to the Lord."
+      },
+      {
+        "ayah": "15:39",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 580-584 (Shamela 567-571) names the three oath formulas and contrasts fa with the renewed address to the Lord."
+      },
+      {
+        "ayah": "38:82",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 580-584 (Shamela 567-571) names the three oath formulas and contrasts fa with the renewed address to the Lord."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-afterlife-emphasis",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 585-587; Shamela 1340 page 572-574"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:45",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "11:19",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 585-587 (Shamela 572-574) explicitly identifies the repeated independent pronoun before the final unbelief predicate in Hud."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-sending-winds",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 588-592; Shamela 1340 page 575-579"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:57",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places."
+      },
+      {
+        "ayah": "25:48",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places."
+      },
+      {
+        "ayah": "30:48",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places."
+      },
+      {
+        "ayah": "35:9",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-sending-noah",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 593-597; Shamela 1340 page 580-584"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:59",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun."
+      },
+      {
+        "ayah": "11:25",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun."
+      },
+      {
+        "ayah": "23:23",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-noah-warning",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 598-600; Shamela 1340 page 585-587"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:59",
+        "ranges": [
+          [
+            8,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 598 (Shamela 585) explicitly compares the great-day and painful-day warnings with the concluding appeal to fear God."
+      },
+      {
+        "ayah": "11:26",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 598 (Shamela 585) explicitly compares the great-day and painful-day warnings with the concluding appeal to fear God."
+      },
+      {
+        "ayah": "23:23",
+        "ranges": [
+          [
+            8,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 598 (Shamela 585) explicitly compares the great-day and painful-day warnings with the concluding appeal to fear God."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-chiefs-response",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 601-603; Shamela 1340 page 588-590"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:60",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 601-603 (Shamela 588-590) explicitly contrasts qala with fa-qala in the three compared chiefs responses."
+      },
+      {
+        "ayah": "11:27",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 601-603 (Shamela 588-590) explicitly contrasts qala with fa-qala in the three compared chiefs responses."
+      },
+      {
+        "ayah": "23:24",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 601-603 (Shamela 588-590) explicitly contrasts qala with fa-qala in the three compared chiefs responses."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-sincere-adviser",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 604-606; Shamela 1340 page 591-593"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:62",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 604-606 (Shamela 591-593) explicitly compares the verbal offer of sincere advice with the nominal description of a faithful adviser."
+      },
+      {
+        "ayah": "7:68",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 604-606 (Shamela 591-593) explicitly compares the verbal offer of sincere advice with the nominal description of a faithful adviser."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-noah-rescue",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 607-611; Shamela 1340 page 594-598"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:64",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 607-611 (Shamela 594-598) expressly contrasts the two rescue verbs, the relative expressions, and the added statement about making the survivors successors."
+      },
+      {
+        "ayah": "10:73",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 607-611 (Shamela 594-598) expressly contrasts the two rescue verbs, the relative expressions, and the added statement about making the survivors successors."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-she-camel-warning",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 612-616; Shamela 1340 page 599-603"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:73",
+        "ranges": [
+          [
+            29,
+            34
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            34,
+            34
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 612-616 (Shamela 599-603) explicitly contrasts painful, near, and a great day in the warnings against harming the she-camel."
+      },
+      {
+        "ayah": "11:64",
+        "ranges": [
+          [
+            12,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 612-616 (Shamela 599-603) explicitly contrasts painful, near, and a great day in the warnings against harming the she-camel."
+      },
+      {
+        "ayah": "26:156",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 612-616 (Shamela 599-603) explicitly contrasts painful, near, and a great day in the warnings against harming the she-camel."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-dwelling-number",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 617-622; Shamela 1340 page 604-609"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:78",
+        "ranges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas."
+      },
+      {
+        "ayah": "7:91",
+        "ranges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas."
+      },
+      {
+        "ayah": "11:67",
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas."
+      },
+      {
+        "ayah": "11:94",
+        "ranges": [
+          [
+            15,
+            18
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-message-number",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 623-628; Shamela 1340 page 610-615"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:79",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 623-626 (Shamela 610-613) explicitly contrasts the singular message attributed to Salih with the plural messages attributed to Shuayb."
+      },
+      {
+        "ayah": "7:93",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 623-626 (Shamela 610-613) explicitly contrasts the singular message attributed to Salih with the plural messages attributed to Shuayb."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-shuayb-punishment",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 627-628; Shamela 1340 page 614-615"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:91",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 627-628 (Shamela 614-615) explicitly compares the quake, cry, and punishment of the day of the canopy in the accounts of Shuaybs people."
+      },
+      {
+        "ayah": "11:94",
+        "ranges": [
+          [
+            11,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 627-628 (Shamela 614-615) explicitly compares the quake, cry, and punishment of the day of the canopy in the accounts of Shuaybs people."
+      },
+      {
+        "ayah": "26:189",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 627-628 (Shamela 614-615) explicitly compares the quake, cry, and punishment of the day of the canopy in the accounts of Shuaybs people."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-lot-rebuke",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 630-634; Shamela 1340 page 617-621"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:81",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 631-634 (Shamela 618-621) explicitly contrasts the noun describing excess with the verb describing ignorance."
+      },
+      {
+        "ayah": "27:55",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 631-634 (Shamela 618-621) explicitly contrasts the noun describing excess with the verb describing ignorance."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-lot-expulsion",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 630-636; Shamela 1340 page 617-623"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:82",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 631, 634-636 (Shamela 618, 621-623) explicitly contrasts waw and fa on the answer formula and the pronoun with the named household of Lot."
+      },
+      {
+        "ayah": "27:56",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 631, 634-636 (Shamela 618, 621-623) explicitly contrasts waw and fa on the answer formula and the pronoun with the named household of Lot."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-lot-wife",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 630-637; Shamela 1340 page 617-624"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:83",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 631, 636-637 (Shamela 618, 623-624) expressly contrasts the verb stating the wifes remaining with the verb stating its prior determination."
+      },
+      {
+        "ayah": "27:57",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 631, 636-637 (Shamela 618, 623-624) expressly contrasts the verb stating the wifes remaining with the verb stating its prior determination."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-lot-indecency",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 630-638; Shamela 1340 page 617-625"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:80",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 631, 637-638 (Shamela 618, 624-625) expressly compares the unprecedented-act clause with the clause about seeing its indecency."
+      },
+      {
+        "ayah": "27:54",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 631, 637-638 (Shamela 618, 624-625) expressly compares the unprecedented-act clause with the clause about seeing its indecency."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-lot-peoples-answers",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 630-640; Shamela 1340 page 617-627"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:82",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 632, 639-640 (Shamela 619, 626-627) explicitly compares the replies demanding expulsion with the reply demanding the threatened punishment."
+      },
+      {
+        "ayah": "27:56",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 632, 639-640 (Shamela 619, 626-627) explicitly compares the replies demanding expulsion with the reply demanding the threatened punishment."
+      },
+      {
+        "ayah": "29:29",
+        "ranges": [
+          [
+            10,
+            23
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            23
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 632, 639-640 (Shamela 619, 626-627) explicitly compares the replies demanding expulsion with the reply demanding the threatened punishment."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-sealed-hearts",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 641-646; Shamela 1340 page 628-633"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:101",
+        "ranges": [
+          [
+            11,
+            23
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            19,
+            20
+          ],
+          [
+            23,
+            23
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 641-646 (Shamela 628-633) explicitly names the added object pronoun, the change from an explicit divine subject to first-person plural, and unbelievers versus transgressors."
+      },
+      {
+        "ayah": "10:74",
+        "ranges": [
+          [
+            10,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 641-646 (Shamela 628-633) explicitly names the added object pronoun, the change from an explicit divine subject to first-person plural, and unbelievers versus transgressors."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-pharaoh-chiefs-speaker",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 647-650; Shamela 1340 page 634-637"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:109",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 647-650 (Shamela 634-637) expressly compares the chiefs speaking with Pharaoh speaking to the chiefs around him."
+      },
+      {
+        "ayah": "26:34",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 647-650 (Shamela 634-637) expressly compares the chiefs speaking with Pharaoh speaking to the chiefs around him."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-expulsion-by-magic",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 651-653; Shamela 1340 page 638-640"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:110",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "20:63",
+        "ranges": [
+          [
+            5,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 651-653 (Shamela 638-640) explicitly names the added means of expulsion, by his magic, and applies the same point to the dual form in the subsidiary objection from Taha."
+      },
+      {
+        "ayah": "26:35",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 651-653 (Shamela 638-640) explicitly names the added means of expulsion, by his magic, and applies the same point to the dual form in the subsidiary objection from Taha."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-send-gatherers",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 654-655; Shamela 1340 page 641-642"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:111",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 654-655 (Shamela 641-642) explicitly contrasts the two verbs used to send the gatherers."
+      },
+      {
+        "ayah": "26:36",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 654-655 (Shamela 641-642) explicitly contrasts the two verbs used to send the gatherers."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-sorcerers-gathering",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 656-658; Shamela 1340 page 643-645"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:113",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "26:38",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "26:41",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "The author compares the compressed arrival with the expanded gathering and arrival in Shuara. No individual lexical contrast is designated in this question."
+  },
+  {
+    "id": "durra-araf-sorcerers-arrival",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 659-660; Shamela 1340 page 646-647"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:113",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 659-660 (Shamela 646-647) expressly equates the arrival opening in Araf with the temporal opening in Shuara to explain the unconnected speech verb."
+      },
+      {
+        "ayah": "26:41",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 659-660 (Shamela 646-647) expressly equates the arrival opening in Araf with the temporal opening in Shuara to explain the unconnected speech verb."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-promised-proximity",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 661-662; Shamela 1340 page 648-649"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:114",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "26:42",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 661-662 (Shamela 648-649) explicitly names the additional response-and-reward particle in Shuara."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-first-to-throw",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 663-665; Shamela 1340 page 650-652"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:115",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 663 (Shamela 650) expressly compares the emphatic throwers formula with the first-to-throw formula."
+      },
+      {
+        "ayah": "20:65",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 663 (Shamela 650) expressly compares the emphatic throwers formula with the first-to-throw formula."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-lord-moses-aaron",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 664-667; Shamela 1340 page 651-654"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:121",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 664, 666-667 (Shamela 651, 653-654) names the reversal of Moses and Aaron and the repeated Lord after Lord of the worlds in Araf and Shuara."
+      },
+      {
+        "ayah": "7:122",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 664, 666-667 (Shamela 651, 653-654) names the reversal of Moses and Aaron and the repeated Lord after Lord of the worlds in Araf and Shuara."
+      },
+      {
+        "ayah": "20:70",
+        "ranges": [
+          [
+            4,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 664, 666-667 (Shamela 651, 653-654) names the reversal of Moses and Aaron and the repeated Lord after Lord of the worlds in Araf and Shuara."
+      },
+      {
+        "ayah": "26:47",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 664, 666-667 (Shamela 651, 653-654) names the reversal of Moses and Aaron and the repeated Lord after Lord of the worlds in Araf and Shuara."
+      },
+      {
+        "ayah": "26:48",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 664, 666-667 (Shamela 651, 653-654) names the reversal of Moses and Aaron and the repeated Lord after Lord of the worlds in Araf and Shuara."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-pharaoh-belief-rebuke",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 668-672; Shamela 1340 page 655-659"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:123",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 668-672 (Shamela 655-659) explicitly contrasts naming Pharaoh with leaving him implicit, and the prepositions ba and lam attached to the belief pronoun."
+      },
+      {
+        "ayah": "20:71",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 668-672 (Shamela 655-659) explicitly contrasts naming Pharaoh with leaving him implicit, and the prepositions ba and lam attached to the belief pronoun."
+      },
+      {
+        "ayah": "26:49",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 668-672 (Shamela 655-659) explicitly contrasts naming Pharaoh with leaving him implicit, and the prepositions ba and lam attached to the belief pronoun."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-pharaoh-threat",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 674-677; Shamela 1340 page 660-663"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:123",
+        "ranges": [
+          [
+            18,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 674-677 (Shamela 660-663) explicitly contrasts the future-warning particles, fa on the cutting threat in Taha, and its concluding emphatic knowing verb."
+      },
+      {
+        "ayah": "7:124",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 674-677 (Shamela 660-663) explicitly contrasts the future-warning particles, fa on the cutting threat in Taha, and its concluding emphatic knowing verb."
+      },
+      {
+        "ayah": "20:71",
+        "ranges": [
+          [
+            13,
+            26
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ],
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 674-677 (Shamela 660-663) explicitly contrasts the future-warning particles, fa on the cutting threat in Taha, and its concluding emphatic knowing verb."
+      },
+      {
+        "ayah": "26:49",
+        "ranges": [
+          [
+            13,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 674-677 (Shamela 660-663) explicitly contrasts the future-warning particles, fa on the cutting threat in Taha, and its concluding emphatic knowing verb."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-crucifixion-conjunction",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 678-679; Shamela 1340 page 664-665"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:124",
+        "ranges": [
+          [
+            6,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 678-679 (Shamela 664-665) explicitly contrasts thumma before crucifixion in Araf with the attached waw in Taha and Shuara."
+      },
+      {
+        "ayah": "20:71",
+        "ranges": [
+          [
+            18,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 678-679 (Shamela 664-665) explicitly contrasts thumma before crucifixion in Araf with the attached waw in Taha and Shuara."
+      },
+      {
+        "ayah": "26:49",
+        "ranges": [
+          [
+            20,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 678-679 (Shamela 664-665) explicitly contrasts thumma before crucifixion in Araf with the attached waw in Taha and Shuara."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-return-without-harm",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 680-681; Shamela 1340 page 666-667"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:125",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "26:50",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 680-681 (Shamela 666-667) explicitly identifies the added denial of harm before the return-to-the-Lord statement."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-benefit-harm-order",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 682-685; Shamela 1340 page 668-671"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:188",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 682-685 (Shamela 668-671) explicitly contrasts the order of benefit and harm in the two statements of personal inability."
+      },
+      {
+        "ayah": "10:49",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 682-685 (Shamela 668-671) explicitly contrasts the order of benefit and harm in the two statements of personal inability."
+      }
+    ]
+  },
+  {
+    "id": "durra-araf-refuge-hearing-knowing",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 687-689; Shamela 1340 page 672-674"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:200",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 687-689 (Shamela 672-674) explicitly contrasts indefinite with definite hearing and knowing attributes, and names the added emphatic pronoun in Fussilat."
+      },
+      {
+        "ayah": "41:36",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 687-689 (Shamela 672-674) explicitly contrasts indefinite with definite hearing and knowing attributes, and names the added emphatic pronoun in Fussilat."
+      }
+    ]
+  },
+  {
+    "id": "durra-anfal-taste-punishment",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 691-695; Shamela 1340 page 676-680"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:39",
+        "ranges": [
+          [
+            10,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 691-695; Shamela 1340 page 676-680: The author contrasts taksibun with takfurun as the reason for punishment."
+      },
+      {
+        "ayah": "8:35",
+        "ranges": [
+          [
+            9,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 691-695; Shamela 1340 page 676-680: The author contrasts taksibun with takfurun as the reason for punishment."
+      }
+    ]
+  },
+  {
+    "id": "durra-hud-shuayb-said",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 773-777; Shamela 1340 page 758-762"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "7:85",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 773-777; Shamela 1340 page 758-762: The author contrasts qala in Araf and Hud with fa-qala in Ankabut."
+      },
+      {
+        "ayah": "11:84",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 773-777; Shamela 1340 page 758-762: The author contrasts qala in Araf and Hud with fa-qala in Ankabut."
+      },
+      {
+        "ayah": "29:36",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 773-777; Shamela 1340 page 758-762: The author contrasts qala in Araf and Hud with fa-qala in Ankabut."
+      }
+    ]
+  }
+]

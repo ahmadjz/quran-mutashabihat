@@ -1,0 +1,61 @@
+[
+  {
+    "id": "durra-ibrahim-rain-for-you",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 814-815; Shamela 1340 page 799-800"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "14:32",
+        "ranges": [
+          [
+            3,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 814-815; Shamela 1340 page 799-800: The author contrasts lakum after anzala with its later placement after rizqan in Ibrahim."
+      },
+      {
+        "ayah": "27:60",
+        "ranges": [
+          [
+            2,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 814-815; Shamela 1340 page 799-800: The author contrasts lakum after anzala with its later placement after rizqan in Ibrahim."
+      }
+    ]
+  }
+]

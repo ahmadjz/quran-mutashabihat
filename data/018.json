@@ -1,0 +1,228 @@
+[
+  {
+    "id": "durra-kahf-returned-to-lord",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 874-875; Shamela 1340 page 859-860"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "18:36",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 874 (Shamela 1340 page 859): the author explicitly contrasts rudidtu with ruji'tu."
+      },
+      {
+        "ayah": "41:50",
+        "ranges": [
+          [
+            12,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 874 (Shamela 1340 page 859): the author explicitly contrasts rudidtu with ruji'tu."
+      }
+    ]
+  },
+  {
+    "id": "durra-kahf-turning-away",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 876-877; Shamela 1340 page 861-862"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "18:57",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 876 (Shamela 1340 page 861): the author contrasts the attached fa before turning away with the separate thumma."
+      },
+      {
+        "ayah": "32:22",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 876 (Shamela 1340 page 861): the author contrasts the attached fa before turning away with the separate thumma."
+      }
+    ]
+  },
+  {
+    "id": "durra-kahf-grave-deed",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 878-880; Shamela 1340 page 863-865"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "18:71",
+        "ranges": [
+          [
+            12,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 878 (Shamela 1340 page 863): the author explicitly contrasts imran with nukran."
+      },
+      {
+        "ayah": "18:74",
+        "ranges": [
+          [
+            13,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 878 (Shamela 1340 page 863): the author explicitly contrasts imran with nukran."
+      }
+    ]
+  },
+  {
+    "id": "durra-kahf-did-i-not-tell",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 881-882; Shamela 1340 page 866-867"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "18:72",
+        "ranges": [
+          [
+            2,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "18:75",
+        "ranges": [
+          [
+            2,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 881 (Shamela 1340 page 866): the author names the added laka in the second warning."
+      }
+    ]
+  }
+]

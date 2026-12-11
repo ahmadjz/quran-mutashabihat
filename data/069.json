@@ -1,0 +1,61 @@
+[
+  {
+    "id": "durra-haqqah-believing-remembering",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1294-1296; Shamela 1340 page 1279-1281"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "69:41",
+        "ranges": [
+          [
+            5,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1294 (Shamela 1340 page 1279): the author contrasts qalilan ma tuminun after the poet accusation with qalilan ma tadhakkarun after the soothsayer accusation."
+      },
+      {
+        "ayah": "69:42",
+        "ranges": [
+          [
+            4,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1294 (Shamela 1340 page 1279): the author contrasts qalilan ma tuminun after the poet accusation with qalilan ma tadhakkarun after the soothsayer accusation."
+      }
+    ]
+  }
+]

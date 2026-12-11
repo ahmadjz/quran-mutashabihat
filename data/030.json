@@ -1,0 +1,395 @@
+[
+  {
+    "id": "durra-rum-earlier-nations",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1034-1040; Shamela 1340 page 1019-1025"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "30:9",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum."
+      },
+      {
+        "ayah": "35:44",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum."
+      },
+      {
+        "ayah": "40:21",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            13,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum."
+      },
+      {
+        "ayah": "40:82",
+        "ranges": [
+          [
+            1,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum."
+      }
+    ]
+  },
+  {
+    "id": "durra-rum-signs-endings",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1041-1047; Shamela 1340 page 1026-1032"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "30:21",
+        "ranges": [
+          [
+            15,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun."
+      },
+      {
+        "ayah": "30:22",
+        "ranges": [
+          [
+            9,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun."
+      },
+      {
+        "ayah": "30:23",
+        "ranges": [
+          [
+            9,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun."
+      },
+      {
+        "ayah": "30:24",
+        "ranges": [
+          [
+            16,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun."
+      }
+    ]
+  },
+  {
+    "id": "durra-rum-seeing-knowing-provision",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1048-1053; Shamela 1340 page 1033-1038"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "30:37",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1048 (Shamela 1340 page 1033): The author explicitly contrasts yaraw with yalamu in the opening question."
+      },
+      {
+        "ayah": "39:52",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1048 (Shamela 1340 page 1033): The author explicitly contrasts yaraw with yalamu in the opening question."
+      }
+    ]
+  },
+  {
+    "id": "durra-rum-ships-therein",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1054-1055; Shamela 1340 page 1039-1040"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "30:46",
+        "ranges": [
+          [
+            10,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "45:12",
+        "ranges": [
+          [
+            6,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1054 (Shamela 1340 page 1039): The author explicitly names the added fihi in Jathiyah, referring to the sea."
+      }
+    ]
+  },
+  {
+    "id": "durra-shura-irrevocable-day",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1161-1163; Shamela 1340 page 1146-1148"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "30:43",
+        "ranges": [
+          [
+            5,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1161 (Shamela 1340 page 1146): The author explicitly contrasts yawmaidhin yassaddaun with ma lakum min maljain yawmaidhin following the shared warning."
+      },
+      {
+        "ayah": "42:47",
+        "ranges": [
+          [
+            3,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1161 (Shamela 1340 page 1146): The author explicitly contrasts yawmaidhin yassaddaun with ma lakum min maljain yawmaidhin following the shared warning."
+      }
+    ]
+  }
+]

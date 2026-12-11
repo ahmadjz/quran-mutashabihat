@@ -1,0 +1,201 @@
+[
+  {
+    "id": "durra-hijr-curse-possession",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 816-817; Shamela 1340 page 801-802"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "15:35",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 816-817; Shamela 1340 page 801-802: The author contrasts definite al-lanah with possessive lanati."
+      },
+      {
+        "ayah": "38:78",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 816-817; Shamela 1340 page 801-802: The author contrasts definite al-lanah with possessive lanati."
+      }
+    ]
+  },
+  {
+    "id": "durra-hijr-signs-number",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 818-820; Shamela 1340 page 803-805"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "15:75",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 818-820; Shamela 1340 page 803-805: The author explicitly contrasts plural ayat with singular ayah."
+      },
+      {
+        "ayah": "15:77",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 818-820; Shamela 1340 page 803-805: The author explicitly contrasts plural ayat with singular ayah."
+      }
+    ]
+  },
+  {
+    "id": "durra-mumin-hour-coming",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1125-1127; Shamela 1340 page 1110-1112"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "15:85",
+        "ranges": [
+          [
+            9,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1125-1126 (Shamela 1340 pages 1110-1111): The author explicitly contrasts emphatic la-atiyah in Mumin and Hijr with atiyah in Taha."
+      },
+      {
+        "ayah": "20:15",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1125-1126 (Shamela 1340 pages 1110-1111): The author explicitly contrasts emphatic la-atiyah in Mumin and Hijr with atiyah in Taha."
+      },
+      {
+        "ayah": "40:59",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1125-1126 (Shamela 1340 pages 1110-1111): The author explicitly contrasts emphatic la-atiyah in Mumin and Hijr with atiyah in Taha."
+      }
+    ]
+  }
+]

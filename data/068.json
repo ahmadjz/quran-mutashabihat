@@ -1,0 +1,108 @@
+[
+  {
+    "id": "durra-qalam-tales-of-ancients",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1290-1293; Shamela 1340 page 1275-1278"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "68:15",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "68:16",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1292-1293 (Shamela 1340 pages 1277-1278): the author contrasts the visible worldly punishment, sa-nasimuhu ala al-khurtum, with being veiled from the Lord and entering hell in the afterlife."
+      },
+      {
+        "ayah": "83:13",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "83:15",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1292-1293 (Shamela 1340 pages 1277-1278): the author contrasts the visible worldly punishment, sa-nasimuhu ala al-khurtum, with being veiled from the Lord and entering hell in the afterlife."
+      },
+      {
+        "ayah": "83:16",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1292-1293 (Shamela 1340 pages 1277-1278): the author contrasts the visible worldly punishment, sa-nasimuhu ala al-khurtum, with being veiled from the Lord and entering hell in the afterlife."
+      }
+    ],
+    "note": "The identical statement is followed by the worldly punishment in 68:16 and the expressly named afterlife punishments in 83:15-16; 83:14 supplies the intervening explanation rather than a contrasted consequence."
+  }
+]

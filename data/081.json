@@ -1,0 +1,120 @@
+[
+  {
+    "id": "durra-takwir-seas",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1335-1337; Shamela 1340 page 1320-1322"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "81:6",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1335 (Shamela 1340 page 1320): the author contrasts sujjirat with fujjirat."
+      },
+      {
+        "ayah": "82:3",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1335 (Shamela 1340 page 1320): the author contrasts sujjirat with fujjirat."
+      }
+    ]
+  },
+  {
+    "id": "durra-takwir-soul-knows",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1338-1340; Shamela 1340 page 1323-1325"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "81:14",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1338 (Shamela 1340 page 1323): the author contrasts ma ahdarat with ma qaddamat wa-akhkharat."
+      },
+      {
+        "ayah": "82:5",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1338 (Shamela 1340 page 1323): the author contrasts ma ahdarat with ma qaddamat wa-akhkharat."
+      }
+    ]
+  }
+]

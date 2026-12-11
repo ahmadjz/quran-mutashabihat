@@ -1,0 +1,114 @@
+[
+  {
+    "id": "durra-muddaththir-repeated-estimate",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1307-1309; Shamela 1340 page 1292-1294"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "74:18",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "74:19",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "74:20",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "The question explicitly includes all three occurrences of the estimating verb; no conjunction diff is asserted."
+  },
+  {
+    "id": "durra-muddaththir-choosing-remembrance",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1310-1311; Shamela 1340 page 1295-1296"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "74:55",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1310 (Shamela 1340 page 1295): the author contrasts dhakarahu with ittakhadha ila rabbihi sabilan after fa-man shaa."
+      },
+      {
+        "ayah": "76:29",
+        "ranges": [
+          [
+            4,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1310 (Shamela 1340 page 1295): the author contrasts dhakarahu with ittakhadha ila rabbihi sabilan after fa-man shaa."
+      }
+    ],
+    "note": "The surrounding reminder and divine-will clauses are quoted as context; the actual question compares the two fa-man shaa clauses."
+  }
+]

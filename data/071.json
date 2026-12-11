@@ -1,0 +1,61 @@
+[
+  {
+    "id": "durra-nuh-increase",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1305-1306; Shamela 1340 page 1290-1291"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "71:24",
+        "ranges": [
+          [
+            4,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1305 (Shamela 1340 page 1290): the author contrasts the request for increased misguidance with the request for destruction, tabaran."
+      },
+      {
+        "ayah": "71:28",
+        "ranges": [
+          [
+            11,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1305 (Shamela 1340 page 1290): the author contrasts the request for increased misguidance with the request for destruction, tabaran."
+      }
+    ]
+  }
+]

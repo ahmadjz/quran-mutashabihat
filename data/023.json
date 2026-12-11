@@ -1,0 +1,418 @@
+[
+  {
+    "id": "durra-muminun-chiefs-word-order",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 934-936; Shamela 1340 page 919-921"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "23:24",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 934 (Shamela 1340 page 919): the author explicitly contrasts the placement of min qawmihi before or after the description of the chiefs."
+      },
+      {
+        "ayah": "23:33",
+        "ranges": [
+          [
+            1,
+            18
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 934 (Shamela 1340 page 919): the author explicitly contrasts the placement of min qawmihi before or after the description of the chiefs."
+      }
+    ]
+  },
+  {
+    "id": "durra-muminun-away-with-people",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 940-942; Shamela 1340 page 925-927"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "23:41",
+        "ranges": [
+          [
+            6,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 940 (Shamela 1340 page 925): the author contrasts the definite unjust people with an indefinite people who do not believe."
+      },
+      {
+        "ayah": "23:44",
+        "ranges": [
+          [
+            16,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 940 (Shamela 1340 page 925): the author contrasts the definite unjust people with an indefinite people who do not believe."
+      }
+    ]
+  },
+  {
+    "id": "durra-muminun-promised-word-order",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 943-945; Shamela 1340 page 928-930"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "23:83",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 943 (Shamela 1340 page 928): the author explicitly contrasts placing nahnu wa-abauna before the object hadha with the reverse order."
+      },
+      {
+        "ayah": "27:68",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 943 (Shamela 1340 page 928): the author explicitly contrasts placing nahnu wa-abauna before the object hadha with the reverse order."
+      }
+    ]
+  },
+  {
+    "id": "durra-muminun-confession-endings",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 946-949; Shamela 1340 page 931-934"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "23:85",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 946 (Shamela 1340 page 931): the author explicitly compares the three concluding questions about remembering, fearing and being deluded."
+      },
+      {
+        "ayah": "23:87",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 946 (Shamela 1340 page 931): the author explicitly compares the three concluding questions about remembering, fearing and being deluded."
+      },
+      {
+        "ayah": "23:89",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 946 (Shamela 1340 page 931): the author explicitly compares the three concluding questions about remembering, fearing and being deluded."
+      }
+    ]
+  },
+  {
+    "id": "durra-maarij-testimonies",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1297-1302; Shamela 1340 page 1282-1287"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "23:5",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "23:6",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "23:7",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "23:8",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "23:9",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "70:29",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "70:30",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "70:31",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "70:32",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "70:33",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1298 (Shamela 1340 page 1283): the author explicitly identifies the additional testimony clause in al-Maarij, absent from the corresponding sequence in al-Muminun."
+      },
+      {
+        "ayah": "70:34",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "Ranges retain the shared sequence from guarding chastity through guarding prayers, including the intervening testimony clause. Earlier virtues and later rewards supply context; no inferred plural/singular prayer diff is added."
+  }
+]

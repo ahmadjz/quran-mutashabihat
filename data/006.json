@@ -1,0 +1,1856 @@
+[
+  {
+    "id": "durra-anam-denied-truth",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 478-481; Shamela 1340 page 468-470"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:5",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            5
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 478-479 (Shamela 1340 pages 468-469): the author names the explicit object of denial in 6:5 and the replacement of sawfa by prefixed sin in 26:6."
+      },
+      {
+        "ayah": "26:6",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 478-479 (Shamela 1340 pages 468-469): the author names the explicit object of denial in 6:5 and the replacement of sawfa by prefixed sin in 26:6."
+      }
+    ]
+  },
+  {
+    "id": "durra-anam-seeing-conjunction",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 481-484; Shamela 1340 page 470-473"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:6",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 481-484 (Shamela 1340 pages 470-473): the author contrasts alam with awalam and explicitly assigns these five openings to the two forms."
+      },
+      {
+        "ayah": "16:48",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 481-484 (Shamela 1340 pages 470-473): the author contrasts alam with awalam and explicitly assigns these five openings to the two forms."
+      },
+      {
+        "ayah": "26:7",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 481-484 (Shamela 1340 pages 470-473): the author contrasts alam with awalam and explicitly assigns these five openings to the two forms."
+      },
+      {
+        "ayah": "36:31",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 481-484 (Shamela 1340 pages 470-473): the author contrasts alam with awalam and explicitly assigns these five openings to the two forms."
+      },
+      {
+        "ayah": "67:19",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 481-484 (Shamela 1340 pages 470-473): the author contrasts alam with awalam and explicitly assigns these five openings to the two forms."
+      }
+    ],
+    "note": "Discussion 2, main question. The explanation expressly extends the comparison to 67:19, 16:48 and 36:31."
+  },
+  {
+    "id": "durra-anam-provision-conjunction",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 481-487; Shamela 1340 page 470-476"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:6",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 484, 486-487 (Shamela 1340 pages 473, 475-476): the objection contrasts awalam in 30:37 with the alam form assigned to indirectly known events, illustrated by 6:6 and 36:31."
+      },
+      {
+        "ayah": "30:37",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 484, 486-487 (Shamela 1340 pages 473, 475-476): the objection contrasts awalam in 30:37 with the alam form assigned to indirectly known events, illustrated by 6:6 and 36:31."
+      },
+      {
+        "ayah": "36:31",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 484, 486-487 (Shamela 1340 pages 473, 475-476): the objection contrasts awalam in 30:37 with the alam form assigned to indirectly known events, illustrated by 6:6 and 36:31."
+      }
+    ],
+    "note": "Discussion 2, second objection. Its comparison with the alam class refers back to the two examples explicitly identified on p. 484."
+  },
+  {
+    "id": "durra-anam-travel-and-look",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 490-492; Shamela 1340 page 479-481"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:11",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 490 (Shamela 1340 page 479): the author contrasts thumma before unzuru in 6:11 with prefixed fa in the other three commands."
+      },
+      {
+        "ayah": "27:69",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 490 (Shamela 1340 page 479): the author contrasts thumma before unzuru in 6:11 with prefixed fa in the other three commands."
+      },
+      {
+        "ayah": "29:20",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 490 (Shamela 1340 page 479): the author contrasts thumma before unzuru in 6:11 with prefixed fa in the other three commands."
+      },
+      {
+        "ayah": "30:42",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 490 (Shamela 1340 page 479): the author contrasts thumma before unzuru in 6:11 with prefixed fa in the other three commands."
+      }
+    ],
+    "note": "The quoted Naml passage is 27:69; the opening numerical reference is inconsistent with its wording."
+  },
+  {
+    "id": "durra-anam-harm-and-good",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 493-497; Shamela 1340 page 482-486"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:17",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ],
+          [
+            13,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 493 (Shamela 1340 page 482): the author explicitly contrasts yamsaska with yuridka in the second condition and the two different replies to that condition."
+      },
+      {
+        "ayah": "10:107",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ],
+          [
+            13,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 493 (Shamela 1340 page 482): the author explicitly contrasts yamsaska with yuridka in the second condition and the two different replies to that condition."
+      }
+    ]
+  },
+  {
+    "id": "durra-anam-who-more-unjust",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 498-500; Shamela 1340 page 487-489"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:21",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 498-500 (Shamela 1340 pages 487-489): the first question names waw in 6:21 and fa in 10:17, then expressly applies the fa explanation to the Araf passage."
+      },
+      {
+        "ayah": "7:37",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 498-500 (Shamela 1340 pages 487-489): the first question names waw in 6:21 and fa in 10:17, then expressly applies the fa explanation to the Araf passage."
+      },
+      {
+        "ayah": "10:17",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 498-500 (Shamela 1340 pages 487-489): the first question names waw in 6:21 and fa in 10:17, then expressly applies the fa explanation to the Araf passage."
+      }
+    ],
+    "note": "Discussion 5, first question. The author adds the Araf example on p. 500; the second question concerns only the endings of 6:21 and 10:17."
+  },
+  {
+    "id": "durra-anam-wrongdoers-criminals",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 498-502; Shamela 1340 page 487-491"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:21",
+        "ranges": [
+          [
+            11,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 498, 501-502 (Shamela 1340 pages 487, 490-491): the second question explicitly contrasts al-zalimun with al-mujrimun in the two concluding clauses."
+      },
+      {
+        "ayah": "10:17",
+        "ranges": [
+          [
+            11,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 498, 501-502 (Shamela 1340 pages 487, 490-491): the second question explicitly contrasts al-zalimun with al-mujrimun in the two concluding clauses."
+      }
+    ],
+    "note": "Discussion 5, second question; separate from the three-place opening comparison."
+  },
+  {
+    "id": "durra-anam-listeners-number",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 503-506; Shamela 1340 page 492-495"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:25",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 503, 506 (Shamela 1340 pages 492, 495): the author explicitly contrasts singular yastami with plural yastamiun after man."
+      },
+      {
+        "ayah": "10:42",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 503, 506 (Shamela 1340 pages 492, 495): the author explicitly contrasts singular yastami with plural yastamiun after man."
+      }
+    ]
+  },
+  {
+    "id": "durra-anam-consider-address",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 508-515; Shamela 1340 page 497-504"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:40",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 509-515 (Shamela 1340 pages 498-504): the author contrasts the additional kaf of araaytakum with araaytum and explains the doubled address."
+      },
+      {
+        "ayah": "6:46",
+        "ranges": [
+          [
+            1,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 509-515 (Shamela 1340 pages 498-504): the author contrasts the additional kaf of araaytakum with araaytum and explains the doubled address."
+      },
+      {
+        "ayah": "6:47",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 509-515 (Shamela 1340 pages 498-504): the author contrasts the additional kaf of araaytakum with araaytum and explains the doubled address."
+      },
+      {
+        "ayah": "10:50",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 509-515 (Shamela 1340 pages 498-504): the author contrasts the additional kaf of araaytakum with araaytum and explains the doubled address."
+      }
+    ],
+    "note": "Some opening quotations lose the kaf; the ensuing grammatical discussion unambiguously distinguishes 6:40 and 6:47 from 6:46 and 10:50. Coordinates follow the Hafs word table."
+  },
+  {
+    "id": "durra-anam-play-and-diversion",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 516-525; Shamela 1340 page 505-514"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:70",
+        "ranges": [
+          [
+            2,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 516-517 (Shamela 1340 pages 505-506): the author explicitly contrasts the order of play and diversion in these four passages."
+      },
+      {
+        "ayah": "7:51",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 516-517 (Shamela 1340 pages 505-506): the author explicitly contrasts the order of play and diversion in these four passages."
+      },
+      {
+        "ayah": "29:64",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 516-517 (Shamela 1340 pages 505-506): the author explicitly contrasts the order of play and diversion in these four passages."
+      },
+      {
+        "ayah": "57:20",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 516-517 (Shamela 1340 pages 505-506): the author explicitly contrasts the order of play and diversion in these four passages."
+      }
+    ]
+  },
+  {
+    "id": "durra-anam-signs-audience",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 530-534; Shamela 1340 page 519-523"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:97",
+        "ranges": [
+          [
+            12,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 530 (Shamela 1340 page 519): the author explicitly contrasts yalamun, yafqahun and yuminun in the three conclusions."
+      },
+      {
+        "ayah": "6:98",
+        "ranges": [
+          [
+            9,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 530 (Shamela 1340 page 519): the author explicitly contrasts yalamun, yafqahun and yuminun in the three conclusions."
+      },
+      {
+        "ayah": "6:99",
+        "ranges": [
+          [
+            39,
+            44
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            44,
+            44
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 530 (Shamela 1340 page 519): the author explicitly contrasts yalamun, yafqahun and yuminun in the three conclusions."
+      }
+    ]
+  },
+  {
+    "id": "durra-anam-creator-order",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 535-536; Shamela 1340 page 524-525"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:102",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 535 (Shamela 1340 page 524): the author explicitly contrasts the order of the declaration of sole divinity and the description as creator of everything."
+      },
+      {
+        "ayah": "40:62",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 535 (Shamela 1340 page 524): the author explicitly contrasts the order of the declaration of sole divinity and the description as creator of everything."
+      }
+    ]
+  },
+  {
+    "id": "durra-anam-if-he-willed",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 537-539; Shamela 1340 page 526-528"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:112",
+        "ranges": [
+          [
+            16,
+            23
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 537 (Shamela 1340 page 526): the author explicitly contrasts rabbuka in the first conditional clause with Allah in the second."
+      },
+      {
+        "ayah": "6:137",
+        "ranges": [
+          [
+            13,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 537 (Shamela 1340 page 526): the author explicitly contrasts rabbuka in the first conditional clause with Allah in the second."
+      }
+    ]
+  },
+  {
+    "id": "durra-anam-knowing-strayers",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 540-544; Shamela 1340 page 529-533"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:117",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 540 (Shamela 1340 page 529): the author explicitly names the absence or presence of ba before man in the two statements of divine knowledge."
+      },
+      {
+        "ayah": "68:7",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 540 (Shamela 1340 page 529): the author explicitly names the absence or presence of ba before man in the two statements of divine knowledge."
+      }
+    ],
+    "note": "Only the named man/bi-man contrast is highlighted. The preceding/following passages cited to explain context are not additional members."
+  },
+  {
+    "id": "durra-anam-deeds-adorned",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 545-547; Shamela 1340 page 534-536"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:122",
+        "ranges": [
+          [
+            19,
+            24
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 545 (Shamela 1340 page 534): the author explicitly contrasts al-kafirin with al-musrifin."
+      },
+      {
+        "ayah": "10:12",
+        "ranges": [
+          [
+            22,
+            27
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            24,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 545 (Shamela 1340 page 534): the author explicitly contrasts al-kafirin with al-musrifin."
+      }
+    ]
+  },
+  {
+    "id": "durra-anam-towns-inhabitants",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 548-550; Shamela 1340 page 537-538"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:131",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 548 (Shamela 1340 page 537): the author explicitly asks why one conclusion says ghafilun and the other muslihun."
+      },
+      {
+        "ayah": "11:117",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 548 (Shamela 1340 page 537): the author explicitly asks why one conclusion says ghafilun and the other muslihun."
+      }
+    ]
+  },
+  {
+    "id": "durra-anam-act-you-will-know",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 551-554; Shamela 1340 page 539-542"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:135",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 551 (Shamela 1340 page 539): the author explicitly contrasts sawfa without fa in Hud with fa-sawfa in Anam and Zumar."
+      },
+      {
+        "ayah": "11:93",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 551 (Shamela 1340 page 539): the author explicitly contrasts sawfa without fa in Hud with fa-sawfa in Anam and Zumar."
+      },
+      {
+        "ayah": "39:39",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 551 (Shamela 1340 page 539): the author explicitly contrasts sawfa without fa in Hud with fa-sawfa in Anam and Zumar."
+      }
+    ]
+  },
+  {
+    "id": "durra-anam-if-allah-willed",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 555-560; Shamela 1340 page 543-548"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:148",
+        "ranges": [
+          [
+            4,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 555-560 (Shamela 1340 pages 543-548): the author contrasts ashrakna with abadna, names the added min dunihi min shay after abadna and min dunihi after harramna, and separately explains the added emphatic nahnu."
+      },
+      {
+        "ayah": "16:35",
+        "ranges": [
+          [
+            4,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            18,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 555-560 (Shamela 1340 pages 543-548): the author contrasts ashrakna with abadna, names the added min dunihi min shay after abadna and min dunihi after harramna, and separately explains the added emphatic nahnu."
+      }
+    ],
+    "note": "Discussion 17, both explicitly numbered questions combined because they compare the same two places. The duplicated opening on Shamela page 544 is not a new discussion; absent additions have no diff cells."
+  },
+  {
+    "id": "durra-anam-children-provision",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 561-563; Shamela 1340 page 549-551"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:151",
+        "ranges": [
+          [
+            14,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ],
+          [
+            20,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 561-562 (Shamela 1340 pages 549-550): the author names the reversed recipient pronouns in narzuqukum wa-iyyahum and narzuquhum wa-iyyakum, explaining them through min imlaq versus khashyata imlaq."
+      },
+      {
+        "ayah": "17:31",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, pp. 561-562 (Shamela 1340 pages 549-550): the author names the reversed recipient pronouns in narzuqukum wa-iyyahum and narzuquhum wa-iyyakum, explaining them through min imlaq versus khashyata imlaq."
+      }
+    ],
+    "note": "The opening Isra quotation is inaccurate; the explanation on p. 562 explicitly supplies khashyata imlaq and resolves the intended comparison."
+  },
+  {
+    "id": "durra-anam-commandments-endings",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 564-569; Shamela 1340 page 552-557"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:151",
+        "ranges": [
+          [
+            38,
+            42
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            42,
+            42
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 564 (Shamela 1340 page 552): the author explicitly contrasts taqilun, tadhakkarun and tattaqun at the ends of the three sets of commandments."
+      },
+      {
+        "ayah": "6:152",
+        "ranges": [
+          [
+            31,
+            35
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            35,
+            35
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 564 (Shamela 1340 page 552): the author explicitly contrasts taqilun, tadhakkarun and tattaqun at the ends of the three sets of commandments."
+      },
+      {
+        "ayah": "6:153",
+        "ranges": [
+          [
+            13,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 2, p. 564 (Shamela 1340 page 552): the author explicitly contrasts taqilun, tadhakkarun and tattaqun at the ends of the three sets of commandments."
+      }
+    ],
+    "note": "The final recap on p. 569 gives an inconsistent verse number; the opening list and quoted wording identify the third member as 6:153."
+  },
+  {
+    "id": "durra-yusuf-abode-hereafter",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 808-811; Shamela 1340 page 793-796"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:32",
+        "ranges": [
+          [
+            7,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "7:169",
+        "ranges": [
+          [
+            34,
+            40
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            34,
+            35
+          ],
+          [
+            38,
+            38
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 808-811; Shamela 1340 page 793-796: The author names the definite adjective versus the construct phrase for the abode, yattaqun versus ittaqaw, and the presence or absence of emphatic lam; he also recalls the Anam parallel."
+      },
+      {
+        "ayah": "12:109",
+        "ranges": [
+          [
+            23,
+            29
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            23,
+            24
+          ],
+          [
+            27,
+            27
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 808-811; Shamela 1340 page 793-796: The author names the definite adjective versus the construct phrase for the abode, yattaqun versus ittaqaw, and the presence or absence of emphatic lam; he also recalls the Anam parallel."
+      }
+    ]
+  },
+  {
+    "id": "durra-fatir-successors-earth",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1080-1082; Shamela 1340 page 1065-1067"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:165",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "35:39",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1080 (Shamela 1340 page 1065): The author names the added fi in Fatir, contrasting it with direct annexation of successors to the earth in Anam."
+      }
+    ]
+  },
+  {
+    "id": "durra-saff-invented-lie",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1269-1274; Shamela 1340 page 1254-1259"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "6:21",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1270 (Shamela 1340 page 1255): the author contrasts definite al-kadhib in al-Saff with indefinite kadhiban in the parallel passages."
+      },
+      {
+        "ayah": "6:93",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1270 (Shamela 1340 page 1255): the author contrasts definite al-kadhib in al-Saff with indefinite kadhiban in the parallel passages."
+      },
+      {
+        "ayah": "6:144",
+        "ranges": [
+          [
+            24,
+            30
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            30,
+            30
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1270 (Shamela 1340 page 1255): the author contrasts definite al-kadhib in al-Saff with indefinite kadhiban in the parallel passages."
+      },
+      {
+        "ayah": "7:37",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1270 (Shamela 1340 page 1255): the author contrasts definite al-kadhib in al-Saff with indefinite kadhiban in the parallel passages."
+      },
+      {
+        "ayah": "10:17",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1270 (Shamela 1340 page 1255): the author contrasts definite al-kadhib in al-Saff with indefinite kadhiban in the parallel passages."
+      },
+      {
+        "ayah": "11:18",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1270 (Shamela 1340 page 1255): the author contrasts definite al-kadhib in al-Saff with indefinite kadhiban in the parallel passages."
+      },
+      {
+        "ayah": "29:68",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1270 (Shamela 1340 page 1255): the author contrasts definite al-kadhib in al-Saff with indefinite kadhiban in the parallel passages."
+      },
+      {
+        "ayah": "61:7",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1270 (Shamela 1340 page 1255): the author contrasts definite al-kadhib in al-Saff with indefinite kadhiban in the parallel passages."
+      }
+    ],
+    "note": "The additional comparisons at 6:144 and 11:18 are explicitly discussed on Shamela pages 1257-1258. The unnamed surah in the initial list is identified as 10:17 by its wording."
+  }
+]

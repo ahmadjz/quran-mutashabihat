@@ -1,0 +1,42 @@
+[
+  {
+    "id": "durra-alaq-created",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1366-1367; Shamela 1340 page 1351-1352"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "96:1",
+        "ranges": [
+          [
+            5,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "96:2",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word."
+  }
+]

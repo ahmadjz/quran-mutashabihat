@@ -1,0 +1,177 @@
+[
+  {
+    "id": "durra-hadid-glorification",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1250-1252; Shamela 1340 page 1235-1237"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "57:1",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "59:1",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid."
+      },
+      {
+        "ayah": "61:1",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid."
+      },
+      {
+        "ayah": "62:1",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid."
+      },
+      {
+        "ayah": "64:1",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid."
+      }
+    ],
+    "note": "The citation of 59:24 supports the explanation but is not one of the openings compared in the question. No tense difference is highlighted."
+  },
+  {
+    "id": "durra-hadid-sovereignty",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1253-1254; Shamela 1340 page 1238-1239"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "57:2",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1253 (Shamela 1340 page 1238): the author explicitly contrasts yuhyi wa-yumit with wa-ila Allahi turjau al-umur after the repeated sovereignty clause."
+      },
+      {
+        "ayah": "57:5",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1253 (Shamela 1340 page 1238): the author explicitly contrasts yuhyi wa-yumit with wa-ila Allahi turjau al-umur after the repeated sovereignty clause."
+      }
+    ]
+  }
+]

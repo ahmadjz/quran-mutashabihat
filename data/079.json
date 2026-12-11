@@ -1,0 +1,61 @@
+[
+  {
+    "id": "durra-naziat-overwhelming-cry",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1331-1334; Shamela 1340 page 1316-1319"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "79:34",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1331 (Shamela 1340 page 1316): the author explicitly contrasts al-tammah al-kubra with al-sakhkhah."
+      },
+      {
+        "ayah": "80:33",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1331 (Shamela 1340 page 1316): the author explicitly contrasts al-tammah al-kubra with al-sakhkhah."
+      }
+    ]
+  }
+]

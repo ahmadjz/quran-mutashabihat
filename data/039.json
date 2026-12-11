@@ -1,0 +1,311 @@
+[
+  {
+    "id": "durra-zumar-commanded-purpose",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1110-1111; Shamela 1340 page 1095-1096"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "39:11",
+        "ranges": [
+          [
+            3,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1110 (Shamela 1340 page 1095): The author explicitly contrasts an after the first command with li-an after the second."
+      },
+      {
+        "ayah": "39:12",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1110 (Shamela 1340 page 1095): The author explicitly contrasts an after the first command with li-an after the second."
+      }
+    ]
+  },
+  {
+    "id": "durra-zumar-evils-earned-done",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1117-1118; Shamela 1340 page 1102-1103"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "39:48",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1117-1118 (Shamela 1340 pages 1102-1103): The author explicitly contrasts kasabu in Zumar with amilu in Jathiyah."
+      },
+      {
+        "ayah": "45:33",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1117-1118 (Shamela 1340 pages 1102-1103): The author explicitly contrasts kasabu in Zumar with amilu in Jathiyah."
+      }
+    ]
+  },
+  {
+    "id": "durra-zumar-opened-gates",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1119-1124; Shamela 1340 page 1104-1109"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "39:71",
+        "ranges": [
+          [
+            7,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1119 (Shamela 1340 page 1104): The author explicitly contrasts futihat with wa-futihat, naming the added waw for the gates of Paradise."
+      },
+      {
+        "ayah": "39:73",
+        "ranges": [
+          [
+            8,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1119 (Shamela 1340 page 1104): The author explicitly contrasts futihat with wa-futihat, naming the added waw for the gates of Paradise."
+      }
+    ]
+  },
+  {
+    "id": "durra-fussilat-arrival-emphasis",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1142-1144; Shamela 1340 page 1127-1129"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "39:71",
+        "ranges": [
+          [
+            7,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "39:73",
+        "ranges": [
+          [
+            8,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "41:20",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1142 (Shamela 1340 page 1127): The author explicitly names the added ma after idha in Fussilat and its absence in the other three arrival clauses."
+      },
+      {
+        "ayah": "43:38",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "durra-hadid-dry-stubble",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1255-1256; Shamela 1340 page 1240-1241"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "39:21",
+        "ranges": [
+          [
+            19,
+            25
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            24,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1255 (Shamela 1340 page 1240): the author contrasts yajalahu with yakunu before hutaman."
+      },
+      {
+        "ayah": "57:20",
+        "ranges": [
+          [
+            19,
+            25
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            24,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1255 (Shamela 1340 page 1240): the author contrasts yajalahu with yakunu before hutaman."
+      }
+    ]
+  }
+]

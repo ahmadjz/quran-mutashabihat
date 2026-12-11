@@ -1,0 +1,61 @@
+[
+  {
+    "id": "durra-najm-following-conjecture",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1222-1224; Shamela 1340 page 1207-1209"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "53:23",
+        "ranges": [
+          [
+            14,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            18,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1223 (Shamela 1340 page 1208): the author distinguishes the appended desire of the selves from the later statement that conjecture cannot replace truth."
+      },
+      {
+        "ayah": "53:28",
+        "ranges": [
+          [
+            6,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1223 (Shamela 1340 page 1208): the author distinguishes the appended desire of the selves from the later statement that conjecture cannot replace truth."
+      }
+    ]
+  }
+]

@@ -138,5 +138,140 @@
       }
     ],
     "note": "Owner-sourced inclusion under R181/R182. No source-specific differing-word spans were named; no diff is asserted."
+  },
+  {
+    "id": "durra-al-imran-pharaoh-repetition",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 356-371; Shamela 1340 page 348-363"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:52",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            9
+          ],
+          [
+            10,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 368-371 (Shamela 1340 page 360-363): the author contrasts disbelief in the signs of Allah and being seized for sins with denial of the signs of their Lord and destruction and drowning."
+      },
+      {
+        "ayah": "8:54",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            9
+          ],
+          [
+            10,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 368-371 (Shamela 1340 page 360-363): the author contrasts disbelief in the signs of Allah and being seized for sins with denial of the signs of their Lord and destruction and drowning."
+      }
+    ],
+    "note": "Discussion 24, question 5: repetition of the two Anfal passages. Stored in data/008.json, their lowest member surah."
+  },
+  {
+    "id": "durra-anfal-striving-order",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 696-698; Shamela 1340 page 681-683"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:72",
+        "ranges": [
+          [
+            2,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
+      },
+      {
+        "ayah": "9:20",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            7
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
+      }
+    ]
   }
 ]

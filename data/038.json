@@ -1,0 +1,188 @@
+[
+  {
+    "id": "durra-sad-astonished-speech",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1100-1101; Shamela 1340 page 1085-1086"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "38:4",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1100-1101 (Shamela 1340 pages 1085-1086): The author explicitly contrasts waw on qalu in Sad with fa in Qaf."
+      },
+      {
+        "ayah": "50:2",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1100-1101 (Shamela 1340 pages 1085-1086): The author explicitly contrasts waw on qalu in Sad with fa in Qaf."
+      }
+    ]
+  },
+  {
+    "id": "durra-sad-denying-nations",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1102-1104; Shamela 1340 page 1087-1089"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "38:12",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid."
+      },
+      {
+        "ayah": "38:13",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "38:14",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid."
+      },
+      {
+        "ayah": "50:12",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid."
+      },
+      {
+        "ayah": "50:13",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "50:14",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid."
+      }
+    ]
+  }
+]

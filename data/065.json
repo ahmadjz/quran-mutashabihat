@@ -1,0 +1,105 @@
+[
+  {
+    "id": "durra-talaq-rewards-of-piety",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1283-1287; Shamela 1340 page 1268-1272"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "65:2",
+        "ranges": [
+          [
+            25,
+            30
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            28,
+            30
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3."
+      },
+      {
+        "ayah": "65:3",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3."
+      },
+      {
+        "ayah": "65:4",
+        "ranges": [
+          [
+            21,
+            28
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            24,
+            28
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3."
+      },
+      {
+        "ayah": "65:5",
+        "ranges": [
+          [
+            6,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3."
+      }
+    ]
+  }
+]

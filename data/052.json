@@ -1,0 +1,110 @@
+[
+  {
+    "id": "durra-tur-repeated-challenges",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1211-1221; Shamela 1340 page 1196-1206"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "52:40",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "52:41",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "52:42",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1211 (Shamela 1340 page 1196): the author explicitly contrasts the continuations am yuriduna kaydan and fasbir li-hukmi rabbika."
+      },
+      {
+        "ayah": "68:46",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "68:47",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "68:48",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1211 (Shamela 1340 page 1196): the author explicitly contrasts the continuations am yuriduna kaydan and fasbir li-hukmi rabbika."
+      }
+    ],
+    "note": "The repeated two-ayah challenges and the expressly contrasted following clauses form one discussion; other challenges enumerated in the explanation are contextual evidence."
+  }
+]

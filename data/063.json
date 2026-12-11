@@ -1,0 +1,61 @@
+[
+  {
+    "id": "durra-munafiqun-understanding-knowledge",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1275-1277; Shamela 1340 page 1260-1262"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "63:7",
+        "ranges": [
+          [
+            17,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1275 (Shamela 1340 page 1260): the author contrasts la yafqahun with la yalamun."
+      },
+      {
+        "ayah": "63:8",
+        "ranges": [
+          [
+            14,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1275 (Shamela 1340 page 1260): the author contrasts la yafqahun with la yalamun."
+      }
+    ]
+  }
+]

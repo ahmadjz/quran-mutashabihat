@@ -1,0 +1,61 @@
+[
+  {
+    "id": "durra-hashr-understanding-reason",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1264-1266; Shamela 1340 page 1249-1251"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "59:13",
+        "ranges": [
+          [
+            8,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1264 (Shamela 1340 page 1249): the author contrasts la yafqahun with la yaqilun in the two endings."
+      },
+      {
+        "ayah": "59:14",
+        "ranges": [
+          [
+            19,
+            23
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            23,
+            23
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1264 (Shamela 1340 page 1249): the author contrasts la yafqahun with la yaqilun in the two endings."
+      }
+    ]
+  }
+]

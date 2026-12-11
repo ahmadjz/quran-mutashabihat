@@ -1972,5 +1972,66 @@
         "diff_evidence": "Vol. 1, pp. 349-355 (Shamela 1340 pages 341-347): the author contrasts the named descriptions of the wrongdoers, and explicitly distinguishes waw in Baqarah and Hadid from inna in both Nisa passages."
       }
     ]
+  },
+  {
+    "id": "durra-ankabut-earth-revived",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1024-1025; Shamela 1340 page 1009-1010"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:164",
+        "ranges": [
+          [
+            24,
+            28
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "29:63",
+        "ranges": [
+          [
+            8,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1024 (Shamela 1340 page 1009): the author names the added min before badi mawtiha in Ankabut."
+      },
+      {
+        "ayah": "45:5",
+        "ranges": [
+          [
+            11,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ]
   }
 ]

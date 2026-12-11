@@ -1,0 +1,205 @@
+[
+  {
+    "id": "durra-luqman-appointed-term",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1056-1059; Shamela 1340 page 1041-1044"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "31:29",
+        "ranges": [
+          [
+            13,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions."
+      },
+      {
+        "ayah": "35:13",
+        "ranges": [
+          [
+            9,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions."
+      },
+      {
+        "ayah": "39:5",
+        "ranges": [
+          [
+            13,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions."
+      }
+    ]
+  },
+  {
+    "id": "durra-shura-resolute-affairs",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1158-1160; Shamela 1340 page 1143-1145"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "31:17",
+        "ranges": [
+          [
+            13,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1158 (Shamela 1340 page 1143): The author explicitly contrasts emphatic la-min in Shura with min in Luqman."
+      },
+      {
+        "ayah": "42:43",
+        "ranges": [
+          [
+            4,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1158 (Shamela 1340 page 1143): The author explicitly contrasts emphatic la-min in Shura with min in Luqman."
+      }
+    ]
+  },
+  {
+    "id": "durra-jathiyah-arrogant-hearer",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1184-1185; Shamela 1340 page 1169-1170"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "31:7",
+        "ranges": [
+          [
+            1,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ],
+          [
+            10,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1184-1185 (Shamela 1340 pages 1169-1170): The author names the added deafness clause in Luqman and contrasts turning away there with persisting in Jathiyah."
+      },
+      {
+        "ayah": "45:8",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1184-1185 (Shamela 1340 pages 1169-1170): The author names the added deafness clause in Luqman and contrasts turning away there with persisting in Jathiyah."
+      }
+    ]
+  }
+]

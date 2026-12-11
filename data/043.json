@@ -1,0 +1,120 @@
+[
+  {
+    "id": "durra-zukhruf-conjecture-endings",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1173-1174; Shamela 1340 page 1158-1159"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "43:20",
+        "ranges": [
+          [
+            7,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1173-1174 (Shamela 1340 pages 1158-1159): The author explicitly contrasts yakhrusun with yazunnun after the denial of knowledge."
+      },
+      {
+        "ayah": "45:24",
+        "ranges": [
+          [
+            13,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1173-1174 (Shamela 1340 pages 1158-1159): The author explicitly contrasts yakhrusun with yazunnun after the denial of knowledge."
+      }
+    ]
+  },
+  {
+    "id": "durra-zukhruf-following-fathers",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1175-1177; Shamela 1340 page 1160-1162"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "43:22",
+        "ranges": [
+          [
+            3,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1175 (Shamela 1340 page 1160): The author explicitly contrasts muhtadun with muqtadun in the two claims about following the fathers."
+      },
+      {
+        "ayah": "43:23",
+        "ranges": [
+          [
+            13,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1175 (Shamela 1340 page 1160): The author explicitly contrasts muhtadun with muqtadun in the two claims about following the fathers."
+      }
+    ]
+  }
+]

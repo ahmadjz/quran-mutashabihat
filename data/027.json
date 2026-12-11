@@ -1,0 +1,235 @@
+[
+  {
+    "id": "durra-naml-moses-reassurance",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 975-978; Shamela 1340 page 960-963"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:10",
+        "ranges": [
+          [
+            3,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas."
+      },
+      {
+        "ayah": "27:11",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas."
+      },
+      {
+        "ayah": "28:31",
+        "ranges": [
+          [
+            4,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ],
+          [
+            17,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas."
+      },
+      {
+        "ayah": "28:32",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas."
+      }
+    ],
+    "note": "The comparison spans the end of 27:10 through 27:11 and the end of 28:31 through the quoted hand command in 28:32. The source quotation paraphrases 27:11; stored cells follow Hafs."
+  },
+  {
+    "id": "durra-naml-god-beside-allah",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 979-986; Shamela 1340 page 964-971"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:60",
+        "ranges": [
+          [
+            21,
+            27
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            24,
+            27
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+      },
+      {
+        "ayah": "27:61",
+        "ranges": [
+          [
+            15,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            18,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+      },
+      {
+        "ayah": "27:62",
+        "ranges": [
+          [
+            11,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+      },
+      {
+        "ayah": "27:63",
+        "ranges": [
+          [
+            14,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+      },
+      {
+        "ayah": "27:64",
+        "ranges": [
+          [
+            11,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+      }
+    ]
+  }
+]

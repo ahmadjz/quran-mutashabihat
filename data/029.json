@@ -1,0 +1,292 @@
+[
+  {
+    "id": "durra-ankabut-parents-counsel",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 995-1004; Shamela 1340 page 980-989"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "29:8",
+        "ranges": [
+          [
+            1,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "31:14",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "31:15",
+        "ranges": [
+          [
+            1,
+            29
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "46:15",
+        "ranges": [
+          [
+            1,
+            45
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "Discussion 1 compares the three counsels concerning parents, one of which spans 31:14-15. The author explains their different scope and context without isolating individual lexical contrasts for highlights. The citation of 2:233 supports the explanation of nursing duration, not an additional counsel passage."
+  },
+  {
+    "id": "durra-ankabut-cannot-escape",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1005-1009; Shamela 1340 page 990-994"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "29:22",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1005 (Shamela 1340 page 990): the author names the added phrase extending the denial of escape to the sky."
+      },
+      {
+        "ayah": "42:31",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "durra-ankabut-signs-for-believers",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1010-1011; Shamela 1340 page 995-996"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "29:24",
+        "ranges": [
+          [
+            15,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            18,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1010-1011 (Shamela 1340 pages 995-996): the author contrasts plural signs for a people who believe with a singular sign for the believers, explicitly relating the two audience expressions to the number of signs."
+      },
+      {
+        "ayah": "29:44",
+        "ranges": [
+          [
+            6,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1010-1011 (Shamela 1340 pages 995-996): the author contrasts plural signs for a people who believe with a singular sign for the believers, explicitly relating the two audience expressions to the number of signs."
+      }
+    ]
+  },
+  {
+    "id": "durra-ankabut-denying-signs",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1012-1013; Shamela 1340 page 997-998"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "29:47",
+        "ranges": [
+          [
+            15,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1012 (Shamela 1340 page 997): the author explicitly contrasts calling the deniers disbelievers with calling them wrongdoers."
+      },
+      {
+        "ayah": "29:49",
+        "ranges": [
+          [
+            10,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1012 (Shamela 1340 page 997): the author explicitly contrasts calling the deniers disbelievers with calling them wrongdoers."
+      }
+    ]
+  },
+  {
+    "id": "durra-ankabut-praise-understanding",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1026-1028; Shamela 1340 page 1011-1013"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "29:63",
+        "ranges": [
+          [
+            14,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1026 (Shamela 1340 page 1011): the author explicitly contrasts yaqilun with yalamun in the concluding denials."
+      },
+      {
+        "ayah": "31:25",
+        "ranges": [
+          [
+            7,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1026 (Shamela 1340 page 1011): the author explicitly contrasts yaqilun with yalamun in the concluding denials."
+      }
+    ]
+  }
+]

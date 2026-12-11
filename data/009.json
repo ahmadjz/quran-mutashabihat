@@ -1,0 +1,491 @@
+[
+  {
+    "id": "durra-baraah-unguided-people",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 700-703; Shamela 1340 page 685-688"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:19",
+        "ranges": [
+          [
+            20,
+            24
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            24,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin."
+      },
+      {
+        "ayah": "9:24",
+        "ranges": [
+          [
+            29,
+            33
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            33,
+            33
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin."
+      },
+      {
+        "ayah": "9:37",
+        "ranges": [
+          [
+            27,
+            31
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            31,
+            31
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin."
+      }
+    ]
+  },
+  {
+    "id": "durra-baraah-extinguishing-light",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 704-709; Shamela 1340 page 689-694"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:32",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 704-709; Shamela 1340 page 689-694: The author contrasts an yutfiu with li-yutfiu, explaining the lam."
+      },
+      {
+        "ayah": "61:8",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 704-709; Shamela 1340 page 689-694: The author contrasts an yutfiu with li-yutfiu, explaining the lam."
+      }
+    ]
+  },
+  {
+    "id": "durra-baraah-disbelief-preposition",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 710-711; Shamela 1340 page 695-696"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:54",
+        "ranges": [
+          [
+            9,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 710-711; Shamela 1340 page 695-696: The author contrasts the repeated preposition in wa-bi-rasulihi with wa-rasulihi."
+      },
+      {
+        "ayah": "9:80",
+        "ranges": [
+          [
+            18,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 710-711; Shamela 1340 page 695-696: The author contrasts the repeated preposition in wa-bi-rasulihi with wa-rasulihi."
+      },
+      {
+        "ayah": "9:84",
+        "ranges": [
+          [
+            13,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 710-711; Shamela 1340 page 695-696: The author contrasts the repeated preposition in wa-bi-rasulihi with wa-rasulihi."
+      }
+    ]
+  },
+  {
+    "id": "durra-baraah-wealth-children",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 712-718; Shamela 1340 page 697-703"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:55",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 712-718; Shamela 1340 page 697-703: The four questions name fa/waw on the opening prohibition, repeated la before children, li-yuadhdhibahum versus an yuadhdhibahum, and the added hayah."
+      },
+      {
+        "ayah": "9:85",
+        "ranges": [
+          [
+            1,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 712-718; Shamela 1340 page 697-703: The four questions name fa/waw on the opening prohibition, repeated la before children, li-yuadhdhibahum versus an yuadhdhibahum, and the added hayah."
+      }
+    ]
+  },
+  {
+    "id": "durra-baraah-sealed-hearts",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 719-723; Shamela 1340 page 704-708"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:87",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 719-723; Shamela 1340 page 704-708: The author contrasts passive tubia with active tabaa Allah and yafqahun with yalamun."
+      },
+      {
+        "ayah": "9:93",
+        "ranges": [
+          [
+            8,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            14
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 719-723; Shamela 1340 page 704-708: The author contrasts passive tubia with active tabaa Allah and yafqahun with yalamun."
+      }
+    ]
+  },
+  {
+    "id": "durra-baraah-deeds-return",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 724-728; Shamela 1340 page 709-713"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:94",
+        "ranges": [
+          [
+            17,
+            30
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            21,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 724-728; Shamela 1340 page 709-713: The author names the added believers and contrasts thumma turaddun with wa-sa-turaddun."
+      },
+      {
+        "ayah": "9:105",
+        "ranges": [
+          [
+            3,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 724-728; Shamela 1340 page 709-713: The author names the added believers and contrasts thumma turaddun with wa-sa-turaddun."
+      }
+    ]
+  },
+  {
+    "id": "durra-baraah-written-reward",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 729-732; Shamela 1340 page 714-717"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:120",
+        "ranges": [
+          [
+            41,
+            52
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            45,
+            46
+          ],
+          [
+            47,
+            52
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 729-732; Shamela 1340 page 714-717: The author names the added amal salih and contrasts the two concluding promises of reward."
+      },
+      {
+        "ayah": "9:121",
+        "ranges": [
+          [
+            10,
+            18
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            13,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "vol. 2, pp. 729-732; Shamela 1340 page 714-717: The author names the added amal salih and contrasts the two concluding promises of reward."
+      }
+    ]
+  }
+]

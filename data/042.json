@@ -1,0 +1,61 @@
+[
+  {
+    "id": "durra-shura-divine-attributes",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1164-1170; Shamela 1340 page 1149-1155"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "42:50",
+        "ranges": [
+          [
+            9,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1164 (Shamela 1340 page 1149): The author explicitly contrasts alim qadir with ali hakim at the ends of the two verses."
+      },
+      {
+        "ayah": "42:51",
+        "ranges": [
+          [
+            20,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            21,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1164 (Shamela 1340 page 1149): The author explicitly contrasts alim qadir with ali hakim at the ends of the two verses."
+      }
+    ]
+  }
+]

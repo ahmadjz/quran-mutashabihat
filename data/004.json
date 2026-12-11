@@ -1,0 +1,683 @@
+[
+  {
+    "id": "durra-maidah-gardens-success",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 469-477; Shamela 1340 page 459-467"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:13",
+        "ranges": [
+          [
+            9,
+            18
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ],
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
+      },
+      {
+        "ayah": "5:119",
+        "ranges": [
+          [
+            9,
+            24
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
+      },
+      {
+        "ayah": "9:89",
+        "ranges": [
+          [
+            4,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
+      },
+      {
+        "ayah": "9:100",
+        "ranges": [
+          [
+            16,
+            25
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
+      },
+      {
+        "ayah": "57:12",
+        "ranges": [
+          [
+            12,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
+      },
+      {
+        "ayah": "58:22",
+        "ranges": [
+          [
+            31,
+            37
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            33,
+            33
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
+      },
+      {
+        "ayah": "65:11",
+        "ranges": [
+          [
+            22,
+            29
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            24,
+            24
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
+      }
+    ],
+    "note": "Discussion 42, three questions combined across the seven explicitly listed garden passages. Use Hafs wording in 9:100 and 57:12 despite inconsistent repeated quotations in the source. 9:88 and 4:14 supply context, not additional garden members."
+  },
+  {
+    "id": "durra-nisa-shirk-conclusion",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 404-408; Shamela 1340 page 396-400"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:48",
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 404, 407-408 (Shamela 1340 page 396, 399-400): the author expressly contrasts fabricating a great sin with straying far astray in the two conclusions."
+      },
+      {
+        "ayah": "4:116",
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 404, 407-408 (Shamela 1340 page 396, 399-400): the author expressly contrasts fabricating a great sin with straying far astray in the two conclusions."
+      }
+    ],
+    "note": "Discussion 31, repetition and differing conclusions combined."
+  },
+  {
+    "id": "durra-nisa-marital-reconciliation",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 409-413; Shamela 1340 page 401-405"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:128",
+        "ranges": [
+          [
+            21,
+            29
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            22,
+            22
+          ],
+          [
+            27,
+            29
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 409-413 (Shamela 1340 page 401-405): the author explicitly contrasts doing good with making amends, and the conclusion about knowledge of deeds with forgiveness and mercy."
+      },
+      {
+        "ayah": "4:129",
+        "ranges": [
+          [
+            15,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ],
+          [
+            21,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 409-413 (Shamela 1340 page 401-405): the author explicitly contrasts doing good with making amends, and the conclusion about knowledge of deeds with forgiveness and mercy."
+      }
+    ],
+    "note": "Discussion 32, both questions combined."
+  },
+  {
+    "id": "durra-nisa-heavens-earth",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 414-418; Shamela 1340 page 406-410"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:131",
+        "ranges": [
+          [
+            1,
+            7
+          ],
+          [
+            21,
+            32
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            29,
+            32
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 414, 417-418 (Shamela 1340 page 406, 409-410): the author names the contrasting endings about being free of need and praiseworthy, and sufficing as guardian."
+      },
+      {
+        "ayah": "4:132",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 414, 417-418 (Shamela 1340 page 406, 409-410): the author names the contrasting endings about being free of need and praiseworthy, and sufficing as guardian."
+      }
+    ],
+    "note": "Discussion 33, both questions combined. Three occurrences occupy two ayahs; the first two are represented by disjoint ranges in the single 4:131 member."
+  },
+  {
+    "id": "durra-nisa-justice-witnesses",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 419-424; Shamela 1340 page 411-416"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:135",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 419-420, 422-423 (Shamela 1340 page 411-412, 414-415): the author explicitly compares the placement of bil-qist and li-llah around shuhada."
+      },
+      {
+        "ayah": "5:8",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 419-420, 422-423 (Shamela 1340 page 411-412, 414-415): the author explicitly compares the placement of bil-qist and li-llah around shuhada."
+      }
+    ],
+    "note": "Discussion 34. Only the reordered prepositional phrases are highlighted; the multi-token vocative remains one app cell."
+  },
+  {
+    "id": "durra-nisa-disclose-conceal",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 426-428; Shamela 1340 page 417-419"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:149",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 426-428 (Shamela 1340 page 417-419): the author explicitly contrasts the specific khayran with the general shayan."
+      },
+      {
+        "ayah": "33:54",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 426-428 (Shamela 1340 page 417-419): the author explicitly contrasts the specific khayran with the general shayan."
+      }
+    ],
+    "note": "Discussion 35. The duplicated text on Shamela page 418 is one discussion, not a second question."
+  },
+  {
+    "id": "durra-zumar-revealed-to-upon",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1105-1109; Shamela 1340 page 1090-1094"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:105",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1105-1108 (Shamela 1340 pages 1090-1093): The author explicitly contrasts ilayka with alayka, including the Nisa formulation in his comparison."
+      },
+      {
+        "ayah": "39:2",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1105-1108 (Shamela 1340 pages 1090-1093): The author explicitly contrasts ilayka with alayka, including the Nisa formulation in his comparison."
+      },
+      {
+        "ayah": "39:41",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 1105-1108 (Shamela 1340 pages 1090-1093): The author explicitly contrasts ilayka with alayka, including the Nisa formulation in his comparison."
+      }
+    ]
+  },
+  {
+    "id": "durra-hashr-opposition",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1260-1263; Shamela 1340 page 1245-1248"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:115",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1260 (Shamela 1340 page 1245): the author explicitly contrasts assimilation in yushaqq with the unassimilated yushaqiq in al-Anfal and al-Nisa."
+      },
+      {
+        "ayah": "8:13",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1260 (Shamela 1340 page 1245): the author explicitly contrasts assimilation in yushaqq with the unassimilated yushaqiq in al-Anfal and al-Nisa."
+      },
+      {
+        "ayah": "59:4",
+        "ranges": [
+          [
+            6,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 1260 (Shamela 1340 page 1245): the author explicitly contrasts assimilation in yushaqq with the unassimilated yushaqiq in al-Anfal and al-Nisa."
+      }
+    ],
+    "note": "The apostasy verb examples illustrate permissible Arabic assimilation, rather than forming another principal comparison in this question."
+  }
+]

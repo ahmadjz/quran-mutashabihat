@@ -1,0 +1,404 @@
+[
+  {
+    "id": "durra-maidah-promised-forgiveness",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 429-434; Shamela 1340 page 420-425"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:9",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 429-434 (Shamela 1340 page 420-425): the author contrasts lahum and minhum and explicitly asks about the nominative versus accusative forgiveness-and-reward phrase."
+      },
+      {
+        "ayah": "48:29",
+        "ranges": [
+          [
+            45,
+            54
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            51,
+            54
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 429-434 (Shamela 1340 page 420-425): the author contrasts lahum and minhum and explicitly asks about the nominative versus accusative forgiveness-and-reward phrase."
+      }
+    ],
+    "note": "Discussion 36: the initial case question and the later nominal-clause versus single-object question concern the same pair. Case distinctions use whole app cells even where the simplified spelling is identical."
+  },
+  {
+    "id": "durra-maidah-distorting-words",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 435-441; Shamela 1340 page 426-432"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:13",
+        "ranges": [
+          [
+            8,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 435-438 (Shamela 1340 page 426-429): the author explicitly contrasts an with min badi before mawadihi."
+      },
+      {
+        "ayah": "5:41",
+        "ranges": [
+          [
+            27,
+            31
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            29,
+            30
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 435-438 (Shamela 1340 page 426-429): the author explicitly contrasts an with min badi before mawadihi."
+      }
+    ],
+    "note": "Discussion 37. Other quoted verses illustrate the explanation and are not additional members."
+  },
+  {
+    "id": "durra-maidah-messenger-clarifies",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 442-444; Shamela 1340 page 433-435"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:15",
+        "ranges": [
+          [
+            1,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "5:19",
+        "ranges": [
+          [
+            1,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "Discussion 38. The author explains the contextual purposes of the two clarification statements without singling out a lexical substitution for highlighting."
+  },
+  {
+    "id": "durra-maidah-dominion-conclusions",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 445-452; Shamela 1340 page 436-442"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:17",
+        "ranges": [
+          [
+            29,
+            42
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            35,
+            42
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 445, 448, 452 (Shamela 1340 page 436, 439, 442): the author explicitly contrasts the conclusion about creating at will and omnipotence with the conclusion about return to Allah."
+      },
+      {
+        "ayah": "5:18",
+        "ranges": [
+          [
+            23,
+            30
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            29,
+            30
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 445, 448, 452 (Shamela 1340 page 436, 439, 442): the author explicitly contrasts the conclusion about creating at will and omnipotence with the conclusion about return to Allah."
+      }
+    ],
+    "note": "Discussion 39, first two questions combined: repetition of the dominion statement and its two conclusions."
+  },
+  {
+    "id": "durra-maidah-who-can-avert",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 445-446; Shamela 1340 page 436-437"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:17",
+        "ranges": [
+          [
+            11,
+            18
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "48:11",
+        "ranges": [
+          [
+            17,
+            25
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 445-446 (Shamela 1340 page 436-437): the author explicitly identifies the added lakum in Fath and its absence in Maidah."
+      }
+    ],
+    "note": "Discussion 39, third question, a separate pair from the dominion comparison."
+  },
+  {
+    "id": "durra-maidah-moses-reminds",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 453-461; Shamela 1340 page 443-451"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:20",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 453-457 (Shamela 1340 page 443-447): the author explicitly identifies the added vocative ya qawmi in Maidah."
+      },
+      {
+        "ayah": "14:6",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "Discussion 40. The vocative is one app cell. The subsequent explanations of kingship and favours do not add compared places."
+  },
+  {
+    "id": "durra-maidah-judgment-conclusions",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 462-468; Shamela 1340 page 452-458"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:44",
+        "ranges": [
+          [
+            33,
+            41
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            41,
+            41
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors."
+      },
+      {
+        "ayah": "5:45",
+        "ranges": [
+          [
+            23,
+            31
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            31,
+            31
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors."
+      },
+      {
+        "ayah": "5:47",
+        "ranges": [
+          [
+            8,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors."
+      }
+    ],
+    "note": "Discussion 41. The editorial discussion on Shamela page 457 is not evidence for membership or highlights."
+  }
+]

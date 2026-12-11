@@ -1,0 +1,164 @@
+[
+  {
+    "id": "durra-nur-favor-endings",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 950-953; Shamela 1340 page 935-938"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "24:10",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 950 (Shamela 1340 page 935): the author explicitly contrasts tawwab hakim with rauf rahim."
+      },
+      {
+        "ayah": "24:20",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 950 (Shamela 1340 page 935): the author explicitly contrasts tawwab hakim with rauf rahim."
+      }
+    ]
+  },
+  {
+    "id": "durra-nur-clarifying-signs",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 954-956; Shamela 1340 page 939-941"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "24:18",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 954-955 (Shamela 1340 pages 939-940): the author contrasts al-ayat with ayatihi, and explicitly adds the other two al-ayat passages to this distinction."
+      },
+      {
+        "ayah": "24:58",
+        "ranges": [
+          [
+            42,
+            49
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            46,
+            46
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 954-955 (Shamela 1340 pages 939-940): the author contrasts al-ayat with ayatihi, and explicitly adds the other two al-ayat passages to this distinction."
+      },
+      {
+        "ayah": "24:59",
+        "ranges": [
+          [
+            12,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 954-955 (Shamela 1340 pages 939-940): the author contrasts al-ayat with ayatihi, and explicitly adds the other two al-ayat passages to this distinction."
+      },
+      {
+        "ayah": "24:61",
+        "ranges": [
+          [
+            70,
+            76
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            74,
+            74
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 954-955 (Shamela 1340 pages 939-940): the author contrasts al-ayat with ayatihi, and explicitly adds the other two al-ayat passages to this distinction."
+      }
+    ]
+  }
+]
