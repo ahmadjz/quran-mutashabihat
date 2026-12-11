@@ -62,5 +62,76 @@
       }
     ],
     "note": "The explicit comparison is the four min sharr clauses. The preceding incomplete statement about five surah openings lacks the word being discussed and cannot securely add another group."
+  },
+  {
+    "id": "milak-falaq-qualified-evils",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 517-518, item 1; Shamela 1419 page 511-512"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "113:3",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 517 (Shamela 1419 page 511): The author explicitly names the temporal qualifications idha waqaba and idha hasada, absent from the intervening sorcery clause."
+      },
+      {
+        "ayah": "113:4",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "113:5",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 517 (Shamela 1419 page 511): The author explicitly names the temporal qualifications idha waqaba and idha hasada, absent from the intervening sorcery clause."
+      }
+    ]
   }
 ]

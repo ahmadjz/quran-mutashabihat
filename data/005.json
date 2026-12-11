@@ -15,6 +15,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 100, item 83; Shamela 3580 page 38"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 120-122, item 5; Shamela 1419 page 114-116"
       }
     ],
     "members": [
@@ -28,7 +34,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -51,7 +58,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -83,6 +91,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 101, item 84; Shamela 3580 page 39"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 122-123, item 6; Shamela 1419 page 116-117"
       }
     ],
     "members": [
@@ -96,7 +110,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -119,7 +134,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -151,6 +167,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 101-102, item 86; Shamela 3580 page 39-40"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 123-124, item 7; Shamela 1419 page 117-118"
       }
     ],
     "members": [
@@ -164,7 +186,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -177,7 +200,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       }
     ],
@@ -199,6 +223,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 102, item 87; Shamela 3580 page 40"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 125-126, item 9; Shamela 1419 page 119-120"
       }
     ],
     "members": [
@@ -212,7 +242,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -235,7 +266,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -267,6 +299,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 227-228, item 484; Shamela 3580 page 165-166"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 124-125, item 8; Shamela 1419 page 118-119"
       }
     ],
     "members": [
@@ -280,7 +318,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -293,7 +332,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -325,6 +365,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 103, item 88; Shamela 3580 page 41"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 126, item 10; Shamela 1419 page 120"
       }
     ],
     "members": [
@@ -338,7 +384,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -361,7 +408,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       }
     ],
@@ -383,6 +431,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 103, item 89; Shamela 3580 page 41"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 127-135, item 12; Shamela 1419 page 121-129"
       }
     ],
     "members": [
@@ -396,7 +450,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -419,7 +474,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -442,7 +498,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -754,6 +811,466 @@
           "burhan"
         ],
         "diff_evidence": "pp. 152-153, item 239; Shamela 3580 page 90-91: The author contrasts la-ftadaw as the conditional response with li-yaftadu as a purpose clause."
+      }
+    ]
+  },
+  {
+    "id": "milak-maidah-lawful-livestock",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 116-117, item 1; Shamela 1419 page 110-111"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:1",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 116-117 (Shamela 1419 page 110-111): the author explicitly identifies the additional word bahimat."
+      },
+      {
+        "ayah": "22:30",
+        "ranges": [
+          [
+            11,
+            13
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "milak-maidah-hatred-justice",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 118-119, item 3; Shamela 1419 page 112-113"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:2",
+        "ranges": [
+          [
+            27,
+            37
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            31,
+            35
+          ],
+          [
+            36,
+            37
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 118-119 (Shamela 1419 page 112-113): the author contrasts an tatadu with ala alla tadilu and identifies the explicit cause an saddukum an al-masjid al-haram in the first passage."
+      },
+      {
+        "ayah": "5:8",
+        "ranges": [
+          [
+            9,
+            15
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            13,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 118-119 (Shamela 1419 page 112-113): the author contrasts an tatadu with ala alla tadilu and identifies the explicit cause an saddukum an al-masjid al-haram in the first passage."
+      }
+    ]
+  },
+  {
+    "id": "milak-maidah-seeking-bounty",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 117-118, item 2; Shamela 1419 page 111-112"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:2",
+        "ranges": [
+          [
+            19,
+            23
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 117-118 (Shamela 1419 page 111-112): the author contrasts min rabbihim with min Allah in the two other named surahs."
+      },
+      {
+        "ayah": "48:29",
+        "ranges": [
+          [
+            14,
+            18
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 117-118 (Shamela 1419 page 111-112): the author contrasts min rabbihim with min Allah in the two other named surahs."
+      },
+      {
+        "ayah": "59:8",
+        "ranges": [
+          [
+            8,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 117-118 (Shamela 1419 page 111-112): the author contrasts min rabbihim with min Allah in the two other named surahs."
+      }
+    ]
+  },
+  {
+    "id": "milak-maidah-completing-favor",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 119-120, item 4; Shamela 1419 page 113-114"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:6",
+        "ranges": [
+          [
+            57,
+            61
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            61,
+            61
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 119-120 (Shamela 1419 page 113-114): the author explicitly contrasts tashkurun and tuslimun."
+      },
+      {
+        "ayah": "16:81",
+        "ranges": [
+          [
+            20,
+            25
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            25,
+            25
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 119-120 (Shamela 1419 page 113-114): the author explicitly contrasts tashkurun and tuslimun."
+      }
+    ]
+  },
+  {
+    "id": "milak-maidah-punishment-forgiveness",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 126-127, item 11; Shamela 1419 page 120-121"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:40",
+        "ranges": [
+          [
+            6,
+            19
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            9,
+            14
+          ],
+          [
+            15,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 126-127 (Shamela 1419 page 120-121): the author contrasts the order of punishment and forgiveness and the conclusions about power and forgiveness."
+      },
+      {
+        "ayah": "48:14",
+        "ranges": [
+          [
+            2,
+            14
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            10
+          ],
+          [
+            11,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 126-127 (Shamela 1419 page 120-121): the author contrasts the order of punishment and forgiveness and the conclusions about power and forgiveness."
+      }
+    ]
+  },
+  {
+    "id": "milak-maidah-following-messengers",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 135-136, item 13; Shamela 1419 page 129-130"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:46",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "57:27",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 135-136 (Shamela 1419 page 129-130): the author identifies the intervening reference to messengers before the repeated mention of Jesus in al-Hadid."
+      }
+    ]
+  },
+  {
+    "id": "milak-maidah-obey-and-beware",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 136-137, item 14; Shamela 1419 page 130-131"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:92",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 136-137 (Shamela 1419 page 130-131): the author explicitly identifies the additional wahdharu and falamu."
+      },
+      {
+        "ayah": "64:12",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "milak-maidah-forgiveness-mighty-wise",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 137-139, item 15; Shamela 1419 page 131-133"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:118",
+        "ranges": [
+          [
+            5,
+            11
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "60:5",
+        "ranges": [
+          [
+            7,
+            13
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
       }
     ]
   }

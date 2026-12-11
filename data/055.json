@@ -15,6 +15,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 231, item 499; Shamela 3580 page 169"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 461-463, item 1; Shamela 1419 page 455-457"
       }
     ],
     "members": [
@@ -28,7 +34,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -41,7 +48,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -54,7 +62,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       }
     ]
@@ -75,6 +84,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 231, item 500; Shamela 3580 page 169"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 463-465, item 2; Shamela 1419 page 457-459"
       }
     ],
     "members": [
@@ -88,7 +103,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -101,7 +117,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -114,7 +131,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -127,7 +145,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -140,7 +159,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -153,7 +173,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -166,7 +187,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -179,7 +201,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -192,7 +215,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -205,7 +229,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -218,7 +243,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -231,7 +257,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -244,7 +271,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -257,7 +285,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -270,7 +299,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -283,7 +313,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -296,7 +327,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -309,7 +341,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -322,7 +355,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -335,7 +369,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -348,7 +383,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -361,7 +397,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -374,7 +411,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -387,7 +425,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -400,7 +439,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -413,7 +453,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -426,7 +467,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -439,7 +481,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -452,7 +495,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -465,7 +509,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -478,7 +523,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       }
     ],

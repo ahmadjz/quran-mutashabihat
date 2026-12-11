@@ -37,5 +37,64 @@
         ]
       }
     ]
+  },
+  {
+    "id": "milak-muhammad-revelation-forms",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 443, item 1; Shamela 1419 page 437"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "47:9",
+        "ranges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 443 (Shamela 1419 page 437): The author explicitly contrasts anzala with the doubled verb nazzala."
+      },
+      {
+        "ayah": "47:26",
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 443 (Shamela 1419 page 437): The author explicitly contrasts anzala with the doubled verb nazzala."
+      }
+    ]
   }
 ]

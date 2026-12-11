@@ -85,5 +85,57 @@
       }
     ],
     "note": "The question explicitly counts the five endings referring to people. The author distinguishes their referents; no lexical diff is asserted."
+  },
+  {
+    "id": "milak-nas-repeated-people",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 519, item 1; Shamela 1419 page 513"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "114:1",
+        "ranges": [
+          [
+            4,
+            4
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "114:2",
+        "ranges": [
+          [
+            2,
+            2
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "114:3",
+        "ranges": [
+          [
+            2,
+            2
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      }
+    ],
+    "note": "The question specifically concerns the repeated noun in the opening three ayahs. The final two occurrences elsewhere in the surah are not part of this comparison."
   }
 ]

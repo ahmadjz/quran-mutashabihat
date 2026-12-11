@@ -251,6 +251,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 70-71, item 11; Shamela 3580 page 8-9 / p. 119, item 125; Shamela 3580 page 57"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 28-30, item 6; Shamela 1419 page 22-24"
       }
     ],
     "members": [
@@ -264,7 +270,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -287,7 +294,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -319,6 +327,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 71-72, item 14; Shamela 3580 page 9-10"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 32-33, item 10; Shamela 1419 page 26-27"
       }
     ],
     "members": [
@@ -332,7 +346,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -359,7 +374,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -388,6 +404,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 230-232; Shamela 1340 page 223-225"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 33-35, item 11; Shamela 1419 page 27-29"
       }
     ],
     "members": [
@@ -400,7 +422,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -422,7 +445,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -447,6 +471,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 223, 233-242; Shamela 1340 page 216, 226-235"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 36-38, item 12; Shamela 1419 page 30-32"
       }
     ],
     "members": [
@@ -459,7 +489,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -497,7 +528,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -535,6 +567,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 235, 243-245; Shamela 1340 page 228, 236-238"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 36-40, item 12; Shamela 1419 page 30-34"
       }
     ],
     "members": [
@@ -547,7 +585,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ]
       },
       {
@@ -559,7 +598,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -584,6 +624,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 246-249; Shamela 1340 page 239-242"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 41-43, item 15; Shamela 1419 page 35-37"
       }
     ],
     "members": [
@@ -596,7 +642,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -618,7 +665,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -640,7 +688,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -671,6 +720,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 75-76, item 20; Shamela 3580 page 13-14"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 43-45, item 16; Shamela 1419 page 37-39"
       }
     ],
     "members": [
@@ -684,7 +739,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -707,7 +763,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -730,7 +787,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -761,6 +819,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 76, item 21; Shamela 3580 page 14"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 46-47, item 18; Shamela 1419 page 40-41"
       }
     ],
     "members": [
@@ -774,7 +838,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -797,7 +862,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -916,6 +982,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 270-281; Shamela 1340 page 262-273"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 47-49, item 20; Shamela 1419 page 41-43"
       }
     ],
     "members": [
@@ -928,7 +1000,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -954,7 +1027,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -984,7 +1058,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -1019,6 +1094,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 78-79, item 26; Shamela 3580 page 16-17"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 50-51, item 22; Shamela 1419 page 44-45"
       }
     ],
     "members": [
@@ -1032,7 +1113,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1055,7 +1137,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1080,6 +1163,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 288-297; Shamela 1340 page 280-289"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 51-52, item 24; Shamela 1419 page 45-46"
       }
     ],
     "members": [
@@ -1092,7 +1181,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ]
       },
       {
@@ -1104,7 +1194,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ]
       }
     ],
@@ -1126,6 +1217,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 79, item 27; Shamela 3580 page 17"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 52-53, item 25; Shamela 1419 page 46-47"
       }
     ],
     "members": [
@@ -1139,7 +1236,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1174,7 +1272,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1214,6 +1313,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 79-80, item 28; Shamela 3580 page 17-18"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 53-55, item 26; Shamela 1419 page 47-49"
       }
     ],
     "members": [
@@ -1227,7 +1332,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -1240,7 +1346,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -1253,7 +1360,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       }
     ],
@@ -1269,6 +1377,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 310-312; Shamela 1340 page 302-304"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 56-57, item 28; Shamela 1419 page 50-51"
       }
     ],
     "members": [
@@ -1281,7 +1395,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -1303,7 +1418,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -1402,6 +1518,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 81-82, item 33-34; Shamela 3580 page 19-20"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 57-59, item 29; Shamela 1419 page 51-53"
       }
     ],
     "members": [
@@ -1415,7 +1537,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1438,7 +1561,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1461,7 +1585,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1484,7 +1609,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1672,6 +1798,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 83, item 39; Shamela 3580 page 21"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 62-63, item 31; Shamela 1419 page 56-57"
       }
     ],
     "members": [
@@ -1685,7 +1817,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1708,7 +1841,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1739,6 +1873,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 84, item 41; Shamela 3580 page 22 / p. 131, item 162; Shamela 3580 page 69"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 63-64, item 32; Shamela 1419 page 57-58"
       }
     ],
     "members": [
@@ -1752,7 +1892,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1775,7 +1916,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1810,6 +1952,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 84, item 42; Shamela 3580 page 22"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 64-66, item 33; Shamela 1419 page 58-60"
       }
     ],
     "members": [
@@ -1823,7 +1971,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -1836,7 +1985,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -1849,7 +1999,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       }
     ],
@@ -1871,6 +2022,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 85, item 46; Shamela 3580 page 23"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 67-68, item 35; Shamela 1419 page 61-62"
       }
     ],
     "members": [
@@ -1884,7 +2041,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1907,7 +2065,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1938,6 +2097,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 85-87, item 47; Shamela 3580 page 23-25"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 68-70, item 36; Shamela 1419 page 62-64"
       }
     ],
     "members": [
@@ -1951,7 +2116,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1974,7 +2140,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1999,6 +2166,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 349-355; Shamela 1340 page 341-347"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 70-72, item 38; Shamela 1419 page 64-66"
       }
     ],
     "members": [
@@ -2011,7 +2184,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -2037,7 +2211,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -2063,7 +2238,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -2089,7 +2265,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -2118,6 +2295,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1024-1025; Shamela 1340 page 1009-1010"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 55-56, item 27; Shamela 1419 page 49-50"
       }
     ],
     "members": [
@@ -2130,7 +2313,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ]
       },
       {
@@ -2142,7 +2326,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -2164,7 +2349,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ]
       }
     ]
@@ -2420,6 +2606,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 69-70, item 9; Shamela 3580 page 7-8"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 26-27, item 5; Shamela 1419 page 20-21"
       }
     ],
     "members": [
@@ -2432,7 +2624,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -2454,7 +2647,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ]
       }
     ]
@@ -2677,6 +2871,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 71, item 13; Shamela 3580 page 9"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 30-32, item 8; Shamela 1419 page 24-26"
       }
     ],
     "members": [
@@ -2689,7 +2889,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -2711,7 +2912,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -3102,6 +3304,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 74, item 18; Shamela 3580 page 12"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 40, item 13; Shamela 1419 page 34"
       }
     ],
     "members": [
@@ -3118,7 +3326,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -3148,7 +3357,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -4187,6 +4397,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 87, item 50; Shamela 3580 page 25"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 74-75, item 40; Shamela 1419 page 68-69"
       }
     ],
     "members": [
@@ -4199,7 +4415,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -4225,7 +4442,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -4251,7 +4469,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -4277,7 +4496,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -4303,7 +4523,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -5045,6 +5266,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 182, item 324; Shamela 3580 page 120"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 49-50, item 21; Shamela 1419 page 43-44"
       }
     ],
     "members": [
@@ -5057,7 +5284,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -5079,7 +5307,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -5177,6 +5406,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 236, item 521; Shamela 3580 page 174"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 47, item 19; Shamela 1419 page 41"
       }
     ],
     "members": [
@@ -5189,7 +5424,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -5211,7 +5447,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -5223,6 +5460,1817 @@
           "burhan"
         ],
         "diff_evidence": "P. 236 (Shamela 3580 page 174): The author explicitly contrasts lan with la."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-opening-letters",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 22-24, item 1; Shamela 1419 page 16-18"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "3:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "7:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "10:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "11:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "12:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "13:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "14:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "15:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "19:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "20:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "26:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "27:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "28:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "29:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "30:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "31:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "32:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "36:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "38:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "40:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "41:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "42:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "42:2",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "43:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "44:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "45:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "46:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "50:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      },
+      {
+        "ayah": "68:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 22-24 (Shamela 1419 pages 16-18), item 1, explicitly names these opening-letter forms as contrasts whose surah assignments cannot be interchanged."
+      }
+    ],
+    "note": "The author poses the assignment of opening letters in every letter-prefaced surah as one comparison. All 29 surahs are included; Shura occupies two ayahs. Diffs are limited to the letter forms explicitly named in the discussion."
+  },
+  {
+    "id": "milak-baqarah-guidance-recipients",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 24, item 2; Shamela 1419 page 18"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:2",
+        "ranges": [
+          [
+            6,
+            7
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 24 (Shamela 1419 page 18), item 2, explicitly contrasts guidance for the God-fearing with guidance for people."
+      },
+      {
+        "ayah": "3:4",
+        "ranges": [
+          [
+            3,
+            4
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 24 (Shamela 1419 page 18), item 2, explicitly contrasts guidance for the God-fearing with guidance for people."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-perception-knowledge",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 24-25, item 3; Shamela 1419 page 18-19"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:9",
+        "ranges": [
+          [
+            9,
+            10
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 24-25 (Shamela 1419 pages 18-19), item 3, explicitly contrasts the two denials of perception with the denial of knowledge."
+      },
+      {
+        "ayah": "2:12",
+        "ranges": [
+          [
+            6,
+            7
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 24-25 (Shamela 1419 pages 18-19), item 3, explicitly contrasts the two denials of perception with the denial of knowledge."
+      },
+      {
+        "ayah": "2:13",
+        "ranges": [
+          [
+            18,
+            19
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 24-25 (Shamela 1419 pages 18-19), item 3, explicitly contrasts the two denials of perception with the denial of knowledge."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-returning-understanding",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 25-26, item 4; Shamela 1419 page 19-20"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:18",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 25 (Shamela 1419 page 19), item 4, explicitly contrasts returning with understanding after the shared deaf, dumb and blind descriptions."
+      },
+      {
+        "ayah": "2:171",
+        "ranges": [
+          [
+            13,
+            18
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 25 (Shamela 1419 page 19), item 4, explicitly contrasts returning with understanding after the shared deaf, dumb and blind descriptions."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-challenge-surahs-witnesses",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 26-28, item 5; Shamela 1419 page 20-22"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:23",
+        "ranges": [
+          [
+            9,
+            20
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ],
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 26-28 (Shamela 1419 pages 20-22), item 5, questions 2-4, explicitly contrasts one surah with ten surahs, names the added fabricated qualification, and contrasts witnesses with whoever can be summoned."
+      },
+      {
+        "ayah": "10:38",
+        "ranges": [
+          [
+            5,
+            16
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 26-28 (Shamela 1419 pages 20-22), item 5, questions 2-4, explicitly contrasts one surah with ten surahs, names the added fabricated qualification, and contrasts witnesses with whoever can be summoned."
+      },
+      {
+        "ayah": "11:13",
+        "ranges": [
+          [
+            5,
+            18
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 26-28 (Shamela 1419 pages 20-22), item 5, questions 2-4, explicitly contrasts one surah with ten surahs, names the added fabricated qualification, and contrasts witnesses with whoever can be summoned."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-descent-enmity",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 30, item 7; Shamela 1419 page 24"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:38",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "7:24",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 30 (Shamela 1419 page 24), item 7, explicitly asks why the mutual-enmity clause is present in Araf and Taha but absent from this Baqarah descent command."
+      },
+      {
+        "ayah": "20:123",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 30 (Shamela 1419 page 24), item 7, explicitly asks why the mutual-enmity clause is present in Araf and Taha but absent from this Baqarah descent command."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-patience-prayer",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 32, item 9; Shamela 1419 page 26"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:45",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            4,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 32 (Shamela 1419 page 26), item 9, explicitly contrasts the burdensome-except-for-the-humble clause with the assurance that God is with the patient."
+      },
+      {
+        "ayah": "2:153",
+        "ranges": [
+          [
+            4,
+            10
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 32 (Shamela 1419 page 26), item 9, explicitly contrasts the burdensome-except-for-the-humble clause with the assurance that God is with the patient."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-rescue-killing",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 33-34, item 11; Shamela 1419 page 27-28"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:49",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 33-34 (Shamela 1419 pages 27-28), item 11, questions 1-2, explicitly contrasts the two rescue verbs and slaughtering with killing; cells use the supplied Hafs text."
+      },
+      {
+        "ayah": "7:141",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 33-34 (Shamela 1419 pages 27-28), item 11, questions 1-2, explicitly contrasts the two rescue verbs and slaughtering with killing; cells use the supplied Hafs text."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-humiliation-poverty",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 40-41, item 14; Shamela 1419 page 34-35"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:61",
+        "ranges": [
+          [
+            37,
+            44
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            40,
+            40
+          ],
+          [
+            41,
+            44
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 40-41 (Shamela 1419 pages 34-35), item 14 explicitly contrasts the order of poverty and incurring divine anger."
+      },
+      {
+        "ayah": "3:112",
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            14,
+            17
+          ],
+          [
+            18,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 40-41 (Shamela 1419 pages 34-35), item 14 explicitly contrasts the order of poverty and incurring divine anger."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-covenant-commands",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 45, item 17; Shamela 1419 page 39"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:63",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            11,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 45 (Shamela 1419 page 39), item 17 explicitly contrasts the command to remember the contents and attain piety with the command to listen."
+      },
+      {
+        "ayah": "2:93",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 45 (Shamela 1419 page 39), item 17 explicitly contrasts the command to remember the contents and attain piety with the command to listen."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-teaching-purification",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 51, item 23; Shamela 1419 page 45"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:129",
+        "ranges": [
+          [
+            6,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            9,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 51 (Shamela 1419 page 45), item 23 explicitly contrasts the order of teaching the Book and wisdom and purification."
+      },
+      {
+        "ayah": "3:164",
+        "ranges": [
+          [
+            12,
+            18
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            15,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 51 (Shamela 1419 page 45), item 23 explicitly contrasts the order of teaching the Book and wisdom and purification."
+      },
+      {
+        "ayah": "62:2",
+        "ranges": [
+          [
+            8,
+            14
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            11,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 51 (Shamela 1419 page 45), item 23 explicitly contrasts the order of teaching the Book and wisdom and purification."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-concealment-recompense",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 59-62, item 30; Shamela 1419 page 53-56"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:159",
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ],
+          [
+            17,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 59-62 (Shamela 1419 pages 53-56), item 30 contrasts concealment with selling the covenant and the distinct threats attached to the three offenses; the answer separately explains the curse and consuming fire."
+      },
+      {
+        "ayah": "2:174",
+        "ranges": [
+          [
+            1,
+            29
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            14,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 59-62 (Shamela 1419 pages 53-56), item 30 contrasts concealment with selling the covenant and the distinct threats attached to the three offenses; the answer separately explains the curse and consuming fire."
+      },
+      {
+        "ayah": "3:77",
+        "ranges": [
+          [
+            1,
+            27
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 59-62 (Shamela 1419 pages 53-56), item 30 contrasts concealment with selling the covenant and the distinct threats attached to the three offenses; the answer separately explains the curse and consuming fire."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-release-separation",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 66-67, item 34; Shamela 1419 page 60-61"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:231",
+        "ranges": [
+          [
+            4,
+            10
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 66-67 (Shamela 1419 pages 60-61), item 34 explicitly contrasts the verbs for releasing and separating from wives."
+      },
+      {
+        "ayah": "65:2",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 66-67 (Shamela 1419 pages 60-61), item 34 explicitly contrasts the verbs for releasing and separating from wives."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-seven-ears",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 70, item 37; Shamela 1419 page 64"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:261",
+        "ranges": [
+          [
+            11,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 70 (Shamela 1419 page 64), item 37 explicitly contrasts the broken plural and the sound plural for seven ears of grain."
+      },
+      {
+        "ayah": "12:43",
+        "ranges": [
+          [
+            11,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 70 (Shamela 1419 page 64), item 37 explicitly contrasts the broken plural and the sound plural for seven ears of grain."
+      }
+    ]
+  },
+  {
+    "id": "milak-baqarah-revealing-concealing",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 72-73, item 39; Shamela 1419 page 66-67"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:284",
+        "ranges": [
+          [
+            8,
+            17
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ],
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 72-73 (Shamela 1419 pages 66-67), item 39 explicitly contrasts the order of concealing and revealing."
+      },
+      {
+        "ayah": "3:29",
+        "ranges": [
+          [
+            2,
+            10
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 72-73 (Shamela 1419 pages 66-67), item 39 explicitly contrasts the order of concealing and revealing."
+      }
+    ]
+  },
+  {
+    "id": "milak-nur-clarifying-signs",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 372-373, item 2; Shamela 1419 page 366-367"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:219",
+        "ranges": [
+          [
+            20,
+            24
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            24,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 373 (Shamela 1419 page 367): the author contrasts definite al-ayat with possessive ayatihi and explicitly identifies the same alternation in Baqarah."
+      },
+      {
+        "ayah": "2:221",
+        "ranges": [
+          [
+            35,
+            37
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            36,
+            36
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 373 (Shamela 1419 page 367): the author contrasts definite al-ayat with possessive ayatihi and explicitly identifies the same alternation in Baqarah."
+      },
+      {
+        "ayah": "24:58",
+        "ranges": [
+          [
+            42,
+            49
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            46,
+            46
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 373 (Shamela 1419 page 367): the author contrasts definite al-ayat with possessive ayatihi and explicitly identifies the same alternation in Baqarah."
+      },
+      {
+        "ayah": "24:59",
+        "ranges": [
+          [
+            12,
+            19
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 373 (Shamela 1419 page 367): the author contrasts definite al-ayat with possessive ayatihi and explicitly identifies the same alternation in Baqarah."
+      }
+    ],
+    "note": "Includes the two Baqarah passages explicitly compared in the answer, rather than the different four-member Nur family already present."
+  },
+  {
+    "id": "milak-jathiyah-signs-endings",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 441-442, item 1; Shamela 1419 page 435-436"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:164",
+        "ranges": [
+          [
+            41,
+            43
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            42,
+            43
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 441-442 (Shamela 1419 pages 435-436): The author contrasts the endings for believers, people with certainty, and people who reason, explicitly comparing the last ending with Baqarah."
+      },
+      {
+        "ayah": "45:3",
+        "ranges": [
+          [
+            5,
+            6
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 441-442 (Shamela 1419 pages 435-436): The author contrasts the endings for believers, people with certainty, and people who reason, explicitly comparing the last ending with Baqarah."
+      },
+      {
+        "ayah": "45:4",
+        "ranges": [
+          [
+            7,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 441-442 (Shamela 1419 pages 435-436): The author contrasts the endings for believers, people with certainty, and people who reason, explicitly comparing the last ending with Baqarah."
+      },
+      {
+        "ayah": "45:5",
+        "ranges": [
+          [
+            18,
+            20
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            19,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 441-442 (Shamela 1419 pages 435-436): The author contrasts the endings for believers, people with certainty, and people who reason, explicitly comparing the last ending with Baqarah."
       }
     ]
   }

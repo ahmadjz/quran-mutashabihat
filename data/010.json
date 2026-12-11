@@ -144,6 +144,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 736-741; Shamela 1340 page 721-726"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 241-243, item 4; Shamela 1419 page 235-237"
       }
     ],
     "members": [
@@ -156,7 +162,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -186,7 +193,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -331,6 +339,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 748-749; Shamela 1340 page 733-734"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 250-251, item 10; Shamela 1419 page 244-245"
       }
     ],
     "members": [
@@ -343,7 +357,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -365,7 +380,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -390,6 +406,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 750-752; Shamela 1340 page 735-737"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 251-252, item 11; Shamela 1419 page 245-246"
       }
     ],
     "members": [
@@ -402,7 +424,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -424,7 +447,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -557,6 +581,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 220, item 451; Shamela 3580 page 158"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 246, item 7; Shamela 1419 page 240"
       }
     ],
     "members": [
@@ -570,7 +600,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -593,7 +624,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -618,6 +650,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1186-1189; Shamela 1340 page 1171-1174"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 248-250, item 9; Shamela 1419 page 242-244"
       }
     ],
     "members": [
@@ -630,7 +668,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -656,7 +695,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -678,7 +718,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -837,6 +878,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 141, item 193, 194, 195; Shamela 3580 page 79"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 243-244, item 5; Shamela 1419 page 237-238"
       }
     ],
     "members": [
@@ -849,7 +896,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -871,7 +919,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -897,7 +946,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1334,6 +1384,627 @@
           "burhan"
         ],
         "diff_evidence": "P. 220 (Shamela 3580 page 158), item 449: The author contrasts Musa bringing the truth in Ghafir with the truth itself as the subject in the otherwise identical formula."
+      }
+    ]
+  },
+  {
+    "id": "milak-yunus-book-openings",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 237-240, item 1; Shamela 1419 page 231-234"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:1",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 237-238 (Shamela 231-232) contrasts wise with clear in the book descriptions; the follow-up on pp. 238-240 (Shamela 232-234) explicitly compares the opening letters alif-lam-ra and alif-lam-mim."
+      },
+      {
+        "ayah": "12:1",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 237-238 (Shamela 231-232) contrasts wise with clear in the book descriptions; the follow-up on pp. 238-240 (Shamela 232-234) explicitly compares the opening letters alif-lam-ra and alif-lam-mim."
+      },
+      {
+        "ayah": "31:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 237-238 (Shamela 231-232) contrasts wise with clear in the book descriptions; the follow-up on pp. 238-240 (Shamela 232-234) explicitly compares the opening letters alif-lam-ra and alif-lam-mim."
+      },
+      {
+        "ayah": "31:2",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 237-238 (Shamela 231-232) contrasts wise with clear in the book descriptions; the follow-up on pp. 238-240 (Shamela 232-234) explicitly compares the opening letters alif-lam-ra and alif-lam-mim."
+      }
+    ]
+  },
+  {
+    "id": "milak-yunus-harm-benefit-order",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 240, item 2; Shamela 1419 page 234"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:18",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 240 (Shamela 234) explicitly compares the order of harm and benefit in Yunus, al-Anbiya, and al-Furqan."
+      },
+      {
+        "ayah": "21:66",
+        "ranges": [
+          [
+            2,
+            11
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 240 (Shamela 234) explicitly compares the order of harm and benefit in Yunus, al-Anbiya, and al-Furqan."
+      },
+      {
+        "ayah": "25:55",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 240 (Shamela 234) explicitly compares the order of harm and benefit in Yunus, al-Anbiya, and al-Furqan."
+      }
+    ]
+  },
+  {
+    "id": "milak-yunus-provision-heaven-number",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 240-241, item 3; Shamela 1419 page 234-235"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:31",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 240-241 (Shamela 234-235) names the singular heaven and plural heavens in the two questions about provision."
+      },
+      {
+        "ayah": "34:24",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 240-241 (Shamela 234-235) names the singular heaven and plural heavens in the two questions about provision."
+      }
+    ]
+  },
+  {
+    "id": "milak-yunus-judgment-justice-truth",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 244-246, item 6; Shamela 1419 page 238-240"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:47",
+        "ranges": [
+          [
+            7,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 244-246 (Shamela 238-240) explicitly contrasts judgment with justice in the two Yunus passages with judgment in truth in the two al-Zumar passages."
+      },
+      {
+        "ayah": "10:54",
+        "ranges": [
+          [
+            16,
+            21
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 244-246 (Shamela 238-240) explicitly contrasts judgment with justice in the two Yunus passages with judgment in truth in the two al-Zumar passages."
+      },
+      {
+        "ayah": "39:69",
+        "ranges": [
+          [
+            10,
+            15
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 244-246 (Shamela 238-240) explicitly contrasts judgment with justice in the two Yunus passages with judgment in truth in the two al-Zumar passages."
+      },
+      {
+        "ayah": "39:75",
+        "ranges": [
+          [
+            10,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 244-246 (Shamela 238-240) explicitly contrasts judgment with justice in the two Yunus passages with judgment in truth in the two al-Zumar passages."
+      }
+    ]
+  },
+  {
+    "id": "milak-yunus-earth-heaven-order",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 246-248, item 8; Shamela 1419 page 240-242"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:61",
+        "ranges": [
+          [
+            21,
+            42
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            25,
+            25
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            32,
+            32
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 247-248 (Shamela 241-242) names the order of earth and heaven and the added min expressing exhaustive negation; p. 248 explicitly compares Ibrahim and poses the al-Naml order as a further question, then contrasts the plural heavens in Saba."
+      },
+      {
+        "ayah": "14:38",
+        "ranges": [
+          [
+            8,
+            18
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 247-248 (Shamela 241-242) names the order of earth and heaven and the added min expressing exhaustive negation; p. 248 explicitly compares Ibrahim and poses the al-Naml order as a further question, then contrasts the plural heavens in Saba."
+      },
+      {
+        "ayah": "27:75",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 247-248 (Shamela 241-242) names the order of earth and heaven and the added min expressing exhaustive negation; p. 248 explicitly compares Ibrahim and poses the al-Naml order as a further question, then contrasts the plural heavens in Saba."
+      },
+      {
+        "ayah": "34:3",
+        "ranges": [
+          [
+            13,
+            32
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            19,
+            19
+          ],
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 247-248 (Shamela 241-242) names the order of earth and heaven and the added min expressing exhaustive negation; p. 248 explicitly compares Ibrahim and poses the al-Naml order as a further question, then contrasts the plural heavens in Saba."
+      },
+      {
+        "ayah": "34:22",
+        "ranges": [
+          [
+            8,
+            16
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ],
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 247-248 (Shamela 241-242) names the order of earth and heaven and the added min expressing exhaustive negation; p. 248 explicitly compares Ibrahim and poses the al-Naml order as a further question, then contrasts the plural heavens in Saba."
+      }
+    ],
+    "note": "Includes the explicit follow-up comparison at 27:75 and the paired Ibrahim example developed in the answer, not the unrelated supporting citations."
+  },
+  {
+    "id": "milak-rad-opening-letters",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 272-278, item 1; Shamela 1419 page 266-272"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "11:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "12:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "13:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Shamela 1419 page 266 (vol. 2, p. 272): the author identifies the additional mim in the opening letters of Rad relative to the five surrounding Alif-Lam-Ra openings; the letters form one app cell."
+      },
+      {
+        "ayah": "14:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "15:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
       }
     ]
   }

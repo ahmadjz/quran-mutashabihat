@@ -15,6 +15,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 232-233, item 504; Shamela 3580 page 170-171"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 467, item 1; Shamela 1419 page 461"
       }
     ],
     "members": [
@@ -28,7 +34,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -41,7 +48,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -64,7 +72,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -87,7 +96,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -110,7 +120,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -142,6 +153,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 233, item 505; Shamela 3580 page 171"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 467-468, item 2; Shamela 1419 page 461-462"
       }
     ],
     "members": [
@@ -155,7 +172,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -178,7 +196,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -262,6 +281,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 233-234, item 509; Shamela 3580 page 171-172"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 468-469, item 4; Shamela 1419 page 462-463"
       }
     ],
     "members": [
@@ -274,7 +299,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -296,7 +322,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -308,6 +335,65 @@
           "burhan"
         ],
         "diff_evidence": "P. 233-234 (Shamela 3580 page 171-172): The author contrasts the expanded specification of calamity with the concise by-permission clause in al-Taghabun."
+      }
+    ]
+  },
+  {
+    "id": "milak-hadid-light-order",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 468, item 3; Shamela 1419 page 462"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "57:12",
+        "ranges": [
+          [
+            5,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 468 (Shamela 1419 page 462): The author explicitly contrasts placing the verb before nuruhum with placing it after nuruhum."
+      },
+      {
+        "ayah": "66:8",
+        "ranges": [
+          [
+            29,
+            33
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            29,
+            30
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 468 (Shamela 1419 page 462): The author explicitly contrasts placing the verb before nuruhum with placing it after nuruhum."
       }
     ]
   }

@@ -123,6 +123,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 193, item 362; Shamela 3580 page 131"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 380-382, item 2; Shamela 1419 page 374-376"
       }
     ],
     "members": [
@@ -136,7 +142,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -159,7 +166,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -182,7 +190,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -205,7 +214,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -228,7 +238,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -496,5 +507,127 @@
         "diff_evidence": "Al-Karmani, p. 193, item 363: The author contrasts terror with falling dead at the trumpet blast."
       }
     ]
+  },
+  {
+    "id": "milak-naml-moses-reassurance",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 379-380, item 1; Shamela 1419 page 373-374"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:10",
+        "ranges": [
+          [
+            3,
+            19
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            15,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
+      },
+      {
+        "ayah": "27:11",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
+      },
+      {
+        "ayah": "28:31",
+        "ranges": [
+          [
+            4,
+            19
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            17,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
+      }
+    ],
+    "note": "The compared reassurance occupies three ayahs. Qasas 28:32 is not included in this discussion, unlike the existing Durra family."
+  },
+  {
+    "id": "milak-jinn-unseen-scope",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 484-490, item 1; Shamela 1419 page 478-484"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:65",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "72:26",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      }
+    ],
+    "note": "The author explicitly compares the general unseen-knowledge statement in Naml with the restricted statement in Jinn. Other unseen-knowledge verses are explanatory illustrations. No lexical substitution is highlighted."
   }
 ]

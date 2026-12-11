@@ -277,6 +277,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 229-230, item 493; Shamela 3580 page 167-168"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 453-454, item 1; Shamela 1419 page 447-448"
       }
     ],
     "members": [
@@ -289,7 +295,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -311,7 +318,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -333,7 +341,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -408,5 +417,89 @@
       }
     ],
     "note": "The brief references in items 494 and 532 identify the waw/fa pair in al-Tur and al-Qalam. The unmentioned parallel in 76:24 is not added."
+  },
+  {
+    "id": "milak-tur-unseen-continuations",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 454-456, item 2; Shamela 1419 page 448-450"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "52:41",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "52:42",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 454 (Shamela 1419 page 448): The author explicitly asks why the repeated unseen-knowledge question is followed by am yuriduna kaydan in Tur and by fasbir li-hukmi rabbika in Qalam."
+      },
+      {
+        "ayah": "68:47",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "68:48",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 454 (Shamela 1419 page 448): The author explicitly asks why the repeated unseen-knowledge question is followed by am yuriduna kaydan in Tur and by fasbir li-hukmi rabbika in Qalam."
+      }
+    ],
+    "note": "The repeated question and its two expressly contrasted continuations are compared as connected passages."
   }
 ]

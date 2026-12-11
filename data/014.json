@@ -15,6 +15,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 154, item 247; Shamela 3580 page 92 / pp. 154-193, items 247, 361; Shamela 3580 page 92-131"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 286-287, item 2; Shamela 1419 page 280-281"
       }
     ],
     "members": [
@@ -28,7 +34,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -51,7 +58,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -122,6 +130,195 @@
           "burhan"
         ],
         "diff_evidence": "p. 154, item 245; Shamela 3580 page 92: The author contrasts al-muminun with al-mutawakkilun."
+      }
+    ]
+  },
+  {
+    "id": "milak-ibrahim-path-of-praise",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 285-286, item 1; Shamela 1419 page 279-280"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "14:1",
+        "ranges": [
+          [
+            13,
+            16
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Shamela 1419 pages 279-280 (vol. 2, pp. 285-286): the author names the addition of al-Aziz before al-Hamid in Ibrahim and Saba, absent in Hajj."
+      },
+      {
+        "ayah": "22:24",
+        "ranges": [
+          [
+            7,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "34:6",
+        "ranges": [
+          [
+            13,
+            16
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Shamela 1419 pages 279-280 (vol. 2, pp. 285-286): the author names the addition of al-Aziz before al-Hamid in Ibrahim and Saba, absent in Hajj."
+      }
+    ]
+  },
+  {
+    "id": "milak-ibrahim-counting-favors",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 287-288, item 3; Shamela 1419 page 281-282"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "14:34",
+        "ranges": [
+          [
+            6,
+            15
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            12,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Shamela 1419 pages 281-282 (vol. 2, pp. 287-288): the author explicitly contrasts the closing description of human wrongdoing and ingratitude with the divine forgiveness and mercy clause."
+      },
+      {
+        "ayah": "16:18",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Shamela 1419 pages 281-282 (vol. 2, pp. 287-288): the author explicitly contrasts the closing description of human wrongdoing and ingratitude with the divine forgiveness and mercy clause."
+      }
+    ]
+  },
+  {
+    "id": "milak-ibrahim-remember",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 288, item 4; Shamela 1419 page 282"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "14:52",
+        "ranges": [
+          [
+            11,
+            13
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Shamela 1419 page 282 (vol. 2, p. 288): the author names the assimilated form liyadhdhakkara and the expanded liyatadhakkara with ta."
+      },
+      {
+        "ayah": "38:29",
+        "ranges": [
+          [
+            7,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Shamela 1419 page 282 (vol. 2, p. 288): the author names the assimilated form liyadhdhakkara and the expanded liyatadhakkara with ta."
       }
     ]
   }

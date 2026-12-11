@@ -46,5 +46,69 @@
       }
     ],
     "note": "The question is specifically about the two occurrences in the Ad narrative; 54:16 and the surrounding refrains are explanatory context."
+  },
+  {
+    "id": "milak-qamar-repeated-warning",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 459-460, item 1; Shamela 1419 page 453-454"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "54:16",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "54:18",
+        "ranges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "54:21",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "54:30",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      }
+    ],
+    "note": "The opening question compares the two occurrences in the Ad narrative with the single occurrences in the Noah and Thamud narratives."
   }
 ]

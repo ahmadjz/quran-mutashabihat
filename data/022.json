@@ -15,6 +15,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 181, items 321, 322; Shamela 3580 page 119"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 358-359, item 2; Shamela 1419 page 352-353"
       }
     ],
     "members": [
@@ -28,7 +34,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -51,7 +58,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ]
       }
     ]
@@ -72,6 +80,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 182, item 326; Shamela 3580 page 120"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 359-360, item 3; Shamela 1419 page 353-354"
       }
     ],
     "members": [
@@ -85,7 +99,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -108,7 +123,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -133,6 +149,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 928-929; Shamela 1340 page 913-914"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 361-362, item 5; Shamela 1419 page 355-356"
       }
     ],
     "members": [
@@ -145,7 +167,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -167,7 +190,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -192,6 +216,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 930-931; Shamela 1340 page 915-916"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 362-363, item 6; Shamela 1419 page 356-357"
       }
     ],
     "members": [
@@ -204,7 +234,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -226,7 +257,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ]
       }
     ]
@@ -241,6 +273,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 932-933; Shamela 1340 page 917-918"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 363, item 7; Shamela 1419 page 357"
       }
     ],
     "members": [
@@ -253,7 +291,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -279,7 +318,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -305,6 +345,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1060-1064; Shamela 1340 page 1045-1049"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 360-361, item 4; Shamela 1419 page 354-355"
       }
     ],
     "members": [
@@ -317,7 +363,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -339,7 +386,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -361,7 +409,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -585,5 +634,272 @@
         ]
       }
     ]
+  },
+  {
+    "id": "milak-hajj-creation-stages",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 357-358, item 1; Shamela 1419 page 351-352"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:5",
+        "ranges": [
+          [
+            9,
+            49
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            19,
+            34
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 357 (Shamela 1419 page 351): the author names the added stages from the lump of flesh through remaining in the womb until an appointed term in Hajj."
+      },
+      {
+        "ayah": "40:67",
+        "ranges": [
+          [
+            1,
+            30
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "milak-sad-denying-nations-order",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 415-419, item 2; Shamela 1419 page 409-413"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:42",
+        "ranges": [
+          [
+            4,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            6,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+      },
+      {
+        "ayah": "22:43",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+      },
+      {
+        "ayah": "22:44",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+      },
+      {
+        "ayah": "38:12",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+      },
+      {
+        "ayah": "38:13",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+      },
+      {
+        "ayah": "38:14",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+      },
+      {
+        "ayah": "50:12",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+      },
+      {
+        "ayah": "50:13",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+      },
+      {
+        "ayah": "50:14",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            4
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+      }
+    ],
+    "note": "Hajj 22:42-44 is an explicit additional comparison in the objection and answer. General references to the long prophet narratives in Araf, Hud and Shuara do not define additional phrase members."
   }
 ]

@@ -213,6 +213,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 96, item 73; Shamela 3580 page 34"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 105-106, item 8; Shamela 1419 page 99-100"
       }
     ],
     "members": [
@@ -226,7 +232,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -249,7 +256,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -275,6 +283,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 409-413; Shamela 1340 page 401-405"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 109-110, item 12; Shamela 1419 page 103-104"
       }
     ],
     "members": [
@@ -287,7 +301,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -313,7 +328,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -413,6 +429,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 98, item 77; Shamela 3580 page 36"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 111, item 14; Shamela 1419 page 105"
       }
     ],
     "members": [
@@ -426,7 +448,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -453,7 +476,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -489,6 +513,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 98, item 78; Shamela 3580 page 36"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 113-115, item 16; Shamela 1419 page 107-109"
       }
     ],
     "members": [
@@ -502,7 +532,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -525,7 +556,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -647,6 +679,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 97, item 76; Shamela 3580 page 35 / p. 131, item 162; Shamela 3580 page 69"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 108-109, item 11; Shamela 1419 page 102-103"
       }
     ],
     "members": [
@@ -660,7 +698,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -683,7 +722,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -706,7 +746,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -863,6 +904,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 96, item 72; Shamela 3580 page 34"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 104-105, item 7; Shamela 1419 page 98-99"
       }
     ],
     "members": [
@@ -875,7 +922,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ]
       },
       {
@@ -887,7 +935,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1142,6 +1191,799 @@
           "burhan"
         ],
         "diff_evidence": "p. 99, item 80; Shamela 3580 page 37: The author contrasts the opening verb with and without the prefixed conjunction."
+      }
+    ]
+  },
+  {
+    "id": "milak-nisa-single-soul",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 97-99, item 1; Shamela 1419 page 91-93"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:1",
+        "ranges": [
+          [
+            6,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 97-99 (Shamela 1419 page 91-93): the author contrasts khalaqa with jaala, and the waw with thumma in the spouse-creation clauses."
+      },
+      {
+        "ayah": "7:189",
+        "ranges": [
+          [
+            3,
+            9
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 97-99 (Shamela 1419 page 91-93): the author contrasts khalaqa with jaala, and the waw with thumma in the spouse-creation clauses."
+      },
+      {
+        "ayah": "39:6",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 97-99 (Shamela 1419 page 91-93): the author contrasts khalaqa with jaala, and the waw with thumma in the spouse-creation clauses."
+      }
+    ]
+  },
+  {
+    "id": "milak-nisa-provision-clothing",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 99, item 2; Shamela 1419 page 93"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:5",
+        "ranges": [
+          [
+            10,
+            16
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 99 (Shamela 1419 page 93): the author explicitly asks why wa-ksuhum is added in the first passage."
+      },
+      {
+        "ayah": "4:8",
+        "ranges": [
+          [
+            8,
+            13
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "milak-nisa-gardens-reward",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 100-102, item 3; Shamela 1419 page 94-96"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:13",
+        "ranges": [
+          [
+            9,
+            18
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "5:85",
+        "ranges": [
+          [
+            5,
+            14
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "5:119",
+        "ranges": [
+          [
+            9,
+            24
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
+      },
+      {
+        "ayah": "9:89",
+        "ranges": [
+          [
+            4,
+            13
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "9:100",
+        "ranges": [
+          [
+            9,
+            25
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            9,
+            13
+          ],
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
+      },
+      {
+        "ayah": "14:23",
+        "ranges": [
+          [
+            6,
+            14
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "18:31",
+        "ranges": [
+          [
+            3,
+            8
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "57:12",
+        "ranges": [
+          [
+            12,
+            22
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "58:22",
+        "ranges": [
+          [
+            31,
+            51
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            38,
+            42
+          ],
+          [
+            43,
+            45
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
+      },
+      {
+        "ayah": "61:12",
+        "ranges": [
+          [
+            5,
+            14
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "65:11",
+        "ranges": [
+          [
+            22,
+            34
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            29,
+            29
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
+      },
+      {
+        "ayah": "85:11",
+        "ranges": [
+          [
+            7,
+            14
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "98:8",
+        "ranges": [
+          [
+            4,
+            17
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
+      }
+    ]
+  },
+  {
+    "id": "milak-nisa-indecency-loathing",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 102-103, item 4; Shamela 1419 page 96-97"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:22",
+        "ranges": [
+          [
+            12,
+            17
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 102-103 (Shamela 1419 page 96-97): the author explicitly identifies the additional word wa-maqtan."
+      },
+      {
+        "ayah": "17:32",
+        "ranges": [
+          [
+            4,
+            8
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "milak-nisa-chastity",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 103, item 5; Shamela 1419 page 97"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:25",
+        "ranges": [
+          [
+            29,
+            34
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            29,
+            29
+          ],
+          [
+            31,
+            31
+          ],
+          [
+            33,
+            33
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 103 (Shamela 1419 page 97): the author contrasts the feminine chastity descriptions of the women with the masculine descriptions of the husbands."
+      },
+      {
+        "ayah": "5:5",
+        "ranges": [
+          [
+            27,
+            32
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            27,
+            27
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            31,
+            31
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 103 (Shamela 1419 page 97): the author contrasts the feminine chastity descriptions of the women with the masculine descriptions of the husbands."
+      }
+    ]
+  },
+  {
+    "id": "milak-nisa-witness-order",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 103-104, item 6; Shamela 1419 page 97-98"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:41",
+        "ranges": [
+          [
+            8,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            10,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 103-104 (Shamela 1419 page 97-98): the author explicitly contrasts the order of shahidan and ala haulai."
+      },
+      {
+        "ayah": "16:89",
+        "ranges": [
+          [
+            10,
+            14
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            12,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 103-104 (Shamela 1419 page 97-98): the author explicitly contrasts the order of shahidan and ala haulai."
+      }
+    ]
+  },
+  {
+    "id": "milak-nisa-come-to-revelation",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 106-107, item 9; Shamela 1419 page 100-101"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:61",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      },
+      {
+        "ayah": "5:104",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ]
+      }
+    ],
+    "note": "The author explicitly compares 4:61 with 5:104, but the claimed omission of wa-ila al-rasul in the latter conflicts with the checked Hafs text. Both members retain the actual wording; no differing-word highlight is asserted."
+  },
+  {
+    "id": "milak-nisa-truest-speech",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 107-108, item 10; Shamela 1419 page 101-102"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:87",
+        "ranges": [
+          [
+            13,
+            17
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 107-108 (Shamela 1419 page 101-102): the author explicitly contrasts hadithan and qilan."
+      },
+      {
+        "ayah": "4:122",
+        "ranges": [
+          [
+            17,
+            21
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 107-108 (Shamela 1419 page 101-102): the author explicitly contrasts hadithan and qilan."
+      }
+    ]
+  },
+  {
+    "id": "milak-nisa-heavens-earth-endings",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 110-111, item 13; Shamela 1419 page 104-105"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:130",
+        "ranges": [
+          [
+            8,
+            11
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            10,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 110-111 (Shamela 1419 page 104-105): the author contrasts the three conclusions: wasian hakiman, ghaniyyan hamidan, and wa-kafa billahi wakilan."
+      },
+      {
+        "ayah": "4:131",
+        "ranges": [
+          [
+            1,
+            7
+          ],
+          [
+            21,
+            32
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            31,
+            32
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 110-111 (Shamela 1419 page 104-105): the author contrasts the three conclusions: wasian hakiman, ghaniyyan hamidan, and wa-kafa billahi wakilan."
+      },
+      {
+        "ayah": "4:132",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            8,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 110-111 (Shamela 1419 page 104-105): the author contrasts the three conclusions: wasian hakiman, ghaniyyan hamidan, and wa-kafa billahi wakilan."
+      }
+    ]
+  },
+  {
+    "id": "milak-nisa-guidance-way",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 111-113, item 15; Shamela 1419 page 105-107"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:137",
+        "ranges": [
+          [
+            13,
+            20
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 111-113 (Shamela 1419 page 105-107): the author explicitly contrasts sabilan and tariqan."
+      },
+      {
+        "ayah": "4:168",
+        "ranges": [
+          [
+            5,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 111-113 (Shamela 1419 page 105-107): the author explicitly contrasts sabilan and tariqan."
       }
     ]
   }

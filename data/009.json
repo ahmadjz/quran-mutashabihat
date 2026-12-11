@@ -96,6 +96,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 136, item 175; Shamela 3580 page 74 / p. 236, item 519; Shamela 3580 page 174"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 228-229, item 3; Shamela 1419 page 222-223"
       }
     ],
     "members": [
@@ -109,7 +115,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -132,7 +139,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -163,6 +171,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 134, item 170; Shamela 3580 page 72"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 230-231, item 5; Shamela 1419 page 224-225"
       }
     ],
     "members": [
@@ -176,7 +190,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -199,7 +214,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -222,7 +238,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -253,6 +270,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 134-136, item 171, 172, 173, 174; Shamela 3580 page 72-74"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 231-232, item 6; Shamela 1419 page 225-226"
       }
     ],
     "members": [
@@ -266,7 +289,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -301,7 +325,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -336,6 +361,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 137, item 177; Shamela 3580 page 75"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 232-233, item 7; Shamela 1419 page 226-227"
       }
     ],
     "members": [
@@ -349,7 +380,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -376,7 +408,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -411,6 +444,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 137-138, item 178; Shamela 3580 page 75-76"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 233-236, item 8; Shamela 1419 page 227-230"
       }
     ],
     "members": [
@@ -424,7 +463,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -447,7 +487,8 @@
         ],
         "source_ids": [
           "durra",
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1093,5 +1134,329 @@
       }
     ],
     "note": "One numbered item explicitly presents both pairs of endings."
+  },
+  {
+    "id": "milak-tawbah-repentance-attributes",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 226-227, item 1; Shamela 1419 page 220-221"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:15",
+        "ranges": [
+          [
+            4,
+            11
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            10,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 226 (Shamela 220) asks why the two repentance announcements end with knowing and wise versus forgiving and merciful."
+      },
+      {
+        "ayah": "9:27",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            11,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 226 (Shamela 220) asks why the two repentance announcements end with knowing and wise versus forgiving and merciful."
+      }
+    ]
+  },
+  {
+    "id": "milak-tawbah-unguided-people",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 227-228, item 2; Shamela 1419 page 221-222"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:19",
+        "ranges": [
+          [
+            20,
+            24
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            24,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
+      },
+      {
+        "ayah": "9:24",
+        "ranges": [
+          [
+            29,
+            33
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            33,
+            33
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
+      },
+      {
+        "ayah": "9:37",
+        "ranges": [
+          [
+            27,
+            31
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            31,
+            31
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
+      },
+      {
+        "ayah": "9:80",
+        "ranges": [
+          [
+            21,
+            25
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            25,
+            25
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
+      }
+    ]
+  },
+  {
+    "id": "milak-tawbah-knowing-witnessing-lies",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 229-230, item 4; Shamela 1419 page 223-224"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:42",
+        "ranges": [
+          [
+            20,
+            23
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 229-230 (Shamela 223-224) explicitly contrasts knows in the first passage with bears witness in the other three."
+      },
+      {
+        "ayah": "9:107",
+        "ranges": [
+          [
+            21,
+            24
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 229-230 (Shamela 223-224) explicitly contrasts knows in the first passage with bears witness in the other three."
+      },
+      {
+        "ayah": "59:11",
+        "ranges": [
+          [
+            25,
+            28
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            26,
+            26
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 229-230 (Shamela 223-224) explicitly contrasts knows in the first passage with bears witness in the other three."
+      },
+      {
+        "ayah": "63:1",
+        "ranges": [
+          [
+            13,
+            17
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, pp. 229-230 (Shamela 223-224) explicitly contrasts knows in the first passage with bears witness in the other three."
+      }
+    ]
+  },
+  {
+    "id": "milak-tawbah-abraham-attributes-order",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 236, item 9; Shamela 1419 page 230"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:114",
+        "ranges": [
+          [
+            19,
+            22
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            21,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 236 (Shamela 230) expressly contrasts the order of compassionate and forbearing; the additional munib is not singled out for a highlight."
+      },
+      {
+        "ayah": "11:75",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 1, p. 236 (Shamela 230) expressly contrasts the order of compassionate and forbearing; the additional munib is not singled out for a highlight."
+      }
+    ]
   }
 ]

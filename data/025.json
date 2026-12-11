@@ -57,5 +57,64 @@
         "diff_evidence": "Al-Karmani, p. 189, item 347: The author contrasts the expressions that can serve as the predicate after the shared creation clause."
       }
     ]
+  },
+  {
+    "id": "milak-furqan-deities-besides-him",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 374, item 1; Shamela 1419 page 368"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "25:3",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 374 (Shamela 1419 page 368): the author contrasts the pronoun in dunihi with the explicit divine name in duni Allah."
+      },
+      {
+        "ayah": "36:74",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "milak"
+        ],
+        "diff_evidence": "Vol. 2, p. 374 (Shamela 1419 page 368): the author contrasts the pronoun in dunihi with the explicit divine name in duni Allah."
+      }
+    ]
   }
 ]
