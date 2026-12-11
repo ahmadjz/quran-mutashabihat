@@ -106,5 +106,307 @@
       }
     ],
     "note": "The repeated two-ayah challenges and the expressly contrasted following clauses form one discussion; other challenges enumerated in the explanation are contextual evidence."
+  },
+  {
+    "id": "burhan-tur-repeated-challenges",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 229, item 492; Shamela 3580 page 167"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "52:30",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:32",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:33",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:35",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:36",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:37",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:38",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:39",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:40",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:41",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:42",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "52:43",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ],
+    "note": "All fifteen interrogative am cells occur in twelve verses within 52:30-43; 52:32, 52:35 and 52:37 each contain two. Each ayah is stored once."
+  },
+  {
+    "id": "burhan-tur-circulating-servants",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 229-230, item 493; Shamela 3580 page 167-168"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "52:24",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 229-230 (Shamela 3580 page 167-168): The author contrasts the added waw in al-Tur and al-Insan with its absence in al-Waqiah."
+      },
+      {
+        "ayah": "56:17",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 229-230 (Shamela 3580 page 167-168): The author contrasts the added waw in al-Tur and al-Insan with its absence in al-Waqiah."
+      },
+      {
+        "ayah": "76:19",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 229-230 (Shamela 3580 page 167-168): The author contrasts the added waw in al-Tur and al-Insan with its absence in al-Waqiah."
+      }
+    ],
+    "note": "The references to amdadnahum, aqbala and yutafu explain syntactic attachment; they are not extra members of the circulating-servants comparison."
+  },
+  {
+    "id": "burhan-tur-patience-command",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 230-239, items 494, 532; Shamela 3580 page 168-177"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "52:48",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 230 (Shamela 3580 page 168): The author explicitly names the waw in the al-Tur command."
+      },
+      {
+        "ayah": "68:48",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 239 (Shamela 3580 page 177): The author explicitly names the fa in al-Qalam."
+      }
+    ],
+    "note": "The brief references in items 494 and 532 identify the waw/fa pair in al-Tur and al-Qalam. The unmentioned parallel in 76:24 is not added."
   }
 ]

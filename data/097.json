@@ -1,0 +1,53 @@
+[
+  {
+    "id": "burhan-qadr-night-repetition",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 252, item 570; Shamela 3580 page 190"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "97:1",
+        "ranges": [
+          [
+            4,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "97:2",
+        "ranges": [
+          [
+            4,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "97:3",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  }
+]

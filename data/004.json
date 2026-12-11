@@ -207,6 +207,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 404-408; Shamela 1340 page 396-400"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 96, item 73; Shamela 3580 page 34"
       }
     ],
     "members": [
@@ -219,7 +225,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -241,7 +248,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -399,6 +407,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 419-424; Shamela 1340 page 411-416"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 98, item 77; Shamela 3580 page 36"
       }
     ],
     "members": [
@@ -411,7 +425,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -437,7 +452,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -467,6 +483,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 426-428; Shamela 1340 page 417-419"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 98, item 78; Shamela 3580 page 36"
       }
     ],
     "members": [
@@ -479,7 +501,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -501,7 +524,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -527,6 +551,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1105-1109; Shamela 1340 page 1090-1094"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 217-218, item 439; Shamela 3580 page 155-156"
       }
     ],
     "members": [
@@ -539,7 +569,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -561,7 +592,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -583,7 +615,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -608,6 +641,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1260-1263; Shamela 1340 page 1245-1248"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 97, item 76; Shamela 3580 page 35 / p. 131, item 162; Shamela 3580 page 69"
       }
     ],
     "members": [
@@ -620,7 +659,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -642,7 +682,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -664,7 +705,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -679,5 +721,428 @@
       }
     ],
     "note": "The apostasy verb examples illustrate permissible Arabic assimilation, rather than forming another principal comparison in this question."
+  },
+  {
+    "id": "burhan-nisa-great-success-conjunction",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 95, item 70; Shamela 3580 page 33"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:13",
+        "ranges": [
+          [
+            14,
+            18
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 95, item 70; Shamela 3580 page 33: The author explicitly contrasts the presence and absence of the conjunction before the success formula."
+      },
+      {
+        "ayah": "9:89",
+        "ranges": [
+          [
+            9,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 95, item 70; Shamela 3580 page 33: The author explicitly contrasts the presence and absence of the conjunction before the success formula."
+      }
+    ],
+    "note": "The author identifies the Tawbah counterpart through its opening prepared-Allah wording, which selects 9:89 rather than 9:100."
+  },
+  {
+    "id": "burhan-nisa-chastity-companions",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 95-96, item 71; Shamela 3580 page 33-34"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:24",
+        "ranges": [
+          [
+            19,
+            21
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "4:25",
+        "ranges": [
+          [
+            29,
+            34
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            32,
+            34
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 95-96, item 71; Shamela 3580 page 33-34: The author explicitly contrasts the added prohibition of taking secret companions with its omission in the first passage."
+      },
+      {
+        "ayah": "5:5",
+        "ranges": [
+          [
+            27,
+            32
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            30,
+            32
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 95-96, item 71; Shamela 3580 page 33-34: The author explicitly contrasts the added prohibition of taking secret companions with its omission in the first passage."
+      }
+    ]
+  },
+  {
+    "id": "burhan-nisa-tayammum-from-it",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 96, item 72; Shamela 3580 page 34"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:43",
+        "ranges": [
+          [
+            41,
+            43
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "5:6",
+        "ranges": [
+          [
+            43,
+            46
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            46,
+            46
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 96, item 72; Shamela 3580 page 34: The author explicitly names the added from-it prepositional pronoun in Maidah."
+      }
+    ]
+  },
+  {
+    "id": "burhan-nisa-degree-degrees",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 97, item 75; Shamela 3580 page 35"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:95",
+        "ranges": [
+          [
+            15,
+            22
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 97, item 75; Shamela 3580 page 35: The author contrasts the singular degree with plural degrees."
+      },
+      {
+        "ayah": "4:96",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 97, item 75; Shamela 3580 page 35: The author contrasts the singular degree with plural degrees."
+      }
+    ],
+    "note": "The consecutive singular/plural reward statements and the explanations about fighters and those who remain behind identify 4:95-96; unrelated editorial degree references are excluded."
+  },
+  {
+    "id": "burhan-nisa-heavens-earth-relative",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 98-99, item 79; Shamela 3580 page 36-37"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:126",
+        "ranges": [
+          [
+            2,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 98-99, item 79; Shamela 3580 page 36-37: The author contrasts omission of the repeated relative and preposition in 4:170 with their presence in the other occurrences in this surah."
+      },
+      {
+        "ayah": "4:131",
+        "ranges": [
+          [
+            2,
+            7
+          ],
+          [
+            23,
+            28
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ],
+          [
+            26,
+            27
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 98-99, item 79; Shamela 3580 page 36-37: The author contrasts omission of the repeated relative and preposition in 4:170 with their presence in the other occurrences in this surah."
+      },
+      {
+        "ayah": "4:132",
+        "ranges": [
+          [
+            2,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 98-99, item 79; Shamela 3580 page 36-37: The author contrasts omission of the repeated relative and preposition in 4:170 with their presence in the other occurrences in this surah."
+      },
+      {
+        "ayah": "4:170",
+        "ranges": [
+          [
+            16,
+            19
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "4:171",
+        "ranges": [
+          [
+            45,
+            50
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            48,
+            49
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 98-99, item 79; Shamela 3580 page 36-37: The author contrasts omission of the repeated relative and preposition in 4:170 with their presence in the other occurrences in this surah."
+      }
+    ],
+    "note": "The explicit all-other-occurrences-in-this-surah scope includes both occurrences in 4:131 in a single member."
+  },
+  {
+    "id": "burhan-nisa-asking-ruling",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 99, item 80; Shamela 3580 page 37"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "4:127",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 99, item 80; Shamela 3580 page 37: The author contrasts the opening verb with and without the prefixed conjunction."
+      },
+      {
+        "ayah": "4:176",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 99, item 80; Shamela 3580 page 37: The author contrasts the opening verb with and without the prefixed conjunction."
+      }
+    ]
   }
 ]

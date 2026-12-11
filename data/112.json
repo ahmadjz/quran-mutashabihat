@@ -1,0 +1,41 @@
+[
+  {
+    "id": "burhan-ikhlas-divine-name",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 257, item 588; Shamela 3580 page 195"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "112:1",
+        "ranges": [
+          [
+            3,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "112:2",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  }
+]

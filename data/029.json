@@ -122,6 +122,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1010-1011; Shamela 1340 page 995-996"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 199, item 378; Shamela 3580 page 137"
       }
     ],
     "members": [
@@ -134,7 +140,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -156,7 +163,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -286,6 +294,225 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, p. 1026 (Shamela 1340 page 1011): the author explicitly contrasts yaqilun with yalamun in the concluding denials."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ankabut-parents-counsel",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 197-198, item 374; Shamela 3580 page 135-136"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "29:8",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
+      },
+      {
+        "ayah": "31:14",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            12,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
+      },
+      {
+        "ayah": "46:15",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ankabut-parents-pressure",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 198, item 375; Shamela 3580 page 136"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "29:8",
+        "ranges": [
+          [
+            5,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God."
+      },
+      {
+        "ayah": "31:15",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ankabut-cannot-escape",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 198-199, item 377; Shamela 3580 page 136-137"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "29:22",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location."
+      },
+      {
+        "ayah": "39:51",
+        "ranges": [
+          [
+            13,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "42:31",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location."
       }
     ]
   }

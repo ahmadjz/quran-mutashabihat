@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 987-991; Shamela 1340 page 972-976"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 196, items 370, 371; Shamela 3580 page 134"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -47,7 +54,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -73,6 +81,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 993-994; Shamela 1340 page 978-979"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 196-197, item 372; Shamela 3580 page 134-135"
       }
     ],
     "members": [
@@ -85,7 +99,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -111,7 +126,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -141,6 +157,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1083-1085; Shamela 1340 page 1068-1070"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 194, item 365; Shamela 3580 page 132 / p. 211, item 421; Shamela 3580 page 149"
       }
     ],
     "members": [
@@ -153,7 +175,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -179,7 +202,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -195,6 +219,264 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, p. 1083 (Shamela 1340 page 1068): The author explicitly contrasts placing min aqsa al-madinah before rajul with placing it after the subject."
+      }
+    ]
+  },
+  {
+    "id": "burhan-qasas-righteous-patient",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 195, item 366; Shamela 3580 page 133"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "28:27",
+        "ranges": [
+          [
+            24,
+            29
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            29,
+            29
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 195, item 366: The author contrasts the descriptions of righteousness and patience."
+      },
+      {
+        "ayah": "37:102",
+        "ranges": [
+          [
+            21,
+            26
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            26,
+            26
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 195, item 366: The author contrasts the descriptions of righteousness and patience."
+      }
+    ]
+  },
+  {
+    "id": "burhan-qasas-lord-knows",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 195, item 367; Shamela 3580 page 133"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "28:37",
+        "ranges": [
+          [
+            3,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 195, item 367: The author explicitly contrasts presence and absence of the ba before the relative pronoun."
+      },
+      {
+        "ayah": "28:85",
+        "ranges": [
+          [
+            10,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 195, item 367: The author explicitly contrasts presence and absence of the ba before the relative pronoun."
+      }
+    ]
+  },
+  {
+    "id": "burhan-qasas-pharaoh-ascent",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 195, item 368; Shamela 3580 page 133"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "28:38",
+        "ranges": [
+          [
+            19,
+            23
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 195, item 368: The author contrasts the predicate after the hope expression and names the added means and means of the heavens before the ascent."
+      },
+      {
+        "ayah": "40:36",
+        "ranges": [
+          [
+            7,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 195, item 368: The author contrasts the predicate after the hope expression and names the added means and means of the heavens before the ascent."
+      },
+      {
+        "ayah": "40:37",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 195, item 368: The author contrasts the predicate after the hope expression and names the added means and means of the heavens before the ascent."
+      }
+    ]
+  },
+  {
+    "id": "burhan-qasas-pharaoh-liar",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 196, item 369; Shamela 3580 page 134"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "28:38",
+        "ranges": [
+          [
+            24,
+            27
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            26,
+            27
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 196, item 369: The author contrasts the expression among the liars with the singular liar."
+      },
+      {
+        "ayah": "40:37",
+        "ranges": [
+          [
+            7,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 196, item 369: The author contrasts the expression among the liars with the singular liar."
       }
     ]
   }

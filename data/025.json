@@ -1,0 +1,61 @@
+[
+  {
+    "id": "burhan-furqan-creation-and-throne",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 189, item 347; Shamela 3580 page 127"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "25:59",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 189, item 347: The author contrasts the expressions that can serve as the predicate after the shared creation clause."
+      },
+      {
+        "ayah": "32:4",
+        "ranges": [
+          [
+            2,
+            22
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            15,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 189, item 347: The author contrasts the expressions that can serve as the predicate after the shared creation clause."
+      }
+    ]
+  }
+]

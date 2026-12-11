@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 506-507; Shamela 1340 page 495-496"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 140, item 190; Shamela 3580 page 78"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -43,7 +50,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -441,6 +449,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1074-1076; Shamela 1340 page 1059-1061"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 207-208, item 406; Shamela 3580 page 145-146"
       }
     ],
     "members": [
@@ -453,7 +467,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -479,7 +494,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -505,7 +521,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -534,6 +551,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1128-1131; Shamela 1340 page 1113-1116"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 220, item 451; Shamela 3580 page 158"
       }
     ],
     "members": [
@@ -546,7 +569,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -568,7 +592,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -669,6 +694,646 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, pp. 1187-1189 (Shamela 1340 pages 1172-1174): The author contrasts the concise good settlement with the gifts of scripture, judgment and prophecy, then names hatta versus illa min badi ma and the added baghyan baynahum."
+      }
+    ]
+  },
+  {
+    "id": "burhan-yunus-commanded-believers-muslims",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 142-143, item 203; Shamela 3580 page 80-81"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:72",
+        "ranges": [
+          [
+            12,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 142-143, item 203; Shamela 3580 page 80-81: The author contrasts al-muminin with al-muslimin and explicitly identifies both Yunus formulations and the Naml counterpart."
+      },
+      {
+        "ayah": "10:104",
+        "ranges": [
+          [
+            22,
+            26
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            26,
+            26
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 142-143, item 203; Shamela 3580 page 80-81: The author contrasts al-muminin with al-muslimin and explicitly identifies both Yunus formulations and the Naml counterpart."
+      },
+      {
+        "ayah": "27:91",
+        "ranges": [
+          [
+            13,
+            17
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 142-143, item 203; Shamela 3580 page 80-81: The author contrasts al-muminin with al-muslimin and explicitly identifies both Yunus formulations and the Naml counterpart."
+      }
+    ]
+  },
+  {
+    "id": "burhan-yunus-disagreement-pronoun",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 139, item 185; Shamela 3580 page 77"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:19",
+        "ranges": [
+          [
+            15,
+            17
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "39:3",
+        "ranges": [
+          [
+            21,
+            25
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            23,
+            23
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 139, item 185; Shamela 3580 page 77: The author explicitly names the added pronoun hum in the counterpart."
+      }
+    ]
+  },
+  {
+    "id": "burhan-yunus-heavens-earth-relatives",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 141, item 193, 194, 195; Shamela 3580 page 79"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:55",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 141, item 193, 194, 195; Shamela 3580 page 79: The author contrasts ma and man, and the repeated relative before earth."
+      },
+      {
+        "ayah": "10:66",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 141, item 193, 194, 195; Shamela 3580 page 79: The author contrasts ma and man, and the repeated relative before earth."
+      },
+      {
+        "ayah": "10:68",
+        "ranges": [
+          [
+            8,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 141, item 193, 194, 195; Shamela 3580 page 79: The author contrasts ma and man, and the repeated relative before earth."
+      }
+    ]
+  },
+  {
+    "id": "burhan-yunus-heavens-earth-repeated-preposition",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 139-140, item 186; Shamela 3580 page 77-78"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:18",
+        "ranges": [
+          [
+            21,
+            25
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "34:3",
+        "ranges": [
+          [
+            18,
+            22
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "34:22",
+        "ranges": [
+          [
+            12,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "35:44",
+        "ranges": [
+          [
+            22,
+            26
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-yunus-rescue-request-answer",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 140, item 187; Shamela 3580 page 78"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:22",
+        "ranges": [
+          [
+            36,
+            36
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            36,
+            36
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 140, item 187; Shamela 3580 page 78: The author explicitly contrasts anjaytana in the request with anjahum in the answer."
+      },
+      {
+        "ayah": "10:23",
+        "ranges": [
+          [
+            2,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 140, item 187; Shamela 3580 page 78: The author explicitly contrasts anjaytana in the request with anjahum in the answer."
+      }
+    ]
+  },
+  {
+    "id": "burhan-yunus-signs-for-listeners",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 142, item 198; Shamela 3580 page 80"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:67",
+        "ranges": [
+          [
+            10,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "30:23",
+        "ranges": [
+          [
+            9,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-yunus-surah-challenge-number",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 140, item 188; Shamela 3580 page 78"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:38",
+        "ranges": [
+          [
+            5,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 140, item 188; Shamela 3580 page 78: The author contrasts a single surah with ten surahs."
+      },
+      {
+        "ayah": "11:13",
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 140, item 188; Shamela 3580 page 78: The author contrasts a single surah with ten surahs."
+      }
+    ]
+  },
+  {
+    "id": "burhan-rad-conditional-spelling",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 153, item 242; Shamela 3580 page 91"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:46",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 153, item 242; Shamela 3580 page 91: The author distinguishes the separated in ma spelling in al-Rad from its joined form elsewhere."
+      },
+      {
+        "ayah": "13:40",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 153, item 242; Shamela 3580 page 91: The author distinguishes the separated in ma spelling in al-Rad from its joined form elsewhere."
+      },
+      {
+        "ayah": "40:77",
+        "ranges": [
+          [
+            6,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 153, item 242; Shamela 3580 page 91: The author distinguishes the separated in ma spelling in al-Rad from its joined form elsewhere."
+      }
+    ]
+  },
+  {
+    "id": "burhan-yasin-speech-grief",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 212, item 423; Shamela 3580 page 150"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:65",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "36:76",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-ghafir-truth-arrival",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 220, item 449; Shamela 3580 page 158"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "10:76",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 220 (Shamela 3580 page 158), item 449: The author contrasts Musa bringing the truth in Ghafir with the truth itself as the subject in the otherwise identical formula."
+      },
+      {
+        "ayah": "28:48",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 220 (Shamela 3580 page 158), item 449: The author contrasts Musa bringing the truth in Ghafir with the truth itself as the subject in the otherwise identical formula."
+      },
+      {
+        "ayah": "40:25",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 220 (Shamela 3580 page 158), item 449: The author contrasts Musa bringing the truth in Ghafir with the truth itself as the subject in the otherwise identical formula."
       }
     ]
   }

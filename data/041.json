@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1150-1152; Shamela 1340 page 1135-1137"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 222, item 459; Shamela 3580 page 160"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -33,7 +40,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -58,6 +66,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1155-1157; Shamela 1340 page 1140-1142"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 223, item 462; Shamela 3580 page 161"
       }
     ],
     "members": [
@@ -70,7 +84,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -92,7 +107,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -104,6 +120,173 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, pp. 1155-1157 (Shamela 1340 pages 1140-1142): The author explicitly contrasts thumma kafartum with wa-kafartum, explaining the two conjunctions."
+      }
+    ]
+  },
+  {
+    "id": "burhan-fussilat-creation-days",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 221, item 456; Shamela 3580 page 159"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "41:9",
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 221 (Shamela 3580 page 159), item 456: The author explicitly compares the two-day wording with the four-day wording and explains that the latter includes the former."
+      },
+      {
+        "ayah": "41:10",
+        "ranges": [
+          [
+            8,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            12,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 221 (Shamela 3580 page 159), item 456: The author explicitly compares the two-day wording with the four-day wording and explains that the latter includes the former."
+      }
+    ]
+  },
+  {
+    "id": "burhan-fussilat-arrival-particle",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 222, item 457; Shamela 3580 page 160"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "41:20",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 222 (Shamela 3580 page 160), item 457: The author names the additional ma in Fussilat and quotes the Zukhruf form without it."
+      },
+      {
+        "ayah": "43:38",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-fussilat-harm-response",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 223, item 460; Shamela 3580 page 161"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "41:49",
+        "ranges": [
+          [
+            7,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            10,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 223 (Shamela 3580 page 161), item 460: The author contrasts the despairing response with the prolonged prayer response."
+      },
+      {
+        "ayah": "41:51",
+        "ranges": [
+          [
+            8,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            11,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 223 (Shamela 3580 page 161), item 460: The author contrasts the despairing response with the prolonged prayer response."
       }
     ]
   }

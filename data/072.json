@@ -1,0 +1,162 @@
+[
+  {
+    "id": "burhan-jinn-repeated-anna",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 241-242, item 538; Shamela 3580 page 179-180"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "72:3",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:4",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:5",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:6",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:7",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:8",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:9",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:10",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:11",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:12",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:13",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "72:14",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ],
+    "note": "The twelve repeated anna/annahu clauses are the author’s stated span. Hafs cells are retained without highlighting differences between Quranic readings."
+  }
+]

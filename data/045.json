@@ -79,5 +79,44 @@
         "diff_evidence": "Vol. 1, p. 1178 (Shamela 1340 page 1163): The author explicitly contrasts the endings for believers, people certain, and people reasoning."
       }
     ]
+  },
+  {
+    "id": "burhan-jathiyah-recompense-earned",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 226, item 477; Shamela 3580 page 164"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "45:14",
+        "ranges": [
+          [
+            10,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "45:22",
+        "ranges": [
+          [
+            6,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
   }
 ]

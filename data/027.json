@@ -117,6 +117,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 979-986; Shamela 1340 page 964-971"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 193, item 362; Shamela 3580 page 131"
       }
     ],
     "members": [
@@ -129,7 +135,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -151,7 +158,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -173,7 +181,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -195,7 +204,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -217,7 +227,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -229,6 +240,260 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+      }
+    ]
+  },
+  {
+    "id": "burhan-naml-staff-and-reassurance",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 191-192, items 356, 357; Shamela 3580 page 129-130"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:10",
+        "ranges": [
+          [
+            1,
+            2
+          ],
+          [
+            12,
+            19
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "28:31",
+        "ranges": [
+          [
+            1,
+            3
+          ],
+          [
+            13,
+            19
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 191, item 356: The author explicitly names the additional an before the command to throw the staff. Al-Karmani, pp. 191-192, item 357: The author singles out the additional command to approach before the reassurance."
+      }
+    ]
+  },
+  {
+    "id": "burhan-naml-hand-and-commission",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 192, items 358, 359; Shamela 3580 page 130"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:12",
+        "ranges": [
+          [
+            1,
+            9
+          ],
+          [
+            13,
+            19
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 192, item 358: The author contrasts the verbs commanding Moses to put his hand into his garment. Al-Karmani, p. 192, item 359: The author contrasts Pharaoh and his people with Pharaoh and his chiefs."
+      },
+      {
+        "ayah": "28:32",
+        "ranges": [
+          [
+            1,
+            9
+          ],
+          [
+            19,
+            25
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 192, item 358: The author contrasts the verbs commanding Moses to put his hand into his garment. Al-Karmani, p. 192, item 359: The author contrasts Pharaoh and his people with Pharaoh and his chiefs."
+      }
+    ]
+  },
+  {
+    "id": "burhan-naml-saved-believers",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 192-193, item 360; Shamela 3580 page 130-131"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:53",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 192-193, item 360: The author names the two forms of the saving verb."
+      },
+      {
+        "ayah": "41:18",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 192-193, item 360: The author names the two forms of the saving verb."
+      }
+    ]
+  },
+  {
+    "id": "burhan-naml-trumpet-response",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 193, item 363; Shamela 3580 page 131"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:87",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 193, item 363: The author contrasts terror with falling dead at the trumpet blast."
+      },
+      {
+        "ayah": "39:68",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 193, item 363: The author contrasts terror with falling dead at the trumpet blast."
       }
     ]
   }

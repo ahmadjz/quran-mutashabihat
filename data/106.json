@@ -1,0 +1,41 @@
+[
+  {
+    "id": "burhan-quraysh-ilaf",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 255, item 582; Shamela 3580 page 193"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "106:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "106:2",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  }
+]

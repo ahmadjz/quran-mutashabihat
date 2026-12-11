@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 812-813; Shamela 1340 page 797-798"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 151, item 234; Shamela 3580 page 89"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -43,7 +50,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -238,5 +246,551 @@
       }
     ],
     "note": "The opening lists four places; the answer at Shamela 1005 explicitly includes 34:39 as the same expanded formulation, making five members."
+  },
+  {
+    "id": "burhan-rad-appointed-course",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 151, item 233; Shamela 3580 page 89"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:2",
+        "ranges": [
+          [
+            15,
+            18
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 151, item 233; Shamela 3580 page 89: The author contrasts the temporal lam with ila and explicitly compares the lam in li-mustaqarr."
+      },
+      {
+        "ayah": "31:29",
+        "ranges": [
+          [
+            16,
+            20
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            18,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 151, item 233; Shamela 3580 page 89: The author contrasts the temporal lam with ila and explicitly compares the lam in li-mustaqarr."
+      },
+      {
+        "ayah": "35:13",
+        "ranges": [
+          [
+            12,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 151, item 233; Shamela 3580 page 89: The author contrasts the temporal lam with ila and explicitly compares the lam in li-mustaqarr."
+      },
+      {
+        "ayah": "36:38",
+        "ranges": [
+          [
+            2,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 151, item 233; Shamela 3580 page 89: The author contrasts the temporal lam with ila and explicitly compares the lam in li-mustaqarr."
+      }
+    ],
+    "note": "The submission-to-God quotations are grammatical evidence for ila, not members of the celestial-course comparison."
+  },
+  {
+    "id": "burhan-rad-requested-sign",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 151, item 235; Shamela 3580 page 89"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:7",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "13:27",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-rad-prostration-relatives",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:15",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth."
+      },
+      {
+        "ayah": "16:49",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth."
+      },
+      {
+        "ayah": "22:18",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth."
+      }
+    ]
+  },
+  {
+    "id": "burhan-rad-joining-command",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 153, item 240; Shamela 3580 page 91"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:21",
+        "ranges": [
+          [
+            2,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 153, item 240; Shamela 3580 page 91: The author explicitly contrasts yasiluna and yakhshawna with yaqtauna and yufsiduna around the repeated clause."
+      },
+      {
+        "ayah": "13:25",
+        "ranges": [
+          [
+            8,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 153, item 240; Shamela 3580 page 91: The author explicitly contrasts yasiluna and yakhshawna with yaqtauna and yufsiduna around the repeated clause."
+      }
+    ]
+  },
+  {
+    "id": "burhan-rad-earlier-messengers",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 153, item 241; Shamela 3580 page 91"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:38",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "40:78",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-isra-witness-order",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 167, item 280; Shamela 3580 page 105"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:43",
+        "ranges": [
+          [
+            6,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum."
+      },
+      {
+        "ayah": "17:96",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum."
+      },
+      {
+        "ayah": "29:52",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum."
+      }
+    ],
+    "note": "48:28 and the nasiran/hasiban examples illustrate the basic predicate construction; they do not contain the intervening phrase being compared."
+  },
+  {
+    "id": "burhan-hajj-prostration",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 181, item 320; Shamela 3580 page 119"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:15",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "22:18",
+        "ranges": [
+          [
+            3,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-ankabut-provision-expanded",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 200, item 383; Shamela 3580 page 138"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:26",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "28:82",
+        "ranges": [
+          [
+            8,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision."
+      },
+      {
+        "ayah": "29:62",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision."
+      },
+      {
+        "ayah": "42:12",
+        "ranges": [
+          [
+            5,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
   }
 ]

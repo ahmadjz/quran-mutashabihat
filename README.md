@@ -32,6 +32,11 @@ References we learn from and check against (not imported datasets):
   edition, جامعة أم القرى ١٤١٨ هـ, under owner rulings R186–R187.
   Book entries cite the volume, printed page and Shamela page ID.
   Highlights appear only where the author names the differing words.
+- **البرهان في توجيه متشابه القرآن** (al-Karmani, also titled أسرار التكرار في القرآن): 271 verified
+  entries covering the whole book, plus 188 existing entries that cite it as a second source
+  where it compares exactly the same places. Edition تحقيق عبد القادر أحمد عطا، دار الفضيلة;
+  entries cite the printed page, item number and Shamela page ID.
+  Highlights appear only where the author names the differing words.
 - **ملاك التأويل** remains a bibliographic reference for future research. No book
   text or reference word table is included in this repository.
 

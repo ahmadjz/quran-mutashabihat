@@ -1,0 +1,80 @@
+[
+  {
+    "id": "burhan-bayyinah-repeated-proof",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 253, item 571; Shamela 3580 page 191"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "98:1",
+        "ranges": [
+          [
+            12,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "98:4",
+        "ranges": [
+          [
+            11,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-bayyinah-repeated-created-beings",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 253, item 571; Shamela 3580 page 191"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "98:6",
+        "ranges": [
+          [
+            16,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "98:7",
+        "ranges": [
+          [
+            9,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "burhan-kawthar-emphasis",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 256, item 584; Shamela 3580 page 194"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "108:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "108:3",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ],
+    "note": "The author compares the emphatic introductions of these two statements, without naming a lexical difference."
+  }
+]

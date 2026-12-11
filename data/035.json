@@ -1,0 +1,136 @@
+[
+  {
+    "id": "burhan-fatir-colors-pronouns",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 210, item 417; Shamela 3580 page 148"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "35:27",
+        "ranges": [
+          [
+            12,
+            13
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 210 (Shamela 3580 page 148), item 417: The author contrasts the two feminine alwanuha references with the masculine alwanuhu. Both feminine occurrences are retained as separate ranges."
+      },
+      {
+        "ayah": "35:28",
+        "ranges": [
+          [
+            5,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 210 (Shamela 3580 page 148), item 417: The author contrasts the two feminine alwanuha references with the masculine alwanuhu. Both feminine occurrences are retained as separate ranges."
+      }
+    ]
+  },
+  {
+    "id": "burhan-fatir-aware-seeing",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 210, item 418; Shamela 3580 page 148"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "35:31",
+        "ranges": [
+          [
+            12,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 210 (Shamela 3580 page 148), item 418: The author names the explicit divine name versus the pronoun and the additional emphatic lam on khabir."
+      },
+      {
+        "ayah": "42:27",
+        "ranges": [
+          [
+            14,
+            17
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ],
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 210 (Shamela 3580 page 148), item 418: The author names the explicit divine name versus the pronoun and the additional emphatic lam on khabir."
+      }
+    ]
+  }
+]

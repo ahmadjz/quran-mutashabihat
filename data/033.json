@@ -1,0 +1,390 @@
+[
+  {
+    "id": "burhan-ahzab-truthful-question-reward",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 206, item 401; Shamela 3580 page 144"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "33:8",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 206 (Shamela 3580 page 144), item 401: The author explicitly contrasts asking with rewarding, the divine subject, the prepositions, and the following clauses about unbelievers and hypocrites."
+      },
+      {
+        "ayah": "33:24",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 206 (Shamela 3580 page 144), item 401: The author explicitly contrasts asking with rewarding, the divine subject, the prepositions, and the following clauses about unbelievers and hypocrites."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ahzab-remembering",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 206, item 402; Shamela 3580 page 144"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "33:9",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 206 (Shamela 3580 page 144), item 402: The author distinguishes remembering the divine favor from remembering God abundantly."
+      },
+      {
+        "ayah": "33:41",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 206 (Shamela 3580 page 144), item 402: The author distinguishes remembering the divine favor from remembering God abundantly."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ahzab-kana-endings",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 207, item 405; Shamela 3580 page 145"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "33:25",
+        "ranges": [
+          [
+            13,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "33:34",
+        "ranges": [
+          [
+            10,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "33:51",
+        "ranges": [
+          [
+            32,
+            35
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "33:52",
+        "ranges": [
+          [
+            20,
+            25
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-ahzab-wives-address",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 206, item 403; Shamela 3580 page 144"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "33:28",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "33:59",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-ahzab-divine-precedent",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 207, item 404; Shamela 3580 page 145"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "33:38",
+        "ranges": [
+          [
+            11,
+            17
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed."
+      },
+      {
+        "ayah": "33:62",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed."
+      },
+      {
+        "ayah": "40:85",
+        "ranges": [
+          [
+            8,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            10,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed."
+      },
+      {
+        "ayah": "48:23",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed."
+      }
+    ]
+  },
+  {
+    "id": "burhan-shura-hour-near",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 224, item 466; Shamela 3580 page 162"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "33:63",
+        "ranges": [
+          [
+            12,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 224 (Shamela 3580 page 162), item 466: The author explicitly names the additional takunu in Ahzab."
+      },
+      {
+        "ayah": "42:17",
+        "ranges": [
+          [
+            9,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  }
+]

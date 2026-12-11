@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 816-817; Shamela 1340 page 801-802"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 155, item 252; Shamela 3580 page 93"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -43,7 +50,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -195,6 +203,219 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, pp. 1125-1126 (Shamela 1340 pages 1110-1111): The author explicitly contrasts emphatic la-atiyah in Mumin and Hijr with atiyah in Taha."
+      }
+    ]
+  },
+  {
+    "id": "burhan-hijr-angels-prostration",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 155, item 251; Shamela 3580 page 93"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "15:30",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "38:73",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-hijr-signs-number",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 156-157, item 257; Shamela 3580 page 94-95"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "15:75",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 156-157, item 257; Shamela 3580 page 94-95: The author contrasts plural signs for observers with a singular sign for believers and explicitly cites the al-Ankabut parallel."
+      },
+      {
+        "ayah": "15:77",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 156-157, item 257; Shamela 3580 page 94-95: The author contrasts plural signs for observers with a singular sign for believers and explicitly cites the al-Ankabut parallel."
+      },
+      {
+        "ayah": "29:44",
+        "ranges": [
+          [
+            6,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 156-157, item 257; Shamela 3580 page 94-95: The author contrasts plural signs for observers with a singular sign for believers and explicitly cites the al-Ankabut parallel."
+      }
+    ]
+  },
+  {
+    "id": "burhan-saffat-promised-boy",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 214-215, item 432; Shamela 3580 page 152-153"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "15:53",
+        "ranges": [
+          [
+            6,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 214-215 (Shamela 3580 page 152-153), item 432: The author contrasts halim with alim in the announcements of a boy."
+      },
+      {
+        "ayah": "37:101",
+        "ranges": [
+          [
+            2,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 214-215 (Shamela 3580 page 152-153), item 432: The author contrasts halim with alim in the announcements of a boy."
+      },
+      {
+        "ayah": "51:28",
+        "ranges": [
+          [
+            8,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 214-215 (Shamela 3580 page 152-153), item 432: The author contrasts halim with alim in the announcements of a boy."
       }
     ]
   }

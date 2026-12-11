@@ -1,0 +1,51 @@
+[
+  {
+    "id": "burhan-dukhan-chosen-favored",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 225-226, item 473; Shamela 3580 page 163-164"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "44:32",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 225-226 (Shamela 3580 page 163-164), item 473: The author explicitly names ala ilmin in Dukhan and its absence from the corresponding favoring statement in Jathiyah."
+      },
+      {
+        "ayah": "45:16",
+        "ranges": [
+          [
+            11,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  }
+]

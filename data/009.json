@@ -90,6 +90,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 704-709; Shamela 1340 page 689-694"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 136, item 175; Shamela 3580 page 74 / p. 236, item 519; Shamela 3580 page 174"
       }
     ],
     "members": [
@@ -102,7 +108,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -124,7 +131,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -149,6 +157,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 710-711; Shamela 1340 page 695-696"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 134, item 170; Shamela 3580 page 72"
       }
     ],
     "members": [
@@ -161,7 +175,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -183,7 +198,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -205,7 +221,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -230,6 +247,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 712-718; Shamela 1340 page 697-703"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 134-136, item 171, 172, 173, 174; Shamela 3580 page 72-74"
       }
     ],
     "members": [
@@ -242,7 +265,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -276,7 +300,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -305,6 +330,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 719-723; Shamela 1340 page 704-708"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 137, item 177; Shamela 3580 page 75"
       }
     ],
     "members": [
@@ -317,7 +348,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -343,7 +375,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -372,6 +405,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 724-728; Shamela 1340 page 709-713"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 137-138, item 178; Shamela 3580 page 75-76"
       }
     ],
     "members": [
@@ -384,7 +423,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -406,7 +446,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -435,6 +476,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 729-732; Shamela 1340 page 714-717"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 138, item 179; Shamela 3580 page 76"
       }
     ],
     "members": [
@@ -447,7 +494,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -473,7 +521,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -487,5 +536,562 @@
         "diff_evidence": "vol. 2, pp. 729-732; Shamela 1340 page 714-717: The author names the added amal salih and contrasts the two concluding promises of reward."
       }
     ]
+  },
+  {
+    "id": "burhan-tawbah-cannot-escape",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 133, item 165; Shamela 3580 page 71"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:2",
+        "ranges": [
+          [
+            6,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "9:3",
+        "ranges": [
+          [
+            23,
+            27
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-tawbah-great-success",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 136-137, item 176; Shamela 3580 page 74-75"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:72",
+        "ranges": [
+          [
+            21,
+            24
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            22,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 136-137, item 176; Shamela 3580 page 74-75: The author contrasts the explicit pronoun and its omission, and the added waw in Tawbah and Ghafir."
+      },
+      {
+        "ayah": "9:89",
+        "ranges": [
+          [
+            11,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "9:100",
+        "ranges": [
+          [
+            23,
+            25
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "9:111",
+        "ranges": [
+          [
+            34,
+            37
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            34,
+            34
+          ],
+          [
+            35,
+            35
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 136-137, item 176; Shamela 3580 page 74-75: The author contrasts the explicit pronoun and its omission, and the added waw in Tawbah and Ghafir."
+      },
+      {
+        "ayah": "10:64",
+        "ranges": [
+          [
+            12,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 136-137, item 176; Shamela 3580 page 74-75: The author contrasts the explicit pronoun and its omission, and the added waw in Tawbah and Ghafir."
+      },
+      {
+        "ayah": "40:9",
+        "ranges": [
+          [
+            9,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 136-137, item 176; Shamela 3580 page 74-75: The author contrasts the explicit pronoun and its omission, and the added waw in Tawbah and Ghafir."
+      },
+      {
+        "ayah": "44:57",
+        "ranges": [
+          [
+            4,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 136-137, item 176; Shamela 3580 page 74-75: The author contrasts the explicit pronoun and its omission, and the added waw in Tawbah and Ghafir."
+      },
+      {
+        "ayah": "57:12",
+        "ranges": [
+          [
+            19,
+            22
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 136-137, item 176; Shamela 3580 page 74-75: The author contrasts the explicit pronoun and its omission, and the added waw in Tawbah and Ghafir."
+      }
+    ]
+  },
+  {
+    "id": "burhan-tawbah-how-treaty",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 133-134, item 167; Shamela 3580 page 71-72"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:7",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 133-134, item 167; Shamela 3580 page 71-72: The author explains that the second how omits the sentence supplied in the first occurrence."
+      },
+      {
+        "ayah": "9:8",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-tawbah-no-covenant-regard",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 134, item 168; Shamela 3580 page 72"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:8",
+        "ranges": [
+          [
+            5,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 134, item 168; Shamela 3580 page 72: The author juxtaposes the conditional wording addressed to you with the unqualified wording about a believer."
+      },
+      {
+        "ayah": "9:10",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 134, item 168; Shamela 3580 page 72: The author juxtaposes the conditional wording addressed to you with the unqualified wording about a believer."
+      }
+    ]
+  },
+  {
+    "id": "burhan-tawbah-repentance-outcome",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 133, item 166; Shamela 3580 page 71"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:5",
+        "ranges": [
+          [
+            15,
+            22
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            21,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 133, item 166; Shamela 3580 page 71: The author explicitly contrasts release with brotherhood as the two consequences of repentance."
+      },
+      {
+        "ayah": "9:11",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 133, item 166; Shamela 3580 page 71: The author explicitly contrasts release with brotherhood as the two consequences of repentance."
+      }
+    ]
+  },
+  {
+    "id": "burhan-hud-harm-inflection",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 145, item 211; Shamela 3580 page 83"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:39",
+        "ranges": [
+          [
+            9,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 145, item 211; Shamela 3580 page 83: The author contrasts the jussive tadurruhu with the indicative tadurrunahu."
+      },
+      {
+        "ayah": "11:57",
+        "ranges": [
+          [
+            13,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 145, item 211; Shamela 3580 page 83: The author contrasts the jussive tadurruhu with the indicative tadurrunahu."
+      }
+    ],
+    "note": "The author says this is not technically mutashabih because syntax explains it, but explicitly compares the two near-identical passages."
+  },
+  {
+    "id": "burhan-hud-verse-endings",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 146, item 214; Shamela 3580 page 84"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "9:114",
+        "ranges": [
+          [
+            19,
+            22
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            21,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 146, item 214; Shamela 3580 page 84: The author contrasts qarib mujib with rahim wadud, and the ordering and addition in halim/awwah/munib, relating them to verse endings."
+      },
+      {
+        "ayah": "11:61",
+        "ranges": [
+          [
+            24,
+            27
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            26,
+            27
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 146, item 214; Shamela 3580 page 84: The author contrasts qarib mujib with rahim wadud, and the ordering and addition in halim/awwah/munib, relating them to verse endings."
+      },
+      {
+        "ayah": "11:75",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 146, item 214; Shamela 3580 page 84: The author contrasts qarib mujib with rahim wadud, and the ordering and addition in halim/awwah/munib, relating them to verse endings."
+      },
+      {
+        "ayah": "11:90",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 146, item 214; Shamela 3580 page 84: The author contrasts qarib mujib with rahim wadud, and the ordering and addition in halim/awwah/munib, relating them to verse endings."
+      }
+    ],
+    "note": "One numbered item explicitly presents both pairs of endings."
   }
 ]

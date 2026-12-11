@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1294-1296; Shamela 1340 page 1279-1281"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 240, item 534; Shamela 3580 page 178"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -43,7 +50,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -55,6 +63,65 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, p. 1294 (Shamela 1340 page 1279): the author contrasts qalilan ma tuminun after the poet accusation with qalilan ma tadhakkarun after the soothsayer accusation."
+      }
+    ]
+  },
+  {
+    "id": "burhan-haqqah-book-received",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 239-240, item 533; Shamela 3580 page 177-178"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "69:19",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 239-240 (Shamela 3580 page 177-178): The author explicitly contrasts fa in the first clause with waw in the second."
+      },
+      {
+        "ayah": "69:25",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 239-240 (Shamela 3580 page 177-178): The author explicitly contrasts fa in the first clause with waw in the second."
       }
     ]
   }

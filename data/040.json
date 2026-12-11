@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1132-1134; Shamela 1340 page 1117-1119"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 220, item 452; Shamela 3580 page 158"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -43,7 +50,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -65,7 +73,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -77,6 +86,175 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ghafir-messenger-pronoun",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 219-220, item 448; Shamela 3580 page 157-158"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "40:22",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 219-220 (Shamela 3580 page 157-158), item 448: The author contrasts the plural referring pronoun in bi-annahum with the singular introductory pronoun in bi-annahu."
+      },
+      {
+        "ayah": "64:6",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 219-220 (Shamela 3580 page 157-158), item 448: The author contrasts the plural referring pronoun in bi-annahum with the singular introductory pronoun in bi-annahu."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ghafir-lord-of-worlds",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 220-221, item 454; Shamela 3580 page 158-159"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "40:64",
+        "ranges": [
+          [
+            20,
+            21
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "40:65",
+        "ranges": [
+          [
+            13,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "40:66",
+        "ranges": [
+          [
+            19,
+            20
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-ghafir-losers",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 221, item 455; Shamela 3580 page 159"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "40:78",
+        "ranges": [
+          [
+            30,
+            32
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            32,
+            32
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 221 (Shamela 3580 page 159), item 455: The author contrasts the concluding mubtilun and kafirun."
+      },
+      {
+        "ayah": "40:85",
+        "ranges": [
+          [
+            15,
+            17
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 221 (Shamela 3580 page 159), item 455: The author contrasts the concluding mubtilun and kafirun."
       }
     ]
   }

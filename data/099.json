@@ -1,0 +1,61 @@
+[
+  {
+    "id": "burhan-zalzalah-deed-weight",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 253, item 572; Shamela 3580 page 191"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "99:7",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 253 (Shamela 3580 page 191): The author explicitly contrasts good with evil in the repeated formula."
+      },
+      {
+        "ayah": "99:8",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 253 (Shamela 3580 page 191): The author explicitly contrasts good with evil in the repeated formula."
+      }
+    ]
+  }
+]

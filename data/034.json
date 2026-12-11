@@ -1,0 +1,163 @@
+[
+  {
+    "id": "burhan-saba-sign-number",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 208, item 409; Shamela 3580 page 146"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "34:9",
+        "ranges": [
+          [
+            23,
+            29
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            26,
+            26
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 208 (Shamela 3580 page 146), item 409: The author explicitly contrasts singular ayah with plural ayat."
+      },
+      {
+        "ayah": "34:19",
+        "ranges": [
+          [
+            13,
+            19
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 208 (Shamela 3580 page 146), item 409: The author explicitly contrasts singular ayah with plural ayat."
+      }
+    ]
+  },
+  {
+    "id": "burhan-saba-earlier-warners",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 209, item 411; Shamela 3580 page 147"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "34:34",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "43:23",
+        "ranges": [
+          [
+            2,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 209 (Shamela 3580 page 147), item 411: The author names min qablika as an addition to the earlier-warner formula."
+      }
+    ]
+  },
+  {
+    "id": "burhan-saba-provision-servants",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 208-209, item 410; Shamela 3580 page 146-147"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "34:36",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "34:39",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 208-209 (Shamela 3580 page 146-147), item 410: The author names the additions min ibadihi and lahu in the second passage."
+      }
+    ]
+  }
+]

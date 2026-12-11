@@ -1,0 +1,100 @@
+[
+  {
+    "id": "burhan-yasin-single-cry",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 211-212, item 422; Shamela 3580 page 149-150"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "36:29",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "36:53",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-yasin-messengers-confirmed",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 212, item 424; Shamela 3580 page 150"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "36:52",
+        "ranges": [
+          [
+            11,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 212 (Shamela 3580 page 150), item 424: The author places the two differently inflected messenger nouns side by side and classifies their distinction as grammatical."
+      },
+      {
+        "ayah": "37:37",
+        "ranges": [
+          [
+            4,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 212 (Shamela 3580 page 150), item 424: The author places the two differently inflected messenger nouns side by side and classifies their distinction as grammatical."
+      }
+    ]
+  }
+]

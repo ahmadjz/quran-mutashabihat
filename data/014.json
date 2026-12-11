@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 814-815; Shamela 1340 page 799-800"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 154, item 247; Shamela 3580 page 92 / pp. 154-193, items 247, 361; Shamela 3580 page 92-131"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -43,7 +50,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -55,6 +63,65 @@
           "durra"
         ],
         "diff_evidence": "vol. 2, pp. 814-815; Shamela 1340 page 799-800: The author contrasts lakum after anzala with its later placement after rizqan in Ibrahim."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ibrahim-reliance",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 154, item 245; Shamela 3580 page 92"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "14:11",
+        "ranges": [
+          [
+            26,
+            29
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            29,
+            29
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 154, item 245; Shamela 3580 page 92: The author contrasts al-muminun with al-mutawakkilun."
+      },
+      {
+        "ayah": "14:12",
+        "ranges": [
+          [
+            14,
+            17
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 154, item 245; Shamela 3580 page 92: The author contrasts al-muminun with al-mutawakkilun."
       }
     ]
   }

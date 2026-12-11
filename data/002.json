@@ -245,6 +245,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 222-225; Shamela 1340 page 215-218"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 70-71, item 11; Shamela 3580 page 8-9 / p. 119, item 125; Shamela 3580 page 57"
       }
     ],
     "members": [
@@ -257,7 +263,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -279,7 +286,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -305,6 +313,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 226-229; Shamela 1340 page 219-222"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 71-72, item 14; Shamela 3580 page 9-10"
       }
     ],
     "members": [
@@ -317,7 +331,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -343,7 +358,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -649,6 +665,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 250-258; Shamela 1340 page 243-251"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 75-76, item 20; Shamela 3580 page 13-14"
       }
     ],
     "members": [
@@ -661,7 +683,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -683,7 +706,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -705,7 +729,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -730,6 +755,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 260-265; Shamela 1340 page 252-257"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 76, item 21; Shamela 3580 page 14"
       }
     ],
     "members": [
@@ -742,7 +773,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -764,7 +796,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -789,6 +822,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 266-269; Shamela 1340 page 258-261"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 76, item 22; Shamela 3580 page 14"
       }
     ],
     "members": [
@@ -801,7 +840,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -813,7 +853,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -835,7 +876,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -847,7 +889,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -970,6 +1013,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 282-287; Shamela 1340 page 274-279"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 78-79, item 26; Shamela 3580 page 16-17"
       }
     ],
     "members": [
@@ -982,7 +1031,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1004,7 +1054,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1069,6 +1120,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 298-304; Shamela 1340 page 290-296"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 79, item 27; Shamela 3580 page 17"
       }
     ],
     "members": [
@@ -1081,7 +1138,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1115,7 +1173,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1149,6 +1208,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 305-309; Shamela 1340 page 297-301"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 79-80, item 28; Shamela 3580 page 17-18"
       }
     ],
     "members": [
@@ -1161,7 +1226,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -1173,7 +1239,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -1185,7 +1252,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       }
     ],
@@ -1261,6 +1329,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 310-315; Shamela 1340 page 302-307"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 81, item 32; Shamela 3580 page 19"
       }
     ],
     "members": [
@@ -1273,7 +1347,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1295,7 +1370,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1320,6 +1396,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 316-319; Shamela 1340 page 308-311"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 81-82, item 33-34; Shamela 3580 page 19-20"
       }
     ],
     "members": [
@@ -1332,7 +1414,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1354,7 +1437,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1376,7 +1460,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1398,7 +1483,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1509,6 +1595,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 324-327; Shamela 1340 page 316-319"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 82-83, item 36; Shamela 3580 page 20-21"
       }
     ],
     "members": [
@@ -1521,7 +1613,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1543,7 +1636,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1572,6 +1666,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 328-330; Shamela 1340 page 320-322"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 83, item 39; Shamela 3580 page 21"
       }
     ],
     "members": [
@@ -1584,7 +1684,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1606,7 +1707,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1631,6 +1733,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 331-334; Shamela 1340 page 323-326"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 84, item 41; Shamela 3580 page 22 / p. 131, item 162; Shamela 3580 page 69"
       }
     ],
     "members": [
@@ -1643,7 +1751,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1665,7 +1774,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1694,6 +1804,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 335-340; Shamela 1340 page 327-332"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 84, item 42; Shamela 3580 page 22"
       }
     ],
     "members": [
@@ -1706,7 +1822,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -1718,7 +1835,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -1730,7 +1848,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       }
     ],
@@ -1746,6 +1865,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 341-346; Shamela 1340 page 333-338"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 85, item 46; Shamela 3580 page 23"
       }
     ],
     "members": [
@@ -1758,7 +1883,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1780,7 +1906,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1805,6 +1932,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 347-348; Shamela 1340 page 339-340"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 85-87, item 47; Shamela 3580 page 23-25"
       }
     ],
     "members": [
@@ -1817,7 +1950,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -1839,7 +1973,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -2031,6 +2166,3063 @@
         "source_ids": [
           "durra"
         ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-opening-letters",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 66-67, item 5; Shamela 3580 page 4-5"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "3:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "7:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 66-67, item 5: Names the added sad in Araf and ra in Rad; each letter sequence occupies a single app cell."
+      },
+      {
+        "ayah": "13:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 66-67, item 5: Names the added sad in Araf and ra in Rad; each letter sequence occupies a single app cell."
+      },
+      {
+        "ayah": "29:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "30:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "31:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "32:1",
+        "ranges": [
+          [
+            1,
+            1
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-equal-warning",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 67, item 6; Shamela 3580 page 5"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:6",
+        "ranges": [
+          [
+            4,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 67, item 6: Contrasts the opening without waw in Baqarah with the added waw in Ya Sin."
+      },
+      {
+        "ayah": "36:10",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 67, item 6: Contrasts the opening without waw in Baqarah with the added waw in Ya Sin."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-faith-repeated-preposition",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 67, item 7; Shamela 3580 page 5"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:8",
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "4:38",
+        "ranges": [
+          [
+            6,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "9:29",
+        "ranges": [
+          [
+            3,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-surah-challenge",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 69-70, item 9; Shamela 3580 page 7-8"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:23",
+        "ranges": [
+          [
+            9,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 69-70, item 9: Explicitly identifies the added min in the Baqarah challenge."
+      },
+      {
+        "ayah": "10:38",
+        "ranges": [
+          [
+            5,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-iblis-exception",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 70, item 10; Shamela 3580 page 8"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:34",
+        "ranges": [
+          [
+            7,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 70, item 10: Enumerates the different descriptions after the exception of Iblis, contrasting the combined refusal and pride with their separate formulations."
+      },
+      {
+        "ayah": "7:11",
+        "ranges": [
+          [
+            11,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 70, item 10: Enumerates the different descriptions after the exception of Iblis, contrasting the combined refusal and pride with their separate formulations."
+      },
+      {
+        "ayah": "15:31",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 70, item 10: Enumerates the different descriptions after the exception of Iblis, contrasting the combined refusal and pride with their separate formulations."
+      },
+      {
+        "ayah": "17:61",
+        "ranges": [
+          [
+            7,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 70, item 10: Enumerates the different descriptions after the exception of Iblis, contrasting the combined refusal and pride with their separate formulations."
+      },
+      {
+        "ayah": "18:50",
+        "ranges": [
+          [
+            7,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 70, item 10: Enumerates the different descriptions after the exception of Iblis, contrasting the combined refusal and pride with their separate formulations."
+      },
+      {
+        "ayah": "20:116",
+        "ranges": [
+          [
+            7,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 70, item 10: Enumerates the different descriptions after the exception of Iblis, contrasting the combined refusal and pride with their separate formulations."
+      },
+      {
+        "ayah": "38:74",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 70, item 10: Enumerates the different descriptions after the exception of Iblis, contrasting the combined refusal and pride with their separate formulations."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-descent-repeated",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 71, item 12; Shamela 3580 page 9"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:36",
+        "ranges": [
+          [
+            8,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "2:38",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-following-guidance",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 71, item 13; Shamela 3580 page 9"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:38",
+        "ranges": [
+          [
+            9,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 71, item 13: Explicitly contrasts taba with ittaba in the guidance condition."
+      },
+      {
+        "ayah": "20:123",
+        "ranges": [
+          [
+            12,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 71, item 13: Explicitly contrasts taba with ittaba in the guidance condition."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-reminder-and-day-repeated",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 78, item 25; Shamela 3580 page 16"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:47",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "2:48",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "2:122",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "2:123",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-slaughter-conjunction",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 72, item 15; Shamela 3580 page 10"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:49",
+        "ranges": [
+          [
+            6,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 72, item 15: Names yudhabbihuna, yaqtuluna and wa-yudhabbihuna, including the added conjunction in Ibrahim."
+      },
+      {
+        "ayah": "7:141",
+        "ranges": [
+          [
+            6,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 72, item 15: Names yudhabbihuna, yaqtuluna and wa-yudhabbihuna, including the added conjunction in Ibrahim."
+      },
+      {
+        "ayah": "14:6",
+        "ranges": [
+          [
+            14,
+            20
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 72, item 15: Names yudhabbihuna, yaqtuluna and wa-yudhabbihuna, including the added conjunction in Ibrahim."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-wronging-themselves",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 72, item 16; Shamela 3580 page 10"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:57",
+        "ranges": [
+          [
+            15,
+            18
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 72, item 16: Contrasts the presence of kanu in Baqarah and Araf with its omission in Al Imran."
+      },
+      {
+        "ayah": "3:117",
+        "ranges": [
+          [
+            21,
+            23
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "7:160",
+        "ranges": [
+          [
+            40,
+            43
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            41,
+            41
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 72, item 16: Contrasts the presence of kanu in Baqarah and Araf with its omission in Al Imran."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-village-and-changed-command",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 72-74, item 17; Shamela 3580 page 10-12"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:58",
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 72-74, item 17: Names the command and attribution changes, conjunctions, added raghadan, reversed commands, plural forms of sins, added minhum, and anzalna versus arsalna."
+      },
+      {
+        "ayah": "2:59",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 72-74, item 17: Names the command and attribution changes, conjunctions, added raghadan, reversed commands, plural forms of sins, added minhum, and anzalna versus arsalna."
+      },
+      {
+        "ayah": "7:161",
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            4
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 72-74, item 17: Names the command and attribution changes, conjunctions, added raghadan, reversed commands, plural forms of sins, added minhum, and anzalna versus arsalna."
+      },
+      {
+        "ayah": "7:162",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 72-74, item 17: Names the command and attribution changes, conjunctions, added raghadan, reversed commands, plural forms of sins, added minhum, and anzalna versus arsalna."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-water-from-rock",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 74, item 18; Shamela 3580 page 12"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:60",
+        "ranges": [
+          [
+            9,
+            13
+          ],
+          [
+            19,
+            23
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 74, item 18: Contrasts انفجرت with انبجست and explicitly notes the added command to drink in Baqarah."
+      },
+      {
+        "ayah": "7:160",
+        "ranges": [
+          [
+            16,
+            20
+          ],
+          [
+            33,
+            37
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 74, item 18: Contrasts انفجرت with انبجست and explicitly notes the added command to drink in Baqarah."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-killing-prophets",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 74-75, item 19; Shamela 3580 page 12-13"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:61",
+        "ranges": [
+          [
+            51,
+            54
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            52,
+            52
+          ],
+          [
+            54,
+            54
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 74-75, item 19: Contrasts definite al-haqq with indefinite haqq and the sound plural nabiyyin with anbiya."
+      },
+      {
+        "ayah": "3:21",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 74-75, item 19: Contrasts definite al-haqq with indefinite haqq and the sound plural nabiyyin with anbiya."
+      },
+      {
+        "ayah": "3:181",
+        "ranges": [
+          [
+            15,
+            18
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 74-75, item 19: Contrasts definite al-haqq with indefinite haqq and the sound plural nabiyyin with anbiya."
+      },
+      {
+        "ayah": "4:155",
+        "ranges": [
+          [
+            7,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 74-75, item 19: Contrasts definite al-haqq with indefinite haqq and the sound plural nabiyyin with anbiya."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-knowledge-received",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 77-78, item 24; Shamela 3580 page 15-16"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:120",
+        "ranges": [
+          [
+            19,
+            23
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 77-78, item 24: Contrasts alladhi with ma and the added min before bad in the second Baqarah passage and Al Imran."
+      },
+      {
+        "ayah": "2:145",
+        "ranges": [
+          [
+            23,
+            28
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            23,
+            23
+          ],
+          [
+            25,
+            25
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 77-78, item 24: Contrasts alladhi with ma and the added min before bad in the second Baqarah passage and Al Imran."
+      },
+      {
+        "ayah": "3:61",
+        "ranges": [
+          [
+            4,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 77-78, item 24: Contrasts alladhi with ma and the added min before bad in the second Baqarah passage and Al Imran."
+      },
+      {
+        "ayah": "13:37",
+        "ranges": [
+          [
+            8,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 77-78, item 24: Contrasts alladhi with ma and the added min before bad in the second Baqarah passage and Al Imran."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-signs-understanding",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 80, item 30; Shamela 3580 page 18"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:164",
+        "ranges": [
+          [
+            41,
+            43
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "13:4",
+        "ranges": [
+          [
+            25,
+            27
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "16:12",
+        "ranges": [
+          [
+            13,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "24:61",
+        "ranges": [
+          [
+            74,
+            76
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "30:24",
+        "ranges": [
+          [
+            19,
+            21
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-fathers-found",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 80, item 31; Shamela 3580 page 18"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:170",
+        "ranges": [
+          [
+            11,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 80, item 31: Explicitly contrasts alfayna in Baqarah with wajadna in Maidah and Luqman."
+      },
+      {
+        "ayah": "5:104",
+        "ranges": [
+          [
+            13,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 80, item 31: Explicitly contrasts alfayna in Baqarah with wajadna in Maidah and Luqman."
+      },
+      {
+        "ayah": "31:21",
+        "ranges": [
+          [
+            11,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 80, item 31: Explicitly contrasts alfayna in Baqarah with wajadna in Maidah and Luqman."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-forgiving-lord",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 82, item 35; Shamela 3580 page 20"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:173",
+        "ranges": [
+          [
+            22,
+            25
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            22,
+            23
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 82, item 35: Directly contrasts inna Allah in Baqarah with fa-inna rabbika in Anam and explains the choice of rabbika."
+      },
+      {
+        "ayah": "6:145",
+        "ranges": [
+          [
+            36,
+            39
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            36,
+            37
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 82, item 35: Directly contrasts inna Allah in Baqarah with fa-inna rabbika in Anam and explains the choice of rabbika."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-bequest-conclusions",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 83, item 37; Shamela 3580 page 21"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:181",
+        "ranges": [
+          [
+            11,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 83, item 37: Contrasts the hearing and knowing conclusion of the first bequest verse with the forgiving and merciful conclusion of the following verse."
+      },
+      {
+        "ayah": "2:182",
+        "ranges": [
+          [
+            13,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            15,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 83, item 37: Contrasts the hearing and knowing conclusion of the first bequest verse with the forgiving and merciful conclusion of the following verse."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-illness-qualification",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 83, item 38; Shamela 3580 page 21"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:184",
+        "ranges": [
+          [
+            3,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 83, item 38: Names minkum as present in the first fasting condition and the pilgrimage condition, but omitted in the second fasting condition."
+      },
+      {
+        "ayah": "2:185",
+        "ranges": [
+          [
+            18,
+            23
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "2:196",
+        "ranges": [
+          [
+            18,
+            26
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 83, item 38: Names minkum as present in the first fasting condition and the pilgrimage condition, but omitted in the second fasting condition."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-questions-and-answers",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 83-84, item 40; Shamela 3580 page 21-22"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:189",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "2:215",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "2:217",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "2:219",
+        "ranges": [
+          [
+            1,
+            5
+          ],
+          [
+            15,
+            18
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "2:220",
+        "ranges": [
+          [
+            4,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "2:222",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "5:4",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "7:187",
+        "ranges": [
+          [
+            1,
+            6
+          ],
+          [
+            24,
+            28
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            28,
+            28
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "8:1",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "17:85",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "18:83",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "20:105",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      },
+      {
+        "ayah": "33:63",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 83-84, item 40: Explicitly contrasts the answer command qul throughout the question-and-answer formula with fa-qul in the mountains passage."
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-reflection-object",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 84, item 43; Shamela 3580 page 22"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:219",
+        "ranges": [
+          [
+            25,
+            26
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "2:220",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 84, item 43: Names the object of reflection, fi al-dunya wa-al-akhira, as stated in the first passage and omitted in the later passages."
+      },
+      {
+        "ayah": "2:266",
+        "ranges": [
+          [
+            34,
+            35
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "6:50",
+        "ranges": [
+          [
+            27,
+            28
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-expiating-sins",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 87, item 49; Shamela 3580 page 25"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:271",
+        "ranges": [
+          [
+            13,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 87, item 49: Names the added min in the Baqarah formula; the otherwise identical formula without min occurs uniquely in Anfal."
+      },
+      {
+        "ayah": "8:29",
+        "ranges": [
+          [
+            10,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-baqarah-forgiving-punishing-order",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 87, item 50; Shamela 3580 page 25"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:284",
+        "ranges": [
+          [
+            18,
+            23
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ],
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 87, item 50: Names the reversed order of forgiving and punishing in the Maidah passage following the theft ruling, contrasting it with the other occurrences of the formula."
+      },
+      {
+        "ayah": "3:129",
+        "ranges": [
+          [
+            8,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 87, item 50: Names the reversed order of forgiving and punishing in the Maidah passage following the theft ruling, contrasting it with the other occurrences of the formula."
+      },
+      {
+        "ayah": "5:18",
+        "ranges": [
+          [
+            17,
+            22
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 87, item 50: Names the reversed order of forgiving and punishing in the Maidah passage following the theft ruling, contrasting it with the other occurrences of the formula."
+      },
+      {
+        "ayah": "5:40",
+        "ranges": [
+          [
+            9,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 87, item 50: Names the reversed order of forgiving and punishing in the Maidah passage following the theft ruling, contrasting it with the other occurrences of the formula."
+      },
+      {
+        "ayah": "48:14",
+        "ranges": [
+          [
+            5,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 87, item 50: Names the reversed order of forgiving and punishing in the Maidah passage following the theft ruling, contrasting it with the other occurrences of the formula."
+      }
+    ]
+  },
+  {
+    "id": "burhan-al-imran-true-guidance",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 92, item 62; Shamela 3580 page 30"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:120",
+        "ranges": [
+          [
+            10,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            12,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 92, item 62; Shamela 3580 page 30: The author contrasts the two arrangements of guidance and divine guidance."
+      },
+      {
+        "ayah": "3:73",
+        "ranges": [
+          [
+            7,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 92, item 62; Shamela 3580 page 30: The author contrasts the two arrangements of guidance and divine guidance."
+      }
+    ]
+  },
+  {
+    "id": "burhan-al-imran-truth-doubt",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 91-92, item 61; Shamela 3580 page 29-30"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:147",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 91-92, item 61; Shamela 3580 page 29-30: The author contrasts the emphatic nun in Baqarah with its absence in Al Imran."
+      },
+      {
+        "ayah": "3:60",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 91-92, item 61; Shamela 3580 page 29-30: The author contrasts the emphatic nun in Baqarah with its absence in Al Imran."
+      }
+    ]
+  },
+  {
+    "id": "burhan-maidah-fear-me",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 99-100, item 81; Shamela 3580 page 37-38"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:150",
+        "ranges": [
+          [
+            24,
+            26
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            26,
+            26
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 99-100, item 81; Shamela 3580 page 37-38: The author explicitly contrasts retention and omission of the final first-person ya in the command to fear Him."
+      },
+      {
+        "ayah": "5:3",
+        "ranges": [
+          [
+            37,
+            39
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            39,
+            39
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 99-100, item 81; Shamela 3580 page 37-38: The author explicitly contrasts retention and omission of the final first-person ya in the command to fear Him."
+      },
+      {
+        "ayah": "5:44",
+        "ranges": [
+          [
+            24,
+            27
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            27,
+            27
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 99-100, item 81; Shamela 3580 page 37-38: The author explicitly contrasts retention and omission of the final first-person ya in the command to fear Him."
+      }
+    ],
+    "note": "The quoted command occurs only in the three identified places in the supplied Hafs word table."
+  },
+  {
+    "id": "burhan-al-imran-messenger-from-yourselves",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 93-94, item 66; Shamela 3580 page 31-32"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:151",
+        "ranges": [
+          [
+            4,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 93-94, item 66; Shamela 3580 page 31-32: The author names the addition of the reflexive selves wording in Al Imran and Tawbah, contrasting the shorter from-you form."
+      },
+      {
+        "ayah": "3:164",
+        "ranges": [
+          [
+            9,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 93-94, item 66; Shamela 3580 page 31-32: The author names the addition of the reflexive selves wording in Al Imran and Tawbah, contrasting the shorter from-you form."
+      },
+      {
+        "ayah": "9:128",
+        "ranges": [
+          [
+            3,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 93-94, item 66; Shamela 3580 page 31-32: The author names the addition of the reflexive selves wording in Al Imran and Tawbah, contrasting the shorter from-you form."
+      }
+    ],
+    "note": "The exact quoted phrase for the otherwise unnamed counterpart occurs uniquely at 2:151."
+  },
+  {
+    "id": "burhan-yunus-challenge-helpers",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 140, item 189; Shamela 3580 page 78"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:23",
+        "ranges": [
+          [
+            13,
+            17
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 140, item 189; Shamela 3580 page 78: The author contrasts witnesses with whoever can be called, and explicitly compares the gathering of humans and jinn for the whole Quran challenge."
+      },
+      {
+        "ayah": "10:38",
+        "ranges": [
+          [
+            8,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 140, item 189; Shamela 3580 page 78: The author contrasts witnesses with whoever can be called, and explicitly compares the gathering of humans and jinn for the whole Quran challenge."
+      },
+      {
+        "ayah": "11:13",
+        "ranges": [
+          [
+            10,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            11,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 140, item 189; Shamela 3580 page 78: The author contrasts witnesses with whoever can be called, and explicitly compares the gathering of humans and jinn for the whole Quran challenge."
+      },
+      {
+        "ayah": "17:88",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 140, item 189; Shamela 3580 page 78: The author contrasts witnesses with whoever can be called, and explicitly compares the gathering of humans and jinn for the whole Quran challenge."
+      }
+    ]
+  },
+  {
+    "id": "burhan-yunus-most-ungrateful",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 141, item 196; Shamela 3580 page 79"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:243",
+        "ranges": [
+          [
+            24,
+            28
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            25,
+            26
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 141, item 196; Shamela 3580 page 79: The author contrasts their-majority with most-people in the five named passages."
+      },
+      {
+        "ayah": "10:60",
+        "ranges": [
+          [
+            16,
+            19
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 141, item 196; Shamela 3580 page 79: The author contrasts their-majority with most-people in the five named passages."
+      },
+      {
+        "ayah": "12:38",
+        "ranges": [
+          [
+            22,
+            26
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            23,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 141, item 196; Shamela 3580 page 79: The author contrasts their-majority with most-people in the five named passages."
+      },
+      {
+        "ayah": "27:73",
+        "ranges": [
+          [
+            7,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 141, item 196; Shamela 3580 page 79: The author contrasts their-majority with most-people in the five named passages."
+      },
+      {
+        "ayah": "40:61",
+        "ranges": [
+          [
+            16,
+            20
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            17,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 141, item 196; Shamela 3580 page 79: The author contrasts their-majority with most-people in the five named passages."
+      }
+    ]
+  },
+  {
+    "id": "burhan-hijr-creation-announcement",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 154-155, item 250; Shamela 3580 page 92-93"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:30",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 154-155, item 250; Shamela 3580 page 92-93: The author contrasts khaliq basharan with jail and khalifah, explaining creation versus succession."
+      },
+      {
+        "ayah": "15:28",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 154-155, item 250; Shamela 3580 page 92-93: The author contrasts khaliq basharan with jail and khalifah, explaining creation versus succession."
+      },
+      {
+        "ayah": "38:71",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 154-155, item 250; Shamela 3580 page 92-93: The author contrasts khaliq basharan with jail and khalifah, explaining creation versus succession."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ibrahim-earnings-order",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 154, item 246; Shamela 3580 page 92"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:264",
+        "ranges": [
+          [
+            28,
+            33
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            30,
+            33
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 154, item 246; Shamela 3580 page 92: The author explicitly contrasts the order of mimma kasabu and ala shay; its explanation appears just before the item heading in the supplied text."
+      },
+      {
+        "ayah": "14:18",
+        "ranges": [
+          [
+            13,
+            18
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            15,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 154, item 246; Shamela 3580 page 92: The author explicitly contrasts the order of mimma kasabu and ala shay; its explanation appears just before the item heading in the supplied text."
+      }
+    ]
+  },
+  {
+    "id": "burhan-hajj-religious-groups",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 180-181, item 319; Shamela 3580 page 118-119"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:62",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 180-181, item 319: The author names the changed position of the Sabians."
+      },
+      {
+        "ayah": "22:17",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 180-181, item 319: The author names the changed position of the Sabians."
+      }
+    ]
+  },
+  {
+    "id": "burhan-hajj-house-worshippers",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 182, item 324; Shamela 3580 page 120"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:125",
+        "ranges": [
+          [
+            17,
+            22
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 182, item 324: The author contrasts those remaining in devotion with those standing."
+      },
+      {
+        "ayah": "22:26",
+        "ranges": [
+          [
+            11,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 182, item 324: The author contrasts those remaining in devotion with those standing."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ankabut-earth-after-death",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 200, item 384; Shamela 3580 page 138"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:164",
+        "ranges": [
+          [
+            26,
+            28
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "29:63",
+        "ranges": [
+          [
+            10,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 200, item 384: The author explicitly contrasts min ba'd mawtiha in Ankabut with ba'd mawtiha in Baqarah, Jathiyah, and Rum."
+      },
+      {
+        "ayah": "30:24",
+        "ranges": [
+          [
+            13,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "45:5",
+        "ranges": [
+          [
+            13,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-jumuah-wishing-death",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 236, item 521; Shamela 3580 page 174"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:95",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 236 (Shamela 3580 page 174): The author explicitly contrasts lan with la."
+      },
+      {
+        "ayah": "62:7",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 236 (Shamela 3580 page 174): The author explicitly contrasts lan with la."
       }
     ]
   }

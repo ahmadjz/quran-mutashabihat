@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1315-1318; Shamela 1340 page 1300-1303"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 244, item 545; Shamela 3580 page 182"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -43,7 +50,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -57,5 +65,65 @@
         "diff_evidence": "Vol. 1, p. 1315 (Shamela 1340 page 1300): the author contrasts the passive yutafu with the active yatufu."
       }
     ]
+  },
+  {
+    "id": "burhan-insan-drink-mixtures",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 244, item 546; Shamela 3580 page 182"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "76:5",
+        "ranges": [
+          [
+            6,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 244 (Shamela 3580 page 182): The author contrasts the first drink mixture, kafur, with the second, zanjabil."
+      },
+      {
+        "ayah": "76:17",
+        "ranges": [
+          [
+            4,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 244 (Shamela 3580 page 182): The author contrasts the first drink mixture, kafur, with the second, zanjabil."
+      }
+    ],
+    "note": "Salsabil in 76:18 names or explains the second spring; it is not a third occurrence of the compared mixture formula."
   }
 ]

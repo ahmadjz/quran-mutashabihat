@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 874-875; Shamela 1340 page 859-860"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 169, item 284; Shamela 3580 page 107"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -43,7 +50,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -68,6 +76,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 876-877; Shamela 1340 page 861-862"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 169-170, item 285; Shamela 3580 page 107-108"
       }
     ],
     "members": [
@@ -80,7 +94,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -102,7 +117,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -127,6 +143,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 878-880; Shamela 1340 page 863-865"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 170, item 287; Shamela 3580 page 108"
       }
     ],
     "members": [
@@ -139,7 +161,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -161,7 +184,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -186,6 +210,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 881-882; Shamela 1340 page 866-867"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 170, item 288; Shamela 3580 page 108"
       }
     ],
     "members": [
@@ -198,7 +228,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -210,7 +241,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -222,6 +254,206 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, p. 881 (Shamela 1340 page 866): the author names the added laka in the second warning."
+      }
+    ]
+  },
+  {
+    "id": "burhan-kahf-fish-course",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 170, item 286; Shamela 3580 page 108"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "18:61",
+        "ranges": [
+          [
+            7,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 170, item 286; Shamela 3580 page 108: The author explicitly contrasts the fa of fa-ttakhadha with the waw of wa-ttakhadha."
+      },
+      {
+        "ayah": "18:63",
+        "ranges": [
+          [
+            16,
+            19
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 170, item 286; Shamela 3580 page 108: The author explicitly contrasts the fa of fa-ttakhadha with the waw of wa-ttakhadha."
+      }
+    ]
+  },
+  {
+    "id": "burhan-kahf-patience-verb",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 171; Shamela 3580 page 109"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "18:78",
+        "ranges": [
+          [
+            8,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 171; Shamela 3580 page 109: The author contrasts the full and shortened forms of the ability verb."
+      },
+      {
+        "ayah": "18:82",
+        "ranges": [
+          [
+            31,
+            35
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            33,
+            33
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 171; Shamela 3580 page 109: The author contrasts the full and shortened forms of the ability verb."
+      }
+    ],
+    "note": "Unnumbered discussion following item 289. The supplied text reverses the two quotations while describing full form first and shortened form second; the Hafs cells determine the correct locations."
+  },
+  {
+    "id": "burhan-kahf-intention-agents",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 170-171, item 289; Shamela 3580 page 108-109"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "18:79",
+        "ranges": [
+          [
+            8,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 170-171, item 289; Shamela 3580 page 108-109: The author contrasts first-person singular, first-person plural and explicit attribution to the Lord in the three intention clauses."
+      },
+      {
+        "ayah": "18:81",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 170-171, item 289; Shamela 3580 page 108-109: The author contrasts first-person singular, first-person plural and explicit attribution to the Lord in the three intention clauses."
+      },
+      {
+        "ayah": "18:82",
+        "ranges": [
+          [
+            15,
+            19
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            15,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 170-171, item 289; Shamela 3580 page 108-109: The author contrasts first-person singular, first-person plural and explicit attribution to the Lord in the three intention clauses."
       }
     ]
   }

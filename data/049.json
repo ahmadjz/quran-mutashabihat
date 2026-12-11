@@ -1,0 +1,150 @@
+[
+  {
+    "id": "burhan-hujurat-addresses",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 228, item 486; Shamela 3580 page 166"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "49:1",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+      },
+      {
+        "ayah": "49:2",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+      },
+      {
+        "ayah": "49:6",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+      },
+      {
+        "ayah": "49:11",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+      },
+      {
+        "ayah": "49:12",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+      },
+      {
+        "ayah": "49:13",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+      }
+    ],
+    "note": "The opening quotation in the supplied text is corrupt; the stated five believer addresses and sixth universal address uniquely identify these six verses."
+  }
+]

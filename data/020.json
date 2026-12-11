@@ -473,6 +473,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 897-900; Shamela 1340 page 882-885"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 176, item 304; Shamela 3580 page 114 / p. 205, item 399; Shamela 3580 page 143"
       }
     ],
     "members": [
@@ -485,7 +491,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -507,7 +514,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -537,6 +545,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1202-1203; Shamela 1340 page 1187-1188"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 229, item 489; Shamela 3580 page 167"
       }
     ],
     "members": [
@@ -549,7 +563,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -571,7 +586,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -583,6 +599,610 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, p. 1202 (Shamela 1340 page 1187): the author contrasts ghurubiha with al-ghurub."
+      }
+    ]
+  },
+  {
+    "id": "burhan-taha-moses-fire",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 173-174, item 295; Shamela 3580 page 111-112"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:10",
+        "ranges": [
+          [
+            1,
+            18
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            3
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            13,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 173-174, item 295: The author names the omitted sighting and command to stay, the added journey after the term, the placement of news and guidance, the repeated hope, and the three expressions for the firebrand."
+      },
+      {
+        "ayah": "27:7",
+        "ranges": [
+          [
+            1,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            13,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 173-174, item 295: The author names the omitted sighting and command to stay, the added journey after the term, the placement of news and guidance, the repeated hope, and the three expressions for the firebrand."
+      },
+      {
+        "ayah": "28:29",
+        "ranges": [
+          [
+            1,
+            27
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            11
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            23,
+            25
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, pp. 173-174, item 295: The author names the omitted sighting and command to stay, the added journey after the term, the placement of news and guidance, the repeated hope, and the three expressions for the firebrand."
+      }
+    ]
+  },
+  {
+    "id": "burhan-taha-arrival-at-fire",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 174-191, items 296, 355; Shamela 3580 page 112-129"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:11",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 174, item 296: The arrival verb is contrasted between the three accounts. Al-Karmani, p. 191, item 355: The author contrasts the arrival verbs after the earlier promise to bring news."
+      },
+      {
+        "ayah": "27:8",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 174, item 296: The arrival verb is contrasted between the three accounts. Al-Karmani, p. 191, item 355: The author contrasts the arrival verbs after the earlier promise to bring news."
+      },
+      {
+        "ayah": "28:30",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 174, item 296: The arrival verb is contrasted between the three accounts. Al-Karmani, p. 191, item 355: The author contrasts the arrival verbs after the earlier promise to bring news."
+      }
+    ]
+  },
+  {
+    "id": "burhan-taha-tongue",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 175, item 300; Shamela 3580 page 113"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:27",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 175, item 300: The author contrasts the explicit knot with the expressions about the tongue not speaking freely and Aaron being more eloquent."
+      },
+      {
+        "ayah": "26:13",
+        "ranges": [
+          [
+            3,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 175, item 300: The author contrasts the explicit knot with the expressions about the tongue not speaking freely and Aaron being more eloquent."
+      },
+      {
+        "ayah": "28:34",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 175, item 300: The author contrasts the explicit knot with the expressions about the tongue not speaking freely and Aaron being more eloquent."
+      }
+    ]
+  },
+  {
+    "id": "burhan-taha-aaron-helper",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 176, item 302; Shamela 3580 page 114"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:29",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 176, item 302: The author contrasts the explicit minister with the request to send Aaron and the description of him as a support."
+      },
+      {
+        "ayah": "20:30",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "26:13",
+        "ranges": [
+          [
+            6,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 176, item 302: The author contrasts the explicit minister with the request to send Aaron and the description of him as a support."
+      },
+      {
+        "ayah": "28:34",
+        "ranges": [
+          [
+            7,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 176, item 302: The author contrasts the explicit minister with the request to send Aaron and the description of him as a support."
+      }
+    ]
+  },
+  {
+    "id": "burhan-taha-returned-to-mother",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 174, item 297; Shamela 3580 page 112"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:40",
+        "ranges": [
+          [
+            10,
+            17
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 174, item 297: The author contrasts the two verbs for returning Moses to his mother."
+      },
+      {
+        "ayah": "28:13",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 174, item 297: The author contrasts the two verbs for returning Moses to his mother."
+      }
+    ]
+  },
+  {
+    "id": "burhan-taha-two-messengers",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 176, item 303; Shamela 3580 page 114"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:47",
+        "ranges": [
+          [
+            2,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 176, item 303: The author explicitly contrasts the dual and singular forms of messenger."
+      },
+      {
+        "ayah": "26:16",
+        "ranges": [
+          [
+            3,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 176, item 303: The author explicitly contrasts the dual and singular forms of messenger."
+      }
+    ]
+  },
+  {
+    "id": "burhan-taha-paths",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 175, item 298; Shamela 3580 page 113"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:53",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 175, item 298: The author contrasts the verbs for providing paths."
+      },
+      {
+        "ayah": "43:10",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 175, item 298: The author contrasts the verbs for providing paths."
+      }
+    ]
+  },
+  {
+    "id": "burhan-ghafir-hour-coming",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 220, item 450; Shamela 3580 page 158"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:15",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 220 (Shamela 3580 page 158), item 450: The author contrasts the additional emphatic lam on atiyah with the form in Taha."
+      },
+      {
+        "ayah": "40:59",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 220 (Shamela 3580 page 158), item 450: The author contrasts the additional emphatic lam on atiyah with the form in Taha."
       }
     ]
   }

@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 358-361; Shamela 1340 page 350-353"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 88, item 51; Shamela 3580 page 26"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -47,7 +54,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -219,6 +227,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 372-378; Shamela 1340 page 364-370"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 89-91, item 57-58; Shamela 3580 page 27-29"
       }
     ],
     "members": [
@@ -231,7 +245,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -261,7 +276,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -303,6 +319,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 379-383; Shamela 1340 page 371-375"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 91, item 59; Shamela 3580 page 29 / p. 225, item 471; Shamela 3580 page 163"
       }
     ],
     "members": [
@@ -315,7 +337,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -327,7 +350,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -339,7 +363,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -365,6 +390,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 384-386; Shamela 1340 page 376-378"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 91, item 60; Shamela 3580 page 29"
       }
     ],
     "members": [
@@ -377,7 +408,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -399,7 +431,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -425,6 +458,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 389-395; Shamela 1340 page 381-387"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 92-93, item 64; Shamela 3580 page 30-31 / p. 131, item 162; Shamela 3580 page 69"
       }
     ],
     "members": [
@@ -437,7 +476,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -467,7 +507,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -497,6 +538,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 396-400; Shamela 1340 page 388-392"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 200, item 385; Shamela 3580 page 138"
       }
     ],
     "members": [
@@ -509,7 +556,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -531,7 +579,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -557,6 +606,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 401-402; Shamela 1340 page 393-394"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 94, item 67; Shamela 3580 page 32 / p. 210, item 416; Shamela 3580 page 148"
       }
     ],
     "members": [
@@ -569,7 +624,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -599,7 +655,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -633,6 +690,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 526-529; Shamela 1340 page 515-518"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 110-111, item 106; Shamela 3580 page 48-49"
       }
     ],
     "members": [
@@ -645,7 +708,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -667,7 +731,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -689,7 +754,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -711,7 +777,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -726,5 +793,483 @@
       }
     ],
     "note": "The author refers to other surahs before and after Anam, rather than only naming Rum. The life/death reversal identifies 3:27, 10:31 and 30:19. The person change in 3:27 is not independently highlighted."
+  },
+  {
+    "id": "burhan-al-imran-divine-warning",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 89, item 54; Shamela 3580 page 27"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:28",
+        "ranges": [
+          [
+            22,
+            27
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            25,
+            27
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 89, item 54; Shamela 3580 page 27: The author contrasts the warning of return to Allah with the promise of divine kindness following the repeated warning."
+      },
+      {
+        "ayah": "3:30",
+        "ranges": [
+          [
+            21,
+            26
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            24,
+            26
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 89, item 54; Shamela 3580 page 27: The author contrasts the warning of return to Allah with the promise of divine kindness following the repeated warning."
+      }
+    ]
+  },
+  {
+    "id": "burhan-al-imran-old-age-barren-wife",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 89, item 55; Shamela 3580 page 27"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:40",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            9
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 89, item 55; Shamela 3580 page 27: The author explicitly contrasts the order of the old-age and barren-wife clauses."
+      },
+      {
+        "ayah": "19:8",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            9
+          ],
+          [
+            10,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 89, item 55; Shamela 3580 page 27: The author explicitly contrasts the order of the old-age and barren-wife clauses."
+      }
+    ]
+  },
+  {
+    "id": "burhan-al-imran-mary-child",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 89, item 56; Shamela 3580 page 27"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:47",
+        "ranges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 89, item 56; Shamela 3580 page 27: The author contrasts the words for child and boy."
+      },
+      {
+        "ayah": "19:20",
+        "ranges": [
+          [
+            2,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 89, item 56; Shamela 3580 page 27: The author contrasts the words for child and boy."
+      }
+    ],
+    "note": "The Maryam quotation has a reporting-word slip; the surrounding reference to Mary and the promised boy identifies 19:20, not Zakariyya in 19:8."
+  },
+  {
+    "id": "burhan-al-imran-crooked-path",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 92, item 63; Shamela 3580 page 30"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:99",
+        "ranges": [
+          [
+            6,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 92, item 63; Shamela 3580 page 30: The author names the added prepositional pronoun and conjunction in Araf."
+      },
+      {
+        "ayah": "7:86",
+        "ranges": [
+          [
+            7,
+            14
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 92, item 63; Shamela 3580 page 30: The author names the added prepositional pronoun and conjunction in Araf."
+      }
+    ]
+  },
+  {
+    "id": "burhan-anam-travel-and-look",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 105, item 94; Shamela 3580 page 43"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:137",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages."
+      },
+      {
+        "ayah": "6:11",
+        "ranges": [
+          [
+            2,
+            6
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages."
+      },
+      {
+        "ayah": "16:36",
+        "ranges": [
+          [
+            21,
+            24
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            24,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages."
+      },
+      {
+        "ayah": "27:69",
+        "ranges": [
+          [
+            2,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages."
+      },
+      {
+        "ayah": "29:20",
+        "ranges": [
+          [
+            2,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages."
+      },
+      {
+        "ayah": "30:42",
+        "ranges": [
+          [
+            2,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages."
+      }
+    ],
+    "note": "The author explicitly extends the contrast to all other surahs. All six imperative occurrences are included; interrogative passages about whether people travelled are outside that wording."
+  },
+  {
+    "id": "burhan-hajj-hands-sent-before",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 180, item 318; Shamela 3580 page 118"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "3:182",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 180, item 318: The author contrasts the dual address to one person with the plural address elsewhere."
+      },
+      {
+        "ayah": "8:51",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 180, item 318: The author contrasts the dual address to one person with the plural address elsewhere."
+      },
+      {
+        "ayah": "22:10",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "Al-Karmani, p. 180, item 318: The author contrasts the dual address to one person with the plural address elsewhere."
+      }
+    ]
   }
 ]

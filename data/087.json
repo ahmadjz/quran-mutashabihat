@@ -1,0 +1,96 @@
+[
+  {
+    "id": "burhan-ala-name-and-creation",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 248, item 559; Shamela 3580 page 186"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "87:1",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 248 (Shamela 3580 page 186): The author names the added al-Ala and contrasts the following creation clauses."
+      },
+      {
+        "ayah": "87:2",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 248 (Shamela 3580 page 186): The author names the added al-Ala and contrasts the following creation clauses."
+      },
+      {
+        "ayah": "96:1",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "96:2",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 248 (Shamela 3580 page 186): The author names the added al-Ala and contrasts the following creation clauses."
+      }
+    ],
+    "note": "The quoted openings and their creation continuations span two ayahs in each surah."
+  }
+]

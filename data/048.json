@@ -117,5 +117,87 @@
         "diff_evidence": "Vol. 1, p. 1197 (Shamela 1340 page 1182): the author contrasts the concluding words khabiran and basiran."
       }
     ]
+  },
+  {
+    "id": "burhan-fath-knowing-mighty",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 227, item 483; Shamela 3580 page 165"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "48:4",
+        "ranges": [
+          [
+            16,
+            19
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences."
+      },
+      {
+        "ayah": "48:7",
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences."
+      },
+      {
+        "ayah": "48:19",
+        "ranges": [
+          [
+            4,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences."
+      }
+    ],
+    "note": "Includes the third concluding formula at 48:19, explicitly discussed with the second."
   }
 ]

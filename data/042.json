@@ -57,5 +57,64 @@
         "diff_evidence": "Vol. 1, p. 1164 (Shamela 1340 page 1149): The author explicitly contrasts alim qadir with ali hakim at the ends of the two verses."
       }
     ]
+  },
+  {
+    "id": "burhan-shura-no-protector-way",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 224, item 464; Shamela 3580 page 162"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "42:44",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 224 (Shamela 3580 page 162), item 464: The author contrasts wali with sabil and explains their distinct meanings."
+      },
+      {
+        "ayah": "42:46",
+        "ranges": [
+          [
+            10,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 224 (Shamela 3580 page 162), item 464: The author contrasts wali with sabil and explains their distinct meanings."
+      }
+    ]
   }
 ]

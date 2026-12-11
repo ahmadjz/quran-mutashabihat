@@ -89,6 +89,12 @@
         "type": "memorizer",
         "ref": "The owner, a memorizer; recorded decisions in ahmadjz/grey-mushaf",
         "locator": "docs/rulings.md at 9f36e066d0d1350d795ac8e8f3c125171113e626, R181-R183"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 163, item 271; Shamela 3580 page 101"
       }
     ],
     "members": [
@@ -101,7 +107,8 @@
           ]
         ],
         "source_ids": [
-          "owner"
+          "owner",
+          "burhan"
         ]
       },
       {
@@ -113,7 +120,8 @@
           ]
         ],
         "source_ids": [
-          "owner"
+          "owner",
+          "burhan"
         ]
       }
     ],
@@ -408,6 +416,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 828-836; Shamela 1340 page 813-821"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 158, item 259; Shamela 3580 page 96 / pp. 209-210, item 415; Shamela 3580 page 147-148"
       }
     ],
     "members": [
@@ -420,7 +434,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -446,7 +461,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -556,6 +572,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 840-842; Shamela 1340 page 825-827"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 160, item 266; Shamela 3580 page 98"
       }
     ],
     "members": [
@@ -568,7 +590,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -590,7 +613,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -612,7 +636,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -637,6 +662,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 843-847; Shamela 1340 page 828-832"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 160-161, item 267; Shamela 3580 page 98-99 / p. 210, item 419 (accountability reference); Shamela 3580 page 148"
       }
     ],
     "members": [
@@ -649,7 +680,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -675,7 +707,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -785,6 +818,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 848-853; Shamela 1340 page 833-838"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 162, item 268; Shamela 3580 page 100"
       }
     ],
     "members": [
@@ -797,7 +836,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -819,7 +859,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -844,6 +885,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 854-856; Shamela 1340 page 839-841"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 180, item 317; Shamela 3580 page 118"
       }
     ],
     "members": [
@@ -856,7 +903,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       },
       {
@@ -868,7 +916,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -893,6 +942,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 857-858; Shamela 1340 page 842-843"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 162, item 269; Shamela 3580 page 100"
       }
     ],
     "members": [
@@ -905,7 +960,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ],
         "diff": [
           [
@@ -927,7 +983,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "burhan"
         ]
       }
     ]
@@ -1010,6 +1067,630 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, p. 1112 (Shamela 1340 page 1097): The author explicitly contrasts alladhi in Zumar with ma in both Nahl reward clauses."
+      }
+    ]
+  },
+  {
+    "id": "burhan-nahl-seven-signs",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 157-158, item 258; Shamela 3580 page 95-96"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "16:11",
+        "ranges": [
+          [
+            11,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ],
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+      },
+      {
+        "ayah": "16:12",
+        "ranges": [
+          [
+            10,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+      },
+      {
+        "ayah": "16:13",
+        "ranges": [
+          [
+            8,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ],
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+      },
+      {
+        "ayah": "16:65",
+        "ranges": [
+          [
+            11,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+      },
+      {
+        "ayah": "16:67",
+        "ranges": [
+          [
+            10,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+      },
+      {
+        "ayah": "16:69",
+        "ranges": [
+          [
+            19,
+            24
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            22,
+            22
+          ],
+          [
+            24,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+      },
+      {
+        "ayah": "16:79",
+        "ranges": [
+          [
+            13,
+            18
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+      }
+    ]
+  },
+  {
+    "id": "burhan-nahl-revelation-replies",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 158-159, item 260; Shamela 3580 page 96-97"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "16:24",
+        "ranges": [
+          [
+            4,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 158-159, item 260; Shamela 3580 page 96-97: The author contrasts the nominative reply asatir al-awwalin with the accusative khayran."
+      },
+      {
+        "ayah": "16:30",
+        "ranges": [
+          [
+            4,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 158-159, item 260; Shamela 3580 page 96-97: The author contrasts the nominative reply asatir al-awwalin with the accusative khayran."
+      }
+    ]
+  },
+  {
+    "id": "burhan-nahl-dwellings-praise-blame",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 159, item 261; Shamela 3580 page 97"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "16:29",
+        "ranges": [
+          [
+            6,
+            8
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "16:30",
+        "ranges": [
+          [
+            18,
+            20
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ],
+    "note": "The author links the emphatic lam in these two endings; the intervening abode-of-the-hereafter phrase is in the same 16:30 member."
+  },
+  {
+    "id": "burhan-nahl-deeds-earned",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 159, item 262; Shamela 3580 page 97"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "16:34",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses."
+      },
+      {
+        "ayah": "39:48",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses."
+      },
+      {
+        "ayah": "39:51",
+        "ranges": [
+          [
+            1,
+            4
+          ],
+          [
+            9,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses."
+      },
+      {
+        "ayah": "45:33",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses."
+      }
+    ],
+    "note": "Both kasabu occurrences in 39:51 are included. The later ma amilat clauses and the atom-weight verses support the explanation rather than this comparison."
+  },
+  {
+    "id": "burhan-nahl-after-insertion",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 161-162, item 267 m; Shamela 3580 page 99-100"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "16:65",
+        "ranges": [
+          [
+            6,
+            10
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "16:70",
+        "ranges": [
+          [
+            11,
+            16
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "22:5",
+        "ranges": [
+          [
+            50,
+            55
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            52,
+            52
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 161-162, item 267 m; Shamela 3580 page 99-100: The supplementary item explicitly contrasts the omission of min in al-Nahl with its inclusion in al-Ankabut and al-Hajj."
+      },
+      {
+        "ayah": "29:63",
+        "ranges": [
+          [
+            8,
+            13
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "pp. 161-162, item 267 m; Shamela 3580 page 99-100: The supplementary item explicitly contrasts the omission of min in al-Nahl with its inclusion in al-Ankabut and al-Hajj."
+      }
+    ],
+    "note": "One supplementary numbered item compares two pairs involving min; the supplied quote of 16:70 accidentally contains min, but its prose explicitly says it is omitted and the Hafs cells confirm omission."
+  },
+  {
+    "id": "burhan-nahl-repeated-inna",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 162-163, item 270; Shamela 3580 page 100-101"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "16:110",
+        "ranges": [
+          [
+            1,
+            18
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "16:119",
+        "ranges": [
+          [
+            1,
+            19
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ],
+    "note": "The 23:35 quotation is a grammatical analogy for resuming a long clause, not a parallel phrase to the two Nahl passages."
+  },
+  {
+    "id": "burhan-saba-questioned-deeds",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 209, item 412; Shamela 3580 page 147"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "16:93",
+        "ranges": [
+          [
+            14,
+            17
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 209 (Shamela 3580 page 147), item 412: The author names the absence of kuntum in Saba against the other questioning-about-deeds formula, uniquely matching 16:93."
+      },
+      {
+        "ayah": "34:25",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burhan-zumar-best-deeds",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 218, item 442; Shamela 3580 page 156"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "16:96",
+        "ranges": [
+          [
+            11,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 218 (Shamela 3580 page 156), item 442: The author contrasts the relative ma with alladhi; only the Nahl verse quoted in this item is included."
+      },
+      {
+        "ayah": "39:35",
+        "ranges": [
+          [
+            8,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 218 (Shamela 3580 page 156), item 442: The author contrasts the relative ma with alladhi; only the Nahl verse quoted in this item is included."
       }
     ]
   }

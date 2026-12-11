@@ -1,0 +1,61 @@
+[
+  {
+    "id": "burhan-layl-ease-hardship",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 250, item 565; Shamela 3580 page 188"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "92:7",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 250 (Shamela 3580 page 188): The author contrasts the easier and harder destinations."
+      },
+      {
+        "ayah": "92:10",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 250 (Shamela 3580 page 188): The author contrasts the easier and harder destinations."
+      }
+    ]
+  }
+]

@@ -169,5 +169,189 @@
         "diff_evidence": "Vol. 1, p. 1248 (Shamela 1340 page 1233): the author contrasts the calls to remember and to give thanks."
       }
     ]
+  },
+  {
+    "id": "burhan-waqiah-three-companies",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 231-232, item 501; Shamela 3580 page 169-170"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "56:8",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 231-232 (Shamela 3580 page 169-170): The author explicitly identifies the omitted interrogative ma in the third description; only its present occurrences receive cells."
+      },
+      {
+        "ayah": "56:9",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 231-232 (Shamela 3580 page 169-170): The author explicitly identifies the omitted interrogative ma in the third description; only its present occurrences receive cells."
+      },
+      {
+        "ayah": "56:10",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ],
+    "note": "The three parallel descriptions are compared for repetition and the absent interrogative ma in the third. The absent word has no fabricated cell."
+  },
+  {
+    "id": "burhan-waqiah-ordered-signs",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 232, item 502; Shamela 3580 page 170"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "56:58",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "56:60",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "56:63",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "56:65",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "56:68",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "56:70",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "56:71",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "56:73",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ],
+    "note": "Retains the four quoted questions and the four quoted follow-ups; the intervening creator questions are not cited in this item. No lexical highlight is inferred from the thematic explanation."
   }
 ]
