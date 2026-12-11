@@ -15,10 +15,11 @@ groups (8:15,20,24,27,29,45 and 8:64,65,70).
 
 `verified` means the cited inclusion and coordinates were reviewed, not that an
 independent scholar has endorsed this dataset. Source references are attached to
-every member. Only R183 explicitly names the differing terms, so only that family's
-second cells carry `diff`, with `diff_source_ids` and `diff_evidence`. The other
-entries intentionally assert no differing-word highlights. Adding a highlight
-requires its own source evidence; coordinate validation alone is insufficient.
+every member. Among the seeds, only R183 explicitly names the differing terms, so
+only that family's differing terms carry `diff`, with `diff_source_ids` and
+`diff_evidence`. The other seeds intentionally assert no differing-word highlights.
+Adding a highlight requires its own source evidence; coordinate validation alone
+is insufficient.
 
 References we learn from and check against (not imported datasets):
 
@@ -27,10 +28,12 @@ References we learn from and check against (not imported datasets):
 - [Quranic Universal Library (QUL)](https://qul.tarteel.ai/), including its word
   locations and lists. Its original databases, archives, fonts and extracted lists
   stay outside this repository. Its licence is not represented as CC0 here.
-- Books on verbal mutashabihat, such as **درة التنزيل وغرة التأويل** and
-  **ملاك التأويل**, are bibliographic references for future research, not claimed
-  sources for the current seeds. A future book-derived entry must name the edition
-  and page/passage; no book text has been extracted into this release.
+- **درة التنزيل وغرة التأويل**: 25 verified Baqarah entries use the first
+  edition, جامعة أم القرى ١٤١٨ هـ, under owner rulings R186–R187.
+  Book entries cite the volume, printed page and Shamela page ID.
+  Highlights appear only where the author names the differing words.
+- **ملاك التأويل** remains a bibliographic reference for future research. No book
+  text or reference word table is included in this repository.
 
 ## Format and authoring
 

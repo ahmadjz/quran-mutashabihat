@@ -234,5 +234,1743 @@
       }
     ],
     "note": "First release: exactly the ten R183 ayahs, with the first ما عملت span in 3:30. Wider forms are excluded."
+  },
+  {
+    "id": "durra-baqarah-adam-eating",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 222-225; Shamela 1340 page 215-218"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:35",
+        "ranges": [
+          [
+            1,
+            18
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 222 (Shamela 1340 page 215): the author contrasts the waw in wa-kula with the fa in fa-kula."
+      },
+      {
+        "ayah": "7:19",
+        "ranges": [
+          [
+            1,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 222 (Shamela 1340 page 215): the author contrasts the waw in wa-kula with the fa in fa-kula."
+      }
+    ],
+    "note": "Discussion 1. Its supporting comparison of 2:58 and 7:161 is recorded with discussion 4 in durra-baqarah-village-commands."
+  },
+  {
+    "id": "durra-baqarah-intercession-ransom",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 226-229; Shamela 1340 page 219-222"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:48",
+        "ranges": [
+          [
+            1,
+            19
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            12
+          ],
+          [
+            14,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 226, 229 (Shamela 1340 pages 219, 222): the author contrasts accepting intercession before taking ransom with accepting ransom before intercession benefiting anyone."
+      },
+      {
+        "ayah": "2:123",
+        "ranges": [
+          [
+            1,
+            18
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            12
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 226, 229 (Shamela 1340 pages 219, 222): the author contrasts accepting intercession before taking ransom with accepting ransom before intercession benefiting anyone."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-slaughter-conjunction",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 230-232; Shamela 1340 page 223-225"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:49",
+        "ranges": [
+          [
+            6,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 230 (Shamela 1340 page 223): the author explicitly contrasts yudhabbihuna without waw in Baqarah with wa-yudhabbihuna in Ibrahim."
+      },
+      {
+        "ayah": "14:6",
+        "ranges": [
+          [
+            14,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 230 (Shamela 1340 page 223): the author explicitly contrasts yudhabbihuna without waw in Baqarah with wa-yudhabbihuna in Ibrahim."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-village-commands",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 223, 233-242; Shamela 1340 page 216, 226-235"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:58",
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 233-234, 237-239 (Shamela 1340 pages 226-227, 230-232): the author names fa/waw on kulu, khatayakum/khatiatikum, the addition of raghadan in Baqarah, the changed position of wa-qulu hittah, and waw on sa-nazidu."
+      },
+      {
+        "ayah": "7:161",
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 233-234, 237-239 (Shamela 1340 pages 226-227, 230-232): the author names fa/waw on kulu, khatayakum/khatiatikum, the addition of raghadan in Baqarah, the changed position of wa-qulu hittah, and waw on sa-nazidu."
+      }
+    ],
+    "note": "Discussion 4, questions 1-5, combined because they compare the same two places. Question 1 is also explained in discussion 1, p. 223. An absent word has no diff cell."
+  },
+  {
+    "id": "durra-baqarah-changed-command",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 235, 243-245; Shamela 1340 page 228, 236-238"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:59",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "7:162",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 235, 243 (Shamela 1340 pages 228, 236): the author explicitly names the addition of minhum in Araf and its absence in Baqarah."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-killing-prophets",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 246-249; Shamela 1340 page 239-242"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:61",
+        "ranges": [
+          [
+            51,
+            54
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            54,
+            54
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 246, 248-249 (Shamela 1340 pages 239, 241-242): the author contrasts definite al-haqq in Baqarah with indefinite haqq in both Al Imran passages."
+      },
+      {
+        "ayah": "3:21",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 246, 248-249 (Shamela 1340 pages 239, 241-242): the author contrasts definite al-haqq in Baqarah with indefinite haqq in both Al Imran passages."
+      },
+      {
+        "ayah": "3:112",
+        "ranges": [
+          [
+            27,
+            30
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            30,
+            30
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 246, 248-249 (Shamela 1340 pages 239, 241-242): the author contrasts definite al-haqq in Baqarah with indefinite haqq in both Al Imran passages."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-religious-groups",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 250-258; Shamela 1340 page 243-251"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:62",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 250, 253-257 (Shamela 1340 pages 243, 246-250): the author names the changed ordering of Christians and Sabians, and contrasts nominative al-sabiun in Maidah with accusative al-sabiin."
+      },
+      {
+        "ayah": "5:69",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 250, 253-257 (Shamela 1340 pages 243, 246-250): the author names the changed ordering of Christians and Sabians, and contrasts nominative al-sabiun in Maidah with accusative al-sabiin."
+      },
+      {
+        "ayah": "22:17",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 250, 253-257 (Shamela 1340 pages 243, 246-250): the author names the changed ordering of Christians and Sabians, and contrasts nominative al-sabiun in Maidah with accusative al-sabiin."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-numbered-days",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 260-265; Shamela 1340 page 252-257"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:80",
+        "ranges": [
+          [
+            2,
+            7
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 260 (Shamela 1340 page 252): the author explicitly contrasts madudah with madudat modifying the same noun, days."
+      },
+      {
+        "ayah": "3:24",
+        "ranges": [
+          [
+            4,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 260 (Shamela 1340 page 252): the author explicitly contrasts madudah with madudat modifying the same noun, days."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-wishing-death",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 266-269; Shamela 1340 page 258-261"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:94",
+        "ranges": [
+          [
+            13,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "2:95",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 266-268 (Shamela 1340 pages 258-260): the author contrasts lan and its subjunctive verb with la and the indicative verb."
+      },
+      {
+        "ayah": "62:6",
+        "ranges": [
+          [
+            13,
+            17
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "62:7",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 266-268 (Shamela 1340 pages 258-260): the author contrasts lan and its subjunctive verb with la and the indicative verb."
+      }
+    ],
+    "note": "Discussion 8 compares two passages spanning ayah boundaries; each ayah is a member, with only the shared invitation retained from 2:94 and 62:6."
+  },
+  {
+    "id": "durra-baqarah-following-desires",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 270-281; Shamela 1340 page 262-273"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:120",
+        "ranges": [
+          [
+            16,
+            31
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ],
+          [
+            24,
+            31
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 270, 277-281 (Shamela 1340 pages 262, 269-273): the author contrasts alladhi/ma, the added min before bada in 2:145, and the three concluding threats."
+      },
+      {
+        "ayah": "2:145",
+        "ranges": [
+          [
+            20,
+            32
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            23,
+            23
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            29,
+            32
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 270, 277-281 (Shamela 1340 pages 262, 269-273): the author contrasts alladhi/ma, the added min before bada in 2:145, and the three concluding threats."
+      },
+      {
+        "ayah": "13:37",
+        "ranges": [
+          [
+            5,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ],
+          [
+            13,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 270, 277-281 (Shamela 1340 pages 262, 269-273): the author contrasts alladhi/ma, the added min before bada in 2:145, and the three concluding threats."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-secure-city",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 282-287; Shamela 1340 page 274-279"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:126",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 282 (Shamela 1340 page 274): the author contrasts indefinite baladan in Baqarah with definite al-balad in Ibrahim."
+      },
+      {
+        "ayah": "14:35",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 282 (Shamela 1340 page 274): the author contrasts indefinite baladan in Baqarah with definite al-balad in Ibrahim."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-repeated-nation",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 288-297; Shamela 1340 page 280-289"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:134",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "2:141",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "Discussion 11, question 2 concerns repetition of the identical whole ayah; no differing-word highlight is claimed."
+  },
+  {
+    "id": "durra-baqarah-revealed-faith",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 298-304; Shamela 1340 page 290-296"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:136",
+        "ranges": [
+          [
+            1,
+            31
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 298-303 (Shamela 1340 pages 290-295): the author contrasts ila/ala, links them to qulu/qul, and names the repeated uti before the prophets in Baqarah."
+      },
+      {
+        "ayah": "3:84",
+        "ranges": [
+          [
+            1,
+            29
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 298-303 (Shamela 1340 pages 290-295): the author contrasts ila/ala, links them to qulu/qul, and names the repeated uti before the prophets in Baqarah."
+      }
+    ],
+    "note": "Discussion 12, both questions combined. The quotation identifies 3:84 despite the transposed reference 3:48 in the supplied text."
+  },
+  {
+    "id": "durra-baqarah-qiblah-direction",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 305-309; Shamela 1340 page 297-301"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:144",
+        "ranges": [
+          [
+            10,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "2:149",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "2:150",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "Discussion 13 concerns the purpose of repeating the direction to the qiblah in three contexts; no specific lexical difference is designated for highlighting."
+  },
+  {
+    "id": "durra-baqarah-fathers-found",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 310-312; Shamela 1340 page 302-304"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:170",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 310-312 (Shamela 1340 pages 302-304): the author explicitly contrasts alfayna in Baqarah with wajadna in Luqman."
+      },
+      {
+        "ayah": "31:21",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 310-312 (Shamela 1340 pages 302-304): the author explicitly contrasts alfayna in Baqarah with wajadna in Luqman."
+      }
+    ],
+    "note": "Discussion 14, question 1. The supplied opening reference 2:180 is corrected to 2:170 by its wording and the reference on p. 315."
+  },
+  {
+    "id": "durra-baqarah-fathers-understanding",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 310-315; Shamela 1340 page 302-307"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:170",
+        "ranges": [
+          [
+            15,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            19,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 311-315 (Shamela 1340 pages 303-307): the author explicitly contrasts yaqilun in Baqarah with yalamun in Maidah."
+      },
+      {
+        "ayah": "5:104",
+        "ranges": [
+          [
+            17,
+            24
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 311-315 (Shamela 1340 pages 303-307): the author explicitly contrasts yaqilun in Baqarah with yalamun in Maidah."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-dedicated-offering",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 316-319; Shamela 1340 page 308-311"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:173",
+        "ranges": [
+          [
+            9,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 316 (Shamela 1340 page 308): the author explicitly contrasts bihi before li-ghayri Allah in Baqarah with bihi after it in the other three places."
+      },
+      {
+        "ayah": "5:3",
+        "ranges": [
+          [
+            8,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            9,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 316 (Shamela 1340 page 308): the author explicitly contrasts bihi before li-ghayri Allah in Baqarah with bihi after it in the other three places."
+      },
+      {
+        "ayah": "6:145",
+        "ranges": [
+          [
+            26,
+            29
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            27,
+            29
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 316 (Shamela 1340 page 308): the author explicitly contrasts bihi before li-ghayri Allah in Baqarah with bihi after it in the other three places."
+      },
+      {
+        "ayah": "16:115",
+        "ranges": [
+          [
+            9,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 316 (Shamela 1340 page 308): the author explicitly contrasts bihi before li-ghayri Allah in Baqarah with bihi after it in the other three places."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-necessity-forgiveness",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 320-323; Shamela 1340 page 312-315"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:173",
+        "ranges": [
+          [
+            13,
+            25
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            19,
+            21
+          ],
+          [
+            22,
+            23
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 320-321 (Shamela 1340 pages 312-313): the author contrasts the explicit removal of sin in Baqarah with the fa-inna clauses, then names Allah versus rabbuka."
+      },
+      {
+        "ayah": "6:145",
+        "ranges": [
+          [
+            30,
+            39
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            36,
+            37
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 320-321 (Shamela 1340 pages 312-313): the author contrasts the explicit removal of sin in Baqarah with the fa-inna clauses, then names Allah versus rabbuka."
+      },
+      {
+        "ayah": "16:115",
+        "ranges": [
+          [
+            13,
+            22
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            19,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 320-321 (Shamela 1340 pages 312-313): the author contrasts the explicit removal of sin in Baqarah with the fa-inna clauses, then names Allah versus rabbuka."
+      }
+    ],
+    "note": "Discussion 16, both questions combined because they compare the same three places."
+  },
+  {
+    "id": "durra-baqarah-concealment-warning",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 324-327; Shamela 1340 page 316-319"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:174",
+        "ranges": [
+          [
+            13,
+            29
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            14,
+            19
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 324-327 (Shamela 1340 pages 316-319): the author contrasts the stated threats, naming eating fire in Baqarah and having no share in the hereafter and no merciful regard in Al Imran."
+      },
+      {
+        "ayah": "3:77",
+        "ranges": [
+          [
+            9,
+            27
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            14
+          ],
+          [
+            18,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 324-327 (Shamela 1340 pages 316-319): the author contrasts the stated threats, naming eating fire in Baqarah and having no share in the hereafter and no merciful regard in Al Imran."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-divine-limits",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 328-330; Shamela 1340 page 320-322"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:187",
+        "ranges": [
+          [
+            54,
+            58
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            58,
+            58
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 328 (Shamela 1340 page 320): the author explicitly contrasts not approaching the limits with not transgressing them."
+      },
+      {
+        "ayah": "2:229",
+        "ranges": [
+          [
+            35,
+            39
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            39,
+            39
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, p. 328 (Shamela 1340 page 320): the author explicitly contrasts not approaching the limits with not transgressing them."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-religion-for-allah",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 331-334; Shamela 1340 page 323-326"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:193",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            11,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 331-333 (Shamela 1340 pages 323-325): the author names the added kulluhu in Anfal and contrasts the two clauses after fa-in intahaw. Coordinates follow the Hafs third-person reading in Anfal, which the author also discusses on p. 333."
+      },
+      {
+        "ayah": "8:39",
+        "ranges": [
+          [
+            1,
+            16
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            12,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 331-333 (Shamela 1340 pages 323-325): the author names the added kulluhu in Anfal and contrasts the two clauses after fa-in intahaw. Coordinates follow the Hafs third-person reading in Anfal, which the author also discusses on p. 333."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-supposed-entry",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 335-340; Shamela 1340 page 327-332"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:214",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "3:142",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      },
+      {
+        "ayah": "9:16",
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ]
+      }
+    ],
+    "note": "Discussion 20 compares the three questions and explains their different contexts. No individual differing word is singled out for a lexical highlight; ranges retain each opening question and its condition."
+  },
+  {
+    "id": "durra-baqarah-exhortation",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 341-346; Shamela 1340 page 333-338"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:232",
+        "ranges": [
+          [
+            15,
+            24
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 341-342, 346 (Shamela 1340 pages 333-334, 338): the author contrasts the singular address in dhalika with plural dhalikum."
+      },
+      {
+        "ayah": "65:2",
+        "ranges": [
+          [
+            16,
+            24
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 341-342, 346 (Shamela 1340 pages 333-334, 338): the author contrasts the singular address in dhalika with plural dhalikum."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-lawful-conduct",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 347-348; Shamela 1340 page 339-340"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:234",
+        "ranges": [
+          [
+            14,
+            21
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 347-348 (Shamela 1340 pages 339-340): the author explicitly contrasts bi plus definite al-maruf with min plus indefinite maruf."
+      },
+      {
+        "ayah": "2:240",
+        "ranges": [
+          [
+            15,
+            24
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            23,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 347-348 (Shamela 1340 pages 339-340): the author explicitly contrasts bi plus definite al-maruf with min plus indefinite maruf."
+      }
+    ]
+  },
+  {
+    "id": "durra-baqarah-allah-does-not-love",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 349-355; Shamela 1340 page 341-347"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "2:276",
+        "ranges": [
+          [
+            6,
+            11
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 349-355 (Shamela 1340 pages 341-347): the author contrasts the named descriptions of the wrongdoers, and explicitly distinguishes waw in Baqarah and Hadid from inna in both Nisa passages."
+      },
+      {
+        "ayah": "4:36",
+        "ranges": [
+          [
+            25,
+            32
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            25,
+            25
+          ],
+          [
+            31,
+            32
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 349-355 (Shamela 1340 pages 341-347): the author contrasts the named descriptions of the wrongdoers, and explicitly distinguishes waw in Baqarah and Hadid from inna in both Nisa passages."
+      },
+      {
+        "ayah": "4:107",
+        "ranges": [
+          [
+            7,
+            14
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            13,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 349-355 (Shamela 1340 pages 341-347): the author contrasts the named descriptions of the wrongdoers, and explicitly distinguishes waw in Baqarah and Hadid from inna in both Nisa passages."
+      },
+      {
+        "ayah": "57:23",
+        "ranges": [
+          [
+            10,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "Vol. 1, pp. 349-355 (Shamela 1340 pages 341-347): the author contrasts the named descriptions of the wrongdoers, and explicitly distinguishes waw in Baqarah and Hadid from inna in both Nisa passages."
+      }
+    ]
   }
 ]

@@ -100,7 +100,8 @@ def test_build_indexes_verified_only_deterministic(db, entry, tmp_path):
 
 
 def test_seed_semantics_and_highlight_evidence():
-    entries = dataset.load_entries(ROOT / 'data', WORDS)
+    entries = [e for e in dataset.load_entries(ROOT / 'data', WORDS)
+               if any(s['id'] == 'owner' for s in e['sources'])]
     assert len(entries) == 7 and all(e['status'] == 'verified' for e in entries)
     cells = dataset.read_words(WORDS)
     by_id = {e['id']: e for e in entries}
