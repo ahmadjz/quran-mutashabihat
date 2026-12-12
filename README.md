@@ -103,7 +103,8 @@ That service is separate from the portable GitHub downloads.
 Our relationship data, citations, editorial notes, and code are dedicated to the public domain
 under [CC0](LICENSE). **Tanzil Quran text is CC BY 3.0 with verbatim-only terms; it is not CC0.**
 Credit [Tanzil Project](https://tanzil.net), link to it, keep its notices with redistributed text,
-and do not change the Quran text. The portable JSON embeds the complete notices; each CSV row
-credits Tanzil and refers to [LICENSE-TANZIL.txt](export/LICENSE-TANZIL.txt), which must accompany
-redistributed CSVs. Source files retain their original notices; [provenance and hashes](third_party/tanzil/README.md)
+and do not change the Quran text. The portable JSON embeds the complete notices. In every CSV,
+the first data row's `text_source` cell contains both complete notices; other rows keep the short
+credit. Keep [LICENSE-TANZIL.txt](export/LICENSE-TANZIL.txt) with redistributed CSVs too.
+Source files retain their original notices; [provenance and hashes](third_party/tanzil/README.md)
 are included. Cited books and QUL assets are not relicensed by this project.

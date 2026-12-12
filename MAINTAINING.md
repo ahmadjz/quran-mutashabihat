@@ -132,7 +132,9 @@ Public base: `https://mushaf.ahmadjz.tech/datasets/mutashabihat/`. `version.json
 Publishing stages only the two artifacts and the standalone commit helper. The destination host verifies byte count, SHA-256 and embedded version, under an exclusive file lock. Existing releases cannot change; version regression is refused. The release is installed first and the pointer replaced atomically last. An identical retry is allowed. Old releases are retained. Interrupted staging is never served; retry uses a fresh stage, and failed stages remain for diagnosis. A crash after release installation but before pointer replacement is recoverable by retrying identical artifacts. Tests execute the SSH transport commands locally through a substitute transport and deliberately corrupt a transfer; they do not contact the VPS. Gate proofs in grey-mushaf also use real local PocketBase HTTP. For subsequent releases, pass `--old-version <previous-version>` to the HTTP checker to prove retention. Version 1 has no earlier production release; local tests prove version 1 remains served after publishing version 2.
 
 CC0 applies to this project's authored material; see `LICENSE`. Tanzil text is CC BY 3.0 with
-verbatim-only terms, credited in every CSV row and fully noticed in JSON and
-`export/LICENSE-TANZIL.txt`. Keep that notice file with redistributed CSVs. Do not edit the pinned
+verbatim-only terms, credited in every CSV row and fully noticed in JSON, the first data row of
+every CSV, and `export/LICENSE-TANZIL.txt`. First-row notices are appended unchanged to the short
+credit in the `text_source` cell, using standard quoted multiline CSV. Keep the sidecar with
+redistributed CSVs too. Do not edit the pinned
 text, normalize its Unicode, remove signs from full ayahs, or insert brackets into ayah text.
 CC0 does not relicense reference databases, books, or other third-party assets.

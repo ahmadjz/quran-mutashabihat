@@ -1,5 +1,64 @@
 ﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
-burhan-mutaffifin-inscribed-records,family,83,7,كَلَّآ إِنَّ كِتَـٰبَ ٱلْفُجَّارِ لَفِى سِجِّينٍ,كلا إن كتاب الفجار لفي سجين,كَلَّآ إِنَّ كِتَـٰبَ ٱلْفُجَّارِ لَفِى سِجِّينٍ,ٱلْفُجَّارِ … سِجِّينٍ,"البرهان — p. 247, item 554 (printed 544); Shamela 3580 page 185","The item is printed as 544 between 553 and 555. The full two quoted sequences are retained, so this is larger than the existing Durra inscribed-book group.",1-6,4-4;6-6,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+burhan-mutaffifin-inscribed-records,family,83,7,كَلَّآ إِنَّ كِتَـٰبَ ٱلْفُجَّارِ لَفِى سِجِّينٍ,كلا إن كتاب الفجار لفي سجين,كَلَّآ إِنَّ كِتَـٰبَ ٱلْفُجَّارِ لَفِى سِجِّينٍ,ٱلْفُجَّارِ … سِجِّينٍ,"البرهان — p. 247, item 554 (printed 544); Shamela 3580 page 185","The item is printed as 544 between 553 and 555. The full two quoted sequences are retained, so this is larger than the existing Durra inscribed-book group.",1-6,4-4;6-6,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Simple Clean, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+See LICENSE-TANZIL.txt."
 burhan-mutaffifin-inscribed-records,family,83,8,وَمَآ أَدْرَىٰكَ مَا سِجِّينٌ,وما أدراك ما سجين,وَمَآ أَدْرَىٰكَ مَا سِجِّينٌ,سِجِّينٌ,"البرهان — p. 247, item 554 (printed 544); Shamela 3580 page 185","The item is printed as 544 between 553 and 555. The full two quoted sequences are retained, so this is larger than the existing Durra inscribed-book group.",1-4,4-4,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 burhan-mutaffifin-inscribed-records,family,83,9,كِتَـٰبٌ مَّرْقُومٌ,كتاب مرقوم,كِتَـٰبٌ مَّرْقُومٌ,,"البرهان — p. 247, item 554 (printed 544); Shamela 3580 page 185","The item is printed as 544 between 553 and 555. The full two quoted sequences are retained, so this is larger than the existing Durra inscribed-book group.",1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 burhan-mutaffifin-inscribed-records,family,83,10,وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ,ويل يومئذ للمكذبين,وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ,وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ,"البرهان — p. 247, item 554 (printed 544); Shamela 3580 page 185","The item is printed as 544 between 553 and 555. The full two quoted sequences are retained, so this is larger than the existing Durra inscribed-book group.",1-3,1-3,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"

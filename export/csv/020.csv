@@ -1,5 +1,64 @@
 ﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
-burhan-ghafir-hour-coming,pair,20,15,إِنَّ ٱلسَّاعَةَ ءَاتِيَةٌ أَكَادُ أُخْفِيهَا لِتُجْزَىٰ كُلُّ نَفْسٍۭ بِمَا تَسْعَىٰ,إن الساعة آتية أكاد أخفيها لتجزى كل نفس بما تسعى,إِنَّ ٱلسَّاعَةَ ءَاتِيَةٌ,ءَاتِيَةٌ,"البرهان — p. 220, item 450; Shamela 3580 page 158 | ملاك التأويل — vol. 2, pp. 335-336, item 2; Shamela 1419 page 329-330",,1-3,3-3,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+burhan-ghafir-hour-coming,pair,20,15,إِنَّ ٱلسَّاعَةَ ءَاتِيَةٌ أَكَادُ أُخْفِيهَا لِتُجْزَىٰ كُلُّ نَفْسٍۭ بِمَا تَسْعَىٰ,إن الساعة آتية أكاد أخفيها لتجزى كل نفس بما تسعى,إِنَّ ٱلسَّاعَةَ ءَاتِيَةٌ,ءَاتِيَةٌ,"البرهان — p. 220, item 450; Shamela 3580 page 158 | ملاك التأويل — vol. 2, pp. 335-336, item 2; Shamela 1419 page 329-330",,1-3,3-3,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Simple Clean, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+See LICENSE-TANZIL.txt."
 burhan-ghafir-hour-coming,pair,40,59,إِنَّ ٱلسَّاعَةَ لَـَٔاتِيَةٌ لَّا رَيْبَ فِيهَا وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يُؤْمِنُونَ,إن الساعة لآتية لا ريب فيها ولكن أكثر الناس لا يؤمنون,إِنَّ ٱلسَّاعَةَ لَـَٔاتِيَةٌ,لَـَٔاتِيَةٌ,"البرهان — p. 220, item 450; Shamela 3580 page 158 | ملاك التأويل — vol. 2, pp. 335-336, item 2; Shamela 1419 page 329-330",,1-3,3-3,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 burhan-taha-aaron-helper,family,20,29,وَٱجْعَل لِّى وَزِيرًا مِّنْ أَهْلِى,واجعل لي وزيرا من أهلي,وَٱجْعَل لِّى وَزِيرًا مِّنْ أَهْلِى,وَزِيرًا,"البرهان — p. 176, item 302; Shamela 3580 page 114",,1-5,3-3,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 burhan-taha-aaron-helper,family,20,30,هَـٰرُونَ أَخِى,هارون أخي,هَـٰرُونَ أَخِى,,"البرهان — p. 176, item 302; Shamela 3580 page 114",,1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"

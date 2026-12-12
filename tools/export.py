@@ -35,7 +35,14 @@ def ranges_text(ranges):
     return ';'.join(f'{lo}-{hi}' for lo, hi in ranges)
 
 
-def csv_bytes(rows):
+def csv_bytes(rows, notices):
+    # Rows are shared by the combined/per-surah views; change only this file's copy.
+    rows = list(rows)
+    if rows:
+        # A closing reference keeps each notice's final newline inside the cell;
+        # Calc otherwise discards a newline at the very end of an imported cell.
+        rows[0] = {**rows[0], 'text_source': rows[0]['text_source'] + '\n\n' + notices
+                  + 'See LICENSE-TANZIL.txt.'}
     stream = io.StringIO(newline='')
     writer = csv.DictWriter(stream, fieldnames=COLUMNS, lineterminator='\r\n')
     writer.writeheader()
@@ -70,13 +77,14 @@ def artifacts(entries, corpus, version):
         enriched.append(item)
     payload = {'schema': 'mutashabihat-portable-v1', 'version': version,
                'word_system': 'qul-v4-hafs', 'tanzil': corpus.provenance, 'entries': enriched}
+    notices = '\n'.join(corpus.provenance[key]['notice'] for key in ('uthmani', 'plain'))
     notice = ('Quran text: Tanzil Project, https://tanzil.net\n'
               'CC BY 3.0: https://creativecommons.org/licenses/by/3.0/\n'
               'The Quran text is unchanged. The notices below apply to its copies and excerpts.\n\n'
-              + '\n'.join(p['notice'] for p in corpus.provenance.values()))
-    files = {'mutashabihat.json': encode(payload), 'mutashabihat.csv': csv_bytes(rows),
+              + notices)
+    files = {'mutashabihat.json': encode(payload), 'mutashabihat.csv': csv_bytes(rows, notices),
              'LICENSE-TANZIL.txt': notice.encode('utf-8'), 'schema.json': SCHEMA.read_bytes()}
-    files.update({f'csv/{surah:03}.csv': csv_bytes(part) for surah, part in sorted(per_surah.items())})
+    files.update({f'csv/{surah:03}.csv': csv_bytes(part, notices) for surah, part in sorted(per_surah.items())})
     oversized = [(name, len(raw)) for name, raw in files.items()
                  if name.startswith('csv/') and len(raw) >= 512_000]
     if oversized:

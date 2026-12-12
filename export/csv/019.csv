@@ -1,5 +1,64 @@
 ﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
-burhan-maryam-peace-definiteness,pair,19,15,وَسَلَـٰمٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا,وسلام عليه يوم ولد ويوم يموت ويوم يبعث حيا,وَسَلَـٰمٌ عَلَيْهِ يَوْمَ وُلِدَ,وَسَلَـٰمٌ,"البرهان — p. 172, item 292; Shamela 3580 page 110",,1-4,1-1,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+burhan-maryam-peace-definiteness,pair,19,15,وَسَلَـٰمٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا,وسلام عليه يوم ولد ويوم يموت ويوم يبعث حيا,وَسَلَـٰمٌ عَلَيْهِ يَوْمَ وُلِدَ,وَسَلَـٰمٌ,"البرهان — p. 172, item 292; Shamela 3580 page 110",,1-4,1-1,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Simple Clean, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+See LICENSE-TANZIL.txt."
 burhan-maryam-peace-definiteness,pair,19,33,وَٱلسَّلَـٰمُ عَلَىَّ يَوْمَ وُلِدتُّ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّا,والسلام علي يوم ولدت ويوم أموت ويوم أبعث حيا,وَٱلسَّلَـٰمُ عَلَىَّ يَوْمَ وُلِدتُّ,وَٱلسَّلَـٰمُ,"البرهان — p. 172, item 292; Shamela 3580 page 110",,1-4,1-1,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 burhan-maryam-tyrant-endings,pair,19,14,وَبَرًّۢا بِوَٰلِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّا,وبرا بوالديه ولم يكن جبارا عصيا,وَلَمْ يَكُن جَبَّارًا عَصِيًّا,عَصِيًّا,"البرهان — pp. 171-172, item 291; Shamela 3580 page 109-110 | ملاك التأويل — vol. 2, pp. 325-326, item 1; Shamela 1419 page 319-320",,3-6,6-6,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 burhan-maryam-tyrant-endings,pair,19,32,وَبَرًّۢا بِوَٰلِدَتِى وَلَمْ يَجْعَلْنِى جَبَّارًا شَقِيًّا,وبرا بوالدتي ولم يجعلني جبارا شقيا,وَلَمْ يَجْعَلْنِى جَبَّارًا شَقِيًّا,شَقِيًّا,"البرهان — pp. 171-172, item 291; Shamela 3580 page 109-110 | ملاك التأويل — vol. 2, pp. 325-326, item 1; Shamela 1419 page 319-320",,3-6,6-6,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"

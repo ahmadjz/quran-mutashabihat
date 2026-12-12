@@ -1,5 +1,64 @@
 ﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
-durra-balad-human-creation,pair,90,4,لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِى كَبَدٍ,لقد خلقنا الإنسان في كبد,لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِى كَبَدٍ,فِى كَبَدٍ,"درة التنزيل — vol. 1, pp. 1358-1363; Shamela 1340 page 1343-1348 | البرهان — p. 251, item 568; Shamela 3580 page 189 | ملاك التأويل — vol. 2, p. 507, item 2; Shamela 1419 page 501",,1-5,4-5,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+durra-balad-human-creation,pair,90,4,لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِى كَبَدٍ,لقد خلقنا الإنسان في كبد,لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِى كَبَدٍ,فِى كَبَدٍ,"درة التنزيل — vol. 1, pp. 1358-1363; Shamela 1340 page 1343-1348 | البرهان — p. 251, item 568; Shamela 3580 page 189 | ملاك التأويل — vol. 2, p. 507, item 2; Shamela 1419 page 501",,1-5,4-5,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Simple Clean, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+See LICENSE-TANZIL.txt."
 durra-balad-human-creation,pair,95,4,لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ,لقد خلقنا الإنسان في أحسن تقويم,لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ,فِىٓ أَحْسَنِ تَقْوِيمٍ,"درة التنزيل — vol. 1, pp. 1358-1363; Shamela 1340 page 1343-1348 | البرهان — p. 251, item 568; Shamela 3580 page 189 | ملاك التأويل — vol. 2, p. 507, item 2; Shamela 1419 page 501",,1-6,4-6,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 durra-balad-this-city,pair,90,1,بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ لَآ أُقْسِمُ بِهَـٰذَا ٱلْبَلَدِ,بسم الله الرحمن الرحيم لا أقسم بهذا البلد,بِهَـٰذَا ٱلْبَلَدِ,,"درة التنزيل — vol. 1, pp. 1355-1357; Shamela 1340 page 1340-1342 | البرهان — pp. 249-250, item 563; Shamela 3580 page 187-188 | ملاك التأويل — vol. 2, pp. 506-507, item 1; Shamela 1419 page 500-501",,3-4,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 durra-balad-this-city,pair,90,2,وَأَنتَ حِلٌّۢ بِهَـٰذَا ٱلْبَلَدِ,وأنت حل بهذا البلد,بِهَـٰذَا ٱلْبَلَدِ,,"درة التنزيل — vol. 1, pp. 1355-1357; Shamela 1340 page 1340-1342 | البرهان — pp. 249-250, item 563; Shamela 3580 page 187-188 | ملاك التأويل — vol. 2, pp. 506-507, item 1; Shamela 1419 page 500-501",,3-4,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"

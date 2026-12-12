@@ -1,5 +1,64 @@
 ﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
-burhan-muddaththir-reminder-gender,pair,74,54,كَلَّآ إِنَّهُۥ تَذْكِرَةٌ,كلا إنه تذكرة,كَلَّآ إِنَّهُۥ تَذْكِرَةٌ,إِنَّهُۥ,"البرهان — p. 242, item 541; Shamela 3580 page 180",,1-3,2-2,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+burhan-muddaththir-reminder-gender,pair,74,54,كَلَّآ إِنَّهُۥ تَذْكِرَةٌ,كلا إنه تذكرة,كَلَّآ إِنَّهُۥ تَذْكِرَةٌ,إِنَّهُۥ,"البرهان — p. 242, item 541; Shamela 3580 page 180",,1-3,2-2,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Simple Clean, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+See LICENSE-TANZIL.txt."
 burhan-muddaththir-reminder-gender,pair,80,11,كَلَّآ إِنَّهَا تَذْكِرَةٌ,كلا إنها تذكرة,كَلَّآ إِنَّهَا تَذْكِرَةٌ,إِنَّهَا,"البرهان — p. 242, item 541; Shamela 3580 page 180",,1-3,2-2,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 durra-muddaththir-choosing-remembrance,pair,74,55,فَمَن شَآءَ ذَكَرَهُۥ,فمن شاء ذكره,فَمَن شَآءَ ذَكَرَهُۥ,ذَكَرَهُۥ,"درة التنزيل — vol. 1, pp. 1310-1311; Shamela 1340 page 1295-1296",The surrounding reminder and divine-will clauses are quoted as context; the actual question compares the two fa-man shaa clauses.,1-3,3-3,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 durra-muddaththir-choosing-remembrance,pair,76,29,إِنَّ هَـٰذِهِۦ تَذْكِرَةٌ ۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلًا,إن هذه تذكرة ۖ فمن شاء اتخذ إلى ربه سبيلا,فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلًا,ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلًا,"درة التنزيل — vol. 1, pp. 1310-1311; Shamela 1340 page 1295-1296",The surrounding reminder and divine-will clauses are quoted as context; the actual question compares the two fa-man shaa clauses.,4-9,6-9,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"

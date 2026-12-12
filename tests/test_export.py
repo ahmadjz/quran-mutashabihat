@@ -17,6 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 COLUMNS = ['entry_id', 'kind', 'surah', 'ayah', 'ayah_text_uthmani',
            'ayah_text_plain', 'similar_words', 'differing_words', 'sources',
            'note', 'word_ranges', 'diff_ranges', 'text_source']
+ATTRIBUTION = ('Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, '
+               'CC BY 3.0, unchanged; see LICENSE-TANZIL.txt')
 
 
 def rows(path):
@@ -116,7 +118,24 @@ def test_per_surah_tables_cover_combined_exactly(release):
         assert all(owners[row['entry_id']] == int(file.stem) for row in part)
         parts.extend(part)
     key = lambda r: (r['entry_id'], int(r['surah']), int(r['ayah']))
-    assert sorted(parts, key=key) == sorted(combined, key=key)
+    # Each file embeds notices in its own first row. Compare all other content.
+    def comparable(part):
+        return [{**row, 'text_source': row['text_source'].split('\n\n', 1)[0]}
+                for row in part]
+    assert sorted(comparable(parts), key=key) == sorted(comparable(combined), key=key)
+
+
+def test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release):
+    path, _, corpus = release
+    notices = '\n'.join(corpus.provenance[key]['notice'] for key in ('uthmani', 'plain'))
+    files = sorted((path / 'export').rglob('*.csv'))
+    assert len(files) == 99
+    for file in files:
+        parsed = rows(file)
+        assert parsed[0]['text_source'] == ATTRIBUTION + '\n\n' + notices + 'See LICENSE-TANZIL.txt.', file
+        for key in ('uthmani', 'plain'):
+            assert corpus.provenance[key]['notice'] in parsed[0]['text_source'], file
+        assert all(row['text_source'] == ATTRIBUTION for row in parsed[1:]), file
 
 
 def test_app_bytes_match_legacy_release_6(tmp_path):

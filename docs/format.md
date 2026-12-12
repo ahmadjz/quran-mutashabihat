@@ -24,15 +24,18 @@ in several entries, so use `entry_id`, `surah`, and `ayah` together to identify 
 | `note` | Optional editorial note for the entry. |
 | `word_ranges` | Inclusive 1-based word-cell intervals, e.g. `3-4` or `1-3;6-6`. |
 | `diff_ranges` | Differing-word intervals in the same format; empty when no claim is recorded. |
-| `text_source` | Tanzil credit, version, licence, and notice-file reference. |
+| `text_source` | Tanzil credit, version, licence, and notice-file reference. The first data row in each CSV also embeds both complete unchanged notices in this quoted multiline cell. |
 
 There are no JSON-encoded cells. The CSV has a header, UTF-8 BOM, comma delimiters, standard
 double-quote escaping, and CRLF record endings. Quoted cells may contain line breaks.
+The first-row notice cell ends with a sidecar-reference line, keeping both unchanged notices'
+final newlines inside the cell when importing into Calc.
 The release version is in JSON and the README; public CSV rows are all verified.
 Sources on a row support that member's inclusion or its differing-word claim.
 
-The combined CSV and the union of per-surah CSV rows are equal, including duplicate ayahs in
-different entries. Each entry is filed once under its lowest member surah, matching `data/NNN.json`.
+The combined CSV and the union of per-surah CSV rows are equal except for each file's first-row
+notice placement, including duplicate ayahs in different entries. Each entry is filed once under
+its lowest member surah, matching `data/NNN.json`.
 Each per-surah file is below 512,000 bytes for GitHub's table renderer. The build refuses an
 oversized per-surah file and reports its size without truncating rows.
 
@@ -128,5 +131,6 @@ to the previous builder for the same entries and release version. See [MAINTAINI
 
 The project's authored relationship metadata is [CC0](../LICENSE). Tanzil text is **CC BY 3.0 with
 verbatim-only terms**, and its notices must accompany redistribution. Keep
-[LICENSE-TANZIL.txt](../export/LICENSE-TANZIL.txt) with CSV copies. JSON embeds the complete notices.
+[LICENSE-TANZIL.txt](../export/LICENSE-TANZIL.txt) with CSV copies. JSON and the first data row of
+every CSV embed both complete notices.
 [Tanzil provenance](../third_party/tanzil/README.md) records the source downloads and pinned hashes.

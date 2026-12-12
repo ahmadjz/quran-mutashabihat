@@ -1,5 +1,64 @@
 ﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
-burhan-ankabut-lot-interrogative,family,7,81,إِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ شَهْوَةً مِّن دُونِ ٱلنِّسَآءِ ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ,إنكم لتأتون الرجال شهوة من دون النساء ۚ بل أنتم قوم مسرفون,إِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ,إِنَّكُمْ,"البرهان — pp. 124-199, items 141, 379; Shamela 3580 page 62-137 | ملاك التأويل — vol. 1, pp. 205-211, item 14; Shamela 1419 page 199-205",,1-3,1-1,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+burhan-ankabut-lot-interrogative,family,7,81,إِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ شَهْوَةً مِّن دُونِ ٱلنِّسَآءِ ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ,إنكم لتأتون الرجال شهوة من دون النساء ۚ بل أنتم قوم مسرفون,إِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ,إِنَّكُمْ,"البرهان — pp. 124-199, items 141, 379; Shamela 3580 page 62-137 | ملاك التأويل — vol. 1, pp. 205-211, item 14; Shamela 1419 page 199-205",,1-3,1-1,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Simple Clean, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+See LICENSE-TANZIL.txt."
 burhan-ankabut-lot-interrogative,family,27,55,أَئِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ شَهْوَةً مِّن دُونِ ٱلنِّسَآءِ ۚ بَلْ أَنتُمْ قَوْمٌ تَجْهَلُونَ,أئنكم لتأتون الرجال شهوة من دون النساء ۚ بل أنتم قوم تجهلون,أَئِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ,أَئِنَّكُمْ,"البرهان — pp. 124-199, items 141, 379; Shamela 3580 page 62-137 | ملاك التأويل — vol. 1, pp. 205-211, item 14; Shamela 1419 page 199-205",,1-3,1-1,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 burhan-ankabut-lot-interrogative,family,29,29,أَئِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ وَتَقْطَعُونَ ٱلسَّبِيلَ وَتَأْتُونَ فِى نَادِيكُمُ ٱلْمُنكَرَ ۖ فَمَا كَانَ جَوَابَ قَوْمِهِۦٓ إِلَّآ أَن قَالُوا۟ ٱئْتِنَا بِعَذَابِ ٱللَّهِ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ,أئنكم لتأتون الرجال وتقطعون السبيل وتأتون في ناديكم المنكر ۖ فما كان جواب قومه إلا أن قالوا ائتنا بعذاب الله إن كنت من الصادقين,أَئِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ,أَئِنَّكُمْ,"البرهان — pp. 124-199, items 141, 379; Shamela 3580 page 62-137 | ملاك التأويل — vol. 1, pp. 205-211, item 14; Shamela 1419 page 199-205",,1-3,1-1,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
 burhan-araf-appointed-term,family,7,34,وَلِكُلِّ أُمَّةٍ أَجَلٌ ۖ فَإِذَا جَآءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً ۖ وَلَا يَسْتَقْدِمُونَ,ولكل أمة أجل ۖ فإذا جاء أجلهم لا يستأخرون ساعة ۖ ولا يستقدمون,فَإِذَا جَآءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً وَلَا يَسْتَقْدِمُونَ,فَإِذَا,"البرهان — pp. 119, 140-141, item 126, 192; Shamela 3580 page 57, 78-79",,4-11,4-4,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
