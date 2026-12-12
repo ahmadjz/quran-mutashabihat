@@ -8,25 +8,115 @@ The seven seed entries are the maintainer's examples and are sourced from the ma
 
 ## Format and authoring
 
-`schema.json` describes each entry. Files `data/NNN.json` contain arrays; store each entry once under the numerically lowest surah among its members. IDs remain stable when more members are added. Kinds are `pair`, `family`, `continuation`; statuses are `candidate` or `verified`. Candidates are validated but excluded from releases.
+`schema.json` describes each entry. Files `data/NNN.json` contain arrays; store each entry once under the numerically lowest surah among its members. IDs remain stable when more members are added. Kinds are `pair`, `family`, `continuation`; statuses are `candidate` or `verified`. Candidates are validated but excluded from releases. See [docs/format.md](docs/format.md) for the portable format and every CSV field.
 
-An ayah is `surah:ayah`; ranges and optional `diff` use **1-based inclusive app cells** in the `qul-v4-hafs` location system. A multi-token cell such as `يا ايها` or `يا ابانا` counts once. Number-only ayah-circle rows are excluded without renumbering remaining cells. Ranges must be sorted and disjoint; diffs must be contained in ranges and have explicit evidence. The dataset contains coordinates and citations, not full ayahs or a word table. Consumers can render whole ayahs using their own word assets. Membership ranges supply lookup cells; absent `diff` means no differing-word highlight is claimed.
+An ayah is `surah:ayah`; ranges and optional `diff` use **1-based inclusive app cells** in the `qul-v4-hafs` location system. A multi-token cell such as `يا ايها` or `يا ابانا` counts once. Number-only ayah-circle rows are excluded without renumbering remaining cells. Ranges must be sorted and disjoint; diffs must be contained in ranges and have explicit evidence. Authoring files contain coordinates and citations. Portable exports add verbatim Tanzil text and token selections. Membership ranges supply lookup cells; absent `diff` means no differing-word highlight is claimed.
 
 ## Validate and build
 
-Python 3.11+ on Linux. Install `requirements-dev.txt` in a virtual environment, or use the commands below with `uv run --no-project --with pytest --with jsonschema`. The validator **requires an explicit private word-table path** and fails if absent. Use the maintainer's extracted Imlaei SQLite DB or the separate `imlaei[-simple].db.zip`. `qul.zip` contains matching data and is not a word-table archive. ZIP reading selects one database and writes only into a temporary directory, removed after validation.
+Python 3.11+ on Linux. Install `requirements-dev.txt` in a virtual environment, or use the
+commands below with [uv](https://docs.astral.sh/uv/). A public checkout includes all inputs needed
+for validation and both builds. It needs no QUL DB, account, or downloaded text at build time.
+Run commands from the repository root:
 
 ```sh
-python3 tools/dataset.py validate --words ../Quran/assets-src/qul-v4/words/imlaei-simple.db
-python3 -m pytest -q tests/
-python3 tools/dataset.py build --words ../Quran/assets-src/qul-v4/words/imlaei-simple.db --version 1
+uv run --no-project --with jsonschema python3 tools/dataset.py validate
+uv run --no-project --with pytest --with jsonschema python3 -m pytest -q tests/
+uv run --no-project --with jsonschema python3 tools/dataset.py build --version 7
 ```
 
-The real-data seed test uses the sibling maintainer's DB; missing data is a visible failure, never a silently skipped proof. Short hand-reviewed test phrases check every member's range and both multi-token examples. No source database is committed.
+The build checks both [pinned Tanzil files](third_party/tanzil/README.md) by SHA-256, then validates
+all authoring entries, including candidates. It filters verified entries once and uses that list
+for both app and portable outputs. It does not modify the authoring records.
 
-Builds produce deterministic `dist/mutashabihat.json` (schema/version, verified entries, `by_word` and `by_surah` indexes) and `dist/version.json` (schema/version, relative immutable URL, SHA-256, byte count). Schema compatibility and release version are separate. Bump the positive integer release version for changed data; never reuse a version for different bytes. App integration is a separate project.
+Outputs:
 
-## Publish after the closing gate
+- `dist/mutashabihat.json` and `dist/version.json`: unchanged app serialization, ignored by git.
+- `export/mutashabihat.json`, `export/mutashabihat.csv`, `export/LICENSE-TANZIL.txt`, and
+  `export/csv/NNN.csv`: deterministic portable outputs, committed to git.
+- `export/schema.json`: the versioned portable format definition; copied into custom export
+  destinations by the build. Edit it deliberately when the portable format changes.
+
+Use `--output /path/to/dist --export-output /path/to/export` for isolated builds. The directories
+must differ. A rebuild removes obsolete generated `csv/NNN.csv` tables. Per-surah CSVs must each
+be below 512,000 bytes; an oversized table fails with its name/size and no rows are truncated.
+GitHub documents its [512 KB rendering limit](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#handling-errors).
+
+Schema compatibility and release version are separate. Bump the positive integer release version
+for changed data or portable release bytes; never reuse a version for different bytes. Update
+the README version and `CITATION.cff`, rebuild, and commit all generated export files. Adding a
+book requires editing `data/` once: add precise citations and member source IDs, add differing-word
+evidence only where supported, then validate/build both outputs together.
+
+Tests cover every entry/member, all 6,236 ayahs, the 112 prefixed basmalas, standalone signs,
+the 37:130 two-token cell, CSV round-trips, per-surah completeness/size, candidates, deterministic
+bytes, exact legacy app hashes, and an isolated public build. Seed phrase expectations use
+hand-reviewed Uthmani text, so the default suite needs no private DB. Write new tests red first.
+
+## Optional maintainer QUL check
+
+```sh
+uv run --no-project --with jsonschema python3 tools/dataset.py validate --words /path/to/imlaei-simple.db
+```
+
+An explicit `--words` compares the complete QUL lexical-cell coordinate set against Tanzil for
+all 6,236 ayahs. A missing DB, differing ayah coverage, or changed cell IDs fails. It compares cell
+IDs/counts, not the differently spelled Imlaei and Uthmani text. No private content is exported.
+Use the extracted DB or separate `imlaei[-simple].db.zip`; `qul.zip` contains matching data,
+not a word-table archive. ZIP reading selects one bounded database in a temporary directory.
+
+## Spreadsheet import proof
+
+The default suite runs `tests/test_spreadsheet.py` when LibreOffice is installed. It imports the
+complete generated CSV into a real ODS spreadsheet, checks every cell against the CSV, checks
+that surah/ayah are numeric, and checks that all other populated columns remain text with no
+formulas. If LibreOffice is absent, pytest explicitly reports the skipped application proof;
+the ordinary CSV round-trip tests still run. To run the application proof explicitly:
+
+```sh
+uv run --no-project --with pytest --with jsonschema python3 -m pytest -q -rs tests/test_spreadsheet.py
+```
+
+For a manual headless conversion after building (use a fresh temporary profile/output directory):
+
+```sh
+libreoffice -env:UserInstallation=file:///tmp/mutashabihat-calc-profile \
+  --headless \
+  --infilter='Text - txt - csv (StarCalc):44,34,76,1,1/2/2/2/3/1/4/1/5/2/6/2/7/2/8/2/9/2/10/2/11/2/12/2/13/2,1033,false,false,true,false,false,0,false,false,false' \
+  --convert-to ods --outdir /tmp/mutashabihat-calc-proof export/mutashabihat.csv
+```
+
+These [filter options](https://help.libreoffice.org/latest/en-US/text/shared/guide/csv_params.html)
+specify comma, double quote, UTF-8, numeric columns 3/4, and text elsewhere. Special-number and
+scientific-notation detection, whitespace trimming, and formula evaluation are disabled.
+README instructions cover interactive Excel, Google Sheets, and LibreOffice imports.
+
+## GitHub release after the closing gate
+
+The reviewed release commit and its `v7` tag must first be available remotely through the
+authorized release process. The writer does not push or publish. After the closing gate, an
+authorized releaser writes the release notes to a file and attaches exactly these four assets:
+
+```sh
+gh release create v7 \
+  --repo ahmadjz/quran-mutashabihat \
+  --verify-tag \
+  --title 'Release 7' \
+  --notes-file /path/to/release-7-notes.md \
+  export/mutashabihat.json \
+  export/mutashabihat.csv \
+  export/schema.json \
+  export/LICENSE-TANZIL.txt
+```
+
+`--verify-tag` refuses automatic tag creation against an unintended commit. If the release already
+exists, use `gh release upload v7 --repo ahmadjz/quran-mutashabihat` with the same four paths.
+Do not overwrite existing assets with different bytes. Per-surah tables stay in the tagged repo.
+See the CLI [create](https://cli.github.com/manual/gh_release_create) and
+[upload](https://cli.github.com/manual/gh_release_upload) documentation. Download the attached
+assets to a temporary directory and compare their hashes with the committed files after upload.
+
+## Publish the app dataset after the closing gate
 
 First provision `/srv/mushaf.ahmadjz.tech/web/mutashabihat` and deploy the explicit PocketBase JSON hooks from grey-mushaf. This uses the existing web bind mount; only `pocketbase-mushaf` is restarted. Dataset updates need no hook restart.
 
@@ -34,11 +124,15 @@ First provision `/srv/mushaf.ahmadjz.tech/web/mutashabihat` and deploy the expli
 python3 tools/publish.py dist --local /absolute/existing/test-directory
 # VPS writes are gated and must be explicitly authorized:
 python3 tools/publish.py dist --after-gate
-python3 tools/check_live.py --base https://mushaf.ahmadjz.tech/datasets/mutashabihat/ --artifacts dist --smoke-vps
+python3 tools/check_live.py --base https://mushaf.ahmadjz.tech/datasets/mutashabihat/ --artifacts dist --old-version 6 --smoke-vps
 ```
 
 Public base: `https://mushaf.ahmadjz.tech/datasets/mutashabihat/`. `version.json` is served with `no-store`; its `url` identifies `releases/<version>/mutashabihat.json`, served immutably. Public GET/HEAD use JSON MIME. No staging files or neighbouring web/private assets are routed publicly.
 
 Publishing stages only the two artifacts and the standalone commit helper. The destination host verifies byte count, SHA-256 and embedded version, under an exclusive file lock. Existing releases cannot change; version regression is refused. The release is installed first and the pointer replaced atomically last. An identical retry is allowed. Old releases are retained. Interrupted staging is never served; retry uses a fresh stage, and failed stages remain for diagnosis. A crash after release installation but before pointer replacement is recoverable by retrying identical artifacts. Tests execute the SSH transport commands locally through a substitute transport and deliberately corrupt a transfer; they do not contact the VPS. Gate proofs in grey-mushaf also use real local PocketBase HTTP. For subsequent releases, pass `--old-version <previous-version>` to the HTTP checker to prove retention. Version 1 has no earlier production release; local tests prove version 1 remains served after publishing version 2.
 
-CC0 applies to this project's authored material; see `LICENSE`. It does not relicense reference databases, books or third-party assets.
+CC0 applies to this project's authored material; see `LICENSE`. Tanzil text is CC BY 3.0 with
+verbatim-only terms, credited in every CSV row and fully noticed in JSON and
+`export/LICENSE-TANZIL.txt`. Keep that notice file with redistributed CSVs. Do not edit the pinned
+text, normalize its Unicode, remove signs from full ayahs, or insert brackets into ayah text.
+CC0 does not relicense reference databases, books, or other third-party assets.

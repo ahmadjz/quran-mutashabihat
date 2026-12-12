@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this dataset and credit Tanzil Project separately when using its Quran text."
+type: dataset
+title: "Quran mutashabihat"
+authors:
+  - family-names: "Zabadneh"
+    given-names: "Ahmad Jumaa"
+version: "7"
+repository-code: "https://github.com/ahmadjz/quran-mutashabihat"
+url: "https://github.com/ahmadjz/quran-mutashabihat"
+abstract: >-
+  Independently curated relationships between similar Quran passages, with word-cell
+  coordinates, source citations, and portable Tanzil text. Authored relationship
+  metadata is CC0. Tanzil Quran text is CC BY 3.0 with verbatim-only terms; see
+  export/LICENSE-TANZIL.txt and the embedded JSON notices.
+references:
+  - type: data
+    title: "Tanzil Quran Text: Uthmani and Simple Clean"
+    authors:
+      - name: "Tanzil Project"
+    version: "1.1"
+    url: "https://tanzil.net"
+    license: CC-BY-3.0

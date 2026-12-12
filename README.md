@@ -1,10 +1,63 @@
 # Quran mutashabihat
 
-An independently curated dataset of Quran passages that a memorizer may confuse because of their similar wording. Instead of generating matches automatically, it records reviewed relationships from classical books and a memorizer, with Quran coordinates and precise citations. It is not exhaustive. The dataset is used by [مصحف التثبيت (Thabit Mushaf)](https://mushaf.ahmadjz.tech/app).
+## Download
 
-## At a glance
+- **[Download folder](export/)** — version **7** of the portable dataset, usable without QUL.
+- **[Browse tables by surah](export/csv/)** — small CSV files that open as tables on GitHub.
+  An entry is filed under its lowest member surah, so its rows may include other surahs too.
+- **[Combined spreadsheet CSV](export/mutashabihat.csv)** — all 2,152 passage rows. Use GitHub's
+  **Download raw file** button; the combined file is too large for GitHub's table preview.
+- **[Portable JSON](export/mutashabihat.json)** and its **[schema](export/schema.json)** — full
+  ayahs, word IDs, exact selected tokens, citations, and evidence for differing-word claims.
+- **[GitHub releases](https://github.com/ahmadjz/quran-mutashabihat/releases)** — published versions
+  attach the same JSON, combined CSV, schema, and [Tanzil notice](export/LICENSE-TANZIL.txt).
+  Publication of a checked-in version is a separate release step.
 
-All 701 entries are `verified`. “Verified” means that the cited inclusion and coordinates were reviewed; it does not mean that an independent scholar has endorsed the dataset.
+The Quran text comes from [Tanzil Project](https://tanzil.net), Uthmani 1.1 and Simple Clean 1.1.
+Read the [licence split](#licence) before redistributing it.
+
+## A spreadsheet example
+
+One row represents one ayah within an entry. These selected columns describe a passage in
+[surah table 112](export/csv/112.csv):
+
+| entry_id | surah | ayah | ayah_text_uthmani | similar_words | differing_words | sources |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| burhan-ikhlas-divine-name | 112 | 2 | ٱللَّهُ ٱلصَّمَدُ | ٱللَّهُ ٱلصَّمَدُ | | البرهان — p. 257, item 588; Shamela 3580 page 195 |
+
+`similar_words` identifies the passage included in the relationship. It can include differing
+words too. An empty `differing_words` cell means **no differing-word claim is recorded**; it does
+not assert that the passages are identical. `…` separates disjoint selected ranges.
+
+## Open the CSV in a spreadsheet
+
+Download the CSV rather than copying the GitHub preview. It uses **UTF-8 with BOM**, comma
+separators, and double-quote text delimiters. Surah and ayah are separate numbers, so an ayah key
+such as `12:11` cannot turn into a spreadsheet time.
+
+- **Excel:** Data → From Text/CSV → choose UTF-8 and comma. Choose Transform Data; remove any
+  automatic Changed Type step. Set `surah` and `ayah` to Whole Number and all other columns to
+  Text before loading. This also protects range strings such as `3-4` from date conversion.
+- **Google Sheets:** File → Import → Upload, select comma as separator, and turn off
+  **Convert text to numbers, dates, and formulas**. Surah/ayah import as decimal integer strings;
+  convert those two columns to numbers if needed.
+- **LibreOffice Calc:** choose Unicode (UTF-8), comma, and `"` as text delimiter. Turn off
+  **Detect special numbers** and **Evaluate formulas**. Select Text for every column except
+  `surah` and `ayah`, which use Standard. A headless import proof is documented in
+  [MAINTAINING.md](MAINTAINING.md#spreadsheet-import-proof).
+
+The [field guide](docs/format.md) explains every column, the JSON format, and word numbering.
+
+## About the dataset
+
+An independently curated dataset of Quran passages that a memorizer may confuse because of their
+similar wording. It records reviewed relationships from classical books and a memorizer, with
+Quran coordinates and precise citations. It is not exhaustive. The dataset is used by
+[مصحف التثبيت (Thabit Mushaf)](https://mushaf.ahmadjz.tech/app).
+
+All 701 entries are `verified`. This means that the cited inclusion and coordinates were reviewed;
+it does not mean that an independent scholar has endorsed the dataset. New books are authored once
+in `data/`; one build updates both the app dataset and these portable downloads.
 
 | Source | Entries introduced | Total entries citing source |
 | --- | ---: | ---: |
@@ -13,91 +66,44 @@ All 701 entries are `verified`. “Verified” means that the cited inclusion an
 | ملاك التأويل — Ibn al-Zubayr al-Gharnati | 135 | 393 |
 | Memorizer seed entries | 7 | 7 |
 
-The larger totals include a book as an additional source for an existing entry with the same set of ayahs: 188 such citations for *al-Burhan* and 258 for *Milak al-Ta'wil*.
-
-## Download
-
-The current release pointer is [`version.json`](https://mushaf.ahmadjz.tech/datasets/mutashabihat/version.json). It is served with `no-store` and gives the release `version`, a relative `url`, its `sha256`, and its byte count. For example:
-
-```sh
-base=https://mushaf.ahmadjz.tech/datasets/mutashabihat
-url=$(curl -fsS "$base/version.json" | jq -r .url)
-curl -fsSLo mutashabihat.json "$base/$url"
-```
-
-The downloaded file contains `schema`, `version`, `word_system`, the verified `entries`, a `by_word` index from ayah word cells to entry IDs, and a `by_surah` index from surahs to entry IDs.
-
-## Example entry
-
-This short pair is copied from `data/089.json`:
-
-```json
-{
-  "id": "burhan-fajr-trial",
-  "kind": "pair",
-  "status": "verified",
-  "sources": [
-    {
-      "id": "burhan",
-      "type": "book",
-      "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-      "locator": "p. 249, item 562; Shamela 3580 page 187"
-    }
-  ],
-  "members": [
-    {
-      "ayah": "89:15",
-      "ranges": [[1, 6]],
-      "source_ids": ["burhan"],
-      "diff": [[2, 2]],
-      "diff_source_ids": ["burhan"],
-      "diff_evidence": "P. 249 (Shamela 3580 page 187): The author explicitly identifies the omitted al-insan in the second clause."
-    },
-    {
-      "ayah": "89:16",
-      "ranges": [[1, 4]],
-      "source_ids": ["burhan"]
-    }
-  ]
-}
-```
-
-- `id` is the entry's stable identifier.
-- `kind` is `pair` for exactly two related passages, `family` for a larger group, or `continuation` for passages whose continuations may be confused.
-- `status` is `verified` or `candidate`; public releases contain only verified entries.
-- `sources` holds the source ID and type, bibliographic reference, and exact locator.
-- `members` lists the passages in the relationship.
-- `ayah` is a `surah:ayah` coordinate.
-- `ranges` gives the word cells belonging to the relevant passage.
-- `source_ids` connects each member to the citations that support its inclusion.
-- `diff` gives cells to highlight, but only when the cited author explicitly names the differing words. Here the counterpart has no `diff` cell because an omitted word has no cell there.
-- `diff_source_ids` identifies which source supports the highlight.
-- `diff_evidence` briefly records what that source says and where.
-- `note` is an optional editorial clarification; this entry does not need one.
-
-No full ayah text or book text is included. Entries contain only coordinates, relationship metadata, and citations such as volume, printed page, item number, or Shamela page ID.
-
-## How positions work
-
-`ranges` and `diff` are 1-based, inclusive word-cell indexes within each ayah, following [QUL](https://qul.tarteel.ai/)'s `qul-v4-hafs` word locations. A cell containing multiple tokens, such as `يا ايها`, counts as one cell, and ayah-number cells are excluded. Consumers therefore need their own compatible Quran word table or text assets to render the passages and highlights.
-
-The QUL word table used for validation is not in this repository because of its licence. A checkout alone is not enough to perform coordinate validation; maintainers must supply the table separately.
+The larger totals include a book as an additional source for an existing entry with the same set
+of ayahs: 188 such citations for *al-Burhan* and 258 for *Milak al-Ta'wil*.
 
 ## Sources and editions
 
-- **درة التنزيل وغرة التأويل**, al-Khatib al-Iskafi: تحقيق محمد مصطفى آيدن، first edition, جامعة أم القرى، ١٤١٨ هـ. Citations include volume, printed page, and Shamela page ID.
-- **البرهان في توجيه متشابه القرآن** (also titled **أسرار التكرار في القرآن**), al-Karmani: تحقيق عبد القادر أحمد عطا، دار الفضيلة. Citations include printed page, item number, and Shamela page ID.
-- **ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل**, Ibn al-Zubayr al-Gharnati: حواشي عبد الغني محمد علي الفاسي، دار الكتب العلمية. Citations include volume, printed page, item number, and Shamela page ID.
+- **درة التنزيل وغرة التأويل**, al-Khatib al-Iskafi: تحقيق محمد مصطفى آيدن، first edition,
+  جامعة أم القرى، ١٤١٨ هـ. Citations include volume, printed page, and Shamela page ID.
+- **البرهان في توجيه متشابه القرآن** (also titled **أسرار التكرار في القرآن**), al-Karmani:
+  تحقيق عبد القادر أحمد عطا، دار الفضيلة. Citations include printed page, item number,
+  and Shamela page ID.
+- **ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل**,
+  Ibn al-Zubayr al-Gharnati: حواشي عبد الغني محمد علي الفاسي، دار الكتب العلمية.
+  Citations include volume, printed page, item number, and Shamela page ID.
 
 Other references used for comparison and tooling:
 
-- [Waqar144/Quran_Mutashabihat_Data](https://github.com/Waqar144/Quran_Mutashabihat_Data), a CC0 list of ayah-level relationships.
-- [Quranic Universal Library (QUL)](https://qul.tarteel.ai/), including its word locations and lists. Its databases, archives, fonts, and extracted lists remain outside this repository.
+- [Waqar144/Quran_Mutashabihat_Data](https://github.com/Waqar144/Quran_Mutashabihat_Data), a CC0 list
+  of ayah-level relationships.
+- [Quranic Universal Library (QUL)](https://qul.tarteel.ai/), including its word locations and lists.
+  Its databases, archives, fonts, and extracted lists remain outside this repository. Validation
+  uses the bundled Tanzil text; a private QUL table is an optional maintainer cross-check.
 
-## Contributing and corrections
+## Developers and corrections
 
-To propose a relationship or correction, open an issue and cite the book, edition, and precise location or another checkable source. For the file format, local validation, builds, and release process, see [MAINTAINING.md](MAINTAINING.md).
+To propose a relationship or correction, open an issue and cite the book, edition, and precise
+location or another checkable source. See [MAINTAINING.md](MAINTAINING.md) to add books, validate,
+build, and release. [CITATION.cff](CITATION.cff) supplies citation metadata.
+
+The app's coordinate-only file keeps its existing schema and `qul-v4-hafs` word system. Its
+published pointer is [version.json](https://mushaf.ahmadjz.tech/datasets/mutashabihat/version.json).
+That service is separate from the portable GitHub downloads.
 
 ## Licence
 
-This project's own material is dedicated to the public domain under [CC0](LICENSE). CC0 does not apply to the cited books, QUL data, or any other third-party assets.
+Our relationship data, citations, editorial notes, and code are dedicated to the public domain
+under [CC0](LICENSE). **Tanzil Quran text is CC BY 3.0 with verbatim-only terms; it is not CC0.**
+Credit [Tanzil Project](https://tanzil.net), link to it, keep its notices with redistributed text,
+and do not change the Quran text. The portable JSON embeds the complete notices; each CSV row
+credits Tanzil and refers to [LICENSE-TANZIL.txt](export/LICENSE-TANZIL.txt), which must accompany
+redistributed CSVs. Source files retain their original notices; [provenance and hashes](third_party/tanzil/README.md)
+are included. Cited books and QUL assets are not relicensed by this project.
