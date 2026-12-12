@@ -7,8 +7,8 @@
       {
         "id": "owner",
         "type": "memorizer",
-        "ref": "The owner, a memorizer; recorded decisions in ahmadjz/grey-mushaf",
-        "locator": "docs/rulings.md at 9f36e066d0d1350d795ac8e8f3c125171113e626, R181-R183"
+        "ref": "A memorizer (the dataset maintainer)",
+        "locator": "Maintainer's memorization review"
       }
     ],
     "members": [
@@ -32,7 +32,7 @@
         "diff_source_ids": [
           "owner"
         ],
-        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+        "diff_evidence": "The memorizer explicitly named the contrast ما كسبت / ما عملت; highlight its second cell."
       },
       {
         "ayah": "2:141",
@@ -54,7 +54,7 @@
         "diff_source_ids": [
           "owner"
         ],
-        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+        "diff_evidence": "The memorizer explicitly named the contrast ما كسبت / ما عملت; highlight its second cell."
       },
       {
         "ayah": "2:281",
@@ -76,7 +76,7 @@
         "diff_source_ids": [
           "owner"
         ],
-        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+        "diff_evidence": "The memorizer explicitly named the contrast ما كسبت / ما عملت; highlight its second cell."
       },
       {
         "ayah": "2:286",
@@ -98,7 +98,7 @@
         "diff_source_ids": [
           "owner"
         ],
-        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+        "diff_evidence": "The memorizer explicitly named the contrast ما كسبت / ما عملت; highlight its second cell."
       },
       {
         "ayah": "3:25",
@@ -120,7 +120,7 @@
         "diff_source_ids": [
           "owner"
         ],
-        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+        "diff_evidence": "The memorizer explicitly named the contrast ما كسبت / ما عملت; highlight its second cell."
       },
       {
         "ayah": "3:161",
@@ -142,7 +142,7 @@
         "diff_source_ids": [
           "owner"
         ],
-        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+        "diff_evidence": "The memorizer explicitly named the contrast ما كسبت / ما عملت; highlight its second cell."
       },
       {
         "ayah": "14:51",
@@ -164,7 +164,7 @@
         "diff_source_ids": [
           "owner"
         ],
-        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+        "diff_evidence": "The memorizer explicitly named the contrast ما كسبت / ما عملت; highlight its second cell."
       },
       {
         "ayah": "3:30",
@@ -186,7 +186,7 @@
         "diff_source_ids": [
           "owner"
         ],
-        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+        "diff_evidence": "The memorizer explicitly named the contrast ما كسبت / ما عملت; highlight its second cell."
       },
       {
         "ayah": "16:111",
@@ -208,7 +208,7 @@
         "diff_source_ids": [
           "owner"
         ],
-        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+        "diff_evidence": "The memorizer explicitly named the contrast ما كسبت / ما عملت; highlight its second cell."
       },
       {
         "ayah": "39:70",
@@ -230,10 +230,10 @@
         "diff_source_ids": [
           "owner"
         ],
-        "diff_evidence": "R183 explicitly names the contrast ما كسبت / ما عملت; highlight its second cell."
+        "diff_evidence": "The memorizer explicitly named the contrast ما كسبت / ما عملت; highlight its second cell."
       }
     ],
-    "note": "First release: exactly the ten R183 ayahs, with the first ما عملت span in 3:30. Wider forms are excluded."
+    "note": "First release: exactly these ten ayahs, with the first ما عملت span in 3:30. Wider forms are excluded."
   },
   {
     "id": "durra-baqarah-adam-eating",

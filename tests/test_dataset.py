@@ -124,6 +124,6 @@ def test_seed_semantics_and_highlight_evidence():
             assert actual == phrases[member['ayah']]
             if ident == 'ma-kasabat-amilat':
                 assert member['diff'] == [[member['ranges'][0][1]] * 2]
-                assert member['diff_source_ids'] == ['owner'] and 'R183' in member['diff_evidence']
+                assert member['diff_source_ids'] == ['owner'] and 'ما كسبت / ما عملت' in member['diff_evidence']
             else:
                 assert 'diff' not in member
