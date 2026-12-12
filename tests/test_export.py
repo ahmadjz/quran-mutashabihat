@@ -118,11 +118,11 @@ def test_per_surah_tables_cover_combined_exactly(release):
         assert all(owners[row['entry_id']] == int(file.stem) for row in part)
         parts.extend(part)
     key = lambda r: (r['entry_id'], int(r['surah']), int(r['ayah']))
-    # Each file embeds notices in its own first row. Compare all other content.
-    def comparable(part):
+    def rows_without_file_specific_notices(part):
         return [{**row, 'text_source': row['text_source'].split('\n\n', 1)[0]}
                 for row in part]
-    assert sorted(comparable(parts), key=key) == sorted(comparable(combined), key=key)
+    assert sorted(rows_without_file_specific_notices(parts), key=key) == sorted(
+        rows_without_file_specific_notices(combined), key=key)
 
 
 def test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release):
@@ -181,7 +181,6 @@ def test_csv_roundtrip_disjoint_ranges_and_candidates(release, tmp_path):
 
 def test_clean_build_without_qul(release, tmp_path):
     path, _, _ = release
-    # Copy only public inputs/tools; no sibling Quran checkout, DB or network needed.
     checkout = tmp_path / 'checkout'
     for name in ('tools', 'data', 'third_party'):
         shutil.copytree(ROOT / name, checkout / name, ignore=shutil.ignore_patterns('__pycache__'))

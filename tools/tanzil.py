@@ -1,5 +1,3 @@
-"""Pinned, verbatim Tanzil text and its documented word-cell mapping."""
-
 from dataclasses import dataclass
 import hashlib
 from pathlib import Path
@@ -33,7 +31,6 @@ class Corpus:
 
 
 def word_tokens(ayah, text):
-    """Return exact tokens grouped into cells, without modifying source text."""
     tokens = [t for t in text.split() if not set(t) <= SIGNS]
     surah, number = map(int, ayah.split(':'))
     if number == 1 and surah not in (1, 9):

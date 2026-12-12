@@ -38,7 +38,6 @@ def test_exhaustive_6236_ayah_alignment():
     assert corpus.uthmani.keys() == corpus.plain.keys() == corpus.cells.keys()
     assert {int(k.split(':')[0]) for k in corpus.cells} == set(range(1, 115))
     for ayah, text in corpus.uthmani.items():
-        # Independent reference enumeration over the untouched pinned source.
         expected = [m.group() for m in re.finditer(r'\S+', text)
                     if not re.fullmatch('[ۖۗۘۙۚۛۜ۞۩]+', m.group())]
         surah, number = map(int, ayah.split(':'))

@@ -1,5 +1,3 @@
-"""Portable serializers. App serialization stays in dataset.py."""
-
 import copy
 import csv
 import io
@@ -15,6 +13,7 @@ TITLES = {'durra': 'درة التنزيل', 'burhan': 'البرهان', 'milak':
           'owner': 'Memorizer'}
 ATTRIBUTION = ('Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, '
                'CC BY 3.0, unchanged; see LICENSE-TANZIL.txt')
+CALC_NOTICE_FINAL_NEWLINE_GUARD = 'See LICENSE-TANZIL.txt.'
 
 
 def encode(value):
@@ -36,17 +35,14 @@ def ranges_text(ranges):
 
 
 def csv_bytes(rows, notices):
-    # Rows are shared by the combined/per-surah views; change only this file's copy.
-    rows = list(rows)
-    if rows:
-        # A closing reference keeps each notice's final newline inside the cell;
-        # Calc otherwise discards a newline at the very end of an imported cell.
-        rows[0] = {**rows[0], 'text_source': rows[0]['text_source'] + '\n\n' + notices
-                  + 'See LICENSE-TANZIL.txt.'}
+    file_rows = list(rows)
+    if file_rows:
+        file_rows[0] = {**file_rows[0], 'text_source': file_rows[0]['text_source'] + '\n\n' + notices
+                       + CALC_NOTICE_FINAL_NEWLINE_GUARD}
     stream = io.StringIO(newline='')
     writer = csv.DictWriter(stream, fieldnames=COLUMNS, lineterminator='\r\n')
     writer.writeheader()
-    writer.writerows(rows)
+    writer.writerows(file_rows)
     return stream.getvalue().encode('utf-8-sig')
 
 
@@ -98,7 +94,6 @@ def write(files, output):
         path = output / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(raw)
-    # Remove only obsolete generated tables, so removed entries cannot linger.
-    for path in (output / 'csv').glob('[0-9][0-9][0-9].csv'):
-        if str(path.relative_to(output)) not in files:
-            path.unlink()
+    for generated_table in (output / 'csv').glob('[0-9][0-9][0-9].csv'):
+        if str(generated_table.relative_to(output)) not in files:
+            generated_table.unlink()

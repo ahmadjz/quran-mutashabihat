@@ -1,5 +1,3 @@
-"""Optional application proof; ordinary CSV round-trip tests need no office suite."""
-
 import csv
 import io
 from pathlib import Path
@@ -13,10 +11,9 @@ from tools import dataset
 
 
 ROOT = Path(__file__).resolve().parents[1]
-# UTF-8, comma, double quote; C/D numeric, every other column text;
-# special-number/scientific-notation detection and formula import disabled.
-IMPORT_OPTIONS = ('44,34,76,1,1/2/2/2/3/1/4/1/5/2/6/2/7/2/8/2/9/2/10/2/11/2/12/2/13/2,'
-                  '1033,false,false,true,false,false,0,false,false,false')
+CSV_UTF8_TEXT_WITH_NUMERIC_SURAH_AYAH = (
+    '44,34,76,1,1/2/2/2/3/1/4/1/5/2/6/2/7/2/8/2/9/2/10/2/11/2/12/2/13/2,'
+    '1033,false,false,true,false,false,0,false,false,false')
 NS = {'table': 'urn:oasis:names:tc:opendocument:xmlns:table:1.0',
       'text': 'urn:oasis:names:tc:opendocument:xmlns:text:1.0',
       'office': 'urn:oasis:names:tc:opendocument:xmlns:office:1.0'}
@@ -24,7 +21,7 @@ NS = {'table': 'urn:oasis:names:tc:opendocument:xmlns:table:1.0',
 
 @pytest.mark.skipif(shutil.which('libreoffice') is None,
                     reason='LibreOffice not installed; run the documented import proof separately')
-def test_libreoffice_import_preserves_every_cell(tmp_path):
+def test_libreoffice_utf8_import_preserves_text_numeric_coordinates_and_no_formulas(tmp_path):
     dataset.build(dataset.load_entries(ROOT / 'data'), None, 7,
                   tmp_path / 'dist', tmp_path / 'export')
     source = tmp_path / 'export/mutashabihat.csv'
@@ -32,7 +29,7 @@ def test_libreoffice_import_preserves_every_cell(tmp_path):
     out = tmp_path / 'ods'
     result = subprocess.run([
         'libreoffice', f'-env:UserInstallation={(tmp_path / "profile").as_uri()}',
-        '--headless', f'--infilter=Text - txt - csv (StarCalc):{IMPORT_OPTIONS}',
+        '--headless', f'--infilter=Text - txt - csv (StarCalc):{CSV_UTF8_TEXT_WITH_NUMERIC_SURAH_AYAH}',
         '--convert-to', 'ods', '--outdir', str(out), str(source),
     ], capture_output=True, timeout=60)
     assert result.returncode == 0, (result.stdout, result.stderr)

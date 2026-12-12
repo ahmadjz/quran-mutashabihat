@@ -1,5 +1,10 @@
 # Quran mutashabihat
 
+Mutashabihat are Quran passages with similar wording that can be confused during memorization.
+This independently curated dataset gives 701 reviewed entries from three classical books and a
+memorizer, with Quran coordinates, full ayah text, selected words, and precise source citations.
+It is not exhaustive.
+
 ## Download
 
 - **[Download folder](export/)** — version **7** of the portable dataset, usable without QUL.
@@ -11,7 +16,6 @@
   ayahs, word IDs, exact selected tokens, citations, and evidence for differing-word claims.
 - **[GitHub releases](https://github.com/ahmadjz/quran-mutashabihat/releases)** — published versions
   attach the same JSON, combined CSV, schema, and [Tanzil notice](export/LICENSE-TANZIL.txt).
-  Publication of a checked-in version is a separate release step.
 
 The Quran text comes from [Tanzil Project](https://tanzil.net), Uthmani 1.1 and Simple Clean 1.1.
 Read the [licence split](#licence) before redistributing it.
@@ -48,16 +52,11 @@ such as `12:11` cannot turn into a spreadsheet time.
 
 The [field guide](docs/format.md) explains every column, the JSON format, and word numbering.
 
-## About the dataset
+## Coverage and review
 
-An independently curated dataset of Quran passages that a memorizer may confuse because of their
-similar wording. It records reviewed relationships from classical books and a memorizer, with
-Quran coordinates and precise citations. It is not exhaustive. The dataset is used by
+All entries are `verified`. This means that the cited inclusion and coordinates were reviewed;
+it does not mean that an independent scholar has endorsed the dataset. The dataset is used by
 [مصحف التثبيت (Thabit Mushaf)](https://mushaf.ahmadjz.tech/app).
-
-All 701 entries are `verified`. This means that the cited inclusion and coordinates were reviewed;
-it does not mean that an independent scholar has endorsed the dataset. New books are authored once
-in `data/`; one build updates both the app dataset and these portable downloads.
 
 | Source | Entries introduced | Total entries citing source |
 | --- | ---: | ---: |
@@ -93,6 +92,8 @@ Other references used for comparison and tooling:
 To propose a relationship or correction, open an issue and cite the book, edition, and precise
 location or another checkable source. See [MAINTAINING.md](MAINTAINING.md) to add books, validate,
 build, and release. [CITATION.cff](CITATION.cff) supplies citation metadata.
+New books are authored once in `data/`; one build updates both the app dataset and these portable
+downloads.
 
 The app's coordinate-only file keeps its existing schema and `qul-v4-hafs` word system. Its
 published pointer is [version.json](https://mushaf.ahmadjz.tech/datasets/mutashabihat/version.json).
