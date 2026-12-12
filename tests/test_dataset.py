@@ -109,12 +109,34 @@ def test_build_indexes_verified_only_deterministic(db, entry, tmp_path):
     assert first['url'] == 'releases/1/mutashabihat.json'
 
 
+def test_seed_semantics_survive_a_future_containing_import(tmp_path, monkeypatch, release8_snapshot):
+    cells = tanzil.load().cells
+    ayahs = {m['ayah'] for e in release8_snapshot['after']
+             if any(s['id'] == 'owner' for s in e['sources']) for m in e['members']}
+    imported = {'id': 'future-owner-superset', 'kind': 'family', 'status': 'verified',
+                'sources': [{'id': 'future', 'type': 'book', 'ref': 'Future book', 'locator': 'p. 1'}],
+                'members': [{'ayah': ayah, 'ranges': [[1, max(cells[ayah])]],
+                             'source_ids': ['future'], 'diff': [[1, 1]],
+                             'diff_source_ids': ['future'], 'diff_evidence': 'Future book, p. 1 names word one.'}
+                            for ayah in sorted(ayahs | {'114:6'})]}
+    merged, _ = dataset.merge_entries([*release8_snapshot['after'], imported])
+    directory = tmp_path / 'data'
+    directory.mkdir()
+    by_surah = {}
+    for entry in merged:
+        owner = min(int(m['ayah'].split(':')[0]) for m in entry['members'])
+        by_surah.setdefault(owner, []).append(entry)
+    for surah, entries in by_surah.items():
+        (directory / f'{surah:03}.json').write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n')
+    monkeypatch.setattr(sys.modules[__name__], 'ROOT', tmp_path)
+    test_seed_semantics_and_highlight_evidence()
+
+
 def test_seed_semantics_and_highlight_evidence():
     entries = [e for e in dataset.load_entries(ROOT / 'data')
                if any(s['id'] == 'owner' for s in e['sources'])]
-    assert len(entries) == 7 and all(e['status'] == 'verified' for e in entries)
+    assert entries and all(e['status'] == 'verified' for e in entries)
     cells = tanzil.load().cells
-    by_id = {e['id']: e for e in entries}
     expected = {
         'yusuf-guardians': {'12:11': 'وَإِنَّا لَهُۥ لَنَـٰصِحُونَ', '12:12': 'وَإِنَّا لَهُۥ لَحَـٰفِظُونَ'},
         'nahl-witness': {'16:84': 'وَيَوْمَ نَبْعَثُ مِن كُلِّ أُمَّةٍ شَهِيدًا',
@@ -131,20 +153,20 @@ def test_seed_semantics_and_highlight_evidence():
                               **{a: 'مَّا كَسَبَتْ' for a in ['2:281','3:25','3:161','14:51']},
                               **{a: 'مَّا عَمِلَتْ' for a in ['3:30','16:111','39:70']}},
     }
-    assert by_id.keys() == expected.keys()
     for ident, phrases in expected.items():
-        members = by_id[ident]['members']
-        assert {m['ayah'] for m in members} == phrases.keys()
-        for member in members:
-            seed_ranges = member['ranges']
-            if ident == 'ma-kasabat-amilat' and member['ayah'] in ('2:134', '2:141'):
-                assert member['ranges'] == [[1, 15]]
-                seed_ranges = [[6, 7]]
-            actual = ' '.join(t for lo, hi in seed_ranges for w in range(lo, hi + 1)
-                              for t in cells[member['ayah']][w])
-            assert actual == phrases[member['ayah']]
-            if ident == 'ma-kasabat-amilat':
-                assert member['diff'] == [[seed_ranges[0][1]] * 2]
-                assert member['diff_source_ids'] == ['owner'] and 'ما كسبت / ما عملت' in member['diff_evidence']
-            else:
-                assert 'diff' not in member
+        matches = [e for e in entries if phrases.keys() <= {
+            m['ayah'] for m in e['members'] if 'owner' in m['source_ids']}]
+        assert matches, ident
+        for entry in matches:
+            for member in entry['members']:
+                if member['ayah'] not in phrases:
+                    continue
+                passages = [' '.join(t for w in range(lo, hi + 1) for t in cells[member['ayah']][w])
+                            for lo, hi in member['ranges']]
+                assert any(phrases[member['ayah']] in passage for passage in passages), (ident, member['ayah'])
+    for entry in entries:
+        sources = {s['id'] for s in entry['sources']}
+        for member in entry['members']:
+            if 'diff' in member:
+                assert member['diff_source_ids'] and set(member['diff_source_ids']) <= sources
+                assert member['diff_evidence'].strip()

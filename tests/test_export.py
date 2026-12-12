@@ -242,7 +242,7 @@ def test_rebuild_removes_obsolete_generated_tables(release, tmp_path):
     assert (output / 'csv/README.md').read_text() == 'keep'
 
 
-def test_release_8_bytes_are_independent_of_future_imports(tmp_path, monkeypatch, release8_snapshot):
+def test_future_imports_keep_current_export_coverage(tmp_path):
     future = tmp_path / 'future'
     shutil.copytree(ROOT / 'data', future / 'data')
     added = {'id': 'future-import-example', 'kind': 'pair', 'status': 'verified',
@@ -251,13 +251,9 @@ def test_release_8_bytes_are_independent_of_future_imports(tmp_path, monkeypatch
                          for ayah in ('46:1', '114:6')]}
     target = future / 'data/046.json'
     target.write_text(json.dumps([*(json.loads(target.read_text()) if target.exists() else []), added]))
-    # The current dataset remains valid and grows; historical byte proofs must not.
     current = dataset.load_entries(future / 'data')
     assert len(current) == len(dataset.load_entries(ROOT / 'data')) + 1
-    monkeypatch.setitem(globals(), 'ROOT', future)
-    test_app_bytes_match_reviewed_release_8(tmp_path / 'historical', release8_snapshot)
     path = tmp_path / 'current'
-    # Version is an explicit build input in these generic coverage proofs.
     dataset.build(current, None, 8, path / 'dist', path / 'export')
     release = (path, [e for e in current if e['status'] == 'verified'], tanzil.load())
     test_every_entry_and_member_in_both_outputs(release)

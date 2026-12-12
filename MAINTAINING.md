@@ -2,9 +2,9 @@
 
 ## Provenance decisions
 
-The seven seed entries are the maintainer's examples and are sourced from the maintainer as a memorizer. They cover Yusuf 12:11/12:12; Nahl 16:84/16:89 and 16:89/16:102; 16:127/27:70; the ten-place ما كسبت / ما عملت family; and the two separate Anfal groups (8:15,20,24,27,29,45 and 8:64,65,70). The provenance and inclusion choices are documented in [the maintainer's recorded decisions](https://github.com/ahmadjz/grey-mushaf/blob/9f36e066d0d1350d795ac8e8f3c125171113e626/docs/rulings.md).
+The seven original seed groups are the maintainer's examples and are sourced from the maintainer as a memorizer. They cover Yusuf 12:11/12:12; Nahl 16:84/16:89 and 16:89/16:102; 16:127/27:70; the ten-place ما كسبت / ما عملت family; and the two separate Anfal groups (8:15,20,24,27,29,45 and 8:64,65,70). The provenance and inclusion choices are documented in [the maintainer's recorded decisions](https://github.com/ahmadjz/grey-mushaf/blob/9f36e066d0d1350d795ac8e8f3c125171113e626/docs/rulings.md).
 
-`verified` means the cited inclusion and coordinates were reviewed, not that an independent scholar has endorsed this dataset. Source references are attached to every member. Among the seeds, only the ما كسبت / ما عملت family has a source that explicitly names the differing terms, so only that family's differing terms carry `diff`, with `diff_source_ids` and `diff_evidence`. The other seeds intentionally assert no differing-word highlights. Adding a highlight requires its own source evidence; coordinate validation alone is insufficient.
+`verified` means the cited inclusion and coordinates were reviewed, not that an independent scholar has endorsed this dataset. Source references are attached to every member. The original seed source explicitly names differing terms only for the ما كسبت / ما عملت family. Later imports may merge seeds into larger entries, extend their ranges and add differing-word highlights with their own `diff_source_ids` and `diff_evidence`. Every seed phrase must remain covered. Adding a highlight requires its own source evidence; coordinate validation alone is insufficient.
 
 ## Format and authoring
 
@@ -46,15 +46,17 @@ python3 "$V7_PROOF/source/tools/dataset.py" build --version 7 --output "$V7_PROO
 ```
 
 Use the historical tooling as well as data: current strict validation rejects the
-unconsolidated v7 relationships. Then run the app compatibility proof from the
-grey-mushaf `app/` directory, with Flutter on PATH and `V7_PROOF` still set:
+unconsolidated v7 relationships. Set `MUTASHABIHAT_DIST` to the frozen v8 build's
+`dist/`, and `MUTASHABIHAT_V7_DIST` to the v7 build above. These two releases are
+historical fixtures, independent of the current release. Then run the app compatibility
+proof from the grey-mushaf `app/` directory, with Flutter on PATH and `V7_PROOF` still set:
 
 ```sh
-MUTASHABIHAT_DIST=/absolute/quran-mutashabihat/dist MUTASHABIHAT_V7_DIST="$V7_PROOF/dist" heavy flutter test --concurrency=2 ../../quran-mutashabihat/tests/app_payload_test.dart
+MUTASHABIHAT_DIST=/absolute/frozen-v8/dist MUTASHABIHAT_V7_DIST="$V7_PROOF/dist" heavy flutter test --concurrency=2 ../../quran-mutashabihat/tests/app_payload_test.dart
 ```
 
-This seeds the app cache with the real v7 manifest and 701-entry payload, upgrades to
-the exact generated v8 manifest and 546-entry payload, and checks that retired ids
+This seeds the app cache with the frozen v7 manifest and payload, upgrades to
+the frozen v8 manifest and payload, and checks that retired ids
 disappear from entries and indexes. It also checks all cells, rejects a forged index,
 and proves cached v8 restart.
 
@@ -63,12 +65,12 @@ and proves cached v8 restart.
 Python 3.11+ on Linux. Install `requirements-dev.txt` in a virtual environment, or use the
 commands below with [uv](https://docs.astral.sh/uv/). A public checkout includes all inputs needed
 for validation and both builds. It needs no QUL DB, account, or downloaded text at build time.
-Run commands from the repository root:
+Run commands from the repository root, with `N` set to the next positive integer release version:
 
 ```sh
 uv run --no-project --with jsonschema python3 tools/dataset.py validate
 uv run --no-project --with pytest --with jsonschema python3 -m pytest -q tests/
-uv run --no-project --with jsonschema python3 tools/dataset.py build --version 8
+uv run --no-project --with jsonschema python3 tools/dataset.py build --version "$N"
 ```
 
 The build checks both [pinned Tanzil files](third_party/tanzil/README.md) by SHA-256, then validates
@@ -90,7 +92,8 @@ GitHub documents its [512 KB rendering limit](https://docs.github.com/en/reposit
 
 Schema compatibility and release version are separate. Bump the positive integer release version
 for changed data or portable release bytes; never reuse a version for different bytes. Update
-the README version and `CITATION.cff`, rebuild, and commit all generated export files. Adding a
+the README version, counts and per-book source table, plus `CITATION.cff`, rebuild,
+and commit all generated export files. Adding a
 book requires editing `data/` once: add precise citations and member source IDs, add differing-word
 evidence only where supported, then validate/build both outputs together.
 
@@ -139,16 +142,16 @@ README instructions cover interactive Excel, Google Sheets, and LibreOffice impo
 
 ## GitHub release after the closing gate
 
-The reviewed release commit and its `v7` tag must first be available remotely through the
+The reviewed release commit and its `vN` tag must first be available remotely through the
 authorized release process. The writer does not push or publish. After the closing gate, an
 authorized releaser writes the release notes to a file and attaches exactly these four assets:
 
 ```sh
-gh release create v7 \
+gh release create "v$N" \
   --repo ahmadjz/quran-mutashabihat \
   --verify-tag \
-  --title 'Release 7' \
-  --notes-file /path/to/release-7-notes.md \
+  --title "Release $N" \
+  --notes-file /path/to/release-notes.md \
   export/mutashabihat.json \
   export/mutashabihat.csv \
   export/schema.json \
@@ -156,7 +159,7 @@ gh release create v7 \
 ```
 
 `--verify-tag` refuses automatic tag creation against an unintended commit. If the release already
-exists, use `gh release upload v7 --repo ahmadjz/quran-mutashabihat` with the same four paths.
+exists, use `gh release upload "v$N" --repo ahmadjz/quran-mutashabihat` with the same four paths.
 Do not overwrite existing assets with different bytes. Per-surah tables stay in the tagged repo.
 See the CLI [create](https://cli.github.com/manual/gh_release_create) and
 [upload](https://cli.github.com/manual/gh_release_upload) documentation. Download the attached
@@ -166,11 +169,12 @@ assets to a temporary directory and compare their hashes with the committed file
 
 First provision `/srv/mushaf.ahmadjz.tech/web/mutashabihat` and deploy the explicit PocketBase JSON hooks from grey-mushaf. This uses the existing web bind mount; only `pocketbase-mushaf` is restarted. Dataset updates need no hook restart.
 
+VPS writes require the closing gate and explicit publication authorization.
+
 ```sh
 python3 tools/publish.py dist --local /absolute/existing/test-directory
-# VPS writes are gated and must be explicitly authorized:
 python3 tools/publish.py dist --after-gate
-python3 tools/check_live.py --base https://mushaf.ahmadjz.tech/datasets/mutashabihat/ --artifacts dist --old-version 6 --smoke-vps
+python3 tools/check_live.py --base https://mushaf.ahmadjz.tech/datasets/mutashabihat/ --artifacts dist --old-version "$((N-1))" --smoke-vps
 ```
 
 Public base: `https://mushaf.ahmadjz.tech/datasets/mutashabihat/`. `version.json` is served with `no-store`; its `url` identifies `releases/<version>/mutashabihat.json`, served immutably. Public GET/HEAD use JSON MIME. No staging files or neighbouring web/private assets are routed publicly.

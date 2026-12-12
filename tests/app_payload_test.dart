@@ -1,5 +1,3 @@
-// Run from grey-mushaf/app with MUTASHABIHAT_DIST pointing at v8 dist/ and
-// MUTASHABIHAT_V7_DIST pointing at a v7 build of the frozen 8d9ed2c checkout.
 import 'dart:convert';
 import 'dart:io';
 

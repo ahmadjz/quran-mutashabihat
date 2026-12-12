@@ -251,12 +251,6 @@ def combine_entries(target, contributors, aliases):
 
 
 def merge_entries(entries, words=None, *, corpus=None):
-    """Losslessly consolidate compatible equal/contained ayah sets without mutating input.
-
-    Equal sets retain the lexical minimum ID. Maximal sets are the fixpoint of
-    smallest-first containment merging. Collect original contributions once per
-    final target so chains, diamonds and multiple targets cannot lose evidence.
-    """
     corpus = tanzil.load() if corpus is None else corpus
     cells = validation_cells(corpus, words)
     _validate_entries(entries, cells, relationships=False)
