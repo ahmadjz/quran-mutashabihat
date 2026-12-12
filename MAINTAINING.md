@@ -33,14 +33,30 @@ include direct child/target operations, final targets, source aliases, status/ki
 partial overlaps sharing at least two ayahs before and after consolidation. Partial overlaps
 are not merged. The release-8 migration is [recorded here](reports/merge-release-8.json).
 
-App compatibility proof (from the grey-mushaf `app/` directory, with Flutter on PATH):
+Prepare the frozen v7 cache fixture from this repository's root, using Python with
+`jsonschema` installed. Keep the proof directory under grey-mushaf's ignored
+`docs/runs/shots/`, so the source snapshot and cache payload survive between runs:
 
 ```sh
-MUTASHABIHAT_DIST=/absolute/quran-mutashabihat/dist heavy flutter test --concurrency=2 ../../quran-mutashabihat/tests/app_payload_test.dart
+V7_PROOF=/absolute/grey-mushaf/docs/runs/shots/merge-v7-proof
+mkdir -p "$V7_PROOF/source"
+git archive 8d9ed2c tools data third_party schema.json export/schema.json > "$V7_PROOF/source.tar"
+tar -xf "$V7_PROOF/source.tar" -C "$V7_PROOF/source"
+python3 "$V7_PROOF/source/tools/dataset.py" build --version 7 --output "$V7_PROOF/dist" --export-output "$V7_PROOF/export"
 ```
 
-This loads the exact generated version-8 manifest and payload through the app repository, checks
-all indexes/cells, rejects a forged index, and proves cached restart with 546 entries.
+Use the historical tooling as well as data: current strict validation rejects the
+unconsolidated v7 relationships. Then run the app compatibility proof from the
+grey-mushaf `app/` directory, with Flutter on PATH and `V7_PROOF` still set:
+
+```sh
+MUTASHABIHAT_DIST=/absolute/quran-mutashabihat/dist MUTASHABIHAT_V7_DIST="$V7_PROOF/dist" heavy flutter test --concurrency=2 ../../quran-mutashabihat/tests/app_payload_test.dart
+```
+
+This seeds the app cache with the real v7 manifest and 701-entry payload, upgrades to
+the exact generated v8 manifest and 546-entry payload, and checks that retired ids
+disappear from entries and indexes. It also checks all cells, rejects a forged index,
+and proves cached v8 restart.
 
 ## Validate and build
 

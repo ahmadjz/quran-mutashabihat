@@ -1,3 +1,4 @@
+import copy
 import csv
 import io
 from pathlib import Path
@@ -21,8 +22,18 @@ NS = {'table': 'urn:oasis:names:tc:opendocument:xmlns:table:1.0',
 
 @pytest.mark.skipif(shutil.which('libreoffice') is None,
                     reason='LibreOffice not installed; run the documented import proof separately')
-def test_libreoffice_utf8_import_preserves_text_numeric_coordinates_and_no_formulas(tmp_path):
-    dataset.build(dataset.load_entries(ROOT / 'data'), None, 8,
+@pytest.mark.parametrize('future_import', [False, True], ids=['current-data', 'future-entry'])
+def test_libreoffice_utf8_import_preserves_text_numeric_coordinates_and_no_formulas(tmp_path, future_import):
+    entries = dataset.load_entries(ROOT / 'data')
+    if future_import:
+        added = {'id': 'spreadsheet-future-verified', 'kind': 'pair', 'status': 'verified',
+                 'sources': [{'id': 'future', 'type': 'book', 'ref': 'Future book', 'locator': 'p. 1'}],
+                 'members': [{'ayah': ayah, 'ranges': [[1, 1]], 'source_ids': ['future']}
+                             for ayah in ('46:1', '114:6')]}
+        candidate = copy.deepcopy(added)
+        candidate.update(id='spreadsheet-future-candidate', status='candidate')
+        entries.extend([added, candidate])
+    dataset.build(entries, None, 8,
                   tmp_path / 'dist', tmp_path / 'export')
     source = tmp_path / 'export/mutashabihat.csv'
     expected = list(csv.reader(io.StringIO(source.read_text(encoding='utf-8-sig'), newline='')))
@@ -47,9 +58,12 @@ def test_libreoffice_utf8_import_preserves_text_numeric_coordinates_and_no_formu
             if len(cells) == 13:
                 break
         actual.append(cells)
-    assert len(actual) == len(expected) == 1722
+    expected_rows = 1 + sum(len(entry['members']) for entry in entries if entry['status'] == 'verified')
+    assert len(actual) == len(expected) == expected_rows
     for index, (got, want) in enumerate(zip(actual, expected)):
         assert [text for text, _ in got] == want, index
         if index:
             assert got[2][1] == got[3][1] == 'float'
             assert all(kind in ('string', None) for col, (_, kind) in enumerate(got) if col not in (2, 3))
+    print(f'SPREADSHEET_PROOF future_import={future_import} rows={expected_rows} '
+          'content_types_no_formulas=passed')
