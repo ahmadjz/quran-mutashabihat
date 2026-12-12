@@ -5,7 +5,7 @@ title: "Quran mutashabihat"
 authors:
   - family-names: "Zabadneh"
     given-names: "Ahmad Jumaa"
-version: "8"
+version: "9"
 repository-code: "https://github.com/ahmadjz/quran-mutashabihat"
 url: "https://github.com/ahmadjz/quran-mutashabihat"
 abstract: >-
@@ -21,3 +21,17 @@ references:
     version: "1.1"
     url: "https://tanzil.net"
     license: CC-BY-3.0
+  - type: book
+    title: "كشف المعاني في المتشابه من المثاني"
+    authors:
+      - family-names: "ابن جماعة"
+        given-names: "بدر الدين محمد بن إبراهيم"
+    editors:
+      - family-names: "خلف"
+        given-names: "عبد الجواد"
+    publisher:
+      name: "دار الوفاء"
+      city: "المنصورة"
+    edition: "الطبعة الأولى، 1410هـ / 1990م"
+    year: 1990
+    url: "https://shamela.ws/book/1403"

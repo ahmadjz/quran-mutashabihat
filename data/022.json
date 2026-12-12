@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 181, items 321, 322; Shamela 3580 page 119"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 921-925; Shamela 1340 page 906-910"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 181, items 321, 322; Shamela 3580 page 119"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 261–262، مسألة 286؛ Shamela 1403 page 180–181",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 921 (Shamela 1340 page 906): the author names the added min gham in the Hajj passage."
+        "diff_evidence": "[durra] Vol. 1, p. 921 (Shamela 1340 page 906): the author names the added min gham in the Hajj passage.\n\n[kashf-al-maani] ص 261–262 (Shamela 1403 page 180): نص على زيادة من غم في الحج دون السجدة."
       },
       {
         "ayah": "32:20",
@@ -57,12 +65,14 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       }
-    ]
+    ],
+    "note": "زيادة من غم تلائم تفصيل العذاب في الحج."
   },
   {
     "id": "durra-hajj-towns-destroyed-respite",
@@ -70,16 +80,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 182, item 326; Shamela 3580 page 120"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 926-927; Shamela 1340 page 911-912"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 182, item 326; Shamela 3580 page 120"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 263–264، مسألة 289؛ Shamela 1403 page 182–183",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -98,20 +114,26 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
+          [
+            1,
+            1
+          ],
           [
             4,
             4
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 926 (Shamela 1340 page 911): the author explicitly contrasts ahlaknaha with amlaytu laha."
+        "diff_evidence": "[durra] Vol. 1, p. 926 (Shamela 1340 page 911): the author explicitly contrasts ahlaknaha with amlaytu laha.\n\n[kashf-al-maani] ص 263–264 (Shamela 1403 page 182): قابل فكأين بوكأين وأهلكناها بأمليت لها."
       },
       {
         "ayah": "22:48",
@@ -122,22 +144,29 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
+          [
+            1,
+            1
+          ],
           [
             4,
             5
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 926 (Shamela 1340 page 911): the author explicitly contrasts ahlaknaha with amlaytu laha."
+        "diff_evidence": "[durra] Vol. 1, p. 926 (Shamela 1340 page 911): the author explicitly contrasts ahlaknaha with amlaytu laha.\n\n[kashf-al-maani] ص 263–264 (Shamela 1403 page 182): قابل فكأين بوكأين وأهلكناها بأمليت لها."
       }
-    ]
+    ],
+    "note": "علل الفاء بتفسير النكير والواو بالعطف، والإهلاك والإملاء بحسب السابق."
   },
   {
     "id": "durra-hajj-believers-reward",
@@ -149,6 +178,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 928-929; Shamela 1340 page 913-914"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 264، مسألة 290؛ Shamela 1403 page 183",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -168,6 +203,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -177,9 +213,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 928 (Shamela 1340 page 913): the author contrasts the promise of forgiveness and generous provision with being in gardens of bliss."
+        "diff_evidence": "[durra] Vol. 1, p. 928 (Shamela 1340 page 913): the author contrasts the promise of forgiveness and generous provision with being in gardens of bliss.\n\n[kashf-al-maani] ص 264 (Shamela 1403 page 183): قابل لهم مغفرة ورزق كريم بفي جنات النعيم."
       },
       {
         "ayah": "22:56",
@@ -191,6 +228,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -200,11 +238,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 928 (Shamela 1340 page 913): the author contrasts the promise of forgiveness and generous provision with being in gardens of bliss."
+        "diff_evidence": "[durra] Vol. 1, p. 928 (Shamela 1340 page 913): the author contrasts the promise of forgiveness and generous provision with being in gardens of bliss.\n\n[kashf-al-maani] ص 264 (Shamela 1403 page 183): قابل لهم مغفرة ورزق كريم بفي جنات النعيم."
       }
-    ]
+    ],
+    "note": "يربط الجزاء الأول بسياق الإنذار في الدنيا والثاني بسياق القيامة."
   },
   {
     "id": "durra-sajdah-day-measure",
@@ -224,6 +264,18 @@
         "locator": "vol. 1, pp. 1060-1064; Shamela 1340 page 1045-1049"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 363، مسألة 446؛ Shamela 1403 page 282؛ بيان الإحالة: ص 297–298 (Shamela 1403 page 216–217)، مسألة 345",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-e7596c954f1f",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 297–298، مسألة 345؛ Shamela 1403 page 216–217",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -241,6 +293,8 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-e7596c954f1f",
           "milak"
         ],
         "diff": [
@@ -252,19 +306,21 @@
         "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "Vol. 1, p. 1060 (Shamela 1340 page 1045): The author explicitly compares a thousand years with fifty thousand years, also naming the thousand-year measure in Hajj."
+        "diff_evidence": "[durra] Vol. 1, p. 1060 (Shamela 1340 page 1045): The author explicitly compares a thousand years with fifty thousand years, also naming the thousand-year measure in Hajj."
       },
       {
         "ayah": "32:5",
         "ranges": [
           [
-            10,
+            7,
             17
           ]
         ],
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-e7596c954f1f",
           "milak"
         ],
         "diff": [
@@ -282,13 +338,15 @@
         "ayah": "70:4",
         "ranges": [
           [
-            5,
+            1,
             11
           ]
         ],
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-e7596c954f1f",
           "milak"
         ],
         "diff": [
@@ -299,11 +357,14 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-e7596c954f1f"
         ],
-        "diff_evidence": "[burhan] P. 204-205 (Shamela 3580 page 142-143), item 396: The author distinguishes one thousand years from fifty thousand years; only the additional khamsina cell differs.\n\n[durra] Vol. 1, p. 1060 (Shamela 1340 page 1045): The author explicitly compares a thousand years with fifty thousand years, also naming the thousand-year measure in Hajj."
+        "diff_evidence": "[burhan] P. 204-205 (Shamela 3580 page 142-143), item 396: The author distinguishes one thousand years from fifty thousand years; only the additional khamsina cell differs.\n\n[durra] Vol. 1, p. 1060 (Shamela 1340 page 1045): The author explicitly compares a thousand years with fifty thousand years, also naming the thousand-year measure in Hajj.\n\n[kashf-al-maani-e7596c954f1f] يقابل مقدار ألف سنة بخمسين ألف سنة؛ خمسين هي الزيادة العددية، وألف وسنة مشتركتان. الكلام عن سياق الحج يفسر المقدار ولا يعالج الكاف بوصفها فرقا لفظيا. (ص 297–298، Shamela 1403 page 216–217).\n\n[kashf-al-maani] ص 363 (Shamela 1403 page 282). خمسين هي الزيادة في مقدار اليوم على ألف سنة المعروضة في سؤال الإحالة، ص 297–298 (Shamela 1403 page 216–217)."
       }
-    ]
+    ],
+    "note": "يحيل إلى مسألة السجدة 345 التي تقارن السجدة والحج والمعارج، وتفرق بين عروج الملك ومقدار العذاب ويوم القيامة.\n\nيفرق بين يوم عروج الأمر واليوم في سياق العذاب ويوم القيامة، ويسوق وجها آخر مع التحفظ عليه."
   },
   {
     "id": "burhan-hajj-disputing-without-knowledge",
@@ -446,6 +507,18 @@
         "locator": "vol. 1, pp. 932-933; Shamela 1340 page 917-918"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 264–265، مسألة 291؛ Shamela 1403 page 183–184",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-8fc044cd74fc",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 296، مسألة 343؛ Shamela 1403 page 215",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -470,6 +543,8 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-8fc044cd74fc",
           "milak"
         ],
         "diff": [
@@ -480,9 +555,11 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-8fc044cd74fc"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, pp. 182-183, item 327: The author names the extra pronoun in the falsehood clause and the emphatic lam in the rich and praiseworthy clause.\n\n[durra] Vol. 1, pp. 930-931 (Shamela 1340 pages 915-916): the author names the added emphatic huwa before al-batil in Hajj."
+        "diff_evidence": "[burhan] Al-Karmani, pp. 182-183, item 327: The author names the extra pronoun in the falsehood clause and the emphatic lam in the rich and praiseworthy clause.\n\n[durra] Vol. 1, pp. 930-931 (Shamela 1340 pages 915-916): the author names the added emphatic huwa before al-batil in Hajj.\n\n[kashf-al-maani-8fc044cd74fc] الإحالة إلى مسألة 291 في ص 264–265، Shamela 1403 page 183–184، تعيّن هو الزائدة قبل الباطل في الحج. (ص 296، Shamela 1403 page 215).\n\n[kashf-al-maani] ص 264–265 (Shamela 1403 page 183): نص على زيادة هو قبل الباطل في الحج."
       },
       {
         "ayah": "22:64",
@@ -495,6 +572,7 @@
         "source_ids": [
           "burhan",
           "durra-9edaf65fa437",
+          "kashf-al-maani",
           "milak-4b54bc6b26a5"
         ],
         "diff": [
@@ -524,6 +602,7 @@
         "source_ids": [
           "burhan",
           "durra-9edaf65fa437",
+          "kashf-al-maani",
           "milak-4b54bc6b26a5"
         ],
         "diff": [
@@ -549,11 +628,13 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-8fc044cd74fc",
           "milak"
         ]
       }
     ],
-    "note": "Discussion 5 combines its two questions about the same pair. Attached particles occupy their entire app cells."
+    "note": "Discussion 5 combines its two questions about the same pair. Attached particles occupy their entire app cells.\n\nإحالة مستقلة إلى مسألة الحج 291؛ تحقق نصها وجوابها في ص 264–265، Shamela 1403 pages 183–184.\n\nزيادة هو توافق توكيد الجمل السابقة في الحج.\n\nقابل المؤلف بين خاتمتي الحج ولقمان استشهادا لاختلاف سياق التوكيد. لفظ لقمان في نقل ص 265 يزيد اللام ويقف عند الغني، والآية معينة بالسورة والسياق ومثبتة هنا بألفاظ المصحف. كلام الحاشية عن ترتيب الآيتين للمحقق."
   },
   {
     "id": "milak-hajj-creation-stages",
@@ -849,5 +930,141 @@
       }
     ],
     "note": "Hajj 22:42-44 is an explicit additional comparison in the objection and answer. General references to the long prophet narratives in Araf, Hud and Shuara do not define additional phrase members."
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "22:34",
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_evidence": "ص 262 (Shamela 1403 page 181): نص على الواو في ولكل دون لكل.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "22:67",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "الأولى معطوفة على ذكر الحج والمناسك والثانية ابتدائية.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 262، مسألة 287؛ Shamela 1403 page 181",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-815d53dc34c30a44f475a0956a37a4fe"
+  },
+  {
+    "kind": "family",
+    "members": [
+      {
+        "ayah": "22:5",
+        "diff": [
+          [
+            12,
+            12
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_evidence": "في صيغ الخلق من مادة يسمّي الطين والتراب والصلصال لأصل آدم والنطفة لذريته؛ هذه أسماء المواد، والصفات والروابط باقية في نطاق العبارة. (ص 306–307، Shamela 1403 page 225–226).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            9,
+            15
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "37:11",
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_evidence": "في صيغ الخلق من مادة يسمّي الطين والتراب والصلصال لأصل آدم والنطفة لذريته؛ هذه أسماء المواد، والصفات والروابط باقية في نطاق العبارة. (ص 306–307، Shamela 1403 page 225–226).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            8,
+            12
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "55:14",
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_evidence": "في صيغ الخلق من مادة يسمّي الطين والتراب والصلصال لأصل آدم والنطفة لذريته؛ هذه أسماء المواد، والصفات والروابط باقية في نطاق العبارة. (ص 306–307، Shamela 1403 page 225–226).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "المواضع الثلاثة المتعينة: الطين اللازب والتراب ثم النطفة والصلصال. يفسر اختلاف أصل آدم وذريته.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 306–307، مسألة 357؛ Shamela 1403 page 225–226",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-e5ff2cde87aac9b6406e2e7f06334a05"
   }
 ]

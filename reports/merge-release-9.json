@@ -1,0 +1,5122 @@
+{
+  "after": {
+    "entries": 591,
+    "identical_sets": 0,
+    "members": 1837,
+    "mergeable_pairs": 0,
+    "strict_subsets": 0
+  },
+  "before": {
+    "entries": 881,
+    "identical_sets": 216,
+    "members": 2546,
+    "mergeable_pairs": 345,
+    "strict_subsets": 129
+  },
+  "import_evidence": {
+    "batches/1/checked.json": {
+      "kashf-al-maani-p11-m23": [
+        "durra-baqarah-adam-eating"
+      ],
+      "kashf-al-maani-p12-m24": [
+        "milak-baqarah-descent-enmity"
+      ],
+      "kashf-al-maani-p13-m27": [
+        "burhan-baqarah-reminder-and-day-repeated"
+      ],
+      "kashf-al-maani-p14-m28": [
+        "burhan-baqarah-slaughter-conjunction"
+      ],
+      "kashf-al-maani-p15-m29": [
+        "burhan-baqarah-village-and-changed-command"
+      ],
+      "kashf-al-maani-p16-m30": [
+        "burhan-baqarah-village-and-changed-command"
+      ],
+      "kashf-al-maani-p17-m31": [
+        "burhan-baqarah-water-from-rock"
+      ],
+      "kashf-al-maani-p18-m33": [
+        "durra-baqarah-killing-prophets"
+      ],
+      "kashf-al-maani-p19-m34": [
+        "durra-baqarah-religious-groups"
+      ],
+      "kashf-al-maani-p21-m39": [
+        "durra-baqarah-numbered-days"
+      ],
+      "kashf-al-maani-p22-m40": [
+        "durra-baqarah-wishing-death"
+      ],
+      "kashf-al-maani-p23-m41": [
+        "burhan-al-imran-true-guidance"
+      ],
+      "kashf-al-maani-p23-m42": [
+        "burhan-baqarah-knowledge-received"
+      ],
+      "kashf-al-maani-p24-m43": [
+        "durra-baqarah-secure-city"
+      ],
+      "kashf-al-maani-p25-m44": [
+        "kashf-al-maani-acf95d8b7c634a22b2d09cd8cf991126"
+      ],
+      "kashf-al-maani-p25-m45": [
+        "ma-kasabat-amilat"
+      ],
+      "kashf-al-maani-p26-m46": [
+        "durra-baqarah-revealed-faith"
+      ],
+      "kashf-al-maani-p27-m47": [
+        "durra-baqarah-revealed-faith"
+      ],
+      "kashf-al-maani-p27-m48": [
+        "durra-baqarah-qiblah-direction"
+      ],
+      "kashf-al-maani-p28-m49": [
+        "burhan-baqarah-fathers-found"
+      ],
+      "kashf-al-maani-p29-m50": [
+        "durra-baqarah-dedicated-offering"
+      ],
+      "kashf-al-maani-p3-m3": [
+        "burhan-fatiha-mercy-repeated"
+      ],
+      "kashf-al-maani-p30-m51": [
+        "durra-baqarah-dedicated-offering"
+      ],
+      "kashf-al-maani-p31-m52": [
+        "milak-baqarah-concealment-recompense"
+      ],
+      "kashf-al-maani-p31-m53": [
+        "durra-baqarah-divine-limits"
+      ],
+      "kashf-al-maani-p32-q-qaatiluhum": [
+        "durra-baqarah-religion-for-allah"
+      ],
+      "kashf-al-maani-p33-m56": [
+        "durra-baqarah-exhortation"
+      ],
+      "kashf-al-maani-p34-m57": [
+        "durra-baqarah-supposed-entry"
+      ],
+      "kashf-al-maani-p35-m58": [
+        "durra-baqarah-lawful-conduct"
+      ],
+      "kashf-al-maani-p35-m59": [
+        "kashf-al-maani-86391e72f1d6cb2ba16a5173a3ca7e3a"
+      ],
+      "kashf-al-maani-p39-m65": [
+        "kashf-al-maani-d4edde2f2f52894d9452d667050c2323"
+      ],
+      "kashf-al-maani-p39-q-la-yaqdirun": [
+        "burhan-ibrahim-earnings-order"
+      ],
+      "kashf-al-maani-p7-m12": [
+        "kashf-al-maani-c44d0646305f1e0fb4d8881c0b3c724e"
+      ],
+      "kashf-al-maani-p7-m13": [
+        "burhan-baqarah-equal-warning"
+      ],
+      "kashf-al-maani-p9-m20": [
+        "burhan-yunus-challenge-helpers"
+      ]
+    },
+    "batches/2/checked.json": {
+      "kashf-al-maani-p41-m66": [
+        "ma-kasabat-amilat"
+      ],
+      "kashf-al-maani-p42-m67": [
+        "burhan-baqarah-forgiving-punishing-order"
+      ],
+      "kashf-al-maani-p42-m68": [
+        "kashf-al-maani-aadf095c833926f7fcd5b7d9187fe74f"
+      ],
+      "kashf-al-maani-p43-m69": [
+        "durra-al-imran-unfailing-promise"
+      ],
+      "kashf-al-maani-p44-m70": [
+        "durra-al-imran-pharaoh-signs"
+      ],
+      "kashf-al-maani-p46-m72": [
+        "burhan-al-imran-divine-warning"
+      ],
+      "kashf-al-maani-p46-m74": [
+        "burhan-al-imran-old-age-barren-wife"
+      ],
+      "kashf-al-maani-p47-m75": [
+        "burhan-al-imran-mary-child"
+      ],
+      "kashf-al-maani-p47-m76": [
+        "durra-al-imran-clay-birds"
+      ],
+      "kashf-al-maani-p48-m77": [
+        "durra-al-imran-my-lord"
+      ],
+      "kashf-al-maani-p49-m78": [
+        "durra-al-imran-witness-muslims"
+      ],
+      "kashf-al-maani-p49-m79": [
+        "kashf-al-maani-e664d431a840c336d94e71566ddba490"
+      ],
+      "kashf-al-maani-p50-m80": [
+        "burhan-al-imran-truth-doubt"
+      ],
+      "kashf-al-maani-p50-m81": [
+        "burhan-al-imran-crooked-path"
+      ],
+      "kashf-al-maani-p51-m82": [
+        "durra-al-imran-glad-tidings"
+      ],
+      "kashf-al-maani-p52-m83": [
+        "durra-al-imran-glad-tidings"
+      ],
+      "kashf-al-maani-p52-m84": [
+        "durra-al-imran-workers-reward"
+      ],
+      "kashf-al-maani-p53-m85": [
+        "durra-al-imran-messengers-scriptures"
+      ],
+      "kashf-al-maani-p54-m86": [
+        "kashf-al-maani-7db9976b5e992efbac5d0e5717220f52"
+      ],
+      "kashf-al-maani-p54-m87": [
+        "kashf-al-maani-981ab3d7e9020515eec025d7855807e6"
+      ],
+      "kashf-al-maani-p55-m88": [
+        "milak-nisa-single-soul"
+      ],
+      "kashf-al-maani-p56-m89": [
+        "burhan-nisa-chastity-companions"
+      ],
+      "kashf-al-maani-p56-m90": [
+        "kashf-al-maani-9e4e0b60178b47c11a6a93f5e83cc8bd"
+      ],
+      "kashf-al-maani-p57-m91": [
+        "burhan-nisa-tayammum-from-it"
+      ],
+      "kashf-al-maani-p57-m92": [
+        "durra-nisa-shirk-conclusion"
+      ],
+      "kashf-al-maani-p58-m93": [
+        "kashf-al-maani-a06670d90cae522674d5d9efa575ebeb"
+      ],
+      "kashf-al-maani-p59-m94": [
+        "durra-nisa-marital-reconciliation"
+      ],
+      "kashf-al-maani-p60-m95": [
+        "burhan-nisa-heavens-earth-relative",
+        "milak-nisa-heavens-earth-endings"
+      ],
+      "kashf-al-maani-p61-m96": [
+        "durra-nisa-justice-witnesses"
+      ],
+      "kashf-al-maani-p62-m97": [
+        "durra-nisa-disclose-conceal"
+      ],
+      "kashf-al-maani-p64-m100": [
+        "durra-maidah-promised-forgiveness"
+      ],
+      "kashf-al-maani-p64-m99": [
+        "durra-nisa-justice-witnesses"
+      ],
+      "kashf-al-maani-p65-m101": [
+        "kashf-al-maani-4a7e3548c8184379412c0bfc10c2f6ca"
+      ],
+      "kashf-al-maani-p66-m102": [
+        "durra-maidah-who-can-avert"
+      ],
+      "kashf-al-maani-p66-m103": [
+        "durra-maidah-dominion-conclusions"
+      ],
+      "kashf-al-maani-p67-m104": [
+        "durra-maidah-moses-reminds"
+      ],
+      "kashf-al-maani-p68-m106": [
+        "kashf-al-maani-94b4ae1c62235c80a86fd0f11f1c84f9"
+      ],
+      "kashf-al-maani-p69-m107": [
+        "durra-maidah-judgment-conclusions"
+      ],
+      "kashf-al-maani-p70-m109": [
+        "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d"
+      ],
+      "kashf-al-maani-p71-m111": [
+        "milak-nisa-gardens-reward"
+      ],
+      "kashf-al-maani-p73-m114": [
+        "burhan-shuara-denial-and-seeing"
+      ],
+      "kashf-al-maani-p74-m115": [
+        "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1"
+      ],
+      "kashf-al-maani-p75-m116": [
+        "burhan-anam-travel-and-look"
+      ],
+      "kashf-al-maani-p75-m117": [
+        "burhan-anam-lost-themselves"
+      ],
+      "kashf-al-maani-p76-m118": [
+        "durra-anam-harm-and-good"
+      ],
+      "kashf-al-maani-p77-m119": [
+        "burhan-saff-invented-lie"
+      ],
+      "kashf-al-maani-p78-m120": [
+        "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+      ],
+      "kashf-al-maani-p78-m121": [
+        "burhan-anam-earthly-life-only"
+      ],
+      "kashf-al-maani-p79-m122": [
+        "burhan-anam-play-and-diversion"
+      ],
+      "kashf-al-maani-p80-m124": [
+        "durra-anam-consider-address"
+      ],
+      "kashf-al-maani-p80-m125": [
+        "burhan-anam-not-an-angel"
+      ]
+    },
+    "batches/3/checked.json": {
+      "kashf-al-maani-p100-m154": [
+        "durra-araf-lot-peoples-answers"
+      ],
+      "kashf-al-maani-p101-m155": [
+        "burhan-araf-quake-cry-dwellings",
+        "durra-araf-shuayb-punishment",
+        "milak-araf-dwelling-number"
+      ],
+      "kashf-al-maani-p101-m156": [
+        "kashf-al-maani-de29daa57e90c8ac191a3a2a38c6bfe5"
+      ],
+      "kashf-al-maani-p101-m157": [
+        "durra-araf-expulsion-by-magic"
+      ],
+      "kashf-al-maani-p102-m158": [
+        "burhan-araf-sorcerers-narrative-endings"
+      ],
+      "kashf-al-maani-p102-m159": [
+        "burhan-baqarah-village-and-changed-command"
+      ],
+      "kashf-al-maani-p103-m160": [
+        "burhan-anam-swift-punishment"
+      ],
+      "kashf-al-maani-p103-m161": [
+        "burhan-yunus-would-not-believe"
+      ],
+      "kashf-al-maani-p104-m162": [
+        "burhan-yunus-would-not-believe"
+      ],
+      "kashf-al-maani-p104-m163": [
+        "durra-araf-pharaoh-chiefs-speaker"
+      ],
+      "kashf-al-maani-p105-m164-magician": [
+        "burhan-araf-sorcerer-form"
+      ],
+      "kashf-al-maani-p105-m164-send": [
+        "durra-araf-send-gatherers"
+      ],
+      "kashf-al-maani-p106-m166": [
+        "durra-araf-return-without-harm"
+      ],
+      "kashf-al-maani-p107-m167": [
+        "burhan-araf-benefit-harm-order"
+      ],
+      "kashf-al-maani-p108-m168": [
+        "durra-araf-refuge-hearing-knowing"
+      ],
+      "kashf-al-maani-p109-m170": [
+        "durra-baqarah-religion-for-allah"
+      ],
+      "kashf-al-maani-p109-m171": [
+        "durra-anfal-taste-punishment"
+      ],
+      "kashf-al-maani-p111-m176": [
+        "burhan-anfal-striving-progressive-omission",
+        "burhan-tawbah-striving-order"
+      ],
+      "kashf-al-maani-p113-m178": [
+        "milak-tawbah-unguided-people"
+      ],
+      "kashf-al-maani-p114-m180": [
+        "durra-baraah-extinguishing-light"
+      ],
+      "kashf-al-maani-p114-m181": [
+        "durra-baraah-disbelief-preposition"
+      ],
+      "kashf-al-maani-p115-m182": [
+        "durra-baraah-wealth-children"
+      ],
+      "kashf-al-maani-p116-m1": [
+        "durra-baraah-sealed-hearts"
+      ],
+      "kashf-al-maani-p117-m184": [
+        "kashf-al-maani-cf1ce326f87975b7af021b3fea024135"
+      ],
+      "kashf-al-maani-p118-m158": [
+        "durra-baraah-deeds-return"
+      ],
+      "kashf-al-maani-p120-m187": [
+        "durra-baraah-written-reward"
+      ],
+      "kashf-al-maani-p81-m126": [
+        "kashf-al-maani-5ed4a54d98a434249864d34b8d45f9be"
+      ],
+      "kashf-al-maani-p81-m127": [
+        "burhan-anam-reminder-worlds"
+      ],
+      "kashf-al-maani-p82-m9---92": [
+        "durra-anam-signs-audience"
+      ],
+      "kashf-al-maani-p82-m928": [
+        "durra-anam-living-and-dead"
+      ],
+      "kashf-al-maani-p83-m130": [
+        "durra-anam-creator-order"
+      ],
+      "kashf-al-maani-p84-m932": [
+        "kashf-al-maani-bd9cbf57beedf8a5e750e04e1bca81aa"
+      ],
+      "kashf-al-maani-p84-m939": [
+        "durra-anam-if-he-willed"
+      ],
+      "kashf-al-maani-p85-m133": [
+        "durra-anam-towns-inhabitants"
+      ],
+      "kashf-al-maani-p86-m134": [
+        "durra-anam-act-you-will-know"
+      ],
+      "kashf-al-maani-p87-m135": [
+        "durra-anam-if-allah-willed"
+      ],
+      "kashf-al-maani-p87-m136": [
+        "durra-anam-if-allah-willed"
+      ],
+      "kashf-al-maani-p88-m137": [
+        "durra-anam-children-provision"
+      ],
+      "kashf-al-maani-p88-m138": [
+        "durra-anam-commandments-endings"
+      ],
+      "kashf-al-maani-p89-m139": [
+        "kashf-al-maani-6d9159249ae3d906cb3172877455cc5a"
+      ],
+      "kashf-al-maani-p91-m141": [
+        "kashf-al-maani-20eac6a9c4c4a2ebdf8e41b8a12855c5"
+      ],
+      "kashf-al-maani-p91-m142": [
+        "burhan-anam-successors-earth"
+      ],
+      "kashf-al-maani-p92-m143": [
+        "burhan-anam-swift-punishment"
+      ],
+      "kashf-al-maani-p92-m144-question": [
+        "durra-araf-iblis-refusal"
+      ],
+      "kashf-al-maani-p92-m144-refusal": [
+        "burhan-baqarah-iblis-exception"
+      ],
+      "kashf-al-maani-p93-m145-answer": [
+        "milak-araf-iblis-respite"
+      ],
+      "kashf-al-maani-p93-m145-request": [
+        "milak-araf-iblis-respite"
+      ],
+      "kashf-al-maani-p94-m146": [
+        "burhan-anam-play-and-diversion"
+      ],
+      "kashf-al-maani-p95-m147": [
+        "milak-araf-winds-rain-revival"
+      ],
+      "kashf-al-maani-p96-m148": [
+        "burhan-araf-messenger-speech",
+        "milak-araf-noah-mission-warning"
+      ],
+      "kashf-al-maani-p97-m149": [
+        "burhan-araf-chiefs-response"
+      ],
+      "kashf-al-maani-p98-m150": [
+        "burhan-araf-messages-delivered"
+      ],
+      "kashf-al-maani-p98-m151": [
+        "burhan-araf-quake-cry-dwellings"
+      ],
+      "kashf-al-maani-p99-m152": [
+        "burhan-araf-messages-delivered"
+      ]
+    },
+    "batches/4/checked.json": {
+      "kashf-al-maani-p121-m188": [
+        "burhan-araf-benefit-harm-order",
+        "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+      ],
+      "kashf-al-maani-p121-m189": [
+        "kashf-al-maani-fbc6495ac54f9b7fc06c8324140658a7"
+      ],
+      "kashf-al-maani-p122-m190": [
+        "durra-yunus-word-fulfilled"
+      ],
+      "kashf-al-maani-p123-m191": [
+        "durra-yunus-word-fulfilled"
+      ],
+      "kashf-al-maani-p123-m192": [
+        "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+      ],
+      "kashf-al-maani-p123-m193": [
+        "burhan-yunus-heavens-earth-relatives"
+      ],
+      "kashf-al-maani-p124-m194": [
+        "kashf-al-maani-fc7c9e458d0131c61ea137f26cda70ff"
+      ],
+      "kashf-al-maani-p125-m195": [
+        "milak-yunus-earth-heaven-order"
+      ],
+      "kashf-al-maani-p126-m197": [
+        "burhan-yunus-commanded-believers-muslims"
+      ],
+      "kashf-al-maani-p127-m999": [
+        "kashf-al-maani-92d5b7cd8bbd7c3efe81e06e4e131ca1"
+      ],
+      "kashf-al-maani-p128-m201": [
+        "durra-fussilat-mercy-after-hardship"
+      ],
+      "kashf-al-maani-p131-m206": [
+        "durra-hud-when-command-came"
+      ],
+      "kashf-al-maani-p131-m207": [
+        "durra-hud-night-departure"
+      ],
+      "kashf-al-maani-p132-m209": [
+        "durra-hud-shuayb-said"
+      ],
+      "kashf-al-maani-p133-m210": [
+        "durra-hud-when-command-came"
+      ],
+      "kashf-al-maani-p134-m211": [
+        "durra-yusuf-maturity"
+      ],
+      "kashf-al-maani-p135-m212": [
+        "durra-yusuf-travel-conjunction"
+      ],
+      "kashf-al-maani-p135-m213": [
+        "durra-yusuf-abode-hereafter"
+      ],
+      "kashf-al-maani-p136-m294": [
+        "burhan-rad-prostration-relatives"
+      ],
+      "kashf-al-maani-p137-m215": [
+        "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+      ],
+      "kashf-al-maani-p138-m216": [
+        "kashf-al-maani-779e164d5aa8aeb5a6c5b8130e352b0f"
+      ],
+      "kashf-al-maani-p139-m218": [
+        "durra-maidah-moses-reminds"
+      ],
+      "kashf-al-maani-p140-m221": [
+        "durra-ibrahim-rain-for-you"
+      ],
+      "kashf-al-maani-p141-m222": [
+        "kashf-al-maani-b2d51c5bc4d7f8508f07d9754c25c97c"
+      ],
+      "kashf-al-maani-p141-m223": [
+        "durra-araf-iblis-refusal"
+      ],
+      "kashf-al-maani-p142-m226": [
+        "burhan-hijr-signs-number"
+      ],
+      "kashf-al-maani-p144-m228": [
+        "burhan-nahl-seven-signs"
+      ],
+      "kashf-al-maani-p144-m229": [
+        "durra-nahl-ships-order"
+      ],
+      "kashf-al-maani-p145-m230": [
+        "durra-nahl-hell-dwelling"
+      ],
+      "kashf-al-maani-p147-m232": [
+        "durra-nahl-enjoyment-warning"
+      ],
+      "kashf-al-maani-p147-m233": [
+        "burhan-araf-appointed-term"
+      ],
+      "kashf-al-maani-p148-m234": [
+        "durra-nahl-cattle-pronoun"
+      ],
+      "kashf-al-maani-p148-m235": [
+        "burhan-nahl-after-insertion"
+      ],
+      "kashf-al-maani-p149-m236": [
+        "durra-nahl-denying-favor"
+      ],
+      "kashf-al-maani-p151-m239": [
+        "durra-bani-israil-varied-examples"
+      ],
+      "kashf-al-maani-p153-m241": [
+        "durra-bani-israil-no-protector"
+      ],
+      "kashf-al-maani-p154-m243": [
+        "burhan-isra-believe-seek-forgiveness"
+      ],
+      "kashf-al-maani-p154-m244": [
+        "burhan-isra-witness-order"
+      ],
+      "kashf-al-maani-p155-m246": [
+        "burhan-isra-creator-able"
+      ],
+      "kashf-al-maani-p158-m249": [
+        "kashf-al-maani-b23103c0e6f1cd5569e198a21aaedf89"
+      ],
+      "kashf-al-maani-p158-m250": [
+        "durra-kahf-returned-to-lord"
+      ],
+      "kashf-al-maani-p159-m252": [
+        "durra-kahf-turning-away"
+      ]
+    },
+    "batches/5/checked.json": {
+      "kashf-al-maani-p161-m254": [
+        "durra-kahf-grave-deed"
+      ],
+      "kashf-al-maani-p161-m255": [
+        "durra-kahf-did-i-not-tell"
+      ],
+      "kashf-al-maani-p162-m256": [
+        "burhan-kahf-intention-agents"
+      ],
+      "kashf-al-maani-p162-m257": [
+        "burhan-kahf-patience-verb"
+      ],
+      "kashf-al-maani-p164-m259": [
+        "kashf-al-maani-73e99f9fc3c7208665955632380663b7"
+      ],
+      "kashf-al-maani-p165-m261-a": [
+        "burhan-maryam-tyrant-endings"
+      ],
+      "kashf-al-maani-p165-m261-b": [
+        "burhan-maryam-peace-definiteness"
+      ],
+      "kashf-al-maani-p166-m263": [
+        "durra-maryam-differing-factions"
+      ],
+      "kashf-al-maani-p167-m246": [
+        "kashf-al-maani-ef021087d9e01013ad5f2fc960d7d927"
+      ],
+      "kashf-al-maani-p172-m273": [
+        "durra-shuara-new-reminder"
+      ],
+      "kashf-al-maani-p174-m276": [
+        "kashf-al-maani-8b2726420ada83f57d68f0f23fd43ba9"
+      ],
+      "kashf-al-maani-p175-m277": [
+        "durra-anbiya-abraham-plot"
+      ],
+      "kashf-al-maani-p175-m278": [
+        "kashf-al-maani-184a7179e5c5170233fca16af7d724b5"
+      ],
+      "kashf-al-maani-p176-m279": [
+        "durra-anbiya-mary-breath"
+      ],
+      "kashf-al-maani-p177-m280-a": [
+        "burhan-anbiya-community-divided"
+      ],
+      "kashf-al-maani-p177-m280-b": [
+        "burhan-anbiya-community-divided"
+      ],
+      "kashf-al-maani-p180-m286": [
+        "durra-hajj-escape-distress"
+      ],
+      "kashf-al-maani-p181-m287": [
+        "kashf-al-maani-815d53dc34c30a44f475a0956a37a4fe"
+      ],
+      "kashf-al-maani-p182-m289": [
+        "durra-hajj-towns-destroyed-respite"
+      ],
+      "kashf-al-maani-p183-m290": [
+        "durra-hajj-believers-reward"
+      ],
+      "kashf-al-maani-p183-m291": [
+        "burhan-hajj-emphatic-pronouns"
+      ],
+      "kashf-al-maani-p183-m291-b": [
+        "burhan-hajj-emphatic-pronouns"
+      ],
+      "kashf-al-maani-p185-m290": [
+        "durra-muminun-chiefs-word-order"
+      ],
+      "kashf-al-maani-p186-m295": [
+        "durra-muminun-away-with-people"
+      ],
+      "kashf-al-maani-p187-m297": [
+        "durra-muminun-promised-word-order"
+      ],
+      "kashf-al-maani-p188-m298": [
+        "kashf-al-maani-8e1231e2e11ca148a43b4b0f5b954481"
+      ],
+      "kashf-al-maani-p188-m299": [
+        "kashf-al-maani-a12209067dfbc5e8c721e96f3326ef21"
+      ],
+      "kashf-al-maani-p189-m301": [
+        "kashf-al-maani-101c400a5f83d620ad09c4c59c805e61"
+      ],
+      "kashf-al-maani-p190-m302": [
+        "durra-nur-favor-endings"
+      ],
+      "kashf-al-maani-p191-m303": [
+        "burhan-nur-revealed-signs"
+      ],
+      "kashf-al-maani-p191-m304": [
+        "durra-nur-clarifying-signs"
+      ],
+      "kashf-al-maani-p192-m305": [
+        "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+      ],
+      "kashf-al-maani-p192-m306": [
+        "kashf-al-maani-21881bb7f9ff4ed2214baf70e3aa9e2c"
+      ],
+      "kashf-al-maani-p193-m307": [
+        "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+      ],
+      "kashf-al-maani-p194-m308": [
+        "kashf-al-maani-b220df50d4d30c3807f39b58973a631c"
+      ],
+      "kashf-al-maani-p194-m309": [
+        "kashf-al-maani-740bbbb8d9757354a7ca05632bcda47e"
+      ],
+      "kashf-al-maani-p195-m310": [
+        "durra-maryam-repentance-deed"
+      ],
+      "kashf-al-maani-p196-m311-a": [
+        "durra-shuara-new-reminder"
+      ],
+      "kashf-al-maani-p196-m311-b": [
+        "burhan-shuara-denial-and-seeing"
+      ],
+      "kashf-al-maani-p196-m312": [
+        "burhan-shuara-denial-and-seeing",
+        "durra-anam-seeing-conjunction",
+        "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1"
+      ],
+      "kashf-al-maani-p197-m314": [
+        "kashf-al-maani-6414afbb333440bfea0034e98c65c4ae"
+      ],
+      "kashf-al-maani-p198-m315": [
+        "kashf-al-maani-4d7add9152c1cfe88ce9db4cbb60301d"
+      ],
+      "kashf-al-maani-p199-m316": [
+        "durra-shuara-what-you-worship"
+      ],
+      "kashf-al-maani-p200-m318": [
+        "burhan-shuara-messengers-refrain"
+      ],
+      "kashf-al-maani-p200-m319": [
+        "durra-shuara-human-messenger"
+      ]
+    },
+    "batches/6/checked.json": {
+      "kashf-al-maani-p202-m321": [
+        "burhan-naml-trumpet-response"
+      ],
+      "kashf-al-maani-p203-m323": [
+        "durra-yusuf-maturity"
+      ],
+      "kashf-al-maani-p203-m324": [
+        "durra-yasin-farthest-city"
+      ],
+      "kashf-al-maani-p205-m327": [
+        "durra-qasas-worldly-enjoyment"
+      ],
+      "kashf-al-maani-p205-m328": [
+        "durra-qasas-perpetual-night-day"
+      ],
+      "kashf-al-maani-p207-m330": [
+        "durra-ankabut-parents-counsel"
+      ],
+      "kashf-al-maani-p208-m331": [
+        "burhan-ankabut-cannot-escape"
+      ],
+      "kashf-al-maani-p208-m332": [
+        "durra-ankabut-signs-for-believers"
+      ],
+      "kashf-al-maani-p209-m333": [
+        "kashf-al-maani-31365245ea28ff3cac617b9720554bb8"
+      ],
+      "kashf-al-maani-p210-m334": [
+        "durra-al-imran-workers-reward"
+      ],
+      "kashf-al-maani-p210-m335": [
+        "durra-ankabut-provision-expanded"
+      ],
+      "kashf-al-maani-p211-m336": [
+        "burhan-ankabut-earth-after-death"
+      ],
+      "kashf-al-maani-p212-m337-a": [
+        "durra-nahl-enjoyment-warning"
+      ],
+      "kashf-al-maani-p212-m337-b": [
+        "durra-nahl-denying-favor"
+      ],
+      "kashf-al-maani-p212-m338": [
+        "durra-yusuf-travel-conjunction"
+      ],
+      "kashf-al-maani-p213-m339": [
+        "durra-rum-seeing-knowing-provision"
+      ],
+      "kashf-al-maani-p214-m340": [
+        "durra-rum-ships-therein"
+      ],
+      "kashf-al-maani-p215-m342": [
+        "durra-ankabut-parents-counsel"
+      ],
+      "kashf-al-maani-p215-m343": [
+        "burhan-hajj-emphatic-pronouns"
+      ],
+      "kashf-al-maani-p215-m344": [
+        "durra-luqman-appointed-term"
+      ],
+      "kashf-al-maani-p216-m345": [
+        "durra-sajdah-day-measure"
+      ],
+      "kashf-al-maani-p218-m347": [
+        "milak-anam-earlier-generations"
+      ],
+      "kashf-al-maani-p220-m349": [
+        "milak-yunus-earth-heaven-order"
+      ],
+      "kashf-al-maani-p222-m352": [
+        "burhan-anam-successors-earth"
+      ],
+      "kashf-al-maani-p223-m35": [
+        "durra-yasin-farthest-city"
+      ],
+      "kashf-al-maani-p224-m356": [
+        "kashf-al-maani-d4aec8548de1fc99c29c82516aa3f920"
+      ],
+      "kashf-al-maani-p224-munnumbered": [
+        "durra-yasin-gods-besides-allah"
+      ],
+      "kashf-al-maani-p225-m357": [
+        "kashf-al-maani-e5ff2cde87aac9b6406e2e7f06334a05"
+      ],
+      "kashf-al-maani-p226-m358": [
+        "durra-saffat-raised-recompensed"
+      ],
+      "kashf-al-maani-p227-m360": [
+        "burhan-saffat-promised-boy"
+      ],
+      "kashf-al-maani-p227-m361": [
+        "durra-saffat-reward-good-doers"
+      ],
+      "kashf-al-maani-p228-m363": [
+        "durra-saffat-watch-them"
+      ],
+      "kashf-al-maani-p229-m364": [
+        "durra-sad-astonished-speech"
+      ],
+      "kashf-al-maani-p231-m367": [
+        "durra-zumar-revealed-to-upon"
+      ],
+      "kashf-al-maani-p233-m370": [
+        "durra-zumar-commanded-purpose"
+      ],
+      "kashf-al-maani-p234-m372": [
+        "kashf-al-maani-de84448de26cd649c04e3a92b66ea63d"
+      ],
+      "kashf-al-maani-p235-m374": [
+        "ma-kasabat-amilat"
+      ],
+      "kashf-al-maani-p235-m375": [
+        "durra-fussilat-arrival-emphasis"
+      ],
+      "kashf-al-maani-p238-m381": [
+        "kashf-al-maani-ca1b5d64f355c018e90c95ced6891540"
+      ],
+      "kashf-al-maani-p240-m384": [
+        "durra-mumin-hour-coming"
+      ]
+    },
+    "batches/7/checked.json": {
+      "kashf-al-maani-p241-m385": [
+        "durra-mumin-most-people-endings"
+      ],
+      "kashf-al-maani-p242-m386": [
+        "burhan-yunus-most-ungrateful"
+      ],
+      "kashf-al-maani-p242-m387": [
+        "durra-anam-creator-order"
+      ],
+      "kashf-al-maani-p242-m388": [
+        "durra-yusuf-travel-conjunction"
+      ],
+      "kashf-al-maani-p245-m391": [
+        "kashf-al-maani-8498fd57cc66a7425b73e371c52e1f2e"
+      ],
+      "kashf-al-maani-p246-m392-second": [
+        "kashf-al-maani-0a440c1017e9e74ef6a85ec626b63371"
+      ],
+      "kashf-al-maani-p247-m394": [
+        "durra-araf-refuge-hearing-knowing"
+      ],
+      "kashf-al-maani-p247-m395": [
+        "durra-fussilat-mercy-after-hardship"
+      ],
+      "kashf-al-maani-p248-m396": [
+        "durra-fussilat-disbelief-conjunction"
+      ],
+      "kashf-al-maani-p250-m399": [
+        "milak-al-imran-resolute-affairs"
+      ],
+      "kashf-al-maani-p251-m401-first": [
+        "durra-zukhruf-returning-to-lord"
+      ],
+      "kashf-al-maani-p251-m401-second": [
+        "durra-zukhruf-conjecture-endings"
+      ],
+      "kashf-al-maani-p252-m403": [
+        "durra-zukhruf-following-fathers"
+      ],
+      "kashf-al-maani-p254-m406-crops": [
+        "kashf-al-maani-6414afbb333440bfea0034e98c65c4ae"
+      ],
+      "kashf-al-maani-p254-m406-inheritance": [
+        "kashf-al-maani-4d7add9152c1cfe88ce9db4cbb60301d"
+      ],
+      "kashf-al-maani-p255-item-bathth": [
+        "kashf-al-maani-323ebfd26cb8b3cb179db9d30f2ce3b9"
+      ],
+      "kashf-al-maani-p256-m408": [
+        "burhan-ankabut-earth-after-death",
+        "milak-jathiyah-signs-endings"
+      ],
+      "kashf-al-maani-p257-m410": [
+        "kashf-al-maani-c8e0af7e243b753d41510f131cbe2622"
+      ],
+      "kashf-al-maani-p257-m411": [
+        "durra-ankabut-parents-counsel"
+      ],
+      "kashf-al-maani-p258-item-aliman": [
+        "burhan-fath-knowing-mighty"
+      ],
+      "kashf-al-maani-p259-m414": [
+        "durra-maidah-who-can-avert"
+      ],
+      "kashf-al-maani-p261-item-qarin": [
+        "durra-qaf-companion-said"
+      ],
+      "kashf-al-maani-p262-m418": [
+        "durra-dhariyat-clear-warner"
+      ],
+      "kashf-al-maani-p263-m419": [
+        "durra-najm-following-conjecture"
+      ],
+      "kashf-al-maani-p264-m420": [
+        "milak-qamar-repeated-warning"
+      ],
+      "kashf-al-maani-p265-m422": [
+        "durra-rahman-balance"
+      ],
+      "kashf-al-maani-p266-m423": [
+        "durra-rahman-repeated-favors"
+      ],
+      "kashf-al-maani-p267-m425-endings": [
+        "durra-waqiah-remember-thank"
+      ],
+      "kashf-al-maani-p267-m425-openings": [
+        "burhan-waqiah-ordered-signs",
+        "durra-waqiah-ordered-signs"
+      ],
+      "kashf-al-maani-p268-m426": [
+        "burhan-waqiah-ordered-signs"
+      ],
+      "kashf-al-maani-p269-m427": [
+        "burhan-hadid-glorification-forms"
+      ],
+      "kashf-al-maani-p269-m428": [
+        "burhan-hadid-glorification-forms"
+      ],
+      "kashf-al-maani-p270-m429": [
+        "durra-hadid-sovereignty"
+      ],
+      "kashf-al-maani-p271-item-hutaman": [
+        "durra-hadid-dry-stubble"
+      ],
+      "kashf-al-maani-p271-m430": [
+        "burhan-anam-play-and-diversion"
+      ],
+      "kashf-al-maani-p272-m432": [
+        "durra-mujadilah-punishment"
+      ],
+      "kashf-al-maani-p272-m433": [
+        "kashf-al-maani-ca306a958daa67f13c0948566a3282cc"
+      ],
+      "kashf-al-maani-p274-m436": [
+        "durra-mumtahanah-example"
+      ],
+      "kashf-al-maani-p274-m437": [
+        "burhan-saff-invented-lie"
+      ],
+      "kashf-al-maani-p275-m438": [
+        "durra-baqarah-wishing-death"
+      ],
+      "kashf-al-maani-p276-item-yafqahun": [
+        "durra-munafiqun-understanding-knowledge"
+      ],
+      "kashf-al-maani-p277-m440": [
+        "durra-taghabun-repeated-relative"
+      ],
+      "kashf-al-maani-p278-m441": [
+        "durra-taghabun-remission"
+      ]
+    },
+    "batches/8/checked.json": {
+      "kashf-al-maani-p281-m444": [
+        "kashf-al-maani-16c8df5f3283e06a1eab7e786993b758"
+      ],
+      "kashf-al-maani-p281-m445": [
+        "durra-haqqah-believing-remembering"
+      ],
+      "kashf-al-maani-p282-m446": [
+        "durra-sajdah-day-measure"
+      ],
+      "kashf-al-maani-p283-m448": [
+        "milak-muminun-believers-qualities"
+      ],
+      "kashf-al-maani-p283-unnumbered-haqq": [
+        "milak-dhariyat-wealth-right"
+      ],
+      "kashf-al-maani-p285-m452": [
+        "durra-nuh-increase"
+      ],
+      "kashf-al-maani-p286-m454": [
+        "durra-muddaththir-repeated-estimate"
+      ],
+      "kashf-al-maani-p288-awla": [
+        "durra-qiyamah-repeated-warning"
+      ],
+      "kashf-al-maani-p289-m458": [
+        "kashf-al-maani-ec5914732101378889bf85c6f6e05e9b"
+      ],
+      "kashf-al-maani-p289-m459": [
+        "burhan-insan-drink-mixtures"
+      ],
+      "kashf-al-maani-p290-m460": [
+        "milak-muddaththir-reminder-and-choice"
+      ],
+      "kashf-al-maani-p290-m461": [
+        "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48"
+      ],
+      "kashf-al-maani-p290-m462": [
+        "durra-naba-recompense"
+      ],
+      "kashf-al-maani-p291-m464": [
+        "durra-naziat-overwhelming-cry"
+      ],
+      "kashf-al-maani-p292-m465": [
+        "durra-takwir-seas"
+      ],
+      "kashf-al-maani-p293-m466": [
+        "durra-takwir-soul-knows"
+      ],
+      "kashf-al-maani-p294-m467": [
+        "kashf-al-maani-16c8df5f3283e06a1eab7e786993b758"
+      ],
+      "kashf-al-maani-p294-m468": [
+        "kashf-al-maani-439fab66178be603f57fdb3d367c8d7b"
+      ],
+      "kashf-al-maani-p296-m470": [
+        "durra-sharh-ease"
+      ],
+      "kashf-al-maani-p296-m471": [
+        "kashf-al-maani-439fab66178be603f57fdb3d367c8d7b"
+      ],
+      "kashf-al-maani-p296-m472": [
+        "burhan-ala-name-and-creation"
+      ],
+      "kashf-al-maani-p297-m473": [
+        "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48"
+      ],
+      "kashf-al-maani-p298-m476": [
+        "durra-kafirun-worship"
+      ],
+      "kashf-al-maani-p300-falaq-sharr": [
+        "burhan-falaq-four-evils"
+      ],
+      "kashf-al-maani-p301-m481": [
+        "durra-nas-repeated-people"
+      ]
+    }
+  },
+  "input_sha256": "f18d83655b7769f5896087aa1f53c75056f163bb9136f18fee2174a092794a08",
+  "merges": [
+    {
+      "child": "kashf-al-maani-864171b487552c8f26445569b6bba254",
+      "relation": "equal",
+      "target": "burhan-al-imran-crooked-path"
+    },
+    {
+      "child": "kashf-al-maani-3ae56768064961f92cad4252e7df09fe",
+      "relation": "equal",
+      "target": "burhan-al-imran-divine-warning"
+    },
+    {
+      "child": "kashf-al-maani-2c83ae3960e1e63bfaf67e7e715445ef",
+      "relation": "equal",
+      "target": "burhan-al-imran-mary-child"
+    },
+    {
+      "child": "kashf-al-maani-519ad4bd3c024870f7b2aef0a8b9a9c5",
+      "relation": "equal",
+      "target": "burhan-al-imran-old-age-barren-wife"
+    },
+    {
+      "child": "kashf-al-maani-e3f5098ab5d72f923f1528a9fee9db7f",
+      "relation": "equal",
+      "target": "burhan-al-imran-true-guidance"
+    },
+    {
+      "child": "kashf-al-maani-2e459a46a24423c232f2b67bcbfe091b",
+      "relation": "equal",
+      "target": "burhan-al-imran-truth-doubt"
+    },
+    {
+      "child": "kashf-al-maani-07585c36ebef7013e547cebdaa2d8a15",
+      "relation": "contained",
+      "target": "burhan-ala-name-and-creation"
+    },
+    {
+      "child": "kashf-al-maani-19443cda7e9d12c0cea3da14e197eb10",
+      "relation": "equal",
+      "target": "burhan-anam-earthly-life-only"
+    },
+    {
+      "child": "kashf-al-maani-cee12bad382175d4cb39d8f700928ae4",
+      "relation": "equal",
+      "target": "burhan-anam-lost-themselves"
+    },
+    {
+      "child": "kashf-al-maani-80a75aa3400a7bde4590895dee77ec45",
+      "relation": "equal",
+      "target": "burhan-anam-not-an-angel"
+    },
+    {
+      "child": "kashf-al-maani-2f4cd0e6dd9ad9c13a5c2db51a6fe4b4",
+      "relation": "equal",
+      "target": "burhan-anam-play-and-diversion"
+    },
+    {
+      "child": "kashf-al-maani-a916ff13462ab4393e2ba07c0cc2869d",
+      "relation": "contained",
+      "target": "burhan-anam-play-and-diversion"
+    },
+    {
+      "child": "kashf-al-maani-f189b431f97b157d8caefe2d448f0245",
+      "relation": "equal",
+      "target": "burhan-anam-play-and-diversion"
+    },
+    {
+      "child": "kashf-al-maani-3595d5d571c0ec39c5c9c063c2fd8a9f",
+      "relation": "equal",
+      "target": "burhan-anam-reminder-worlds"
+    },
+    {
+      "child": "kashf-al-maani-0bebb0fe7758d186da37ed93a53dc10e",
+      "relation": "contained",
+      "target": "burhan-anam-successors-earth"
+    },
+    {
+      "child": "kashf-al-maani-4a3d9da9df98d73e5bdfbeb5bb85402d",
+      "relation": "contained",
+      "target": "burhan-anam-successors-earth"
+    },
+    {
+      "child": "kashf-al-maani-133ab6135b71c4de98311480e48701b6",
+      "relation": "equal",
+      "target": "burhan-anam-swift-punishment"
+    },
+    {
+      "child": "kashf-al-maani-7c7d104e28950502e399911168818f68",
+      "relation": "equal",
+      "target": "burhan-anam-swift-punishment"
+    },
+    {
+      "child": "kashf-al-maani-ce2c2d93107f6cac9571385774d979eb",
+      "relation": "contained",
+      "target": "burhan-anam-travel-and-look"
+    },
+    {
+      "child": "kashf-al-maani-0e75f62f1e27b72f592ce01ef79f8473",
+      "relation": "contained",
+      "target": "burhan-anbiya-community-divided"
+    },
+    {
+      "child": "kashf-al-maani-4d16487bc7edee49da1ef4640ace9f83",
+      "relation": "contained",
+      "target": "burhan-anbiya-community-divided"
+    },
+    {
+      "child": "kashf-al-maani-5e7f4d38da5987817c50c5c4955c7784",
+      "relation": "contained",
+      "target": "burhan-anfal-striving-progressive-omission"
+    },
+    {
+      "child": "kashf-al-maani-026eaeb821169bf77dfd8757f9e2baf3",
+      "relation": "contained",
+      "target": "burhan-ankabut-cannot-escape"
+    },
+    {
+      "child": "kashf-al-maani-898a2d54c013ce3a140f9729d8e6ab37",
+      "relation": "contained",
+      "target": "burhan-ankabut-earth-after-death"
+    },
+    {
+      "child": "kashf-al-maani-d03499cf6d6a26c947a8479c9cf6636e",
+      "relation": "contained",
+      "target": "burhan-ankabut-earth-after-death"
+    },
+    {
+      "child": "kashf-al-maani-8127ad4a59f41cbf574e4300cc9c2cc5",
+      "relation": "contained",
+      "target": "burhan-araf-appointed-term"
+    },
+    {
+      "child": "kashf-al-maani-e3365c1c147c46ce8952eb92b5365f76",
+      "relation": "contained",
+      "target": "burhan-araf-benefit-harm-order"
+    },
+    {
+      "child": "kashf-al-maani-fcb591fa706087f641082930d9d5e651",
+      "relation": "contained",
+      "target": "burhan-araf-benefit-harm-order"
+    },
+    {
+      "child": "kashf-al-maani-ca99807f0ab4081cc1dffa0b4c44e77a",
+      "relation": "contained",
+      "target": "burhan-araf-chiefs-response"
+    },
+    {
+      "child": "kashf-al-maani-4d6421280b3aa9fa558f6e220f0b61b3",
+      "relation": "contained",
+      "target": "burhan-araf-messages-delivered"
+    },
+    {
+      "child": "kashf-al-maani-691cbac24b4e196790ae6a534dfbec97",
+      "relation": "contained",
+      "target": "burhan-araf-messages-delivered"
+    },
+    {
+      "child": "kashf-al-maani-77ba68097ce74349a89fde69acad2ea3",
+      "relation": "contained",
+      "target": "burhan-araf-messenger-speech"
+    },
+    {
+      "child": "kashf-al-maani-6584b9c4b3e715768c4b929adbe1a2dc",
+      "relation": "contained",
+      "target": "burhan-araf-quake-cry-dwellings"
+    },
+    {
+      "child": "kashf-al-maani-e6692afe9e649fac658f9b2dbc93b8c4",
+      "relation": "contained",
+      "target": "burhan-araf-quake-cry-dwellings"
+    },
+    {
+      "child": "kashf-al-maani-1abdc4fd047e9030dcbbdd9a82806e75",
+      "relation": "equal",
+      "target": "burhan-araf-sorcerer-form"
+    },
+    {
+      "child": "kashf-al-maani-6dd6ed9d11d4e7a999c50c964f8483ef",
+      "relation": "contained",
+      "target": "burhan-araf-sorcerers-narrative-endings"
+    },
+    {
+      "child": "kashf-al-maani-17705c7f1dd61f705e0db279cfb652b7",
+      "relation": "equal",
+      "target": "burhan-baqarah-equal-warning"
+    },
+    {
+      "child": "kashf-al-maani-642547d8fc032f13431c40017f8107f1",
+      "relation": "contained",
+      "target": "burhan-baqarah-fathers-found"
+    },
+    {
+      "child": "kashf-al-maani-c3f45129ab6699c234f6a90d9452d5cd",
+      "relation": "contained",
+      "target": "burhan-baqarah-forgiving-punishing-order"
+    },
+    {
+      "child": "kashf-al-maani-a9471d8d8d3f3f5e76dd97033c7a0ee2",
+      "relation": "contained",
+      "target": "burhan-baqarah-iblis-exception"
+    },
+    {
+      "child": "kashf-al-maani-bcece215b6fb8649bb1ca5cf89b56c2c",
+      "relation": "contained",
+      "target": "burhan-baqarah-knowledge-received"
+    },
+    {
+      "child": "kashf-al-maani-f7623efb0af4fa596046c0cd56b69a08",
+      "relation": "contained",
+      "target": "burhan-baqarah-reminder-and-day-repeated"
+    },
+    {
+      "child": "kashf-al-maani-2b7a5a72c986694068a628059d779005",
+      "relation": "equal",
+      "target": "burhan-baqarah-slaughter-conjunction"
+    },
+    {
+      "child": "kashf-al-maani-30e200980ed6dd3c98df13fcc26ac31e",
+      "relation": "contained",
+      "target": "burhan-baqarah-village-and-changed-command"
+    },
+    {
+      "child": "kashf-al-maani-a23e8aa8249fed525148e99412433a46",
+      "relation": "contained",
+      "target": "burhan-baqarah-village-and-changed-command"
+    },
+    {
+      "child": "kashf-al-maani-f2e41f1ccdd0f55c5afe2319dfe9c57f",
+      "relation": "contained",
+      "target": "burhan-baqarah-village-and-changed-command"
+    },
+    {
+      "child": "kashf-al-maani-fbf6bbd34293263219c9ee9c05770ccc",
+      "relation": "equal",
+      "target": "burhan-baqarah-water-from-rock"
+    },
+    {
+      "child": "kashf-al-maani-93dcc533f43c38bc6d9c689d984c807e",
+      "relation": "equal",
+      "target": "burhan-falaq-four-evils"
+    },
+    {
+      "child": "kashf-al-maani-f9346de00ae3ffac78ab67bbe3dc3183",
+      "relation": "contained",
+      "target": "burhan-fath-knowing-mighty"
+    },
+    {
+      "child": "kashf-al-maani-51452a5482c82d52186a43cc2077c67b",
+      "relation": "equal",
+      "target": "burhan-fatiha-mercy-repeated"
+    },
+    {
+      "child": "kashf-al-maani-697aed14beee745d80f683991e122440",
+      "relation": "contained",
+      "target": "burhan-hadid-glorification-forms"
+    },
+    {
+      "child": "kashf-al-maani-a503cda8c6ec3414a9a9fafc94f07577",
+      "relation": "contained",
+      "target": "burhan-hadid-glorification-forms"
+    },
+    {
+      "child": "kashf-al-maani-49d05e3c89e33cc45289515564e2368a",
+      "relation": "contained",
+      "target": "burhan-hajj-emphatic-pronouns"
+    },
+    {
+      "child": "kashf-al-maani-67c3ee82a06c3d0d4c3792e27351f314",
+      "relation": "contained",
+      "target": "burhan-hajj-emphatic-pronouns"
+    },
+    {
+      "child": "kashf-al-maani-d54e0c49efe2a364d8cf288b17fd57b0",
+      "relation": "contained",
+      "target": "burhan-hajj-emphatic-pronouns"
+    },
+    {
+      "child": "kashf-al-maani-3d92c0db83ff23db1815d4f1e3033c7a",
+      "relation": "contained",
+      "target": "burhan-hijr-signs-number"
+    },
+    {
+      "child": "kashf-al-maani-90e3ba66ec4fdb5811540de234f13b0c",
+      "relation": "equal",
+      "target": "burhan-ibrahim-earnings-order"
+    },
+    {
+      "child": "kashf-al-maani-f221e09b0a953bd307cf62daaf785344",
+      "relation": "equal",
+      "target": "burhan-insan-drink-mixtures"
+    },
+    {
+      "child": "kashf-al-maani-649f6facb233c476b6d460453cea9f64",
+      "relation": "equal",
+      "target": "burhan-isra-believe-seek-forgiveness"
+    },
+    {
+      "child": "kashf-al-maani-b2dead723e850b5640dc458067925eb8",
+      "relation": "equal",
+      "target": "burhan-isra-creator-able"
+    },
+    {
+      "child": "kashf-al-maani-5deed6c7e028c7c2772429d0df8ee34b",
+      "relation": "contained",
+      "target": "burhan-isra-witness-order"
+    },
+    {
+      "child": "kashf-al-maani-d434ef1e105481d5031db4b3010b01e3",
+      "relation": "equal",
+      "target": "burhan-kahf-intention-agents"
+    },
+    {
+      "child": "kashf-al-maani-2091f67512f9dee43ff5f258a32be624",
+      "relation": "equal",
+      "target": "burhan-kahf-patience-verb"
+    },
+    {
+      "child": "kashf-al-maani-1e01c4a04c46a00823675386fb409dc2",
+      "relation": "equal",
+      "target": "burhan-maryam-peace-definiteness"
+    },
+    {
+      "child": "kashf-al-maani-6ce1bf9e2b35c67002d4be4f2e8bca14",
+      "relation": "equal",
+      "target": "burhan-maryam-tyrant-endings"
+    },
+    {
+      "child": "kashf-al-maani-9964fd2d3f932e2584e7447b8fb1356c",
+      "relation": "contained",
+      "target": "burhan-nahl-after-insertion"
+    },
+    {
+      "child": "kashf-al-maani-ebfa718ab8a00ae97821d59630b7559a",
+      "relation": "contained",
+      "target": "burhan-nahl-seven-signs"
+    },
+    {
+      "child": "kashf-al-maani-e45da284af51852ffc6e70516c96b230",
+      "relation": "equal",
+      "target": "burhan-naml-trumpet-response"
+    },
+    {
+      "child": "kashf-al-maani-6249aaa8e1e4c8ec8213ad5b62a7b352",
+      "relation": "contained",
+      "target": "burhan-nisa-chastity-companions"
+    },
+    {
+      "child": "kashf-al-maani-132d7c970704f0c31ea6330ba5f9fa7f",
+      "relation": "contained",
+      "target": "burhan-nisa-heavens-earth-relative"
+    },
+    {
+      "child": "kashf-al-maani-ea7f9e341a813faa5cebc509f479615b",
+      "relation": "equal",
+      "target": "burhan-nisa-tayammum-from-it"
+    },
+    {
+      "child": "kashf-al-maani-86e04714d1b463991fa2a49010fea8a7",
+      "relation": "equal",
+      "target": "burhan-nur-revealed-signs"
+    },
+    {
+      "child": "kashf-al-maani-6b78a95fb23e9db10e9a2d6e4aa3e82f",
+      "relation": "contained",
+      "target": "burhan-rad-prostration-relatives"
+    },
+    {
+      "child": "kashf-al-maani-276debd029e2b205ee34643c3b0d57cf",
+      "relation": "equal",
+      "target": "burhan-saff-invented-lie"
+    },
+    {
+      "child": "kashf-al-maani-e6139a70e5d616c4e4bafd08c1864f3d",
+      "relation": "contained",
+      "target": "burhan-saff-invented-lie"
+    },
+    {
+      "child": "kashf-al-maani-5c993ff05f2172a1c5cee937b4e5a560",
+      "relation": "contained",
+      "target": "burhan-saffat-promised-boy"
+    },
+    {
+      "child": "kashf-al-maani-04884f7837e9cd47c04ae29d9bab7840",
+      "relation": "contained",
+      "target": "burhan-shuara-denial-and-seeing"
+    },
+    {
+      "child": "kashf-al-maani-6f342cd7013d830523e5bdffebe1f8f2",
+      "relation": "contained",
+      "target": "burhan-shuara-denial-and-seeing"
+    },
+    {
+      "child": "kashf-al-maani-77c582d0311455455c63fd9902aff1a3",
+      "relation": "contained",
+      "target": "burhan-shuara-denial-and-seeing"
+    },
+    {
+      "child": "kashf-al-maani-86dc98c901c8eb68aab31a026c89aa38",
+      "relation": "contained",
+      "target": "burhan-shuara-messengers-refrain"
+    },
+    {
+      "child": "kashf-al-maani-5e7f4d38da5987817c50c5c4955c7784",
+      "relation": "contained",
+      "target": "burhan-tawbah-striving-order"
+    },
+    {
+      "child": "kashf-al-maani-817e8913c6336b9d2d6c7e270a1257f3",
+      "relation": "contained",
+      "target": "burhan-waqiah-ordered-signs"
+    },
+    {
+      "child": "kashf-al-maani-c787e4f919ac2cb53837a0ad93e71004",
+      "relation": "contained",
+      "target": "burhan-waqiah-ordered-signs"
+    },
+    {
+      "child": "kashf-al-maani-05d89fdb01a8547ce082cf851e7e911c",
+      "relation": "contained",
+      "target": "burhan-yunus-challenge-helpers"
+    },
+    {
+      "child": "kashf-al-maani-e136a8fa89d429df49e09bc5929bf0c3",
+      "relation": "contained",
+      "target": "burhan-yunus-commanded-believers-muslims"
+    },
+    {
+      "child": "kashf-al-maani-91442ac7bffc19b7306f355df5d332b1",
+      "relation": "equal",
+      "target": "burhan-yunus-heavens-earth-relatives"
+    },
+    {
+      "child": "kashf-al-maani-678ebb3a2342ab696acf5daad5943cb4",
+      "relation": "contained",
+      "target": "burhan-yunus-most-ungrateful"
+    },
+    {
+      "child": "kashf-al-maani-9ebfa046a65885d668e05d223eaead15",
+      "relation": "contained",
+      "target": "burhan-yunus-would-not-believe"
+    },
+    {
+      "child": "kashf-al-maani-b5f41488dd93cafa45ac97480cfe5571",
+      "relation": "contained",
+      "target": "burhan-yunus-would-not-believe"
+    },
+    {
+      "child": "kashf-al-maani-27637a09f94519bddfb78d21bf029cc7",
+      "relation": "equal",
+      "target": "durra-al-imran-clay-birds"
+    },
+    {
+      "child": "kashf-al-maani-99a5fc20e92510a212c777d5c8874ffd",
+      "relation": "equal",
+      "target": "durra-al-imran-glad-tidings"
+    },
+    {
+      "child": "kashf-al-maani-c7fce942bc3550127d93f7a5be3875ee",
+      "relation": "equal",
+      "target": "durra-al-imran-glad-tidings"
+    },
+    {
+      "child": "kashf-al-maani-53c0283be95101c41718e735da8ec8e6",
+      "relation": "equal",
+      "target": "durra-al-imran-messengers-scriptures"
+    },
+    {
+      "child": "kashf-al-maani-b633226beb484dc312c5583362babe1d",
+      "relation": "equal",
+      "target": "durra-al-imran-my-lord"
+    },
+    {
+      "child": "kashf-al-maani-e880411dd4ae4e3e62be2e80c59c342d",
+      "relation": "equal",
+      "target": "durra-al-imran-pharaoh-signs"
+    },
+    {
+      "child": "kashf-al-maani-33cae8aafdbd7412a1d40c3f7103145c",
+      "relation": "equal",
+      "target": "durra-al-imran-unfailing-promise"
+    },
+    {
+      "child": "kashf-al-maani-5b96e45a4468df97513820788ab89756",
+      "relation": "equal",
+      "target": "durra-al-imran-witness-muslims"
+    },
+    {
+      "child": "kashf-al-maani-664231450128dc2432edd67c3731948a",
+      "relation": "equal",
+      "target": "durra-al-imran-workers-reward"
+    },
+    {
+      "child": "kashf-al-maani-7de7423636cae06e51db4885fe321340",
+      "relation": "equal",
+      "target": "durra-al-imran-workers-reward"
+    },
+    {
+      "child": "kashf-al-maani-3b93ad50647517069e8f23161852c524",
+      "relation": "equal",
+      "target": "durra-anam-act-you-will-know"
+    },
+    {
+      "child": "kashf-al-maani-3b44b860982d2138d5bfa590e722bdf1",
+      "relation": "equal",
+      "target": "durra-anam-children-provision"
+    },
+    {
+      "child": "kashf-al-maani-af9e8635ed32fe0748d06047e076af6c",
+      "relation": "equal",
+      "target": "durra-anam-commandments-endings"
+    },
+    {
+      "child": "kashf-al-maani-d55d8d77520016cf2336c75492ec70dd",
+      "relation": "contained",
+      "target": "durra-anam-consider-address"
+    },
+    {
+      "child": "kashf-al-maani-8820f2f00ffff2b09213b3b44c8aa8dd",
+      "relation": "equal",
+      "target": "durra-anam-creator-order"
+    },
+    {
+      "child": "kashf-al-maani-c23249b7c1909853ea48ddeac885f3ec",
+      "relation": "equal",
+      "target": "durra-anam-creator-order"
+    },
+    {
+      "child": "kashf-al-maani-5fc17191e849e4551bc7a16960e5e900",
+      "relation": "equal",
+      "target": "durra-anam-harm-and-good"
+    },
+    {
+      "child": "kashf-al-maani-07d43e010ca049357f6a25f404152d96",
+      "relation": "equal",
+      "target": "durra-anam-if-allah-willed"
+    },
+    {
+      "child": "kashf-al-maani-40bd32e7fc90f67985dfe4ca5db0d47a",
+      "relation": "equal",
+      "target": "durra-anam-if-allah-willed"
+    },
+    {
+      "child": "kashf-al-maani-76ee5f46968024b2c57a7aacac15ed59",
+      "relation": "equal",
+      "target": "durra-anam-if-he-willed"
+    },
+    {
+      "child": "durra-anam-listeners-number",
+      "relation": "contained",
+      "target": "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+    },
+    {
+      "child": "durra-anam-listeners-number",
+      "relation": "contained",
+      "target": "kashf-al-maani-f3459530255b8dd60a507f5708bf2fb7"
+    },
+    {
+      "child": "durra-anam-listening-looking",
+      "relation": "contained",
+      "target": "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+    },
+    {
+      "child": "durra-anam-listening-looking",
+      "relation": "contained",
+      "target": "kashf-al-maani-f3459530255b8dd60a507f5708bf2fb7"
+    },
+    {
+      "child": "kashf-al-maani-a5993e7dbef0a1d03c488056694e0967",
+      "relation": "contained",
+      "target": "durra-anam-living-and-dead"
+    },
+    {
+      "child": "kashf-al-maani-6f342cd7013d830523e5bdffebe1f8f2",
+      "relation": "contained",
+      "target": "durra-anam-seeing-conjunction"
+    },
+    {
+      "child": "kashf-al-maani-04b27197b3b707d2e36a6f0ea532a37e",
+      "relation": "equal",
+      "target": "durra-anam-signs-audience"
+    },
+    {
+      "child": "kashf-al-maani-7d2d27255c1497fca68c891ba71e7114",
+      "relation": "equal",
+      "target": "durra-anam-towns-inhabitants"
+    },
+    {
+      "child": "kashf-al-maani-d971ce5a775f9dc87f678e3aaea7bdf0",
+      "relation": "equal",
+      "target": "durra-anbiya-abraham-plot"
+    },
+    {
+      "child": "kashf-al-maani-fc4bd54c4d463478ec1d7bb06649cb0c",
+      "relation": "equal",
+      "target": "durra-anbiya-mary-breath"
+    },
+    {
+      "child": "kashf-al-maani-a778211c10a5ad82f6af6546a94b1f5a",
+      "relation": "equal",
+      "target": "durra-anfal-taste-punishment"
+    },
+    {
+      "child": "kashf-al-maani-58db4fc574bb2894feaa8bcffbd95752",
+      "relation": "contained",
+      "target": "durra-ankabut-parents-counsel"
+    },
+    {
+      "child": "kashf-al-maani-bfc5a5b910eb6fa72a59497260ac5e41",
+      "relation": "contained",
+      "target": "durra-ankabut-parents-counsel"
+    },
+    {
+      "child": "kashf-al-maani-fc5e43aa976b9bbba4157259356a7595",
+      "relation": "contained",
+      "target": "durra-ankabut-parents-counsel"
+    },
+    {
+      "child": "kashf-al-maani-a296292ab43e608a1fb12572310be2e0",
+      "relation": "contained",
+      "target": "durra-ankabut-provision-expanded"
+    },
+    {
+      "child": "kashf-al-maani-be2d1f876e25cd15d77fa69e32d827a3",
+      "relation": "equal",
+      "target": "durra-ankabut-signs-for-believers"
+    },
+    {
+      "child": "kashf-al-maani-601d79fcf242bb8adfe0bae960cb3f48",
+      "relation": "contained",
+      "target": "durra-araf-expulsion-by-magic"
+    },
+    {
+      "child": "kashf-al-maani-3841fd343d0274e2d1efdb37aeb5188a",
+      "relation": "contained",
+      "target": "durra-araf-iblis-refusal"
+    },
+    {
+      "child": "kashf-al-maani-4ab76b220ba43094ed9f53d4285542b7",
+      "relation": "contained",
+      "target": "durra-araf-iblis-refusal"
+    },
+    {
+      "child": "kashf-al-maani-16909a0a4227cb25c28683d4bfd2ff48",
+      "relation": "contained",
+      "target": "durra-araf-lot-peoples-answers"
+    },
+    {
+      "child": "kashf-al-maani-f5a7864162571928e2dd284aa59f8901",
+      "relation": "equal",
+      "target": "durra-araf-pharaoh-chiefs-speaker"
+    },
+    {
+      "child": "kashf-al-maani-6be6187370abe16a12a712d5df5ab554",
+      "relation": "equal",
+      "target": "durra-araf-refuge-hearing-knowing"
+    },
+    {
+      "child": "kashf-al-maani-7797e3161af437b76dcf3c1d11f8cb6b",
+      "relation": "equal",
+      "target": "durra-araf-refuge-hearing-knowing"
+    },
+    {
+      "child": "kashf-al-maani-b29ae77609a2ee4580d415b8e3b783be",
+      "relation": "equal",
+      "target": "durra-araf-return-without-harm"
+    },
+    {
+      "child": "kashf-al-maani-a0d1c6960a9fdf9471200615e067c5c8",
+      "relation": "equal",
+      "target": "durra-araf-send-gatherers"
+    },
+    {
+      "child": "kashf-al-maani-6584b9c4b3e715768c4b929adbe1a2dc",
+      "relation": "contained",
+      "target": "durra-araf-shuayb-punishment"
+    },
+    {
+      "child": "kashf-al-maani-bbbab6610eb03ac206a9ec2733d3214f",
+      "relation": "equal",
+      "target": "durra-bani-israil-no-protector"
+    },
+    {
+      "child": "kashf-al-maani-52c73de78f4b0eb104c0bb50881b380b",
+      "relation": "equal",
+      "target": "durra-bani-israil-varied-examples"
+    },
+    {
+      "child": "kashf-al-maani-4ad4755c548de4d41321abc9909c4826",
+      "relation": "equal",
+      "target": "durra-baqarah-adam-eating"
+    },
+    {
+      "child": "durra-baqarah-allah-does-not-love",
+      "relation": "contained",
+      "target": "kashf-al-maani-d4edde2f2f52894d9452d667050c2323"
+    },
+    {
+      "child": "kashf-al-maani-8cffe50805823281b62633d343e75668",
+      "relation": "equal",
+      "target": "durra-baqarah-dedicated-offering"
+    },
+    {
+      "child": "kashf-al-maani-8e94796a3cf5f560c007b7101272b2db",
+      "relation": "equal",
+      "target": "durra-baqarah-dedicated-offering"
+    },
+    {
+      "child": "kashf-al-maani-e973ab7287999fc4db28c9144865bb27",
+      "relation": "equal",
+      "target": "durra-baqarah-divine-limits"
+    },
+    {
+      "child": "kashf-al-maani-4f06429f8c528e5dee64a3628fc49bdd",
+      "relation": "equal",
+      "target": "durra-baqarah-exhortation"
+    },
+    {
+      "child": "kashf-al-maani-19e470088decd2f66b5d6293bd6509e8",
+      "relation": "equal",
+      "target": "durra-baqarah-killing-prophets"
+    },
+    {
+      "child": "kashf-al-maani-22ab3542249b3f28585b84f23aa077ec",
+      "relation": "equal",
+      "target": "durra-baqarah-lawful-conduct"
+    },
+    {
+      "child": "kashf-al-maani-0456f77abd97b591343634f438aca11d",
+      "relation": "equal",
+      "target": "durra-baqarah-numbered-days"
+    },
+    {
+      "child": "kashf-al-maani-acf4b035b9efb67b5d374b1bf632bee8",
+      "relation": "equal",
+      "target": "durra-baqarah-qiblah-direction"
+    },
+    {
+      "child": "kashf-al-maani-73974e28a85e5b93ba7cfc8ec0108adf",
+      "relation": "equal",
+      "target": "durra-baqarah-religion-for-allah"
+    },
+    {
+      "child": "kashf-al-maani-a87e00fe5afb28e0316ed82e0d24df11",
+      "relation": "equal",
+      "target": "durra-baqarah-religion-for-allah"
+    },
+    {
+      "child": "kashf-al-maani-35d5560b759be2d19a22ff08f05e000c",
+      "relation": "equal",
+      "target": "durra-baqarah-religious-groups"
+    },
+    {
+      "child": "kashf-al-maani-0f9b096a68d2f9455a36832276068a60",
+      "relation": "equal",
+      "target": "durra-baqarah-revealed-faith"
+    },
+    {
+      "child": "kashf-al-maani-f3185a98f43a8195c550f8cd91095153",
+      "relation": "equal",
+      "target": "durra-baqarah-revealed-faith"
+    },
+    {
+      "child": "kashf-al-maani-a8b8928fff0edd7bb124579580789c2a",
+      "relation": "equal",
+      "target": "durra-baqarah-secure-city"
+    },
+    {
+      "child": "kashf-al-maani-be6464f92399896a4a07b64723e4d4cb",
+      "relation": "equal",
+      "target": "durra-baqarah-supposed-entry"
+    },
+    {
+      "child": "kashf-al-maani-2ab92068fd66b8ecea95bbb2c77d4f7f",
+      "relation": "contained",
+      "target": "durra-baqarah-wishing-death"
+    },
+    {
+      "child": "kashf-al-maani-64ca9d6f860e8bb9810d93d6e611a83d",
+      "relation": "contained",
+      "target": "durra-baqarah-wishing-death"
+    },
+    {
+      "child": "kashf-al-maani-5709d835c03e919afb55ecc0e171d6c9",
+      "relation": "equal",
+      "target": "durra-baraah-deeds-return"
+    },
+    {
+      "child": "kashf-al-maani-82303284704801ddba6857b1ccc33719",
+      "relation": "equal",
+      "target": "durra-baraah-disbelief-preposition"
+    },
+    {
+      "child": "kashf-al-maani-e93677e637399813c3170481a156e8a1",
+      "relation": "equal",
+      "target": "durra-baraah-extinguishing-light"
+    },
+    {
+      "child": "kashf-al-maani-0c7d0e3173a3ee6a0d9e396dbaa22aaa",
+      "relation": "equal",
+      "target": "durra-baraah-sealed-hearts"
+    },
+    {
+      "child": "kashf-al-maani-9797dc23bf7777782dfdf0d0cb3aa88b",
+      "relation": "equal",
+      "target": "durra-baraah-wealth-children"
+    },
+    {
+      "child": "kashf-al-maani-bbc90cec24634f7349aa7f8df5090f1e",
+      "relation": "equal",
+      "target": "durra-baraah-written-reward"
+    },
+    {
+      "child": "kashf-al-maani-b76ef8433388c5a673e1f25f5d388d77",
+      "relation": "equal",
+      "target": "durra-dhariyat-clear-warner"
+    },
+    {
+      "child": "kashf-al-maani-1604a5819fae90649f68df886daf5754",
+      "relation": "equal",
+      "target": "durra-furqan-benefit-harm-order"
+    },
+    {
+      "child": "kashf-al-maani-77e89a87135fb4a118c032ab869c8f4c",
+      "relation": "equal",
+      "target": "durra-furqan-benefit-harm-order"
+    },
+    {
+      "child": "durra-furqan-benefit-harm-order",
+      "relation": "contained",
+      "target": "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    },
+    {
+      "child": "kashf-al-maani-b7c15d9a566fb8856e933a21bd5b5984",
+      "relation": "contained",
+      "target": "durra-fussilat-arrival-emphasis"
+    },
+    {
+      "child": "kashf-al-maani-fa141b5397504a7954e668508633b033",
+      "relation": "equal",
+      "target": "durra-fussilat-disbelief-conjunction"
+    },
+    {
+      "child": "kashf-al-maani-3d61f38ab8682b6629eb24df163e6725",
+      "relation": "equal",
+      "target": "durra-fussilat-mercy-after-hardship"
+    },
+    {
+      "child": "kashf-al-maani-e1f3df54ce1dcee1057e5794cf963459",
+      "relation": "equal",
+      "target": "durra-fussilat-mercy-after-hardship"
+    },
+    {
+      "child": "kashf-al-maani-475f53277ed7077a80adb1d7a0b299d5",
+      "relation": "equal",
+      "target": "durra-hadid-dry-stubble"
+    },
+    {
+      "child": "kashf-al-maani-6682503b206c944a2041676681c4209d",
+      "relation": "equal",
+      "target": "durra-hadid-sovereignty"
+    },
+    {
+      "child": "kashf-al-maani-990ca45932612bcf9e3d680b807a1e21",
+      "relation": "equal",
+      "target": "durra-hajj-believers-reward"
+    },
+    {
+      "child": "kashf-al-maani-c8aa79a2f89571a796a4a849302e2c10",
+      "relation": "equal",
+      "target": "durra-hajj-escape-distress"
+    },
+    {
+      "child": "kashf-al-maani-9d5009560664d373edcbf88b97eab3ed",
+      "relation": "equal",
+      "target": "durra-hajj-towns-destroyed-respite"
+    },
+    {
+      "child": "kashf-al-maani-a9ec428781ff868289b3558f230a9813",
+      "relation": "equal",
+      "target": "durra-haqqah-believing-remembering"
+    },
+    {
+      "child": "kashf-al-maani-44c8a31c65cc49ffe2882070474af753",
+      "relation": "equal",
+      "target": "durra-hud-night-departure"
+    },
+    {
+      "child": "kashf-al-maani-b4d9bf7b616c58d66cd7f58a00a5f0c6",
+      "relation": "contained",
+      "target": "durra-hud-shuayb-said"
+    },
+    {
+      "child": "kashf-al-maani-88c696dd99f900a43d263c968a902647",
+      "relation": "contained",
+      "target": "durra-hud-when-command-came"
+    },
+    {
+      "child": "kashf-al-maani-aa8b9a83eb67282fb745cb037f118b76",
+      "relation": "contained",
+      "target": "durra-hud-when-command-came"
+    },
+    {
+      "child": "kashf-al-maani-c688d1388ca95465ae6627388d9fa6e3",
+      "relation": "equal",
+      "target": "durra-ibrahim-rain-for-you"
+    },
+    {
+      "child": "kashf-al-maani-e9cc7474adb9d11fe2b01a75306abec3",
+      "relation": "equal",
+      "target": "durra-kafirun-worship"
+    },
+    {
+      "child": "kashf-al-maani-c7039fce250b2728931c707aa35f601b",
+      "relation": "equal",
+      "target": "durra-kahf-did-i-not-tell"
+    },
+    {
+      "child": "kashf-al-maani-f34dc54ef8b9cc19f5741b8e811a3675",
+      "relation": "equal",
+      "target": "durra-kahf-grave-deed"
+    },
+    {
+      "child": "kashf-al-maani-7892443e63d79403b24b00b89a53c84e",
+      "relation": "equal",
+      "target": "durra-kahf-returned-to-lord"
+    },
+    {
+      "child": "kashf-al-maani-7e800a69570a6036860bfa4740ffcc69",
+      "relation": "equal",
+      "target": "durra-kahf-turning-away"
+    },
+    {
+      "child": "kashf-al-maani-0bad3168381a78db3264276324d09fb8",
+      "relation": "equal",
+      "target": "durra-luqman-appointed-term"
+    },
+    {
+      "child": "durra-maidah-distorting-words",
+      "relation": "contained",
+      "target": "kashf-al-maani-4a7e3548c8184379412c0bfc10c2f6ca"
+    },
+    {
+      "child": "kashf-al-maani-7dea956f435a9a8c98de5b94369614dc",
+      "relation": "equal",
+      "target": "durra-maidah-dominion-conclusions"
+    },
+    {
+      "child": "kashf-al-maani-fb3ead723a5cd453580b5a9058fb1018",
+      "relation": "equal",
+      "target": "durra-maidah-judgment-conclusions"
+    },
+    {
+      "child": "kashf-al-maani-5f27fafd52a378038c120c02bd0ce60b",
+      "relation": "equal",
+      "target": "durra-maidah-moses-reminds"
+    },
+    {
+      "child": "kashf-al-maani-c0c2a5caa860028f1f35b42759394e78",
+      "relation": "equal",
+      "target": "durra-maidah-moses-reminds"
+    },
+    {
+      "child": "kashf-al-maani-da8e69b9f87366da6ed97b45e6153a7a",
+      "relation": "equal",
+      "target": "durra-maidah-promised-forgiveness"
+    },
+    {
+      "child": "kashf-al-maani-3446d15e39c7ac8d205f9abf6f73c515",
+      "relation": "equal",
+      "target": "durra-maidah-who-can-avert"
+    },
+    {
+      "child": "kashf-al-maani-7faa47741b4d8fc0b57f0d3c543bf26f",
+      "relation": "equal",
+      "target": "durra-maidah-who-can-avert"
+    },
+    {
+      "child": "kashf-al-maani-ec641461bed00eea70e427ddb5f0e031",
+      "relation": "equal",
+      "target": "durra-maryam-differing-factions"
+    },
+    {
+      "child": "kashf-al-maani-19ac13cacb03d5fc587a306669000830",
+      "relation": "equal",
+      "target": "durra-maryam-repentance-deed"
+    },
+    {
+      "child": "kashf-al-maani-37b23a96dbfc2733b9ebd6ef427c55bf",
+      "relation": "equal",
+      "target": "durra-muddaththir-repeated-estimate"
+    },
+    {
+      "child": "kashf-al-maani-d39c4385b0dfeea4a6d85845a2023a55",
+      "relation": "equal",
+      "target": "durra-mujadilah-punishment"
+    },
+    {
+      "child": "kashf-al-maani-2bc99b18808f907bec529c894070d499",
+      "relation": "contained",
+      "target": "durra-mumin-hour-coming"
+    },
+    {
+      "child": "kashf-al-maani-b805cab7bf33b3b9d02415c36c29b392",
+      "relation": "equal",
+      "target": "durra-mumin-most-people-endings"
+    },
+    {
+      "child": "kashf-al-maani-2bb8387a9d34a643397591d7a20360ce",
+      "relation": "equal",
+      "target": "durra-muminun-away-with-people"
+    },
+    {
+      "child": "kashf-al-maani-c5690595c6017aba2b1b55879ae5695d",
+      "relation": "equal",
+      "target": "durra-muminun-chiefs-word-order"
+    },
+    {
+      "child": "kashf-al-maani-5251a902f45c6a74e409d01fa17cce35",
+      "relation": "equal",
+      "target": "durra-muminun-promised-word-order"
+    },
+    {
+      "child": "kashf-al-maani-e6727ad47e778c6b6272e2ef670e64d8",
+      "relation": "equal",
+      "target": "durra-mumtahanah-example"
+    },
+    {
+      "child": "kashf-al-maani-9fc82f990aab496f6905756a217d5ecc",
+      "relation": "equal",
+      "target": "durra-munafiqun-understanding-knowledge"
+    },
+    {
+      "child": "kashf-al-maani-71ff90968b4afa8b4e94160c1c9c4d47",
+      "relation": "equal",
+      "target": "durra-naba-recompense"
+    },
+    {
+      "child": "durra-naba-repeated-warning",
+      "relation": "contained",
+      "target": "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48"
+    },
+    {
+      "child": "durra-naba-repeated-warning",
+      "relation": "contained",
+      "target": "kashf-al-maani-ec1ca25fbc49d5248fe719ff503ae263"
+    },
+    {
+      "child": "kashf-al-maani-c516f109769e6a676078e073b3477f74",
+      "relation": "equal",
+      "target": "durra-nahl-cattle-pronoun"
+    },
+    {
+      "child": "kashf-al-maani-5155cb6c1a3f1f48ec3df35161ea94f9",
+      "relation": "equal",
+      "target": "durra-nahl-denying-favor"
+    },
+    {
+      "child": "kashf-al-maani-64a9a7a2193fa9901213c698135b4510",
+      "relation": "equal",
+      "target": "durra-nahl-denying-favor"
+    },
+    {
+      "child": "kashf-al-maani-efac1651da07314072d97ca1fa0cfefa",
+      "relation": "equal",
+      "target": "durra-nahl-enjoyment-warning"
+    },
+    {
+      "child": "kashf-al-maani-fc311339e650bf150600e2cacc45a946",
+      "relation": "equal",
+      "target": "durra-nahl-enjoyment-warning"
+    },
+    {
+      "child": "kashf-al-maani-e8c45a9fb28be8982bea8c3f9b8313c3",
+      "relation": "contained",
+      "target": "durra-nahl-hell-dwelling"
+    },
+    {
+      "child": "kashf-al-maani-a4ee674933f31521341a736aae07077a",
+      "relation": "equal",
+      "target": "durra-nahl-ships-order"
+    },
+    {
+      "child": "kashf-al-maani-d7529ab028d0ab6520e0f46307fb3040",
+      "relation": "equal",
+      "target": "durra-najm-following-conjecture"
+    },
+    {
+      "child": "kashf-al-maani-4536991b6f0d72dd220295873f2a7aa9",
+      "relation": "contained",
+      "target": "durra-nas-repeated-people"
+    },
+    {
+      "child": "kashf-al-maani-15c0008e23debbff62195cd74cbfb7d0",
+      "relation": "equal",
+      "target": "durra-naziat-overwhelming-cry"
+    },
+    {
+      "child": "kashf-al-maani-62707e7fce840e5208b5199d78f33dcb",
+      "relation": "equal",
+      "target": "durra-nisa-disclose-conceal"
+    },
+    {
+      "child": "kashf-al-maani-31c00c051a9136ccf081f64272cf4ab2",
+      "relation": "equal",
+      "target": "durra-nisa-justice-witnesses"
+    },
+    {
+      "child": "kashf-al-maani-ea5ef59b7b03a99e2676c3185fb1ec18",
+      "relation": "equal",
+      "target": "durra-nisa-justice-witnesses"
+    },
+    {
+      "child": "kashf-al-maani-59142eb9276897e48cd258f9f7bb77e7",
+      "relation": "equal",
+      "target": "durra-nisa-marital-reconciliation"
+    },
+    {
+      "child": "kashf-al-maani-882604b62e92e30b185609809afaf4b0",
+      "relation": "equal",
+      "target": "durra-nisa-shirk-conclusion"
+    },
+    {
+      "child": "kashf-al-maani-d2e6091b664e8c9139507a25c2ef4a61",
+      "relation": "equal",
+      "target": "durra-nuh-increase"
+    },
+    {
+      "child": "kashf-al-maani-b404322d19cf3c8f2525f53ba815f342",
+      "relation": "contained",
+      "target": "durra-nur-clarifying-signs"
+    },
+    {
+      "child": "kashf-al-maani-4381720f4cd09213c7bbff71e374b9e1",
+      "relation": "equal",
+      "target": "durra-nur-favor-endings"
+    },
+    {
+      "child": "kashf-al-maani-5ff55a6a72944e3afd8351b133394039",
+      "relation": "equal",
+      "target": "durra-qaf-companion-said"
+    },
+    {
+      "child": "kashf-al-maani-a1e65a6b2b3178cd32e9244683fd2191",
+      "relation": "equal",
+      "target": "durra-qasas-perpetual-night-day"
+    },
+    {
+      "child": "kashf-al-maani-78c9a25077bde631168bc5d44bbb9b47",
+      "relation": "equal",
+      "target": "durra-qasas-worldly-enjoyment"
+    },
+    {
+      "child": "kashf-al-maani-49b76caa5b1e5293e1878d28c8dbbc00",
+      "relation": "equal",
+      "target": "durra-qiyamah-repeated-warning"
+    },
+    {
+      "child": "kashf-al-maani-c2c1dc10282cbf02fa1f282d1b063c72",
+      "relation": "equal",
+      "target": "durra-rahman-balance"
+    },
+    {
+      "child": "kashf-al-maani-09ee03af6bbcc0506f9306b15ec55b66",
+      "relation": "equal",
+      "target": "durra-rahman-repeated-favors"
+    },
+    {
+      "child": "kashf-al-maani-993edd4ebdcb3cde8f91c5a7065f4a79",
+      "relation": "equal",
+      "target": "durra-rum-seeing-knowing-provision"
+    },
+    {
+      "child": "kashf-al-maani-4179e4b25a1225d3c72ea3dca8ba6e5b",
+      "relation": "equal",
+      "target": "durra-rum-ships-therein"
+    },
+    {
+      "child": "kashf-al-maani-492c98e3741dffd39673a7f973767899",
+      "relation": "equal",
+      "target": "durra-sad-astonished-speech"
+    },
+    {
+      "child": "kashf-al-maani-b95c7765e70a92e385f20e56412831ea",
+      "relation": "equal",
+      "target": "durra-saffat-raised-recompensed"
+    },
+    {
+      "child": "kashf-al-maani-e7659c7223d8785d678e5bd784b61eb5",
+      "relation": "equal",
+      "target": "durra-saffat-reward-good-doers"
+    },
+    {
+      "child": "kashf-al-maani-2541c7c0050d35c7391f0209ec512540",
+      "relation": "contained",
+      "target": "durra-saffat-watch-them"
+    },
+    {
+      "child": "kashf-al-maani-2a4bc584693b40c8a76c3ea9f1afe5a6",
+      "relation": "equal",
+      "target": "durra-sajdah-day-measure"
+    },
+    {
+      "child": "kashf-al-maani-f3b1effaa9e02860aa90e41bac0a2b4a",
+      "relation": "equal",
+      "target": "durra-sajdah-day-measure"
+    },
+    {
+      "child": "kashf-al-maani-16fae038409c5ee7f31d3522f349305a",
+      "relation": "equal",
+      "target": "durra-sharh-ease"
+    },
+    {
+      "child": "kashf-al-maani-2285b7e5d2cd5ff40066c0d37b579a2a",
+      "relation": "equal",
+      "target": "durra-shuara-human-messenger"
+    },
+    {
+      "child": "kashf-al-maani-292541c589cf67501f676c012b9a1059",
+      "relation": "equal",
+      "target": "durra-shuara-new-reminder"
+    },
+    {
+      "child": "kashf-al-maani-a3b1d6145fe70a7d266c1de7e87a37ff",
+      "relation": "equal",
+      "target": "durra-shuara-new-reminder"
+    },
+    {
+      "child": "kashf-al-maani-a172f7cbfe7ea4c270625271af8c3ab6",
+      "relation": "equal",
+      "target": "durra-shuara-what-you-worship"
+    },
+    {
+      "child": "kashf-al-maani-5039cf16ebd4fa5faa85a540a5e598c5",
+      "relation": "equal",
+      "target": "durra-taghabun-remission"
+    },
+    {
+      "child": "kashf-al-maani-1eb0f7cde45a896eb1b6a03c71220666",
+      "relation": "equal",
+      "target": "durra-taghabun-repeated-relative"
+    },
+    {
+      "child": "kashf-al-maani-3aad4ab6479282edccc078b691ec5cb8",
+      "relation": "equal",
+      "target": "durra-takwir-seas"
+    },
+    {
+      "child": "kashf-al-maani-d8a92be165b3a3cf8c16b643612524ba",
+      "relation": "equal",
+      "target": "durra-takwir-soul-knows"
+    },
+    {
+      "child": "kashf-al-maani-c787e4f919ac2cb53837a0ad93e71004",
+      "relation": "contained",
+      "target": "durra-waqiah-ordered-signs"
+    },
+    {
+      "child": "kashf-al-maani-4511cf71e96764caac2013b352129610",
+      "relation": "equal",
+      "target": "durra-waqiah-remember-thank"
+    },
+    {
+      "child": "kashf-al-maani-2cf3a44d652b18309b1d64703b548a54",
+      "relation": "equal",
+      "target": "durra-yasin-farthest-city"
+    },
+    {
+      "child": "kashf-al-maani-b7c51a616378578d78c5e46c4ee35cef",
+      "relation": "equal",
+      "target": "durra-yasin-farthest-city"
+    },
+    {
+      "child": "kashf-al-maani-946e9bb1e2a1137c1980f5e056f9eec7",
+      "relation": "equal",
+      "target": "durra-yasin-gods-besides-allah"
+    },
+    {
+      "child": "kashf-al-maani-7510165cca27142888a6208e8502761d",
+      "relation": "equal",
+      "target": "durra-yunus-word-fulfilled"
+    },
+    {
+      "child": "kashf-al-maani-d6f0144fb09103b63fe29d95719341a1",
+      "relation": "equal",
+      "target": "durra-yunus-word-fulfilled"
+    },
+    {
+      "child": "kashf-al-maani-5d28ae10e0c7498988fb0557e92203f2",
+      "relation": "contained",
+      "target": "durra-yusuf-abode-hereafter"
+    },
+    {
+      "child": "kashf-al-maani-04df063a8d60676094d066805eeeabbf",
+      "relation": "equal",
+      "target": "durra-yusuf-maturity"
+    },
+    {
+      "child": "kashf-al-maani-3a43093b0a8a9033ca274941ad7487e3",
+      "relation": "equal",
+      "target": "durra-yusuf-maturity"
+    },
+    {
+      "child": "kashf-al-maani-4afc5bda48f93eaca0c79ae09b694b9e",
+      "relation": "contained",
+      "target": "durra-yusuf-travel-conjunction"
+    },
+    {
+      "child": "kashf-al-maani-735566cd8d6be4fa263c45abe1d559b0",
+      "relation": "contained",
+      "target": "durra-yusuf-travel-conjunction"
+    },
+    {
+      "child": "kashf-al-maani-d63c13828707526f7256739826f91b4d",
+      "relation": "contained",
+      "target": "durra-yusuf-travel-conjunction"
+    },
+    {
+      "child": "kashf-al-maani-52558870e82d3c1e57baf982461b07f5",
+      "relation": "equal",
+      "target": "durra-zukhruf-conjecture-endings"
+    },
+    {
+      "child": "kashf-al-maani-84be8758d437c904501707116fa2a890",
+      "relation": "equal",
+      "target": "durra-zukhruf-following-fathers"
+    },
+    {
+      "child": "kashf-al-maani-b1000cc6bf4db0988f72322301ca291a",
+      "relation": "equal",
+      "target": "durra-zukhruf-returning-to-lord"
+    },
+    {
+      "child": "kashf-al-maani-51a4dabe2148c642dbbea621a66ad680",
+      "relation": "equal",
+      "target": "durra-zumar-commanded-purpose"
+    },
+    {
+      "child": "kashf-al-maani-7a93f409bebe5b2215efb9d678419be4",
+      "relation": "contained",
+      "target": "durra-zumar-revealed-to-upon"
+    },
+    {
+      "child": "kashf-al-maani-77c582d0311455455c63fd9902aff1a3",
+      "relation": "equal",
+      "target": "kashf-al-maani-04884f7837e9cd47c04ae29d9bab7840"
+    },
+    {
+      "child": "kashf-al-maani-04c0ff217e0c8cae8beb59a407dac575",
+      "relation": "contained",
+      "target": "milak-qamar-repeated-warning"
+    },
+    {
+      "child": "kashf-al-maani-3a43093b0a8a9033ca274941ad7487e3",
+      "relation": "equal",
+      "target": "kashf-al-maani-04df063a8d60676094d066805eeeabbf"
+    },
+    {
+      "child": "kashf-al-maani-40bd32e7fc90f67985dfe4ca5db0d47a",
+      "relation": "equal",
+      "target": "kashf-al-maani-07d43e010ca049357f6a25f404152d96"
+    },
+    {
+      "child": "kashf-al-maani-4a3d9da9df98d73e5bdfbeb5bb85402d",
+      "relation": "equal",
+      "target": "kashf-al-maani-0bebb0fe7758d186da37ed93a53dc10e"
+    },
+    {
+      "child": "kashf-al-maani-0c734161ef1849655baa222c080a6020",
+      "relation": "contained",
+      "target": "milak-al-imran-resolute-affairs"
+    },
+    {
+      "child": "kashf-al-maani-f3185a98f43a8195c550f8cd91095153",
+      "relation": "equal",
+      "target": "kashf-al-maani-0f9b096a68d2f9455a36832276068a60"
+    },
+    {
+      "child": "kashf-al-maani-132d7c970704f0c31ea6330ba5f9fa7f",
+      "relation": "contained",
+      "target": "milak-nisa-heavens-earth-endings"
+    },
+    {
+      "child": "kashf-al-maani-7c7d104e28950502e399911168818f68",
+      "relation": "equal",
+      "target": "kashf-al-maani-133ab6135b71c4de98311480e48701b6"
+    },
+    {
+      "child": "kashf-al-maani-77e89a87135fb4a118c032ab869c8f4c",
+      "relation": "equal",
+      "target": "kashf-al-maani-1604a5819fae90649f68df886daf5754"
+    },
+    {
+      "child": "kashf-al-maani-1604a5819fae90649f68df886daf5754",
+      "relation": "contained",
+      "target": "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    },
+    {
+      "child": "kashf-al-maani-2b620709bae4666ba9d814480631948c",
+      "relation": "equal",
+      "target": "kashf-al-maani-16c8df5f3283e06a1eab7e786993b758"
+    },
+    {
+      "child": "milak-anam-first-believers",
+      "relation": "contained",
+      "target": "kashf-al-maani-20eac6a9c4c4a2ebdf8e41b8a12855c5"
+    },
+    {
+      "child": "kashf-al-maani-e6139a70e5d616c4e4bafd08c1864f3d",
+      "relation": "contained",
+      "target": "kashf-al-maani-276debd029e2b205ee34643c3b0d57cf"
+    },
+    {
+      "child": "kashf-al-maani-a3b1d6145fe70a7d266c1de7e87a37ff",
+      "relation": "equal",
+      "target": "kashf-al-maani-292541c589cf67501f676c012b9a1059"
+    },
+    {
+      "child": "kashf-al-maani-f3b1effaa9e02860aa90e41bac0a2b4a",
+      "relation": "equal",
+      "target": "kashf-al-maani-2a4bc584693b40c8a76c3ea9f1afe5a6"
+    },
+    {
+      "child": "kashf-al-maani-64ca9d6f860e8bb9810d93d6e611a83d",
+      "relation": "equal",
+      "target": "kashf-al-maani-2ab92068fd66b8ecea95bbb2c77d4f7f"
+    },
+    {
+      "child": "kashf-al-maani-b7c51a616378578d78c5e46c4ee35cef",
+      "relation": "equal",
+      "target": "kashf-al-maani-2cf3a44d652b18309b1d64703b548a54"
+    },
+    {
+      "child": "kashf-al-maani-2ed9315fd533b546d3904e063d36940e",
+      "relation": "contained",
+      "target": "milak-baqarah-concealment-recompense"
+    },
+    {
+      "child": "kashf-al-maani-a916ff13462ab4393e2ba07c0cc2869d",
+      "relation": "contained",
+      "target": "kashf-al-maani-2f4cd0e6dd9ad9c13a5c2db51a6fe4b4"
+    },
+    {
+      "child": "kashf-al-maani-f189b431f97b157d8caefe2d448f0245",
+      "relation": "equal",
+      "target": "kashf-al-maani-2f4cd0e6dd9ad9c13a5c2db51a6fe4b4"
+    },
+    {
+      "child": "kashf-al-maani-ea5ef59b7b03a99e2676c3185fb1ec18",
+      "relation": "equal",
+      "target": "kashf-al-maani-31c00c051a9136ccf081f64272cf4ab2"
+    },
+    {
+      "child": "kashf-al-maani-337b381594fdd1968652948ff29a0639",
+      "relation": "contained",
+      "target": "kashf-al-maani-537b59794b43892914c160c550707e1d"
+    },
+    {
+      "child": "kashf-al-maani-337b381594fdd1968652948ff29a0639",
+      "relation": "contained",
+      "target": "ma-kasabat-amilat"
+    },
+    {
+      "child": "kashf-al-maani-7faa47741b4d8fc0b57f0d3c543bf26f",
+      "relation": "equal",
+      "target": "kashf-al-maani-3446d15e39c7ac8d205f9abf6f73c515"
+    },
+    {
+      "child": "kashf-al-maani-e1f3df54ce1dcee1057e5794cf963459",
+      "relation": "equal",
+      "target": "kashf-al-maani-3d61f38ab8682b6629eb24df163e6725"
+    },
+    {
+      "child": "kashf-al-maani-eac5760c696b96623aa8f74a7aafa6ad",
+      "relation": "equal",
+      "target": "kashf-al-maani-439fab66178be603f57fdb3d367c8d7b"
+    },
+    {
+      "child": "kashf-al-maani-d54e0c49efe2a364d8cf288b17fd57b0",
+      "relation": "equal",
+      "target": "kashf-al-maani-49d05e3c89e33cc45289515564e2368a"
+    },
+    {
+      "child": "kashf-al-maani-4b5c22df6ba100dabd01f6e1205afa2e",
+      "relation": "contained",
+      "target": "milak-anam-earlier-generations"
+    },
+    {
+      "child": "kashf-al-maani-d988209f1ce955da942b02750cdd696f",
+      "relation": "equal",
+      "target": "kashf-al-maani-4d7add9152c1cfe88ce9db4cbb60301d"
+    },
+    {
+      "child": "kashf-al-maani-ec1ca25fbc49d5248fe719ff503ae263",
+      "relation": "equal",
+      "target": "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48"
+    },
+    {
+      "child": "kashf-al-maani-64a9a7a2193fa9901213c698135b4510",
+      "relation": "equal",
+      "target": "kashf-al-maani-5155cb6c1a3f1f48ec3df35161ea94f9"
+    },
+    {
+      "child": "kashf-al-maani-537b59794b43892914c160c550707e1d",
+      "relation": "contained",
+      "target": "ma-kasabat-amilat"
+    },
+    {
+      "child": "kashf-al-maani-bfc5a5b910eb6fa72a59497260ac5e41",
+      "relation": "equal",
+      "target": "kashf-al-maani-58db4fc574bb2894feaa8bcffbd95752"
+    },
+    {
+      "child": "kashf-al-maani-fc5e43aa976b9bbba4157259356a7595",
+      "relation": "equal",
+      "target": "kashf-al-maani-58db4fc574bb2894feaa8bcffbd95752"
+    },
+    {
+      "child": "kashf-al-maani-5e487b09e750cb04213d4964e676592a",
+      "relation": "contained",
+      "target": "milak-dhariyat-wealth-right"
+    },
+    {
+      "child": "kashf-al-maani-c0c2a5caa860028f1f35b42759394e78",
+      "relation": "equal",
+      "target": "kashf-al-maani-5f27fafd52a378038c120c02bd0ce60b"
+    },
+    {
+      "child": "kashf-al-maani-e1f6ca6cda4f3f258fd88c5289c3faf8",
+      "relation": "equal",
+      "target": "kashf-al-maani-611a2635fbb197cf3741f9284b0c97d4"
+    },
+    {
+      "child": "kashf-al-maani-611a2635fbb197cf3741f9284b0c97d4",
+      "relation": "contained",
+      "target": "milak-yunus-earth-heaven-order"
+    },
+    {
+      "child": "kashf-al-maani-ef90b321f4a6494b1a3dc9a8d7f9b0e8",
+      "relation": "equal",
+      "target": "kashf-al-maani-6414afbb333440bfea0034e98c65c4ae"
+    },
+    {
+      "child": "kashf-al-maani-6584b9c4b3e715768c4b929adbe1a2dc",
+      "relation": "contained",
+      "target": "milak-araf-dwelling-number"
+    },
+    {
+      "child": "kashf-al-maani-7de7423636cae06e51db4885fe321340",
+      "relation": "equal",
+      "target": "kashf-al-maani-664231450128dc2432edd67c3731948a"
+    },
+    {
+      "child": "kashf-al-maani-671f0283504198719b0cb628255f9711",
+      "relation": "contained",
+      "target": "milak-araf-winds-rain-revival"
+    },
+    {
+      "child": "kashf-al-maani-a503cda8c6ec3414a9a9fafc94f07577",
+      "relation": "equal",
+      "target": "kashf-al-maani-697aed14beee745d80f683991e122440"
+    },
+    {
+      "child": "kashf-al-maani-7797e3161af437b76dcf3c1d11f8cb6b",
+      "relation": "equal",
+      "target": "kashf-al-maani-6be6187370abe16a12a712d5df5ab554"
+    },
+    {
+      "child": "kashf-al-maani-6f342cd7013d830523e5bdffebe1f8f2",
+      "relation": "contained",
+      "target": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1"
+    },
+    {
+      "child": "kashf-al-maani-7334c848d781450c3671ae34559f5061",
+      "relation": "contained",
+      "target": "ma-kasabat-amilat"
+    },
+    {
+      "child": "kashf-al-maani-d63c13828707526f7256739826f91b4d",
+      "relation": "equal",
+      "target": "kashf-al-maani-735566cd8d6be4fa263c45abe1d559b0"
+    },
+    {
+      "child": "kashf-al-maani-a87e00fe5afb28e0316ed82e0d24df11",
+      "relation": "equal",
+      "target": "kashf-al-maani-73974e28a85e5b93ba7cfc8ec0108adf"
+    },
+    {
+      "child": "kashf-al-maani-d6f0144fb09103b63fe29d95719341a1",
+      "relation": "equal",
+      "target": "kashf-al-maani-7510165cca27142888a6208e8502761d"
+    },
+    {
+      "child": "kashf-al-maani-77ba68097ce74349a89fde69acad2ea3",
+      "relation": "contained",
+      "target": "milak-araf-noah-mission-warning"
+    },
+    {
+      "child": "kashf-al-maani-77e89a87135fb4a118c032ab869c8f4c",
+      "relation": "contained",
+      "target": "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    },
+    {
+      "child": "kashf-al-maani-819f9165dec2b56b39e9269a26a8600e",
+      "relation": "contained",
+      "target": "milak-nisa-gardens-reward"
+    },
+    {
+      "child": "kashf-al-maani-c23249b7c1909853ea48ddeac885f3ec",
+      "relation": "equal",
+      "target": "kashf-al-maani-8820f2f00ffff2b09213b3b44c8aa8dd"
+    },
+    {
+      "child": "kashf-al-maani-aa8b9a83eb67282fb745cb037f118b76",
+      "relation": "contained",
+      "target": "kashf-al-maani-88c696dd99f900a43d263c968a902647"
+    },
+    {
+      "child": "kashf-al-maani-898a2d54c013ce3a140f9729d8e6ab37",
+      "relation": "contained",
+      "target": "kashf-al-maani-d03499cf6d6a26c947a8479c9cf6636e"
+    },
+    {
+      "child": "kashf-al-maani-898a2d54c013ce3a140f9729d8e6ab37",
+      "relation": "contained",
+      "target": "milak-jathiyah-signs-endings"
+    },
+    {
+      "child": "kashf-al-maani-8a3a66f920d867a4da3f279c1ff1e866",
+      "relation": "contained",
+      "target": "milak-araf-iblis-respite"
+    },
+    {
+      "child": "milak-anbiya-deaf-hearing",
+      "relation": "equal",
+      "target": "kashf-al-maani-8b2726420ada83f57d68f0f23fd43ba9"
+    },
+    {
+      "child": "kashf-al-maani-8e94796a3cf5f560c007b7101272b2db",
+      "relation": "equal",
+      "target": "kashf-al-maani-8cffe50805823281b62633d343e75668"
+    },
+    {
+      "child": "kashf-al-maani-94a2db200aa050a29b2458a30f7ca262",
+      "relation": "contained",
+      "target": "milak-araf-iblis-respite"
+    },
+    {
+      "child": "kashf-al-maani-953da70554b2e7de9fb01756522febf2",
+      "relation": "contained",
+      "target": "milak-nisa-single-soul"
+    },
+    {
+      "child": "kashf-al-maani-c7fce942bc3550127d93f7a5be3875ee",
+      "relation": "equal",
+      "target": "kashf-al-maani-99a5fc20e92510a212c777d5c8874ffd"
+    },
+    {
+      "child": "kashf-al-maani-b5f41488dd93cafa45ac97480cfe5571",
+      "relation": "equal",
+      "target": "kashf-al-maani-9ebfa046a65885d668e05d223eaead15"
+    },
+    {
+      "child": "kashf-al-maani-f2e41f1ccdd0f55c5afe2319dfe9c57f",
+      "relation": "equal",
+      "target": "kashf-al-maani-a23e8aa8249fed525148e99412433a46"
+    },
+    {
+      "child": "kashf-al-maani-fcb591fa706087f641082930d9d5e651",
+      "relation": "contained",
+      "target": "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    },
+    {
+      "child": "kashf-al-maani-a916ff13462ab4393e2ba07c0cc2869d",
+      "relation": "contained",
+      "target": "kashf-al-maani-f189b431f97b157d8caefe2d448f0245"
+    },
+    {
+      "child": "milak-hijr-mocked-messengers",
+      "relation": "equal",
+      "target": "kashf-al-maani-b2d51c5bc4d7f8508f07d9754c25c97c"
+    },
+    {
+      "child": "milak-anam-knowing-strayers",
+      "relation": "contained",
+      "target": "kashf-al-maani-bd9cbf57beedf8a5e750e04e1bca81aa"
+    },
+    {
+      "child": "kashf-al-maani-bfbb85fed98d3162f53cdf2307af5c54",
+      "relation": "contained",
+      "target": "milak-muminun-believers-qualities"
+    },
+    {
+      "child": "kashf-al-maani-fc5e43aa976b9bbba4157259356a7595",
+      "relation": "equal",
+      "target": "kashf-al-maani-bfc5a5b910eb6fa72a59497260ac5e41"
+    },
+    {
+      "child": "kashf-al-maani-d05d039f183e28bcc52c4016e7b42734",
+      "relation": "contained",
+      "target": "milak-baqarah-descent-enmity"
+    },
+    {
+      "child": "kashf-al-maani-f3459530255b8dd60a507f5708bf2fb7",
+      "relation": "equal",
+      "target": "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+    },
+    {
+      "child": "kashf-al-maani-e1f6ca6cda4f3f258fd88c5289c3faf8",
+      "relation": "contained",
+      "target": "milak-yunus-earth-heaven-order"
+    },
+    {
+      "child": "kashf-al-maani-ebcc9ba852a9a4a0394d8e5ba827dddb",
+      "relation": "contained",
+      "target": "milak-muddaththir-reminder-and-choice"
+    },
+    {
+      "child": "kashf-al-maani-fc311339e650bf150600e2cacc45a946",
+      "relation": "equal",
+      "target": "kashf-al-maani-efac1651da07314072d97ca1fa0cfefa"
+    },
+    {
+      "child": "kashf-al-maani-f6250024cec09a804f75fcdfd506203e",
+      "relation": "contained",
+      "target": "milak-tawbah-unguided-people"
+    }
+  ],
+  "partial_overlaps_after": [
+    {
+      "left": "burhan-al-imran-messenger-from-yourselves",
+      "right": "kashf-al-maani-acf95d8b7c634a22b2d09cd8cf991126",
+      "shared_ayahs": [
+        "3:164",
+        "9:128"
+      ]
+    },
+    {
+      "left": "burhan-anbiya-messengers-before",
+      "right": "durra-yusuf-messengers-before",
+      "shared_ayahs": [
+        "21:7",
+        "25:20"
+      ]
+    },
+    {
+      "left": "burhan-anfal-striving-progressive-omission",
+      "right": "burhan-tawbah-striving-order",
+      "shared_ayahs": [
+        "8:72",
+        "9:20"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "burhan-baqarah-signs-understanding",
+      "shared_ayahs": [
+        "2:164",
+        "30:24"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "milak-jathiyah-signs-endings",
+      "shared_ayahs": [
+        "2:164",
+        "45:5"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-5ed4a54d98a434249864d34b8d45f9be",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-a762caa0c78a89c597b7115df7640475",
+      "shared_ayahs": [
+        "10:18",
+        "10:49",
+        "13:16",
+        "25:55"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "burhan-araf-messenger-speech",
+      "right": "milak-araf-noah-mission-warning",
+      "shared_ayahs": [
+        "7:59",
+        "11:25",
+        "23:23"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "durra-araf-shuayb-punishment",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:78",
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-killing-prophets",
+      "right": "durra-baqarah-killing-prophets",
+      "shared_ayahs": [
+        "2:61",
+        "3:21"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-questions-and-answers",
+      "right": "burhan-baqarah-reflection-object",
+      "shared_ayahs": [
+        "2:219",
+        "2:220"
+      ]
+    },
+    {
+      "left": "burhan-nisa-heavens-earth-relative",
+      "right": "milak-nisa-heavens-earth-endings",
+      "shared_ayahs": [
+        "4:131",
+        "4:132"
+      ]
+    },
+    {
+      "left": "burhan-rad-appointed-course",
+      "right": "durra-luqman-appointed-term",
+      "shared_ayahs": [
+        "31:29",
+        "35:13"
+      ]
+    },
+    {
+      "left": "burhan-shuara-denial-and-seeing",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "burhan-shuara-denial-and-seeing",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "burhan-takathur-three-rebukes",
+      "right": "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48",
+      "shared_ayahs": [
+        "102:3",
+        "102:4"
+      ]
+    },
+    {
+      "left": "burhan-tawbah-great-success",
+      "right": "milak-nisa-gardens-reward",
+      "shared_ayahs": [
+        "9:89",
+        "9:100",
+        "57:12"
+      ]
+    },
+    {
+      "left": "burhan-tur-circulating-servants",
+      "right": "milak-insan-circulation-and-vessels",
+      "shared_ayahs": [
+        "56:17",
+        "76:19"
+      ]
+    },
+    {
+      "left": "burhan-tur-repeated-challenges",
+      "right": "durra-tur-repeated-challenges",
+      "shared_ayahs": [
+        "52:40",
+        "52:41",
+        "52:42"
+      ]
+    },
+    {
+      "left": "burhan-waqiah-ordered-signs",
+      "right": "durra-waqiah-ordered-signs",
+      "shared_ayahs": [
+        "56:58",
+        "56:63",
+        "56:68",
+        "56:71"
+      ]
+    },
+    {
+      "left": "burhan-yunus-heavens-earth-repeated-preposition",
+      "right": "milak-yunus-earth-heaven-order",
+      "shared_ayahs": [
+        "34:3",
+        "34:22"
+      ]
+    },
+    {
+      "left": "burhan-yunus-pharaoh-chiefs-pronoun",
+      "right": "milak-hud-moses-authority",
+      "shared_ayahs": [
+        "7:103",
+        "10:75",
+        "43:46"
+      ]
+    },
+    {
+      "left": "durra-al-imran-first-person-forms",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "20:10",
+        "20:12",
+        "20:14"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "durra-anam-seeing-fa",
+      "shared_ayahs": [
+        "16:48",
+        "26:7",
+        "67:19"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-fa",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "26:7",
+        "34:9"
+      ]
+    },
+    {
+      "left": "durra-araf-iblis-oath",
+      "right": "milak-araf-iblis-temptation",
+      "shared_ayahs": [
+        "7:16",
+        "15:39"
+      ]
+    },
+    {
+      "left": "durra-araf-shuayb-punishment",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "durra-naml-moses-reassurance",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "27:10",
+        "28:31"
+      ]
+    },
+    {
+      "left": "durra-nur-clarifying-signs",
+      "right": "milak-nur-clarifying-signs",
+      "shared_ayahs": [
+        "24:58",
+        "24:59"
+      ]
+    },
+    {
+      "left": "durra-qalam-tales-of-ancients",
+      "right": "milak-qalam-tales-continuations",
+      "shared_ayahs": [
+        "68:15",
+        "68:16",
+        "83:13"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-5ed4a54d98a434249864d34b8d45f9be",
+      "right": "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-acf95d8b7c634a22b2d09cd8cf991126",
+      "right": "milak-baqarah-teaching-purification",
+      "shared_ayahs": [
+        "2:129",
+        "3:164"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-ec5914732101378889bf85c6f6e05e9b",
+      "right": "milak-insan-circulation-and-vessels",
+      "shared_ayahs": [
+        "76:15",
+        "76:19"
+      ]
+    },
+    {
+      "left": "milak-anam-guarding-prayers",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "23:9",
+        "70:34"
+      ]
+    },
+    {
+      "left": "milak-baqarah-opening-letters",
+      "right": "milak-yunus-book-openings",
+      "shared_ayahs": [
+        "10:1",
+        "12:1",
+        "31:1"
+      ]
+    },
+    {
+      "left": "milak-dhariyat-wealth-right",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "70:24",
+        "70:25"
+      ]
+    },
+    {
+      "left": "milak-fatihah-attribute-case",
+      "right": "milak-fatihah-king-and-owner",
+      "shared_ayahs": [
+        "1:2",
+        "1:4"
+      ]
+    },
+    {
+      "left": "milak-fatihah-praise-conclusions",
+      "right": "milak-fatihah-praise-order",
+      "shared_ayahs": [
+        "1:2",
+        "6:1",
+        "18:1",
+        "34:1",
+        "35:1"
+      ]
+    },
+    {
+      "left": "milak-sad-patience-instructions",
+      "right": "milak-taha-patience-praise",
+      "shared_ayahs": [
+        "38:17",
+        "50:39",
+        "52:48"
+      ]
+    }
+  ],
+  "partial_overlaps_before": [
+    {
+      "left": "burhan-al-imran-messenger-from-yourselves",
+      "right": "kashf-al-maani-acf95d8b7c634a22b2d09cd8cf991126",
+      "shared_ayahs": [
+        "3:164",
+        "9:128"
+      ]
+    },
+    {
+      "left": "burhan-anbiya-messengers-before",
+      "right": "durra-yusuf-messengers-before",
+      "shared_ayahs": [
+        "21:7",
+        "25:20"
+      ]
+    },
+    {
+      "left": "burhan-anfal-striving-progressive-omission",
+      "right": "burhan-tawbah-striving-order",
+      "shared_ayahs": [
+        "8:72",
+        "9:20"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "burhan-baqarah-signs-understanding",
+      "shared_ayahs": [
+        "2:164",
+        "30:24"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "milak-jathiyah-signs-endings",
+      "shared_ayahs": [
+        "2:164",
+        "45:5"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-5ed4a54d98a434249864d34b8d45f9be",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-a762caa0c78a89c597b7115df7640475",
+      "shared_ayahs": [
+        "10:18",
+        "10:49",
+        "13:16",
+        "25:55"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "burhan-araf-messenger-speech",
+      "right": "milak-araf-noah-mission-warning",
+      "shared_ayahs": [
+        "7:59",
+        "11:25",
+        "23:23"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "durra-araf-shuayb-punishment",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:78",
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-killing-prophets",
+      "right": "durra-baqarah-killing-prophets",
+      "shared_ayahs": [
+        "2:61",
+        "3:21"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-killing-prophets",
+      "right": "kashf-al-maani-19e470088decd2f66b5d6293bd6509e8",
+      "shared_ayahs": [
+        "2:61",
+        "3:21"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-questions-and-answers",
+      "right": "burhan-baqarah-reflection-object",
+      "shared_ayahs": [
+        "2:219",
+        "2:220"
+      ]
+    },
+    {
+      "left": "burhan-nisa-heavens-earth-relative",
+      "right": "milak-nisa-heavens-earth-endings",
+      "shared_ayahs": [
+        "4:131",
+        "4:132"
+      ]
+    },
+    {
+      "left": "burhan-rad-appointed-course",
+      "right": "durra-luqman-appointed-term",
+      "shared_ayahs": [
+        "31:29",
+        "35:13"
+      ]
+    },
+    {
+      "left": "burhan-rad-appointed-course",
+      "right": "kashf-al-maani-0bad3168381a78db3264276324d09fb8",
+      "shared_ayahs": [
+        "31:29",
+        "35:13"
+      ]
+    },
+    {
+      "left": "burhan-shuara-denial-and-seeing",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "burhan-shuara-denial-and-seeing",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "burhan-takathur-three-rebukes",
+      "right": "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48",
+      "shared_ayahs": [
+        "102:3",
+        "102:4"
+      ]
+    },
+    {
+      "left": "burhan-takathur-three-rebukes",
+      "right": "kashf-al-maani-ec1ca25fbc49d5248fe719ff503ae263",
+      "shared_ayahs": [
+        "102:3",
+        "102:4"
+      ]
+    },
+    {
+      "left": "burhan-tawbah-great-success",
+      "right": "milak-nisa-gardens-reward",
+      "shared_ayahs": [
+        "9:89",
+        "9:100",
+        "57:12"
+      ]
+    },
+    {
+      "left": "burhan-tur-circulating-servants",
+      "right": "milak-insan-circulation-and-vessels",
+      "shared_ayahs": [
+        "56:17",
+        "76:19"
+      ]
+    },
+    {
+      "left": "burhan-tur-repeated-challenges",
+      "right": "durra-tur-repeated-challenges",
+      "shared_ayahs": [
+        "52:40",
+        "52:41",
+        "52:42"
+      ]
+    },
+    {
+      "left": "burhan-waqiah-ordered-signs",
+      "right": "durra-waqiah-ordered-signs",
+      "shared_ayahs": [
+        "56:58",
+        "56:63",
+        "56:68",
+        "56:71"
+      ]
+    },
+    {
+      "left": "burhan-yunus-heavens-earth-repeated-preposition",
+      "right": "milak-yunus-earth-heaven-order",
+      "shared_ayahs": [
+        "34:3",
+        "34:22"
+      ]
+    },
+    {
+      "left": "burhan-yunus-pharaoh-chiefs-pronoun",
+      "right": "milak-hud-moses-authority",
+      "shared_ayahs": [
+        "7:103",
+        "10:75",
+        "43:46"
+      ]
+    },
+    {
+      "left": "durra-al-imran-first-person-forms",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "20:10",
+        "20:12",
+        "20:14"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "durra-anam-seeing-fa",
+      "shared_ayahs": [
+        "16:48",
+        "26:7",
+        "67:19"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-fa",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "26:7",
+        "34:9"
+      ]
+    },
+    {
+      "left": "durra-araf-iblis-oath",
+      "right": "milak-araf-iblis-temptation",
+      "shared_ayahs": [
+        "7:16",
+        "15:39"
+      ]
+    },
+    {
+      "left": "durra-araf-shuayb-punishment",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "durra-naml-moses-reassurance",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "27:10",
+        "28:31"
+      ]
+    },
+    {
+      "left": "durra-nur-clarifying-signs",
+      "right": "milak-nur-clarifying-signs",
+      "shared_ayahs": [
+        "24:58",
+        "24:59"
+      ]
+    },
+    {
+      "left": "durra-qalam-tales-of-ancients",
+      "right": "milak-qalam-tales-continuations",
+      "shared_ayahs": [
+        "68:15",
+        "68:16",
+        "83:13"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-4afc5bda48f93eaca0c79ae09b694b9e",
+      "right": "kashf-al-maani-735566cd8d6be4fa263c45abe1d559b0",
+      "shared_ayahs": [
+        "30:9",
+        "35:44",
+        "40:21"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-4afc5bda48f93eaca0c79ae09b694b9e",
+      "right": "kashf-al-maani-d63c13828707526f7256739826f91b4d",
+      "shared_ayahs": [
+        "30:9",
+        "35:44",
+        "40:21"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-5ed4a54d98a434249864d34b8d45f9be",
+      "right": "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-acf95d8b7c634a22b2d09cd8cf991126",
+      "right": "milak-baqarah-teaching-purification",
+      "shared_ayahs": [
+        "2:129",
+        "3:164"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-b404322d19cf3c8f2525f53ba815f342",
+      "right": "milak-nur-clarifying-signs",
+      "shared_ayahs": [
+        "24:58",
+        "24:59"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-d03499cf6d6a26c947a8479c9cf6636e",
+      "right": "milak-jathiyah-signs-endings",
+      "shared_ayahs": [
+        "2:164",
+        "45:5"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-ec5914732101378889bf85c6f6e05e9b",
+      "right": "milak-insan-circulation-and-vessels",
+      "shared_ayahs": [
+        "76:15",
+        "76:19"
+      ]
+    },
+    {
+      "left": "milak-anam-guarding-prayers",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "23:9",
+        "70:34"
+      ]
+    },
+    {
+      "left": "milak-baqarah-opening-letters",
+      "right": "milak-yunus-book-openings",
+      "shared_ayahs": [
+        "10:1",
+        "12:1",
+        "31:1"
+      ]
+    },
+    {
+      "left": "milak-dhariyat-wealth-right",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "70:24",
+        "70:25"
+      ]
+    },
+    {
+      "left": "milak-fatihah-attribute-case",
+      "right": "milak-fatihah-king-and-owner",
+      "shared_ayahs": [
+        "1:2",
+        "1:4"
+      ]
+    },
+    {
+      "left": "milak-fatihah-praise-conclusions",
+      "right": "milak-fatihah-praise-order",
+      "shared_ayahs": [
+        "1:2",
+        "6:1",
+        "18:1",
+        "34:1",
+        "35:1"
+      ]
+    },
+    {
+      "left": "milak-sad-patience-instructions",
+      "right": "milak-taha-patience-praise",
+      "shared_ayahs": [
+        "38:17",
+        "50:39",
+        "52:48"
+      ]
+    }
+  ],
+  "policy": {
+    "equal_sets": "lexical-minimum-id",
+    "kinds": "pair/family or continuation/continuation",
+    "status": "same-status-only"
+  },
+  "removed_to_final": {
+    "durra-anam-listeners-number": [
+      "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+    ],
+    "durra-anam-listening-looking": [
+      "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+    ],
+    "durra-baqarah-allah-does-not-love": [
+      "kashf-al-maani-d4edde2f2f52894d9452d667050c2323"
+    ],
+    "durra-furqan-benefit-harm-order": [
+      "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    ],
+    "durra-maidah-distorting-words": [
+      "kashf-al-maani-4a7e3548c8184379412c0bfc10c2f6ca"
+    ],
+    "durra-naba-repeated-warning": [
+      "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48"
+    ],
+    "kashf-al-maani-026eaeb821169bf77dfd8757f9e2baf3": [
+      "burhan-ankabut-cannot-escape"
+    ],
+    "kashf-al-maani-0456f77abd97b591343634f438aca11d": [
+      "durra-baqarah-numbered-days"
+    ],
+    "kashf-al-maani-04884f7837e9cd47c04ae29d9bab7840": [
+      "burhan-shuara-denial-and-seeing"
+    ],
+    "kashf-al-maani-04b27197b3b707d2e36a6f0ea532a37e": [
+      "durra-anam-signs-audience"
+    ],
+    "kashf-al-maani-04c0ff217e0c8cae8beb59a407dac575": [
+      "milak-qamar-repeated-warning"
+    ],
+    "kashf-al-maani-04df063a8d60676094d066805eeeabbf": [
+      "durra-yusuf-maturity"
+    ],
+    "kashf-al-maani-05d89fdb01a8547ce082cf851e7e911c": [
+      "burhan-yunus-challenge-helpers"
+    ],
+    "kashf-al-maani-07585c36ebef7013e547cebdaa2d8a15": [
+      "burhan-ala-name-and-creation"
+    ],
+    "kashf-al-maani-07d43e010ca049357f6a25f404152d96": [
+      "durra-anam-if-allah-willed"
+    ],
+    "kashf-al-maani-09ee03af6bbcc0506f9306b15ec55b66": [
+      "durra-rahman-repeated-favors"
+    ],
+    "kashf-al-maani-0bad3168381a78db3264276324d09fb8": [
+      "durra-luqman-appointed-term"
+    ],
+    "kashf-al-maani-0bebb0fe7758d186da37ed93a53dc10e": [
+      "burhan-anam-successors-earth"
+    ],
+    "kashf-al-maani-0c734161ef1849655baa222c080a6020": [
+      "milak-al-imran-resolute-affairs"
+    ],
+    "kashf-al-maani-0c7d0e3173a3ee6a0d9e396dbaa22aaa": [
+      "durra-baraah-sealed-hearts"
+    ],
+    "kashf-al-maani-0e75f62f1e27b72f592ce01ef79f8473": [
+      "burhan-anbiya-community-divided"
+    ],
+    "kashf-al-maani-0f9b096a68d2f9455a36832276068a60": [
+      "durra-baqarah-revealed-faith"
+    ],
+    "kashf-al-maani-132d7c970704f0c31ea6330ba5f9fa7f": [
+      "burhan-nisa-heavens-earth-relative",
+      "milak-nisa-heavens-earth-endings"
+    ],
+    "kashf-al-maani-133ab6135b71c4de98311480e48701b6": [
+      "burhan-anam-swift-punishment"
+    ],
+    "kashf-al-maani-15c0008e23debbff62195cd74cbfb7d0": [
+      "durra-naziat-overwhelming-cry"
+    ],
+    "kashf-al-maani-1604a5819fae90649f68df886daf5754": [
+      "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    ],
+    "kashf-al-maani-16909a0a4227cb25c28683d4bfd2ff48": [
+      "durra-araf-lot-peoples-answers"
+    ],
+    "kashf-al-maani-16fae038409c5ee7f31d3522f349305a": [
+      "durra-sharh-ease"
+    ],
+    "kashf-al-maani-17705c7f1dd61f705e0db279cfb652b7": [
+      "burhan-baqarah-equal-warning"
+    ],
+    "kashf-al-maani-19443cda7e9d12c0cea3da14e197eb10": [
+      "burhan-anam-earthly-life-only"
+    ],
+    "kashf-al-maani-19ac13cacb03d5fc587a306669000830": [
+      "durra-maryam-repentance-deed"
+    ],
+    "kashf-al-maani-19e470088decd2f66b5d6293bd6509e8": [
+      "durra-baqarah-killing-prophets"
+    ],
+    "kashf-al-maani-1abdc4fd047e9030dcbbdd9a82806e75": [
+      "burhan-araf-sorcerer-form"
+    ],
+    "kashf-al-maani-1e01c4a04c46a00823675386fb409dc2": [
+      "burhan-maryam-peace-definiteness"
+    ],
+    "kashf-al-maani-1eb0f7cde45a896eb1b6a03c71220666": [
+      "durra-taghabun-repeated-relative"
+    ],
+    "kashf-al-maani-2091f67512f9dee43ff5f258a32be624": [
+      "burhan-kahf-patience-verb"
+    ],
+    "kashf-al-maani-2285b7e5d2cd5ff40066c0d37b579a2a": [
+      "durra-shuara-human-messenger"
+    ],
+    "kashf-al-maani-22ab3542249b3f28585b84f23aa077ec": [
+      "durra-baqarah-lawful-conduct"
+    ],
+    "kashf-al-maani-2541c7c0050d35c7391f0209ec512540": [
+      "durra-saffat-watch-them"
+    ],
+    "kashf-al-maani-27637a09f94519bddfb78d21bf029cc7": [
+      "durra-al-imran-clay-birds"
+    ],
+    "kashf-al-maani-276debd029e2b205ee34643c3b0d57cf": [
+      "burhan-saff-invented-lie"
+    ],
+    "kashf-al-maani-292541c589cf67501f676c012b9a1059": [
+      "durra-shuara-new-reminder"
+    ],
+    "kashf-al-maani-2a4bc584693b40c8a76c3ea9f1afe5a6": [
+      "durra-sajdah-day-measure"
+    ],
+    "kashf-al-maani-2ab92068fd66b8ecea95bbb2c77d4f7f": [
+      "durra-baqarah-wishing-death"
+    ],
+    "kashf-al-maani-2b620709bae4666ba9d814480631948c": [
+      "kashf-al-maani-16c8df5f3283e06a1eab7e786993b758"
+    ],
+    "kashf-al-maani-2b7a5a72c986694068a628059d779005": [
+      "burhan-baqarah-slaughter-conjunction"
+    ],
+    "kashf-al-maani-2bb8387a9d34a643397591d7a20360ce": [
+      "durra-muminun-away-with-people"
+    ],
+    "kashf-al-maani-2bc99b18808f907bec529c894070d499": [
+      "durra-mumin-hour-coming"
+    ],
+    "kashf-al-maani-2c83ae3960e1e63bfaf67e7e715445ef": [
+      "burhan-al-imran-mary-child"
+    ],
+    "kashf-al-maani-2cf3a44d652b18309b1d64703b548a54": [
+      "durra-yasin-farthest-city"
+    ],
+    "kashf-al-maani-2e459a46a24423c232f2b67bcbfe091b": [
+      "burhan-al-imran-truth-doubt"
+    ],
+    "kashf-al-maani-2ed9315fd533b546d3904e063d36940e": [
+      "milak-baqarah-concealment-recompense"
+    ],
+    "kashf-al-maani-2f4cd0e6dd9ad9c13a5c2db51a6fe4b4": [
+      "burhan-anam-play-and-diversion"
+    ],
+    "kashf-al-maani-30e200980ed6dd3c98df13fcc26ac31e": [
+      "burhan-baqarah-village-and-changed-command"
+    ],
+    "kashf-al-maani-31c00c051a9136ccf081f64272cf4ab2": [
+      "durra-nisa-justice-witnesses"
+    ],
+    "kashf-al-maani-337b381594fdd1968652948ff29a0639": [
+      "ma-kasabat-amilat"
+    ],
+    "kashf-al-maani-33cae8aafdbd7412a1d40c3f7103145c": [
+      "durra-al-imran-unfailing-promise"
+    ],
+    "kashf-al-maani-3446d15e39c7ac8d205f9abf6f73c515": [
+      "durra-maidah-who-can-avert"
+    ],
+    "kashf-al-maani-3595d5d571c0ec39c5c9c063c2fd8a9f": [
+      "burhan-anam-reminder-worlds"
+    ],
+    "kashf-al-maani-35d5560b759be2d19a22ff08f05e000c": [
+      "durra-baqarah-religious-groups"
+    ],
+    "kashf-al-maani-37b23a96dbfc2733b9ebd6ef427c55bf": [
+      "durra-muddaththir-repeated-estimate"
+    ],
+    "kashf-al-maani-3841fd343d0274e2d1efdb37aeb5188a": [
+      "durra-araf-iblis-refusal"
+    ],
+    "kashf-al-maani-3a43093b0a8a9033ca274941ad7487e3": [
+      "durra-yusuf-maturity"
+    ],
+    "kashf-al-maani-3aad4ab6479282edccc078b691ec5cb8": [
+      "durra-takwir-seas"
+    ],
+    "kashf-al-maani-3ae56768064961f92cad4252e7df09fe": [
+      "burhan-al-imran-divine-warning"
+    ],
+    "kashf-al-maani-3b44b860982d2138d5bfa590e722bdf1": [
+      "durra-anam-children-provision"
+    ],
+    "kashf-al-maani-3b93ad50647517069e8f23161852c524": [
+      "durra-anam-act-you-will-know"
+    ],
+    "kashf-al-maani-3d61f38ab8682b6629eb24df163e6725": [
+      "durra-fussilat-mercy-after-hardship"
+    ],
+    "kashf-al-maani-3d92c0db83ff23db1815d4f1e3033c7a": [
+      "burhan-hijr-signs-number"
+    ],
+    "kashf-al-maani-40bd32e7fc90f67985dfe4ca5db0d47a": [
+      "durra-anam-if-allah-willed"
+    ],
+    "kashf-al-maani-4179e4b25a1225d3c72ea3dca8ba6e5b": [
+      "durra-rum-ships-therein"
+    ],
+    "kashf-al-maani-4381720f4cd09213c7bbff71e374b9e1": [
+      "durra-nur-favor-endings"
+    ],
+    "kashf-al-maani-44c8a31c65cc49ffe2882070474af753": [
+      "durra-hud-night-departure"
+    ],
+    "kashf-al-maani-4511cf71e96764caac2013b352129610": [
+      "durra-waqiah-remember-thank"
+    ],
+    "kashf-al-maani-4536991b6f0d72dd220295873f2a7aa9": [
+      "durra-nas-repeated-people"
+    ],
+    "kashf-al-maani-475f53277ed7077a80adb1d7a0b299d5": [
+      "durra-hadid-dry-stubble"
+    ],
+    "kashf-al-maani-492c98e3741dffd39673a7f973767899": [
+      "durra-sad-astonished-speech"
+    ],
+    "kashf-al-maani-49b76caa5b1e5293e1878d28c8dbbc00": [
+      "durra-qiyamah-repeated-warning"
+    ],
+    "kashf-al-maani-49d05e3c89e33cc45289515564e2368a": [
+      "burhan-hajj-emphatic-pronouns"
+    ],
+    "kashf-al-maani-4a3d9da9df98d73e5bdfbeb5bb85402d": [
+      "burhan-anam-successors-earth"
+    ],
+    "kashf-al-maani-4ab76b220ba43094ed9f53d4285542b7": [
+      "durra-araf-iblis-refusal"
+    ],
+    "kashf-al-maani-4ad4755c548de4d41321abc9909c4826": [
+      "durra-baqarah-adam-eating"
+    ],
+    "kashf-al-maani-4afc5bda48f93eaca0c79ae09b694b9e": [
+      "durra-yusuf-travel-conjunction"
+    ],
+    "kashf-al-maani-4b5c22df6ba100dabd01f6e1205afa2e": [
+      "milak-anam-earlier-generations"
+    ],
+    "kashf-al-maani-4d16487bc7edee49da1ef4640ace9f83": [
+      "burhan-anbiya-community-divided"
+    ],
+    "kashf-al-maani-4d6421280b3aa9fa558f6e220f0b61b3": [
+      "burhan-araf-messages-delivered"
+    ],
+    "kashf-al-maani-4f06429f8c528e5dee64a3628fc49bdd": [
+      "durra-baqarah-exhortation"
+    ],
+    "kashf-al-maani-5039cf16ebd4fa5faa85a540a5e598c5": [
+      "durra-taghabun-remission"
+    ],
+    "kashf-al-maani-51452a5482c82d52186a43cc2077c67b": [
+      "burhan-fatiha-mercy-repeated"
+    ],
+    "kashf-al-maani-5155cb6c1a3f1f48ec3df35161ea94f9": [
+      "durra-nahl-denying-favor"
+    ],
+    "kashf-al-maani-519ad4bd3c024870f7b2aef0a8b9a9c5": [
+      "burhan-al-imran-old-age-barren-wife"
+    ],
+    "kashf-al-maani-51a4dabe2148c642dbbea621a66ad680": [
+      "durra-zumar-commanded-purpose"
+    ],
+    "kashf-al-maani-5251a902f45c6a74e409d01fa17cce35": [
+      "durra-muminun-promised-word-order"
+    ],
+    "kashf-al-maani-52558870e82d3c1e57baf982461b07f5": [
+      "durra-zukhruf-conjecture-endings"
+    ],
+    "kashf-al-maani-52c73de78f4b0eb104c0bb50881b380b": [
+      "durra-bani-israil-varied-examples"
+    ],
+    "kashf-al-maani-537b59794b43892914c160c550707e1d": [
+      "ma-kasabat-amilat"
+    ],
+    "kashf-al-maani-53c0283be95101c41718e735da8ec8e6": [
+      "durra-al-imran-messengers-scriptures"
+    ],
+    "kashf-al-maani-5709d835c03e919afb55ecc0e171d6c9": [
+      "durra-baraah-deeds-return"
+    ],
+    "kashf-al-maani-58db4fc574bb2894feaa8bcffbd95752": [
+      "durra-ankabut-parents-counsel"
+    ],
+    "kashf-al-maani-59142eb9276897e48cd258f9f7bb77e7": [
+      "durra-nisa-marital-reconciliation"
+    ],
+    "kashf-al-maani-5b96e45a4468df97513820788ab89756": [
+      "durra-al-imran-witness-muslims"
+    ],
+    "kashf-al-maani-5c993ff05f2172a1c5cee937b4e5a560": [
+      "burhan-saffat-promised-boy"
+    ],
+    "kashf-al-maani-5d28ae10e0c7498988fb0557e92203f2": [
+      "durra-yusuf-abode-hereafter"
+    ],
+    "kashf-al-maani-5deed6c7e028c7c2772429d0df8ee34b": [
+      "burhan-isra-witness-order"
+    ],
+    "kashf-al-maani-5e487b09e750cb04213d4964e676592a": [
+      "milak-dhariyat-wealth-right"
+    ],
+    "kashf-al-maani-5e7f4d38da5987817c50c5c4955c7784": [
+      "burhan-anfal-striving-progressive-omission",
+      "burhan-tawbah-striving-order"
+    ],
+    "kashf-al-maani-5f27fafd52a378038c120c02bd0ce60b": [
+      "durra-maidah-moses-reminds"
+    ],
+    "kashf-al-maani-5fc17191e849e4551bc7a16960e5e900": [
+      "durra-anam-harm-and-good"
+    ],
+    "kashf-al-maani-5ff55a6a72944e3afd8351b133394039": [
+      "durra-qaf-companion-said"
+    ],
+    "kashf-al-maani-601d79fcf242bb8adfe0bae960cb3f48": [
+      "durra-araf-expulsion-by-magic"
+    ],
+    "kashf-al-maani-611a2635fbb197cf3741f9284b0c97d4": [
+      "milak-yunus-earth-heaven-order"
+    ],
+    "kashf-al-maani-6249aaa8e1e4c8ec8213ad5b62a7b352": [
+      "burhan-nisa-chastity-companions"
+    ],
+    "kashf-al-maani-62707e7fce840e5208b5199d78f33dcb": [
+      "durra-nisa-disclose-conceal"
+    ],
+    "kashf-al-maani-642547d8fc032f13431c40017f8107f1": [
+      "burhan-baqarah-fathers-found"
+    ],
+    "kashf-al-maani-649f6facb233c476b6d460453cea9f64": [
+      "burhan-isra-believe-seek-forgiveness"
+    ],
+    "kashf-al-maani-64a9a7a2193fa9901213c698135b4510": [
+      "durra-nahl-denying-favor"
+    ],
+    "kashf-al-maani-64ca9d6f860e8bb9810d93d6e611a83d": [
+      "durra-baqarah-wishing-death"
+    ],
+    "kashf-al-maani-6584b9c4b3e715768c4b929adbe1a2dc": [
+      "burhan-araf-quake-cry-dwellings",
+      "durra-araf-shuayb-punishment",
+      "milak-araf-dwelling-number"
+    ],
+    "kashf-al-maani-664231450128dc2432edd67c3731948a": [
+      "durra-al-imran-workers-reward"
+    ],
+    "kashf-al-maani-6682503b206c944a2041676681c4209d": [
+      "durra-hadid-sovereignty"
+    ],
+    "kashf-al-maani-671f0283504198719b0cb628255f9711": [
+      "milak-araf-winds-rain-revival"
+    ],
+    "kashf-al-maani-678ebb3a2342ab696acf5daad5943cb4": [
+      "burhan-yunus-most-ungrateful"
+    ],
+    "kashf-al-maani-67c3ee82a06c3d0d4c3792e27351f314": [
+      "burhan-hajj-emphatic-pronouns"
+    ],
+    "kashf-al-maani-691cbac24b4e196790ae6a534dfbec97": [
+      "burhan-araf-messages-delivered"
+    ],
+    "kashf-al-maani-697aed14beee745d80f683991e122440": [
+      "burhan-hadid-glorification-forms"
+    ],
+    "kashf-al-maani-6b78a95fb23e9db10e9a2d6e4aa3e82f": [
+      "burhan-rad-prostration-relatives"
+    ],
+    "kashf-al-maani-6be6187370abe16a12a712d5df5ab554": [
+      "durra-araf-refuge-hearing-knowing"
+    ],
+    "kashf-al-maani-6ce1bf9e2b35c67002d4be4f2e8bca14": [
+      "burhan-maryam-tyrant-endings"
+    ],
+    "kashf-al-maani-6dd6ed9d11d4e7a999c50c964f8483ef": [
+      "burhan-araf-sorcerers-narrative-endings"
+    ],
+    "kashf-al-maani-6f342cd7013d830523e5bdffebe1f8f2": [
+      "burhan-shuara-denial-and-seeing",
+      "durra-anam-seeing-conjunction",
+      "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1"
+    ],
+    "kashf-al-maani-71ff90968b4afa8b4e94160c1c9c4d47": [
+      "durra-naba-recompense"
+    ],
+    "kashf-al-maani-7334c848d781450c3671ae34559f5061": [
+      "ma-kasabat-amilat"
+    ],
+    "kashf-al-maani-735566cd8d6be4fa263c45abe1d559b0": [
+      "durra-yusuf-travel-conjunction"
+    ],
+    "kashf-al-maani-73974e28a85e5b93ba7cfc8ec0108adf": [
+      "durra-baqarah-religion-for-allah"
+    ],
+    "kashf-al-maani-7510165cca27142888a6208e8502761d": [
+      "durra-yunus-word-fulfilled"
+    ],
+    "kashf-al-maani-76ee5f46968024b2c57a7aacac15ed59": [
+      "durra-anam-if-he-willed"
+    ],
+    "kashf-al-maani-7797e3161af437b76dcf3c1d11f8cb6b": [
+      "durra-araf-refuge-hearing-knowing"
+    ],
+    "kashf-al-maani-77ba68097ce74349a89fde69acad2ea3": [
+      "burhan-araf-messenger-speech",
+      "milak-araf-noah-mission-warning"
+    ],
+    "kashf-al-maani-77c582d0311455455c63fd9902aff1a3": [
+      "burhan-shuara-denial-and-seeing"
+    ],
+    "kashf-al-maani-77e89a87135fb4a118c032ab869c8f4c": [
+      "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    ],
+    "kashf-al-maani-7892443e63d79403b24b00b89a53c84e": [
+      "durra-kahf-returned-to-lord"
+    ],
+    "kashf-al-maani-78c9a25077bde631168bc5d44bbb9b47": [
+      "durra-qasas-worldly-enjoyment"
+    ],
+    "kashf-al-maani-7a93f409bebe5b2215efb9d678419be4": [
+      "durra-zumar-revealed-to-upon"
+    ],
+    "kashf-al-maani-7c7d104e28950502e399911168818f68": [
+      "burhan-anam-swift-punishment"
+    ],
+    "kashf-al-maani-7d2d27255c1497fca68c891ba71e7114": [
+      "durra-anam-towns-inhabitants"
+    ],
+    "kashf-al-maani-7de7423636cae06e51db4885fe321340": [
+      "durra-al-imran-workers-reward"
+    ],
+    "kashf-al-maani-7dea956f435a9a8c98de5b94369614dc": [
+      "durra-maidah-dominion-conclusions"
+    ],
+    "kashf-al-maani-7e800a69570a6036860bfa4740ffcc69": [
+      "durra-kahf-turning-away"
+    ],
+    "kashf-al-maani-7faa47741b4d8fc0b57f0d3c543bf26f": [
+      "durra-maidah-who-can-avert"
+    ],
+    "kashf-al-maani-80a75aa3400a7bde4590895dee77ec45": [
+      "burhan-anam-not-an-angel"
+    ],
+    "kashf-al-maani-8127ad4a59f41cbf574e4300cc9c2cc5": [
+      "burhan-araf-appointed-term"
+    ],
+    "kashf-al-maani-817e8913c6336b9d2d6c7e270a1257f3": [
+      "burhan-waqiah-ordered-signs"
+    ],
+    "kashf-al-maani-819f9165dec2b56b39e9269a26a8600e": [
+      "milak-nisa-gardens-reward"
+    ],
+    "kashf-al-maani-82303284704801ddba6857b1ccc33719": [
+      "durra-baraah-disbelief-preposition"
+    ],
+    "kashf-al-maani-84be8758d437c904501707116fa2a890": [
+      "durra-zukhruf-following-fathers"
+    ],
+    "kashf-al-maani-864171b487552c8f26445569b6bba254": [
+      "burhan-al-imran-crooked-path"
+    ],
+    "kashf-al-maani-86dc98c901c8eb68aab31a026c89aa38": [
+      "burhan-shuara-messengers-refrain"
+    ],
+    "kashf-al-maani-86e04714d1b463991fa2a49010fea8a7": [
+      "burhan-nur-revealed-signs"
+    ],
+    "kashf-al-maani-8820f2f00ffff2b09213b3b44c8aa8dd": [
+      "durra-anam-creator-order"
+    ],
+    "kashf-al-maani-882604b62e92e30b185609809afaf4b0": [
+      "durra-nisa-shirk-conclusion"
+    ],
+    "kashf-al-maani-88c696dd99f900a43d263c968a902647": [
+      "durra-hud-when-command-came"
+    ],
+    "kashf-al-maani-898a2d54c013ce3a140f9729d8e6ab37": [
+      "burhan-ankabut-earth-after-death",
+      "milak-jathiyah-signs-endings"
+    ],
+    "kashf-al-maani-8a3a66f920d867a4da3f279c1ff1e866": [
+      "milak-araf-iblis-respite"
+    ],
+    "kashf-al-maani-8cffe50805823281b62633d343e75668": [
+      "durra-baqarah-dedicated-offering"
+    ],
+    "kashf-al-maani-8e94796a3cf5f560c007b7101272b2db": [
+      "durra-baqarah-dedicated-offering"
+    ],
+    "kashf-al-maani-90e3ba66ec4fdb5811540de234f13b0c": [
+      "burhan-ibrahim-earnings-order"
+    ],
+    "kashf-al-maani-91442ac7bffc19b7306f355df5d332b1": [
+      "burhan-yunus-heavens-earth-relatives"
+    ],
+    "kashf-al-maani-93dcc533f43c38bc6d9c689d984c807e": [
+      "burhan-falaq-four-evils"
+    ],
+    "kashf-al-maani-946e9bb1e2a1137c1980f5e056f9eec7": [
+      "durra-yasin-gods-besides-allah"
+    ],
+    "kashf-al-maani-94a2db200aa050a29b2458a30f7ca262": [
+      "milak-araf-iblis-respite"
+    ],
+    "kashf-al-maani-953da70554b2e7de9fb01756522febf2": [
+      "milak-nisa-single-soul"
+    ],
+    "kashf-al-maani-9797dc23bf7777782dfdf0d0cb3aa88b": [
+      "durra-baraah-wealth-children"
+    ],
+    "kashf-al-maani-990ca45932612bcf9e3d680b807a1e21": [
+      "durra-hajj-believers-reward"
+    ],
+    "kashf-al-maani-993edd4ebdcb3cde8f91c5a7065f4a79": [
+      "durra-rum-seeing-knowing-provision"
+    ],
+    "kashf-al-maani-9964fd2d3f932e2584e7447b8fb1356c": [
+      "burhan-nahl-after-insertion"
+    ],
+    "kashf-al-maani-99a5fc20e92510a212c777d5c8874ffd": [
+      "durra-al-imran-glad-tidings"
+    ],
+    "kashf-al-maani-9d5009560664d373edcbf88b97eab3ed": [
+      "durra-hajj-towns-destroyed-respite"
+    ],
+    "kashf-al-maani-9ebfa046a65885d668e05d223eaead15": [
+      "burhan-yunus-would-not-believe"
+    ],
+    "kashf-al-maani-9fc82f990aab496f6905756a217d5ecc": [
+      "durra-munafiqun-understanding-knowledge"
+    ],
+    "kashf-al-maani-a0d1c6960a9fdf9471200615e067c5c8": [
+      "durra-araf-send-gatherers"
+    ],
+    "kashf-al-maani-a172f7cbfe7ea4c270625271af8c3ab6": [
+      "durra-shuara-what-you-worship"
+    ],
+    "kashf-al-maani-a1e65a6b2b3178cd32e9244683fd2191": [
+      "durra-qasas-perpetual-night-day"
+    ],
+    "kashf-al-maani-a23e8aa8249fed525148e99412433a46": [
+      "burhan-baqarah-village-and-changed-command"
+    ],
+    "kashf-al-maani-a296292ab43e608a1fb12572310be2e0": [
+      "durra-ankabut-provision-expanded"
+    ],
+    "kashf-al-maani-a3b1d6145fe70a7d266c1de7e87a37ff": [
+      "durra-shuara-new-reminder"
+    ],
+    "kashf-al-maani-a4ee674933f31521341a736aae07077a": [
+      "durra-nahl-ships-order"
+    ],
+    "kashf-al-maani-a503cda8c6ec3414a9a9fafc94f07577": [
+      "burhan-hadid-glorification-forms"
+    ],
+    "kashf-al-maani-a5993e7dbef0a1d03c488056694e0967": [
+      "durra-anam-living-and-dead"
+    ],
+    "kashf-al-maani-a778211c10a5ad82f6af6546a94b1f5a": [
+      "durra-anfal-taste-punishment"
+    ],
+    "kashf-al-maani-a87e00fe5afb28e0316ed82e0d24df11": [
+      "durra-baqarah-religion-for-allah"
+    ],
+    "kashf-al-maani-a8b8928fff0edd7bb124579580789c2a": [
+      "durra-baqarah-secure-city"
+    ],
+    "kashf-al-maani-a916ff13462ab4393e2ba07c0cc2869d": [
+      "burhan-anam-play-and-diversion"
+    ],
+    "kashf-al-maani-a9471d8d8d3f3f5e76dd97033c7a0ee2": [
+      "burhan-baqarah-iblis-exception"
+    ],
+    "kashf-al-maani-a9ec428781ff868289b3558f230a9813": [
+      "durra-haqqah-believing-remembering"
+    ],
+    "kashf-al-maani-aa8b9a83eb67282fb745cb037f118b76": [
+      "durra-hud-when-command-came"
+    ],
+    "kashf-al-maani-acf4b035b9efb67b5d374b1bf632bee8": [
+      "durra-baqarah-qiblah-direction"
+    ],
+    "kashf-al-maani-af9e8635ed32fe0748d06047e076af6c": [
+      "durra-anam-commandments-endings"
+    ],
+    "kashf-al-maani-b1000cc6bf4db0988f72322301ca291a": [
+      "durra-zukhruf-returning-to-lord"
+    ],
+    "kashf-al-maani-b29ae77609a2ee4580d415b8e3b783be": [
+      "durra-araf-return-without-harm"
+    ],
+    "kashf-al-maani-b2dead723e850b5640dc458067925eb8": [
+      "burhan-isra-creator-able"
+    ],
+    "kashf-al-maani-b404322d19cf3c8f2525f53ba815f342": [
+      "durra-nur-clarifying-signs"
+    ],
+    "kashf-al-maani-b4d9bf7b616c58d66cd7f58a00a5f0c6": [
+      "durra-hud-shuayb-said"
+    ],
+    "kashf-al-maani-b5f41488dd93cafa45ac97480cfe5571": [
+      "burhan-yunus-would-not-believe"
+    ],
+    "kashf-al-maani-b633226beb484dc312c5583362babe1d": [
+      "durra-al-imran-my-lord"
+    ],
+    "kashf-al-maani-b76ef8433388c5a673e1f25f5d388d77": [
+      "durra-dhariyat-clear-warner"
+    ],
+    "kashf-al-maani-b7c15d9a566fb8856e933a21bd5b5984": [
+      "durra-fussilat-arrival-emphasis"
+    ],
+    "kashf-al-maani-b7c51a616378578d78c5e46c4ee35cef": [
+      "durra-yasin-farthest-city"
+    ],
+    "kashf-al-maani-b805cab7bf33b3b9d02415c36c29b392": [
+      "durra-mumin-most-people-endings"
+    ],
+    "kashf-al-maani-b95c7765e70a92e385f20e56412831ea": [
+      "durra-saffat-raised-recompensed"
+    ],
+    "kashf-al-maani-bbbab6610eb03ac206a9ec2733d3214f": [
+      "durra-bani-israil-no-protector"
+    ],
+    "kashf-al-maani-bbc90cec24634f7349aa7f8df5090f1e": [
+      "durra-baraah-written-reward"
+    ],
+    "kashf-al-maani-bcece215b6fb8649bb1ca5cf89b56c2c": [
+      "burhan-baqarah-knowledge-received"
+    ],
+    "kashf-al-maani-be2d1f876e25cd15d77fa69e32d827a3": [
+      "durra-ankabut-signs-for-believers"
+    ],
+    "kashf-al-maani-be6464f92399896a4a07b64723e4d4cb": [
+      "durra-baqarah-supposed-entry"
+    ],
+    "kashf-al-maani-bfbb85fed98d3162f53cdf2307af5c54": [
+      "milak-muminun-believers-qualities"
+    ],
+    "kashf-al-maani-bfc5a5b910eb6fa72a59497260ac5e41": [
+      "durra-ankabut-parents-counsel"
+    ],
+    "kashf-al-maani-c0c2a5caa860028f1f35b42759394e78": [
+      "durra-maidah-moses-reminds"
+    ],
+    "kashf-al-maani-c23249b7c1909853ea48ddeac885f3ec": [
+      "durra-anam-creator-order"
+    ],
+    "kashf-al-maani-c2c1dc10282cbf02fa1f282d1b063c72": [
+      "durra-rahman-balance"
+    ],
+    "kashf-al-maani-c3f45129ab6699c234f6a90d9452d5cd": [
+      "burhan-baqarah-forgiving-punishing-order"
+    ],
+    "kashf-al-maani-c516f109769e6a676078e073b3477f74": [
+      "durra-nahl-cattle-pronoun"
+    ],
+    "kashf-al-maani-c5690595c6017aba2b1b55879ae5695d": [
+      "durra-muminun-chiefs-word-order"
+    ],
+    "kashf-al-maani-c688d1388ca95465ae6627388d9fa6e3": [
+      "durra-ibrahim-rain-for-you"
+    ],
+    "kashf-al-maani-c7039fce250b2728931c707aa35f601b": [
+      "durra-kahf-did-i-not-tell"
+    ],
+    "kashf-al-maani-c787e4f919ac2cb53837a0ad93e71004": [
+      "burhan-waqiah-ordered-signs",
+      "durra-waqiah-ordered-signs"
+    ],
+    "kashf-al-maani-c7fce942bc3550127d93f7a5be3875ee": [
+      "durra-al-imran-glad-tidings"
+    ],
+    "kashf-al-maani-c8aa79a2f89571a796a4a849302e2c10": [
+      "durra-hajj-escape-distress"
+    ],
+    "kashf-al-maani-ca99807f0ab4081cc1dffa0b4c44e77a": [
+      "burhan-araf-chiefs-response"
+    ],
+    "kashf-al-maani-ce2c2d93107f6cac9571385774d979eb": [
+      "burhan-anam-travel-and-look"
+    ],
+    "kashf-al-maani-cee12bad382175d4cb39d8f700928ae4": [
+      "burhan-anam-lost-themselves"
+    ],
+    "kashf-al-maani-d03499cf6d6a26c947a8479c9cf6636e": [
+      "burhan-ankabut-earth-after-death"
+    ],
+    "kashf-al-maani-d05d039f183e28bcc52c4016e7b42734": [
+      "milak-baqarah-descent-enmity"
+    ],
+    "kashf-al-maani-d2e6091b664e8c9139507a25c2ef4a61": [
+      "durra-nuh-increase"
+    ],
+    "kashf-al-maani-d39c4385b0dfeea4a6d85845a2023a55": [
+      "durra-mujadilah-punishment"
+    ],
+    "kashf-al-maani-d434ef1e105481d5031db4b3010b01e3": [
+      "burhan-kahf-intention-agents"
+    ],
+    "kashf-al-maani-d54e0c49efe2a364d8cf288b17fd57b0": [
+      "burhan-hajj-emphatic-pronouns"
+    ],
+    "kashf-al-maani-d55d8d77520016cf2336c75492ec70dd": [
+      "durra-anam-consider-address"
+    ],
+    "kashf-al-maani-d63c13828707526f7256739826f91b4d": [
+      "durra-yusuf-travel-conjunction"
+    ],
+    "kashf-al-maani-d6f0144fb09103b63fe29d95719341a1": [
+      "durra-yunus-word-fulfilled"
+    ],
+    "kashf-al-maani-d7529ab028d0ab6520e0f46307fb3040": [
+      "durra-najm-following-conjecture"
+    ],
+    "kashf-al-maani-d8a92be165b3a3cf8c16b643612524ba": [
+      "durra-takwir-soul-knows"
+    ],
+    "kashf-al-maani-d971ce5a775f9dc87f678e3aaea7bdf0": [
+      "durra-anbiya-abraham-plot"
+    ],
+    "kashf-al-maani-d988209f1ce955da942b02750cdd696f": [
+      "kashf-al-maani-4d7add9152c1cfe88ce9db4cbb60301d"
+    ],
+    "kashf-al-maani-da8e69b9f87366da6ed97b45e6153a7a": [
+      "durra-maidah-promised-forgiveness"
+    ],
+    "kashf-al-maani-e136a8fa89d429df49e09bc5929bf0c3": [
+      "burhan-yunus-commanded-believers-muslims"
+    ],
+    "kashf-al-maani-e1f3df54ce1dcee1057e5794cf963459": [
+      "durra-fussilat-mercy-after-hardship"
+    ],
+    "kashf-al-maani-e1f6ca6cda4f3f258fd88c5289c3faf8": [
+      "milak-yunus-earth-heaven-order"
+    ],
+    "kashf-al-maani-e3365c1c147c46ce8952eb92b5365f76": [
+      "burhan-araf-benefit-harm-order"
+    ],
+    "kashf-al-maani-e3f5098ab5d72f923f1528a9fee9db7f": [
+      "burhan-al-imran-true-guidance"
+    ],
+    "kashf-al-maani-e45da284af51852ffc6e70516c96b230": [
+      "burhan-naml-trumpet-response"
+    ],
+    "kashf-al-maani-e6139a70e5d616c4e4bafd08c1864f3d": [
+      "burhan-saff-invented-lie"
+    ],
+    "kashf-al-maani-e6692afe9e649fac658f9b2dbc93b8c4": [
+      "burhan-araf-quake-cry-dwellings"
+    ],
+    "kashf-al-maani-e6727ad47e778c6b6272e2ef670e64d8": [
+      "durra-mumtahanah-example"
+    ],
+    "kashf-al-maani-e7659c7223d8785d678e5bd784b61eb5": [
+      "durra-saffat-reward-good-doers"
+    ],
+    "kashf-al-maani-e880411dd4ae4e3e62be2e80c59c342d": [
+      "durra-al-imran-pharaoh-signs"
+    ],
+    "kashf-al-maani-e8c45a9fb28be8982bea8c3f9b8313c3": [
+      "durra-nahl-hell-dwelling"
+    ],
+    "kashf-al-maani-e93677e637399813c3170481a156e8a1": [
+      "durra-baraah-extinguishing-light"
+    ],
+    "kashf-al-maani-e973ab7287999fc4db28c9144865bb27": [
+      "durra-baqarah-divine-limits"
+    ],
+    "kashf-al-maani-e9cc7474adb9d11fe2b01a75306abec3": [
+      "durra-kafirun-worship"
+    ],
+    "kashf-al-maani-ea5ef59b7b03a99e2676c3185fb1ec18": [
+      "durra-nisa-justice-witnesses"
+    ],
+    "kashf-al-maani-ea7f9e341a813faa5cebc509f479615b": [
+      "burhan-nisa-tayammum-from-it"
+    ],
+    "kashf-al-maani-eac5760c696b96623aa8f74a7aafa6ad": [
+      "kashf-al-maani-439fab66178be603f57fdb3d367c8d7b"
+    ],
+    "kashf-al-maani-ebcc9ba852a9a4a0394d8e5ba827dddb": [
+      "milak-muddaththir-reminder-and-choice"
+    ],
+    "kashf-al-maani-ebfa718ab8a00ae97821d59630b7559a": [
+      "burhan-nahl-seven-signs"
+    ],
+    "kashf-al-maani-ec1ca25fbc49d5248fe719ff503ae263": [
+      "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48"
+    ],
+    "kashf-al-maani-ec641461bed00eea70e427ddb5f0e031": [
+      "durra-maryam-differing-factions"
+    ],
+    "kashf-al-maani-ef90b321f4a6494b1a3dc9a8d7f9b0e8": [
+      "kashf-al-maani-6414afbb333440bfea0034e98c65c4ae"
+    ],
+    "kashf-al-maani-efac1651da07314072d97ca1fa0cfefa": [
+      "durra-nahl-enjoyment-warning"
+    ],
+    "kashf-al-maani-f189b431f97b157d8caefe2d448f0245": [
+      "burhan-anam-play-and-diversion"
+    ],
+    "kashf-al-maani-f221e09b0a953bd307cf62daaf785344": [
+      "burhan-insan-drink-mixtures"
+    ],
+    "kashf-al-maani-f2e41f1ccdd0f55c5afe2319dfe9c57f": [
+      "burhan-baqarah-village-and-changed-command"
+    ],
+    "kashf-al-maani-f3185a98f43a8195c550f8cd91095153": [
+      "durra-baqarah-revealed-faith"
+    ],
+    "kashf-al-maani-f3459530255b8dd60a507f5708bf2fb7": [
+      "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+    ],
+    "kashf-al-maani-f34dc54ef8b9cc19f5741b8e811a3675": [
+      "durra-kahf-grave-deed"
+    ],
+    "kashf-al-maani-f3b1effaa9e02860aa90e41bac0a2b4a": [
+      "durra-sajdah-day-measure"
+    ],
+    "kashf-al-maani-f5a7864162571928e2dd284aa59f8901": [
+      "durra-araf-pharaoh-chiefs-speaker"
+    ],
+    "kashf-al-maani-f6250024cec09a804f75fcdfd506203e": [
+      "milak-tawbah-unguided-people"
+    ],
+    "kashf-al-maani-f7623efb0af4fa596046c0cd56b69a08": [
+      "burhan-baqarah-reminder-and-day-repeated"
+    ],
+    "kashf-al-maani-f9346de00ae3ffac78ab67bbe3dc3183": [
+      "burhan-fath-knowing-mighty"
+    ],
+    "kashf-al-maani-fa141b5397504a7954e668508633b033": [
+      "durra-fussilat-disbelief-conjunction"
+    ],
+    "kashf-al-maani-fb3ead723a5cd453580b5a9058fb1018": [
+      "durra-maidah-judgment-conclusions"
+    ],
+    "kashf-al-maani-fbf6bbd34293263219c9ee9c05770ccc": [
+      "burhan-baqarah-water-from-rock"
+    ],
+    "kashf-al-maani-fc311339e650bf150600e2cacc45a946": [
+      "durra-nahl-enjoyment-warning"
+    ],
+    "kashf-al-maani-fc4bd54c4d463478ec1d7bb06649cb0c": [
+      "durra-anbiya-mary-breath"
+    ],
+    "kashf-al-maani-fc5e43aa976b9bbba4157259356a7595": [
+      "durra-ankabut-parents-counsel"
+    ],
+    "kashf-al-maani-fcb591fa706087f641082930d9d5e651": [
+      "burhan-araf-benefit-harm-order",
+      "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    ],
+    "milak-anam-first-believers": [
+      "kashf-al-maani-20eac6a9c4c4a2ebdf8e41b8a12855c5"
+    ],
+    "milak-anam-knowing-strayers": [
+      "kashf-al-maani-bd9cbf57beedf8a5e750e04e1bca81aa"
+    ],
+    "milak-anbiya-deaf-hearing": [
+      "kashf-al-maani-8b2726420ada83f57d68f0f23fd43ba9"
+    ],
+    "milak-hijr-mocked-messengers": [
+      "kashf-al-maani-b2d51c5bc4d7f8508f07d9754c25c97c"
+    ]
+  },
+  "schema": 1,
+  "skips": [],
+  "source_aliases": [
+    {
+      "alias": "kashf-al-maani-4c5bce3871e5",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 160، مسألة 122; Shamela 1403 page 79"
+      ],
+      "entry": "kashf-al-maani-a916ff13462ab4393e2ba07c0cc2869d",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-anam-play-and-diversion"
+    },
+    {
+      "alias": "kashf-al-maani-610acae48a2b",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 175–176، مسألة ١٤٦؛ Shamela 1403 page 94–95"
+      ],
+      "entry": "kashf-al-maani-f189b431f97b157d8caefe2d448f0245",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-anam-play-and-diversion"
+    },
+    {
+      "alias": "kashf-al-maani-751681d12a6d",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيان عدد الأجزاء)، ص 303، مسألة 352؛ Shamela 1403 page 222"
+      ],
+      "entry": "kashf-al-maani-4a3d9da9df98d73e5bdfbeb5bb85402d",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-anam-successors-earth"
+    },
+    {
+      "alias": "kashf-al-maani-f8c8a260f5dc",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 173، مسألة ١٤٣؛ Shamela 1403 page 92"
+      ],
+      "entry": "kashf-al-maani-7c7d104e28950502e399911168818f68",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-anam-swift-punishment"
+    },
+    {
+      "alias": "kashf-al-maani-c7a443b27261",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيان عدد الأجزاء)، ص 292، مسألة 336؛ Shamela 1403 page 211"
+      ],
+      "entry": "kashf-al-maani-d03499cf6d6a26c947a8479c9cf6636e",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-ankabut-earth-after-death"
+    },
+    {
+      "alias": "kashf-al-maani-3fbd61cfe5d3",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 202، المسألة 188؛ Shamela 1403 page 121"
+      ],
+      "entry": "kashf-al-maani-fcb591fa706087f641082930d9d5e651",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-araf-benefit-harm-order"
+    },
+    {
+      "alias": "kashf-al-maani-9504c62678bf",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 180، مسألة ١٥٢؛ Shamela 1403 page 99"
+      ],
+      "entry": "kashf-al-maani-691cbac24b4e196790ae6a534dfbec97",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-araf-messages-delivered"
+    },
+    {
+      "alias": "kashf-al-maani-adf443f7910b",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 179–180، مسألة ١٥١؛ Shamela 1403 page 98–99"
+      ],
+      "entry": "kashf-al-maani-e6692afe9e649fac658f9b2dbc93b8c4",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-araf-quake-cry-dwellings"
+    },
+    {
+      "alias": "kashf-al-maani-e08ae14cf443",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق عدد الأجزاء في بيانات الكتاب)، ص 96–97، مسألة 29; Shamela 1403 page 15 (answer through page 16)"
+      ],
+      "entry": "kashf-al-maani-a23e8aa8249fed525148e99412433a46",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-baqarah-village-and-changed-command"
+    },
+    {
+      "alias": "kashf-al-maani-2db27d410533",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 183، مسألة ١٥٩؛ Shamela 1403 page 102؛ إحالة إلى المسألة ٢٩، ص 96–97؛ Shamela 1403 page 15–16"
+      ],
+      "entry": "kashf-al-maani-f2e41f1ccdd0f55c5afe2319dfe9c57f",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-baqarah-village-and-changed-command"
+    },
+    {
+      "alias": "kashf-al-maani-9ccbfca3a58d",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1، ص 350، مسألة ٤٢٧؛ Shamela 1403 page 269"
+      ],
+      "entry": "kashf-al-maani-a503cda8c6ec3414a9a9fafc94f07577",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-hadid-glorification-forms"
+    },
+    {
+      "alias": "kashf-al-maani-8fc044cd74fc",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيان عدد الأجزاء)، ص 296، مسألة 343؛ Shamela 1403 page 215"
+      ],
+      "entry": "kashf-al-maani-d54e0c49efe2a364d8cf288b17fd57b0",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-hajj-emphatic-pronouns"
+    },
+    {
+      "alias": "kashf-al-maani-5bbf31026447",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 158، مسألة 119; Shamela 1403 page 77"
+      ],
+      "entry": "kashf-al-maani-e6139a70e5d616c4e4bafd08c1864f3d",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-saff-invented-lie"
+    },
+    {
+      "alias": "kashf-al-maani-42a3498de7e7",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 277–278، مسألة 312؛ Shamela 1403 page 196–197"
+      ],
+      "entry": "kashf-al-maani-6f342cd7013d830523e5bdffebe1f8f2",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-shuara-denial-and-seeing"
+    },
+    {
+      "alias": "kashf-al-maani-cf0ea6f78017",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 277، مسألة 311؛ Shamela 1403 page 196"
+      ],
+      "entry": "kashf-al-maani-77c582d0311455455c63fd9902aff1a3",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-shuara-denial-and-seeing"
+    },
+    {
+      "alias": "kashf-al-maani-af2848ac6a21",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1، ص 348، مسألة ٤٢٥، المقارنة بين مطالع الاستفهامات؛ Shamela 1403 page 267؛ تتمة ص 349؛ Shamela 1403 page 268"
+      ],
+      "entry": "kashf-al-maani-c787e4f919ac2cb53837a0ad93e71004",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-waqiah-ordered-signs"
+    },
+    {
+      "alias": "kashf-al-maani-f1be5bb008c1",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 185، مسألة ١٦٢؛ Shamela 1403 page 104"
+      ],
+      "entry": "kashf-al-maani-b5f41488dd93cafa45ac97480cfe5571",
+      "source_id": "kashf-al-maani",
+      "target": "burhan-yunus-would-not-believe"
+    },
+    {
+      "alias": "kashf-al-maani-08084f184864",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 133، مسألة 83; Shamela 1403 page 52"
+      ],
+      "entry": "kashf-al-maani-c7fce942bc3550127d93f7a5be3875ee",
+      "source_id": "kashf-al-maani",
+      "target": "durra-al-imran-glad-tidings"
+    },
+    {
+      "alias": "kashf-al-maani-a54941eff566",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيان عدد الأجزاء)، ص 291، مسألة 334؛ Shamela 1403 page 210"
+      ],
+      "entry": "kashf-al-maani-7de7423636cae06e51db4885fe321340",
+      "source_id": "kashf-al-maani",
+      "target": "durra-al-imran-workers-reward"
+    },
+    {
+      "alias": "kashf-al-maani-c53ff35a55be",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 164–165، مسألة ١٣٠؛ Shamela 1403 page 83–84"
+      ],
+      "entry": "kashf-al-maani-c23249b7c1909853ea48ddeac885f3ec",
+      "source_id": "kashf-al-maani",
+      "target": "durra-anam-creator-order"
+    },
+    {
+      "alias": "kashf-al-maani-1fdefd3e7ae9",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 168–169، مسألة ١٣٦؛ Shamela 1403 page 87–88"
+      ],
+      "entry": "kashf-al-maani-40bd32e7fc90f67985dfe4ca5db0d47a",
+      "source_id": "kashf-al-maani",
+      "target": "durra-anam-if-allah-willed"
+    },
+    {
+      "alias": "kashf-al-maani-9fe8660f0a46",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيان عدد الأجزاء)، ص 288–289، مسألة 330؛ Shamela 1403 page 207–208"
+      ],
+      "entry": "kashf-al-maani-bfc5a5b910eb6fa72a59497260ac5e41",
+      "source_id": "kashf-al-maani",
+      "target": "durra-ankabut-parents-counsel"
+    },
+    {
+      "alias": "kashf-al-maani-7a09cd67f3cb",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1، ص 338، مسألة ٤١١؛ Shamela 1403 page 257؛ بيان الإحالة: ج 1، ص 288، مسألة ٣٣٠؛ Shamela 1403 page 207"
+      ],
+      "entry": "kashf-al-maani-fc5e43aa976b9bbba4157259356a7595",
+      "source_id": "kashf-al-maani",
+      "target": "durra-ankabut-parents-counsel"
+    },
+    {
+      "alias": "kashf-al-maani-b9f166a053b6",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 173–174، مسألة ١٤٤ — سؤال إبليس؛ Shamela 1403 page 92–93"
+      ],
+      "entry": "kashf-al-maani-4ab76b220ba43094ed9f53d4285542b7",
+      "source_id": "kashf-al-maani",
+      "target": "durra-araf-iblis-refusal"
+    },
+    {
+      "alias": "kashf-al-maani-f6d0369e1025",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1، ص 328، مسألة ٣٩٤؛ Shamela 1403 page 247؛ بيان الإحالة: ج 1، ص 189، مسألة ١٦٨؛ Shamela 1403 page 108"
+      ],
+      "entry": "kashf-al-maani-7797e3161af437b76dcf3c1d11f8cb6b",
+      "source_id": "kashf-al-maani",
+      "target": "durra-araf-refuge-hearing-knowing"
+    },
+    {
+      "alias": "kashf-al-maani-77ed7cbd7342",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق عدد الأجزاء في بيانات الكتاب)، ص 111–112، مسألة 51; Shamela 1403 page 30 (answer through page 31)"
+      ],
+      "entry": "kashf-al-maani-8e94796a3cf5f560c007b7101272b2db",
+      "source_id": "kashf-al-maani",
+      "target": "durra-baqarah-dedicated-offering"
+    },
+    {
+      "alias": "kashf-al-maani-bcd08f48bb6b",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق عدد الأجزاء في بيانات الكتاب)، ص 113–114، مسألة غير مرقمة: وقاتلوهم حتى لا تكون فتنة; Shamela 1403 page 32 (answer through page 33)"
+      ],
+      "entry": "kashf-al-maani-a87e00fe5afb28e0316ed82e0d24df11",
+      "source_id": "kashf-al-maani",
+      "target": "durra-baqarah-religion-for-allah"
+    },
+    {
+      "alias": "kashf-al-maani-c791ba9dfaa7",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق عدد الأجزاء في بيانات الكتاب)، ص 107–108، مسألة 46; Shamela 1403 page 26 (answer through page 27)"
+      ],
+      "entry": "kashf-al-maani-f3185a98f43a8195c550f8cd91095153",
+      "source_id": "kashf-al-maani",
+      "target": "durra-baqarah-revealed-faith"
+    },
+    {
+      "alias": "kashf-al-maani-2c22407c5fdb",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق عدد الأجزاء في بيانات الكتاب)، ص 103–104، مسألة 40; Shamela 1403 page 22 (answer through page 23)"
+      ],
+      "entry": "kashf-al-maani-64ca9d6f860e8bb9810d93d6e611a83d",
+      "source_id": "kashf-al-maani",
+      "target": "durra-baqarah-wishing-death"
+    },
+    {
+      "alias": "kashf-al-maani-bda9c1b26878",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 209، المسألة 201؛ Shamela 1403 page 128"
+      ],
+      "entry": "kashf-al-maani-e1f3df54ce1dcee1057e5794cf963459",
+      "source_id": "kashf-al-maani",
+      "target": "durra-fussilat-mercy-after-hardship"
+    },
+    {
+      "alias": "kashf-al-maani-2aebe82aa5d3",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 214، المسألة 210؛ Shamela 1403 page 133"
+      ],
+      "entry": "kashf-al-maani-aa8b9a83eb67282fb745cb037f118b76",
+      "source_id": "kashf-al-maani",
+      "target": "durra-hud-when-command-came"
+    },
+    {
+      "alias": "kashf-al-maani-cff20ac4c839",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 220، المسألة 218؛ Shamela 1403 page 139؛ الإحالة: ص 148–149، المسألة 104؛ Shamela 1403 page 67; Shamela 1403 page 68؛ مسألة المائدة 104، ص 148–149"
+      ],
+      "entry": "kashf-al-maani-c0c2a5caa860028f1f35b42759394e78",
+      "source_id": "kashf-al-maani",
+      "target": "durra-maidah-moses-reminds"
+    },
+    {
+      "alias": "kashf-al-maani-9fb05a4ca5b9",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 147، مسألة 102; Shamela 1403 page 66"
+      ],
+      "entry": "kashf-al-maani-7faa47741b4d8fc0b57f0d3c543bf26f",
+      "source_id": "kashf-al-maani",
+      "target": "durra-maidah-who-can-avert"
+    },
+    {
+      "alias": "kashf-al-maani-17d4e113316a",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 230، المسألة 236؛ Shamela 1403 page 149"
+      ],
+      "entry": "kashf-al-maani-64a9a7a2193fa9901213c698135b4510",
+      "source_id": "kashf-al-maani",
+      "target": "durra-nahl-denying-favor"
+    },
+    {
+      "alias": "kashf-al-maani-c50a0e41eb62",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 228، المسألة 232؛ Shamela 1403 page 147"
+      ],
+      "entry": "kashf-al-maani-fc311339e650bf150600e2cacc45a946",
+      "source_id": "kashf-al-maani",
+      "target": "durra-nahl-enjoyment-warning"
+    },
+    {
+      "alias": "kashf-al-maani-d66a50722c96",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 145، مسألة 99; Shamela 1403 page 64"
+      ],
+      "entry": "kashf-al-maani-ea5ef59b7b03a99e2676c3185fb1ec18",
+      "source_id": "kashf-al-maani",
+      "target": "durra-nisa-justice-witnesses"
+    },
+    {
+      "alias": "kashf-al-maani-e7596c954f1f",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيان عدد الأجزاء)، ص 297–298، مسألة 345؛ Shamela 1403 page 216–217"
+      ],
+      "entry": "kashf-al-maani-f3b1effaa9e02860aa90e41bac0a2b4a",
+      "source_id": "kashf-al-maani",
+      "target": "durra-sajdah-day-measure"
+    },
+    {
+      "alias": "kashf-al-maani-7cedc32a54ff",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 253–254، مسألة 273؛ Shamela 1403 page 172–173"
+      ],
+      "entry": "kashf-al-maani-a3b1d6145fe70a7d266c1de7e87a37ff",
+      "source_id": "kashf-al-maani",
+      "target": "durra-shuara-new-reminder"
+    },
+    {
+      "alias": "kashf-al-maani-752ecb94edc5",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيان عدد الأجزاء)، ص 284–285، مسألة 324؛ Shamela 1403 page 203–204"
+      ],
+      "entry": "kashf-al-maani-b7c51a616378578d78c5e46c4ee35cef",
+      "source_id": "kashf-al-maani",
+      "target": "durra-yasin-farthest-city"
+    },
+    {
+      "alias": "kashf-al-maani-a98e39b7cf3e",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 203، المسألة 190؛ Shamela 1403 page 122؛ تتمة ص 204 (Shamela 1403 page 123)؛ تتمة المسألة، ص 204"
+      ],
+      "entry": "kashf-al-maani-d6f0144fb09103b63fe29d95719341a1",
+      "source_id": "kashf-al-maani",
+      "target": "durra-yunus-word-fulfilled"
+    },
+    {
+      "alias": "kashf-al-maani-af79e8cd1e6d",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيان عدد الأجزاء)، ص 284، مسألة 323؛ Shamela 1403 page 203"
+      ],
+      "entry": "kashf-al-maani-3a43093b0a8a9033ca274941ad7487e3",
+      "source_id": "kashf-al-maani",
+      "target": "durra-yusuf-maturity"
+    },
+    {
+      "alias": "kashf-al-maani-0e69e856f2ce",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيان عدد الأجزاء)، ص 293–294، مسألة 338؛ Shamela 1403 page 212–213"
+      ],
+      "entry": "kashf-al-maani-735566cd8d6be4fa263c45abe1d559b0",
+      "source_id": "kashf-al-maani",
+      "target": "durra-yusuf-travel-conjunction"
+    },
+    {
+      "alias": "kashf-al-maani-1daf40ca06bb",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1، ص 323، مسألة ٣٨٨؛ Shamela 1403 page 242؛ تتمة ص 324؛ Shamela 1403 page 243"
+      ],
+      "entry": "kashf-al-maani-d63c13828707526f7256739826f91b4d",
+      "source_id": "kashf-al-maani",
+      "target": "durra-yusuf-travel-conjunction"
+    },
+    {
+      "alias": "kashf-al-maani-3b8c20abd56e",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 362، مسألة 444؛ Shamela 1403 page 281"
+      ],
+      "entry": "kashf-al-maani-2b620709bae4666ba9d814480631948c",
+      "source_id": "kashf-al-maani",
+      "target": "kashf-al-maani-16c8df5f3283e06a1eab7e786993b758"
+    },
+    {
+      "alias": "kashf-al-maani-5431c9f05602",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 375–376، مسألة 468؛ Shamela 1403 page 294–295"
+      ],
+      "entry": "kashf-al-maani-eac5760c696b96623aa8f74a7aafa6ad",
+      "source_id": "kashf-al-maani",
+      "target": "kashf-al-maani-439fab66178be603f57fdb3d367c8d7b"
+    },
+    {
+      "alias": "kashf-al-maani-c22af603022a",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 279–280، مسألة 315؛ Shamela 1403 page 198–199"
+      ],
+      "entry": "kashf-al-maani-d988209f1ce955da942b02750cdd696f",
+      "source_id": "kashf-al-maani",
+      "target": "kashf-al-maani-4d7add9152c1cfe88ce9db4cbb60301d"
+    },
+    {
+      "alias": "kashf-al-maani-9c4024c769de",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 378، مسألة 473؛ Shamela 1403 page 297؛ بيان الإحالة: ص 371 (Shamela 1403 page 290)، مسألة 461"
+      ],
+      "entry": "kashf-al-maani-ec1ca25fbc49d5248fe719ff503ae263",
+      "source_id": "kashf-al-maani",
+      "target": "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48"
+    },
+    {
+      "alias": "kashf-al-maani-1b927e8900e3",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1، ص 335، مسألة ٤٠٦، مقارنة الزروع والكنوز؛ Shamela 1403 page 254؛ تتمة ص 336؛ Shamela 1403 page 255"
+      ],
+      "entry": "kashf-al-maani-ef90b321f4a6494b1a3dc9a8d7f9b0e8",
+      "source_id": "kashf-al-maani",
+      "target": "kashf-al-maani-6414afbb333440bfea0034e98c65c4ae"
+    },
+    {
+      "alias": "kashf-al-maani-42a3498de7e7",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 277–278، مسألة 312؛ Shamela 1403 page 196–197"
+      ],
+      "entry": "kashf-al-maani-6f342cd7013d830523e5bdffebe1f8f2",
+      "source_id": "kashf-al-maani",
+      "target": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1"
+    },
+    {
+      "alias": "kashf-al-maani-62780ff20690",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 273، مسألة 305؛ Shamela 1403 page 192"
+      ],
+      "entry": "kashf-al-maani-1604a5819fae90649f68df886daf5754",
+      "source_id": "kashf-al-maani",
+      "target": "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    },
+    {
+      "alias": "kashf-al-maani-a09ea99fea08",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 218، المسألة 215؛ Shamela 1403 page 137؛ تتمة ص 219 (Shamela 1403 page 138)؛ تعيين إحالة الفرقان: ص 273، المسألة 305؛ Shamela 1403 page 192؛ تتمة المسألة، ص 219؛ تعيين طرف الفرقان في المسألة 305، ص 273"
+      ],
+      "entry": "kashf-al-maani-77e89a87135fb4a118c032ab869c8f4c",
+      "source_id": "kashf-al-maani",
+      "target": "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    },
+    {
+      "alias": "kashf-al-maani-3fbd61cfe5d3",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 202، المسألة 188؛ Shamela 1403 page 121"
+      ],
+      "entry": "kashf-al-maani-fcb591fa706087f641082930d9d5e651",
+      "source_id": "kashf-al-maani",
+      "target": "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+    },
+    {
+      "alias": "burhan-a09c7349919e",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 140, item 190; Shamela 3580 page 78"
+      ],
+      "entry": "durra-anam-listening-looking",
+      "source_id": "burhan",
+      "target": "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+    },
+    {
+      "alias": "durra-35c7e9b76ba5",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 506-507; Shamela 1340 page 495-496"
+      ],
+      "entry": "durra-anam-listening-looking",
+      "source_id": "durra",
+      "target": "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+    },
+    {
+      "alias": "kashf-al-maani-dd7513688e8c",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 204، المسألة 192؛ Shamela 1403 page 123؛ الإحالة: ص 159، المسألة 120؛ Shamela 1403 page 78؛ مسألة الأنعام 120، ص 159"
+      ],
+      "entry": "kashf-al-maani-f3459530255b8dd60a507f5708bf2fb7",
+      "source_id": "kashf-al-maani",
+      "target": "kashf-al-maani-d7707a1ceb74e50fce8b7abf1250f153"
+    },
+    {
+      "alias": "kashf-al-maani-6940fa50d301",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 122–123، مسألة 66; Shamela 1403 page 41–42"
+      ],
+      "entry": "kashf-al-maani-537b59794b43892914c160c550707e1d",
+      "source_id": "kashf-al-maani",
+      "target": "ma-kasabat-amilat"
+    },
+    {
+      "alias": "kashf-al-maani-efe54d039941",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق عدد الأجزاء في بيانات الكتاب)، ص 106–107، مسألة 45; Shamela 1403 page 25 (answer through page 26)"
+      ],
+      "entry": "kashf-al-maani-7334c848d781450c3671ae34559f5061",
+      "source_id": "kashf-al-maani",
+      "target": "ma-kasabat-amilat"
+    },
+    {
+      "alias": "kashf-al-maani-462343fe61a0",
+      "citation": [
+        "book",
+        "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "ج 1 (وفق بيان عدد الأجزاء)، ص 301، مسألة 349؛ Shamela 1403 page 220"
+      ],
+      "entry": "kashf-al-maani-e1f6ca6cda4f3f258fd88c5289c3faf8",
+      "source_id": "kashf-al-maani",
+      "target": "milak-yunus-earth-heaven-order"
+    }
+  ]
+}

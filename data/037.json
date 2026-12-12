@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 212, item 426; Shamela 3580 page 150"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1089-1091; Shamela 1340 page 1074-1076"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 212, item 426; Shamela 3580 page 150"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 307، مسألة 358؛ Shamela 1403 page 226",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1089 (Shamela 1340 page 1074): The author explicitly contrasts lamabuthun with lamadinun: resurrection and recompense."
+        "diff_evidence": "[durra] Vol. 1, p. 1089 (Shamela 1340 page 1074): The author explicitly contrasts lamabuthun with lamadinun: resurrection and recompense.\n\n[kashf-al-maani] يقابل لمبعوثون بلمدينون في عبارتين متماثلتين إلى آخر خلية؛ يربط السؤالين بالبعث والحساب. (ص 307، Shamela 1403 page 226)."
       },
       {
         "ayah": "37:53",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,11 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1089 (Shamela 1340 page 1074): The author explicitly contrasts lamabuthun with lamadinun: resurrection and recompense."
+        "diff_evidence": "[durra] Vol. 1, p. 1089 (Shamela 1340 page 1074): The author explicitly contrasts lamabuthun with lamadinun: resurrection and recompense.\n\n[kashf-al-maani] يقابل لمبعوثون بلمدينون في عبارتين متماثلتين إلى آخر خلية؛ يربط السؤالين بالبعث والحساب. (ص 307، Shamela 1403 page 226)."
       }
-    ]
+    ],
+    "note": "المقارنة بين لفظي لمبعوثون ولمدينون واضحة، مع اضطراب وصف القائل الثاني في الجواب؛ لم يحول ذلك الوصف إلى دعوى إضافية."
   },
   {
     "id": "durra-saffat-reward-good-doers",
@@ -80,16 +91,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 214, item 431; Shamela 3580 page 152"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1092-1095; Shamela 1340 page 1077-1080"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 214, item 431; Shamela 3580 page 152"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 308–309، مسألة 361؛ Shamela 1403 page 227–228",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -108,8 +125,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -119,9 +137,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 1092-1094 (Shamela 1340 pages 1077-1079): The author explicitly names inna, present in the other refrains and at 37:105 but omitted at 37:110."
+        "diff_evidence": "[durra] Vol. 1, pp. 1092-1094 (Shamela 1340 pages 1077-1079): The author explicitly names inna, present in the other refrains and at 37:105 but omitted at 37:110.\n\n[kashf-al-maani] يسمي غياب إنا من تكرار صيغة كذلك نجزي المحسنين في إبراهيم بعد سبقها تامة في القصة نفسها وفي سائر نظائر الصافات. (ص 308–309، Shamela 1403 page 227–228)."
       },
       {
         "ayah": "37:105",
@@ -132,8 +151,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -143,9 +163,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 1092-1094 (Shamela 1340 pages 1077-1079): The author explicitly names inna, present in the other refrains and at 37:105 but omitted at 37:110."
+        "diff_evidence": "[durra] Vol. 1, pp. 1092-1094 (Shamela 1340 pages 1077-1079): The author explicitly names inna, present in the other refrains and at 37:105 but omitted at 37:110.\n\n[kashf-al-maani] يسمي غياب إنا من تكرار صيغة كذلك نجزي المحسنين في إبراهيم بعد سبقها تامة في القصة نفسها وفي سائر نظائر الصافات. (ص 308–309، Shamela 1403 page 227–228)."
       },
       {
         "ayah": "37:110",
@@ -156,8 +177,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -170,8 +192,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -181,9 +204,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 1092-1094 (Shamela 1340 pages 1077-1079): The author explicitly names inna, present in the other refrains and at 37:105 but omitted at 37:110."
+        "diff_evidence": "[durra] Vol. 1, pp. 1092-1094 (Shamela 1340 pages 1077-1079): The author explicitly names inna, present in the other refrains and at 37:105 but omitted at 37:110.\n\n[kashf-al-maani] يسمي غياب إنا من تكرار صيغة كذلك نجزي المحسنين في إبراهيم بعد سبقها تامة في القصة نفسها وفي سائر نظائر الصافات. (ص 308–309، Shamela 1403 page 227–228)."
       },
       {
         "ayah": "37:131",
@@ -194,8 +218,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -205,11 +230,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 1092-1094 (Shamela 1340 pages 1077-1079): The author explicitly names inna, present in the other refrains and at 37:105 but omitted at 37:110."
+        "diff_evidence": "[durra] Vol. 1, pp. 1092-1094 (Shamela 1340 pages 1077-1079): The author explicitly names inna, present in the other refrains and at 37:105 but omitted at 37:110.\n\n[kashf-al-maani] يسمي غياب إنا من تكرار صيغة كذلك نجزي المحسنين في إبراهيم بعد سبقها تامة في القصة نفسها وفي سائر نظائر الصافات. (ص 308–309، Shamela 1403 page 227–228)."
       }
-    ]
+    ],
+    "note": "يقارن صيغ الجزاء المتكررة في قصص الرسل؛ علل حذف إنا في إبراهيم بسبقها في القصة نفسها. لا توجد خلايا لعبارة محذوفة في قصتي لوط ويونس."
   },
   {
     "id": "durra-saffat-watch-them",
@@ -227,6 +254,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1096-1099; Shamela 1340 page 1081-1084"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 309–310، مسألة 363؛ Shamela 1403 page 228–229",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -259,6 +292,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -269,9 +303,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] P. 215 (Shamela 3580 page 153), item 433: The author contrasts absirhum with absir by the presence or omission of the object pronoun.\n\n[durra] Vol. 1, pp. 1096-1097 (Shamela 1340 pages 1081-1082): The author explicitly contrasts absirhum with absir through the presence or omission of the object pronoun."
+        "diff_evidence": "[burhan] P. 215 (Shamela 3580 page 153), item 433: The author contrasts absirhum with absir by the presence or omission of the object pronoun.\n\n[durra] Vol. 1, pp. 1096-1097 (Shamela 1340 pages 1081-1082): The author explicitly contrasts absirhum with absir through the presence or omission of the object pronoun.\n\n[kashf-al-maani] يقابل أبصرهم بأبصر ويعلل إثبات ضمير المفعول ثم إطلاق الأمر. (ص 309–310، Shamela 1403 page 228–229)."
       },
       {
         "ayah": "37:178",
@@ -296,6 +331,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -306,11 +342,13 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] P. 215 (Shamela 3580 page 153), item 433: The author contrasts absirhum with absir by the presence or omission of the object pronoun.\n\n[durra] Vol. 1, pp. 1096-1097 (Shamela 1340 pages 1081-1082): The author explicitly contrasts absirhum with absir through the presence or omission of the object pronoun."
+        "diff_evidence": "[burhan] P. 215 (Shamela 3580 page 153), item 433: The author contrasts absirhum with absir by the presence or omission of the object pronoun.\n\n[durra] Vol. 1, pp. 1096-1097 (Shamela 1340 pages 1081-1082): The author explicitly contrasts absirhum with absir through the presence or omission of the object pronoun.\n\n[kashf-al-maani] يقابل أبصرهم بأبصر ويعلل إثبات ضمير المفعول ثم إطلاق الأمر. (ص 309–310، Shamela 1403 page 228–229)."
       }
-    ]
+    ],
+    "note": "يقارن ضمير المفعول في أبصرهم بإطلاق أبصر؛ الآيتان فتول وتول تمهيد للسؤال وليستا موضع الفرق الذي أجاب عنه."
   },
   {
     "id": "burhan-saffat-turning-to-one-another",
@@ -730,5 +768,91 @@
         "diff_evidence": "P. 215 (Shamela 3580 page 153), item 433: The author contrasts fa-qala with qala before the same question."
       }
     ]
+  },
+  {
+    "kind": "family",
+    "members": [
+      {
+        "ayah": "37:5",
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_evidence": "يسمي جمع المشارق والمغارب مقابل تثنيتهما ويعلل الاقتصار على المشارق في الصافات. (ص 305–306، Shamela 1403 page 224–225).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            6,
+            7
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "55:17",
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_evidence": "يسمي جمع المشارق والمغارب مقابل تثنيتهما ويعلل الاقتصار على المشارق في الصافات. (ص 305–306، Shamela 1403 page 224–225).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "70:40",
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_evidence": "يسمي جمع المشارق والمغارب مقابل تثنيتهما ويعلل الاقتصار على المشارق في الصافات. (ص 305–306، Shamela 1403 page 224–225).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            3,
+            5
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "يقارن جمع المشارق وتثنيتها وذكر المغارب؛ لا يضيف المواضع المفردة غير المذكورة.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 305–306، مسألة 356؛ Shamela 1403 page 224–225",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-d4aec8548de1fc99c29c82516aa3f920"
   }
 ]

@@ -157,6 +157,12 @@
         "locator": "vol. 2, pp. 696-698; Shamela 1340 page 681-683"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 192–193، مسألة ١٧٦؛ Shamela 1403 page 111–112",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -168,13 +174,14 @@
         "ayah": "8:72",
         "ranges": [
           [
-            2,
+            1,
             10
           ]
         ],
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -185,9 +192,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
+        "diff_evidence": "[burhan] pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah.\n\n[kashf-al-maani] ص 192–193 (Shamela 1403 page 111–112): يقارن تقديم الأموال «بأموالهم» وتأخيرها بالنسبة إلى «في سبيل الله»."
       },
       {
         "ayah": "8:74",
@@ -234,6 +242,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -244,11 +253,13 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
+        "diff_evidence": "[burhan] pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah.\n\n[kashf-al-maani] ص 192–193 (Shamela 1403 page 111–112): يقارن تقديم الأموال «بأموالهم» وتأخيرها بالنسبة إلى «في سبيل الله»."
       }
-    ]
+    ],
+    "note": "يسمي المؤلف موضع المال بالنسبة إلى «في سبيل الله». لفظ «وأنفسهم» من تمام المقطع في الآيتين."
   },
   {
     "id": "burhan-tawbah-striving-order",
@@ -268,6 +279,12 @@
         "locator": "vol. 2, pp. 696-698; Shamela 1340 page 681-683"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 192–193، مسألة ١٧٦؛ Shamela 1403 page 111–112",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -279,13 +296,14 @@
         "ayah": "8:72",
         "ranges": [
           [
-            2,
+            1,
             10
           ]
         ],
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -296,9 +314,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
+        "diff_evidence": "[burhan] p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah.\n\n[kashf-al-maani] ص 192–193 (Shamela 1403 page 111–112): يقارن تقديم الأموال «بأموالهم» وتأخيرها بالنسبة إلى «في سبيل الله»."
       },
       {
         "ayah": "9:20",
@@ -311,6 +330,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -321,9 +341,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
+        "diff_evidence": "[burhan] p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah.\n\n[kashf-al-maani] ص 192–193 (Shamela 1403 page 111–112): يقارن تقديم الأموال «بأموالهم» وتأخيرها بالنسبة إلى «في سبيل الله»."
       },
       {
         "ayah": "9:41",
@@ -377,6 +398,7 @@
         ],
         "diff_evidence": "p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81."
       }
-    ]
+    ],
+    "note": "يسمي المؤلف موضع المال بالنسبة إلى «في سبيل الله». لفظ «وأنفسهم» من تمام المقطع في الآيتين."
   }
 ]

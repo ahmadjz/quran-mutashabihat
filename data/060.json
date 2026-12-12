@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 236, item 517; Shamela 3580 page 174"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1267-1268; Shamela 1340 page 1252-1253"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 236, item 517; Shamela 3580 page 174"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 355، مسألة ٤٣٦؛ Shamela 1403 page 274",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -47,12 +54,13 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       }
     ],
-    "note": "The author explains the distinct purposes of the two exhortations, without singling out a lexical difference."
+    "note": "The author explains the distinct purposes of the two exhortations, without singling out a lexical difference.\n\nيعالج تكرار الدعوة إلى التأسي واختلاف متعلقها، لا يدعي الجواب فروقا في كلمات بعينها."
   }
 ]

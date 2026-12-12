@@ -376,16 +376,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 147-156, items 220, 255; Shamela 3580 page 85-94"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 770-772; Shamela 1340 page 755-757"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 147-156, items 220, 255; Shamela 3580 page 85-94"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 212، المسألة 207؛ Shamela 1403 page 131؛ تتمة ص 213 (Shamela 1403 page 132)؛ تتمة المسألة، ص 213",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -400,12 +406,13 @@
         "ranges": [
           [
             9,
-            19
+            23
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -415,21 +422,23 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 770-772; Shamela 1340 page 755-757: The two questions name the exception for the wife in Hud and the added command to follow behind them in Hijr."
+        "diff_evidence": "[durra] vol. 2, pp. 770-772; Shamela 1340 page 755-757: The two questions name the exception for the wife in Hud and the added command to follow behind them in Hijr.\n\n[kashf-al-maani] ص 212–213 (Shamela 1403 page 131؛ Shamela 1403 page 132)، المسألة 207. عيّن إلا امرأتك في هود واتبع أدبارهم في الحجر؛ إنه مصيبها ما أصابهم من تمام العبارة المقتبسة في هود. اللفظ المعيّن في 11:81: «إِلَّا ٱمْرَأَتَكَ»."
       },
       {
         "ayah": "15:65",
         "ranges": [
           [
             1,
-            11
+            14
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -439,11 +448,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 770-772; Shamela 1340 page 755-757: The two questions name the exception for the wife in Hud and the added command to follow behind them in Hijr."
+        "diff_evidence": "[durra] vol. 2, pp. 770-772; Shamela 1340 page 755-757: The two questions name the exception for the wife in Hud and the added command to follow behind them in Hijr.\n\n[kashf-al-maani] ص 212–213 (Shamela 1403 page 131؛ Shamela 1403 page 132)، المسألة 207. عيّن إلا امرأتك في هود واتبع أدبارهم في الحجر؛ إنه مصيبها ما أصابهم من تمام العبارة المقتبسة في هود. اللفظ المعيّن في 15:65: «وَٱتَّبِعْ أَدْبَـٰرَهُمْ»."
       }
-    ]
+    ],
+    "note": "استثناء المرأة في هود وزيادة اتباع الأدبار في الحجر؛ الاستثناء السابق في الحجر شاهد تعليل وليس عضوا إضافيا."
   },
   {
     "id": "durra-hud-destroying-towns",
@@ -546,6 +557,18 @@
         "locator": "vol. 2, pp. 790-793; Shamela 1340 page 775-778"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 212، المسألة 206؛ Shamela 1403 page 131",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-2aebe82aa5d3",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 214، المسألة 210؛ Shamela 1403 page 133",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -564,6 +587,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -574,9 +598,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 145, item 212; Shamela 3580 page 83: The author contrasts initial waw in Hud and Shuayb with fa in Salih and Lot.\n\n[durra] vol. 2, pp. 790-793; Shamela 1340 page 775-778: The author contrasts wa-lamma with fa-lamma in the four Hud passages, then explicitly compares waw in both Ankabut passages."
+        "diff_evidence": "[burhan] p. 145, item 212; Shamela 3580 page 83: The author contrasts initial waw in Hud and Shuayb with fa in Salih and Lot.\n\n[durra] vol. 2, pp. 790-793; Shamela 1340 page 775-778: The author contrasts wa-lamma with fa-lamma in the four Hud passages, then explicitly compares waw in both Ankabut passages.\n\n[kashf-al-maani] ص 212 (Shamela 1403 page 131)، المسألة 206. عيّن واو ولمّا في عاد ومدين وفاء فلمّا في ثمود ولوط وأبان صلتها بتوقيت الوعد. اللفظ المعيّن في 11:58: «وَلَمَّا»."
       },
       {
         "ayah": "11:66",
@@ -589,6 +614,8 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-2aebe82aa5d3",
           "milak"
         ],
         "diff": [
@@ -599,9 +626,11 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-2aebe82aa5d3"
         ],
-        "diff_evidence": "[burhan] p. 145, item 212; Shamela 3580 page 83: The author contrasts initial waw in Hud and Shuayb with fa in Salih and Lot.\n\n[durra] vol. 2, pp. 790-793; Shamela 1340 page 775-778: The author contrasts wa-lamma with fa-lamma in the four Hud passages, then explicitly compares waw in both Ankabut passages."
+        "diff_evidence": "[burhan] p. 145, item 212; Shamela 3580 page 83: The author contrasts initial waw in Hud and Shuayb with fa in Salih and Lot.\n\n[durra] vol. 2, pp. 790-793; Shamela 1340 page 775-778: The author contrasts wa-lamma with fa-lamma in the four Hud passages, then explicitly compares waw in both Ankabut passages.\n\n[kashf-al-maani-2aebe82aa5d3] ص 214 (Shamela 1403 page 133)، المسألة 210. سمّى الواو والفاء في قصة شعيب وصالح ولوط، واقتبس نجينا في طرف شعيب. اللفظ المعيّن في 11:66: «فَلَمَّا».\n\n[kashf-al-maani] ص 212 (Shamela 1403 page 131)، المسألة 206. عيّن واو ولمّا في عاد ومدين وفاء فلمّا في ثمود ولوط وأبان صلتها بتوقيت الوعد. اللفظ المعيّن في 11:66: «فَلَمَّا»."
       },
       {
         "ayah": "11:82",
@@ -614,6 +643,8 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-2aebe82aa5d3",
           "milak"
         ],
         "diff": [
@@ -624,9 +655,11 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-2aebe82aa5d3"
         ],
-        "diff_evidence": "[burhan] p. 145, item 212; Shamela 3580 page 83: The author contrasts initial waw in Hud and Shuayb with fa in Salih and Lot.\n\n[durra] vol. 2, pp. 790-793; Shamela 1340 page 775-778: The author contrasts wa-lamma with fa-lamma in the four Hud passages, then explicitly compares waw in both Ankabut passages."
+        "diff_evidence": "[burhan] p. 145, item 212; Shamela 3580 page 83: The author contrasts initial waw in Hud and Shuayb with fa in Salih and Lot.\n\n[durra] vol. 2, pp. 790-793; Shamela 1340 page 775-778: The author contrasts wa-lamma with fa-lamma in the four Hud passages, then explicitly compares waw in both Ankabut passages.\n\n[kashf-al-maani-2aebe82aa5d3] ص 214 (Shamela 1403 page 133)، المسألة 210. سمّى الواو والفاء في قصة شعيب وصالح ولوط، واقتبس نجينا في طرف شعيب. اللفظ المعيّن في 11:82: «فَلَمَّا».\n\n[kashf-al-maani] ص 212 (Shamela 1403 page 131)، المسألة 206. عيّن واو ولمّا في عاد ومدين وفاء فلمّا في ثمود ولوط وأبان صلتها بتوقيت الوعد. اللفظ المعيّن في 11:82: «فَلَمَّا»."
       },
       {
         "ayah": "11:94",
@@ -639,6 +672,8 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-2aebe82aa5d3",
           "milak"
         ],
         "diff": [
@@ -649,9 +684,11 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-2aebe82aa5d3"
         ],
-        "diff_evidence": "[burhan] p. 145, item 212; Shamela 3580 page 83: The author contrasts initial waw in Hud and Shuayb with fa in Salih and Lot.\n\n[durra] vol. 2, pp. 790-793; Shamela 1340 page 775-778: The author contrasts wa-lamma with fa-lamma in the four Hud passages, then explicitly compares waw in both Ankabut passages."
+        "diff_evidence": "[burhan] p. 145, item 212; Shamela 3580 page 83: The author contrasts initial waw in Hud and Shuayb with fa in Salih and Lot.\n\n[durra] vol. 2, pp. 790-793; Shamela 1340 page 775-778: The author contrasts wa-lamma with fa-lamma in the four Hud passages, then explicitly compares waw in both Ankabut passages.\n\n[kashf-al-maani-2aebe82aa5d3] ص 214 (Shamela 1403 page 133)، المسألة 210. سمّى الواو والفاء في قصة شعيب وصالح ولوط، واقتبس نجينا في طرف شعيب. اللفظ المعيّن في 11:94: «وَلَمَّا».\n\n[kashf-al-maani] ص 212 (Shamela 1403 page 131)، المسألة 206. عيّن واو ولمّا في عاد ومدين وفاء فلمّا في ثمود ولوط وأبان صلتها بتوقيت الوعد. اللفظ المعيّن في 11:94: «وَلَمَّا»."
       },
       {
         "ayah": "29:31",
@@ -697,7 +734,8 @@
         ],
         "diff_evidence": "vol. 2, pp. 790-793; Shamela 1340 page 775-778: The author contrasts wa-lamma with fa-lamma in the four Hud passages, then explicitly compares waw in both Ankabut passages."
       }
-    ]
+    ],
+    "note": "الواو في عاد ومدين والفاء في ثمود ولوط؛ ربط الفاء بالوعد المؤقت بالعذاب.\n\nمقارنة مستقلة لشعيب مع صالح ولوط: الفاء لسبق توقيت العذاب والواو عند عدمه."
   },
   {
     "id": "durra-muminun-ark-loading",
@@ -928,16 +966,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 223, item 461; Shamela 3580 page 161"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1153-1154; Shamela 1340 page 1138-1139"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 223, item 461; Shamela 3580 page 161"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 328، مسألة ٣٩٥؛ Shamela 1403 page 247؛ تتمة ص 329؛ Shamela 1403 page 248",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-bda9c1b26878",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 209، المسألة 201؛ Shamela 1403 page 128",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -952,44 +1002,57 @@
         "ranges": [
           [
             1,
-            6
+            7
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-bda9c1b26878",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani-bda9c1b26878"
+        ],
+        "diff_evidence": "[kashf-al-maani-bda9c1b26878] ص 209 (Shamela 1403 page 128)، المسألة 201. قابل نعماء برحمة، وعلل ذكر الرحمة في فصلت بسبقها في هود 9. منا جزء من الاقتباس والتعليل يعيّن الرحمة. اللفظ المعيّن في 11:10: «نَعْمَآءَ»."
       },
       {
         "ayah": "41:50",
         "ranges": [
           [
             1,
-            8
+            9
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-bda9c1b26878",
           "milak"
         ],
         "diff": [
           [
-            4,
-            4
-          ],
-          [
-            5,
+            3,
             5
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-bda9c1b26878"
         ],
-        "diff_evidence": "Vol. 1, p. 1153 (Shamela 1340 page 1138): The author explicitly names minna and min before bad as additions in Fussilat, absent in the compared Hud clause."
+        "diff_evidence": "[durra] Vol. 1, p. 1153 (Shamela 1340 page 1138): The author explicitly names minna and min before bad as additions in Fussilat, absent in the compared Hud clause.\n\n[kashf-al-maani-bda9c1b26878] ص 209 (Shamela 1403 page 128)، المسألة 201. قابل نعماء برحمة، وعلل ذكر الرحمة في فصلت بسبقها في هود 9. منا جزء من الاقتباس والتعليل يعيّن الرحمة. اللفظ المعيّن في 41:50: «رَحْمَةً».\n\n[kashf-al-maani] يعلل إثبات منا في فصلت وحذفها في هود (ص 328؛ Shamela 1403 page 247)."
       }
-    ]
+    ],
+    "note": "أغنى سبق ذكر الرحمة في هود عن إعادتها، وذكرت رحمة منا في فصلت لعدم سبقها.\n\nهود 9 قرينة لتعليل حذف منا في هود 10، وليس عضوا إضافيا في المقارنة."
   },
   {
     "id": "burhan-hud-response-address",

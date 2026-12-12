@@ -1,7 +1,9 @@
 ﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
 burhan-ala-name-and-creation,family,87,1,بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى,بسم الله الرحمن الرحيم سبح اسم ربك الأعلى,سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى,ٱلْأَعْلَى,"البرهان — p. 248, item 559; Shamela 3580 page 186","The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.
 
-The quoted openings and their creation continuations span two ayahs in each surah.",1-4,4-4,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
+The quoted openings and their creation continuations span two ayahs in each surah.
+
+يفسر خلق الأولى بالعموم في كل مخلوق والثانية بالخصوص بالإنسان.",1-4,4-4,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
 
 # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
 #====================================================================
@@ -63,10 +65,16 @@ The quoted openings and their creation continuations span two ayahs in each sura
 See LICENSE-TANZIL.txt."
 burhan-ala-name-and-creation,family,87,2,ٱلَّذِى خَلَقَ فَسَوَّىٰ,الذي خلق فسوى,ٱلَّذِى خَلَقَ فَسَوَّىٰ,فَسَوَّىٰ,"البرهان — p. 248, item 559; Shamela 3580 page 186","The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.
 
-The quoted openings and their creation continuations span two ayahs in each surah.",1-3,3-3,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
-burhan-ala-name-and-creation,family,96,1,بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ,بسم الله الرحمن الرحيم اقرأ باسم ربك الذي خلق,ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ,,"البرهان — p. 248, item 559; Shamela 3580 page 186 | الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة — p. 252, item 569; Shamela 3580 page 190 | درة التنزيل — vol. 1, pp. 1366-1367; Shamela 1340 page 1351-1352 | ملاك التأويل — vol. 2, p. 509, item 1; Shamela 1419 page 503","The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.
+The quoted openings and their creation continuations span two ayahs in each surah.
 
-The quoted openings and their creation continuations span two ayahs in each surah.",1-5,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
-burhan-ala-name-and-creation,family,96,2,خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ,خلق الإنسان من علق,خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ,ٱلْإِنسَـٰنَ مِنْ عَلَقٍ,"البرهان — p. 248, item 559; Shamela 3580 page 186 | الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة — p. 252, item 569; Shamela 3580 page 190 | درة التنزيل — vol. 1, pp. 1366-1367; Shamela 1340 page 1351-1352 | ملاك التأويل — vol. 2, p. 509, item 1; Shamela 1419 page 503","The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.
+يفسر خلق الأولى بالعموم في كل مخلوق والثانية بالخصوص بالإنسان.",1-3,3-3,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+burhan-ala-name-and-creation,family,96,1,بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ,بسم الله الرحمن الرحيم اقرأ باسم ربك الذي خلق,ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ,,"البرهان — p. 248, item 559; Shamela 3580 page 186 | الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة — p. 252, item 569; Shamela 3580 page 190 | درة التنزيل — vol. 1, pp. 1366-1367; Shamela 1340 page 1351-1352 | بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م — ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 377–378، مسألة 472؛ Shamela 1403 page 296–297 | ملاك التأويل — vol. 2, p. 509, item 1; Shamela 1419 page 503","The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.
 
-The quoted openings and their creation continuations span two ayahs in each surah.",1-4,2-4,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+The quoted openings and their creation continuations span two ayahs in each surah.
+
+يفسر خلق الأولى بالعموم في كل مخلوق والثانية بالخصوص بالإنسان.",1-5,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+burhan-ala-name-and-creation,family,96,2,خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ,خلق الإنسان من علق,خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ,ٱلْإِنسَـٰنَ مِنْ عَلَقٍ,"البرهان — p. 248, item 559; Shamela 3580 page 186 | الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة — p. 252, item 569; Shamela 3580 page 190 | درة التنزيل — vol. 1, pp. 1366-1367; Shamela 1340 page 1351-1352 | بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م — ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 377–378، مسألة 472؛ Shamela 1403 page 296–297 | ملاك التأويل — vol. 2, p. 509, item 1; Shamela 1419 page 503","The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.
+
+The quoted openings and their creation continuations span two ayahs in each surah.
+
+يفسر خلق الأولى بالعموم في كل مخلوق والثانية بالخصوص بالإنسان.",1-4,2-4,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"

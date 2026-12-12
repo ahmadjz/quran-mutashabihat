@@ -23,6 +23,24 @@
         "locator": "vol. 1, pp. 995-1004; Shamela 1340 page 980-989"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 296، مسألة 342؛ Shamela 1403 page 215",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-7a09cd67f3cb",
+        "locator": "ج 1، ص 338، مسألة ٤١١؛ Shamela 1403 page 257؛ بيان الإحالة: ج 1، ص 288، مسألة ٣٣٠؛ Shamela 1403 page 207",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-9fe8660f0a46",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 288–289، مسألة 330؛ Shamela 1403 page 207–208",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -42,6 +60,9 @@
           "burhan",
           "burhan-f1069c67b799",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-7a09cd67f3cb",
+          "kashf-al-maani-9fe8660f0a46",
           "milak"
         ],
         "diff": [
@@ -56,9 +77,12 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "burhan-f1069c67b799"
+          "burhan-f1069c67b799",
+          "kashf-al-maani",
+          "kashf-al-maani-7a09cd67f3cb",
+          "kashf-al-maani-9fe8660f0a46"
         ],
-        "diff_evidence": "[burhan-f1069c67b799] Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God.\n\n[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
+        "diff_evidence": "[burhan-f1069c67b799] Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God.\n\n[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut.\n\n[kashf-al-maani-7a09cd67f3cb] الإحالة السابقة تقابل ذكر الإحسان في العنكبوت والأحقاف بتركه في لقمان (ص 338؛ Shamela 1403 page 257).\n\n[kashf-al-maani-9fe8660f0a46] يسمي حسنا في العنكبوت والأحقاف وحذف وصف الإحسان في لقمان؛ لفظ حفص في الأحقاف إحسانا. (ص 288–289، Shamela 1403 page 207–208).\n\n[kashf-al-maani] الإحالة إلى مسألة 330 في ص 288–289، Shamela 1403 page 207–208، تعيّن الوصية بحسنا أو إحسانا وحذف وصف الإحسان في لقمان. (ص 296، Shamela 1403 page 215)."
       },
       {
         "ayah": "31:14",
@@ -71,6 +95,9 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-7a09cd67f3cb",
+          "kashf-al-maani-9fe8660f0a46",
           "milak"
         ],
         "diff": [
@@ -123,6 +150,9 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-7a09cd67f3cb",
+          "kashf-al-maani-9fe8660f0a46",
           "milak"
         ],
         "diff": [
@@ -136,12 +166,15 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani",
+          "kashf-al-maani-7a09cd67f3cb",
+          "kashf-al-maani-9fe8660f0a46"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
+        "diff_evidence": "[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut.\n\n[kashf-al-maani-7a09cd67f3cb] الإحالة السابقة تقابل ذكر الإحسان في العنكبوت والأحقاف بتركه في لقمان (ص 338؛ Shamela 1403 page 257).\n\n[kashf-al-maani-9fe8660f0a46] يسمي حسنا في العنكبوت والأحقاف وحذف وصف الإحسان في لقمان؛ لفظ حفص في الأحقاف إحسانا. (ص 288–289، Shamela 1403 page 207–208).\n\n[kashf-al-maani] الإحالة إلى مسألة 330 في ص 288–289، Shamela 1403 page 207–208، تعيّن الوصية بحسنا أو إحسانا وحذف وصف الإحسان في لقمان. (ص 296، Shamela 1403 page 215)."
       }
     ],
-    "note": "Discussion 1 compares the three counsels concerning parents, one of which spans 31:14-15. The author explains their different scope and context without isolating individual lexical contrasts for highlights. The citation of 2:233 supports the explanation of nursing duration, not an additional counsel passage."
+    "note": "Discussion 1 compares the three counsels concerning parents, one of which spans 31:14-15. The author explains their different scope and context without isolating individual lexical contrasts for highlights. The citation of 2:233 supports the explanation of nursing duration, not an additional counsel passage.\n\nإحالة مستقلة إلى المسألة 330 في العنكبوت، وقد تحقق نصها في ص 288–289، Shamela 1403 pages 207–208.\n\nحُلّت إحالة تقدم بالرجوع إلى مسألة ٣٣٠ في ص 288، Shamela 1403 page 207. لفظ الأحقاف في حفص إحسانا؛ لا ينقل الرسم غير الدقيق في الإحالة إلى خلايا المصحف.\n\nيقارن زيادة وصف الإحسان في العنكبوت والأحقاف بحذفه في لقمان. لفظ الأحقاف في النص المنقول حسنا، وأثبت نطاق حفص إحسانا دون تغيير المصحف."
   },
   {
     "id": "durra-ankabut-signs-for-believers",
@@ -149,16 +182,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 199, item 378; Shamela 3580 page 137"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1010-1011; Shamela 1340 page 995-996"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 199, item 378; Shamela 3580 page 137"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 289–290، مسألة 332؛ Shamela 1403 page 208–209",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -177,8 +216,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -188,9 +228,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 1010-1011 (Shamela 1340 pages 995-996): the author contrasts plural signs for a people who believe with a singular sign for the believers, explicitly relating the two audience expressions to the number of signs."
+        "diff_evidence": "[durra] Vol. 1, pp. 1010-1011 (Shamela 1340 pages 995-996): the author contrasts plural signs for a people who believe with a singular sign for the believers, explicitly relating the two audience expressions to the number of signs.\n\n[kashf-al-maani] يسمي جمع لآيات وإفراد لآية ويشرح تنكير لقوم يؤمنون وتعريف للمؤمنين. (ص 289–290، Shamela 1403 page 208–209)."
       },
       {
         "ayah": "29:44",
@@ -201,8 +242,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -212,11 +254,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 1010-1011 (Shamela 1340 pages 995-996): the author contrasts plural signs for a people who believe with a singular sign for the believers, explicitly relating the two audience expressions to the number of signs."
+        "diff_evidence": "[durra] Vol. 1, pp. 1010-1011 (Shamela 1340 pages 995-996): the author contrasts plural signs for a people who believe with a singular sign for the believers, explicitly relating the two audience expressions to the number of signs.\n\n[kashf-al-maani] يسمي جمع لآيات وإفراد لآية ويشرح تنكير لقوم يؤمنون وتعريف للمؤمنين. (ص 289–290، Shamela 1403 page 208–209)."
       }
-    ]
+    ],
+    "note": "يفرق بين تفاصيل قصة إبراهيم وخلق السماوات والأرض، وبين تنكير قوم يؤمنون وتعريف المؤمنين."
   },
   {
     "id": "durra-ankabut-denying-signs",
@@ -303,6 +347,12 @@
         "locator": "vol. 1, pp. 1005-1009; Shamela 1340 page 990-994"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 289، مسألة 331؛ Shamela 1403 page 208",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -321,6 +371,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -331,9 +382,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location.\n\n[durra] Vol. 1, p. 1005 (Shamela 1340 page 990): the author names the added phrase extending the denial of escape to the sky."
+        "diff_evidence": "[burhan] Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location.\n\n[durra] Vol. 1, p. 1005 (Shamela 1340 page 990): the author names the added phrase extending the denial of escape to the sky.\n\n[kashf-al-maani] ينص على زيادة ولا في السماء في العنكبوت وغيابها في الشورى. (ص 289، Shamela 1403 page 208)."
       },
       {
         "ayah": "39:51",
@@ -358,6 +410,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -371,7 +424,8 @@
         ],
         "diff_evidence": "[burhan] Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location."
       }
-    ]
+    ],
+    "note": "يفرق بين المخاطبين في العنكبوت والشورى في تفسير ذكر السماء."
   },
   {
     "id": "milak-ankabut-confession-conclusions",
@@ -485,5 +539,65 @@
         "diff_evidence": "Vol. 2, pp. 391-393 (Shamela 1419 pages 385-387): the author explicitly contrasts the conclusions about being turned away, not knowing and not reasoning, and the explicit confession of the Mighty, Knowing Creator."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "29:39",
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_evidence": "يسمي تقديم قارون في العنكبوت وتأخيره في المؤمن؛ بقي فرعون ثم هامان بالترتيب نفسه. (ص 290، Shamela 1403 page 209).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "40:24",
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_evidence": "يسمي تقديم قارون في العنكبوت وتأخيره في المؤمن؛ بقي فرعون ثم هامان بالترتيب نفسه. (ص 290، Shamela 1403 page 209).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            2,
+            4
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "تقديم قارون في العنكبوت وتأخيره في المؤمن.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 290، مسألة 333؛ Shamela 1403 page 209",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-31365245ea28ff3cac617b9720554bb8"
   }
 ]

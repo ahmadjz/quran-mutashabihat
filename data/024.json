@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 186-187, items 336, 337; Shamela 3580 page 124-125"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 950-953; Shamela 1340 page 935-938"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 186-187, items 336, 337; Shamela 3580 page 124-125"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 271، مسألة 302؛ Shamela 1403 page 190",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 950 (Shamela 1340 page 935): the author explicitly contrasts tawwab hakim with rauf rahim."
+        "diff_evidence": "[durra] Vol. 1, p. 950 (Shamela 1340 page 935): the author explicitly contrasts tawwab hakim with rauf rahim.\n\n[kashf-al-maani] ص 271 (Shamela 1403 page 190): قابل تواب حكيم برءوف رحيم."
       },
       {
         "ayah": "24:20",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,11 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 950 (Shamela 1340 page 935): the author explicitly contrasts tawwab hakim with rauf rahim."
+        "diff_evidence": "[durra] Vol. 1, p. 950 (Shamela 1340 page 935): the author explicitly contrasts tawwab hakim with rauf rahim.\n\n[kashf-al-maani] ص 271 (Shamela 1403 page 190): قابل تواب حكيم برءوف رحيم."
       }
-    ]
+    ],
+    "note": "يربط التوبة والحكمة بالعقوبة والزجر، والرأفة والرحمة بعدم تعجيل العقوبة على الإفك."
   },
   {
     "id": "durra-nur-clarifying-signs",
@@ -80,16 +91,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 187-188, item 341; Shamela 3580 page 125-126"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 954-956; Shamela 1340 page 939-941"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 187-188, item 341; Shamela 3580 page 125-126"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 272–273، مسألة 304؛ Shamela 1403 page 191–192",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -125,8 +142,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
-          "burhan"
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -135,9 +153,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 954-955 (Shamela 1340 pages 939-940): the author contrasts al-ayat with ayatihi, and explicitly adds the other two al-ayat passages to this distinction."
+        "diff_evidence": "[durra] Vol. 1, pp. 954-955 (Shamela 1340 pages 939-940): the author contrasts al-ayat with ayatihi, and explicitly adds the other two al-ayat passages to this distinction.\n\n[kashf-al-maani] ص 272–273 (Shamela 1403 page 191): قابل الآيات بآياته ثم الآيات."
       },
       {
         "ayah": "24:59",
@@ -148,8 +167,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
-          "burhan"
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -158,9 +178,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 954-955 (Shamela 1340 pages 939-940): the author contrasts al-ayat with ayatihi, and explicitly adds the other two al-ayat passages to this distinction."
+        "diff_evidence": "[durra] Vol. 1, pp. 954-955 (Shamela 1340 pages 939-940): the author contrasts al-ayat with ayatihi, and explicitly adds the other two al-ayat passages to this distinction.\n\n[kashf-al-maani] ص 272–273 (Shamela 1403 page 191): قابل الآيات بآياته ثم الآيات."
       },
       {
         "ayah": "24:61",
@@ -171,8 +192,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
-          "burhan"
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -181,11 +203,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 954-955 (Shamela 1340 pages 939-940): the author contrasts al-ayat with ayatihi, and explicitly adds the other two al-ayat passages to this distinction."
+        "diff_evidence": "[durra] Vol. 1, pp. 954-955 (Shamela 1340 pages 939-940): the author contrasts al-ayat with ayatihi, and explicitly adds the other two al-ayat passages to this distinction.\n\n[kashf-al-maani] ص 272–273 (Shamela 1403 page 191): قابل الآيات بآياته ثم الآيات."
       }
-    ]
+    ],
+    "note": "ذكر التنويع، ثم خص إضافة الآيات ببلوغ الأطفال الذي هو فعل الله."
   },
   {
     "id": "burhan-nur-revealed-signs",
@@ -197,6 +221,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 187, item 339; Shamela 3580 page 125"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 272، مسألة 303؛ Shamela 1403 page 191",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -209,7 +239,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -222,9 +253,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Al-Karmani, p. 187, item 339: The author names the initial waw and the explicit recipients in the first occurrence."
+        "diff_evidence": "[burhan] Al-Karmani, p. 187, item 339: The author names the initial waw and the explicit recipients in the first occurrence.\n\n[kashf-al-maani] ص 272 (Shamela 1403 page 191): نص على الواو وإليكم في الأولى وحذفهما في الثانية."
       },
       {
         "ayah": "24:46",
@@ -235,7 +267,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -246,8 +279,133 @@
         "diff_source_ids": [
           "burhan"
         ],
-        "diff_evidence": "Al-Karmani, p. 187, item 339: The author names the initial waw and the explicit recipients in the first occurrence."
+        "diff_evidence": "[burhan] Al-Karmani, p. 187, item 339: The author names the initial waw and the explicit recipients in the first occurrence."
       }
-    ]
+    ],
+    "note": "يربط العطف والخطاب بتأديب المؤمنين، والاستئناف بعموم آيات القدرة."
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "24:7",
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_evidence": "ص 270–271 (Shamela 1403 page 189): قابل لعنت الله بغضب الله.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "24:9",
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_evidence": "ص 270–271 (Shamela 1403 page 189): قابل لعنت الله بغضب الله.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "علل اختلاف التعبير بالتفنن أو شدة الغضب قياسا إلى اللعن.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 270–271، مسألة 301؛ Shamela 1403 page 189–190",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-101c400a5f83d620ad09c4c59c805e61"
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "24:2",
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_evidence": "ص 269–270 (Shamela 1403 page 188): نص على تقديم الزانية في الأولى والزاني في الثانية.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "24:3",
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_evidence": "ص 269–270 (Shamela 1403 page 188): نص على تقديم الزانية في الأولى والزاني في الثانية.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "بحث تقديم المرأة في حكم الجلد والرجل في سياق النكاح.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 269–270، مسألة 299؛ Shamela 1403 page 188–189",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-a12209067dfbc5e8c721e96f3326ef21"
   }
 ]

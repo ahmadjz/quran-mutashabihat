@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 183-184, item 329; Shamela 3580 page 121-122"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 934-936; Shamela 1340 page 919-921"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 183-184, item 329; Shamela 3580 page 121-122"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 266–267، مسألة 290؛ Shamela 1403 page 185–186",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 934 (Shamela 1340 page 919): the author explicitly contrasts the placement of min qawmihi before or after the description of the chiefs."
+        "diff_evidence": "[durra] Vol. 1, p. 934 (Shamela 1340 page 919): the author explicitly contrasts the placement of min qawmihi before or after the description of the chiefs.\n\n[kashf-al-maani] ص 266–267 (Shamela 1403 page 185–186): نص على تقديم الجار والمجرور من قومه في خطاب قوم هود وتأخيره في خطاب قوم نوح؛ الصلة المشتركة هي مرجع الترتيب."
       },
       {
         "ayah": "23:33",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,11 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 934 (Shamela 1340 page 919): the author explicitly contrasts the placement of min qawmihi before or after the description of the chiefs."
+        "diff_evidence": "[durra] Vol. 1, p. 934 (Shamela 1340 page 919): the author explicitly contrasts the placement of min qawmihi before or after the description of the chiefs.\n\n[kashf-al-maani] ص 266–267 (Shamela 1403 page 185–186): نص على تقديم الجار والمجرور من قومه في خطاب قوم هود وتأخيره في خطاب قوم نوح؛ الصلة المشتركة هي مرجع الترتيب."
       }
-    ]
+    ],
+    "note": "الرقم المطبوع ٢٩٠ بين ٢٩٣ و٢٩٥؛ لم يصحح تخمينا. يعلل موضع الجار بعدم الفصل بين الصلة وتمامها."
   },
   {
     "id": "durra-muminun-away-with-people",
@@ -80,16 +91,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 184, item 332; Shamela 3580 page 122"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 940-942; Shamela 1340 page 925-927"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 184, item 332; Shamela 3580 page 122"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 267، مسألة 295؛ Shamela 1403 page 186",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -108,8 +125,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -119,9 +137,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 940 (Shamela 1340 page 925): the author contrasts the definite unjust people with an indefinite people who do not believe."
+        "diff_evidence": "[durra] Vol. 1, p. 940 (Shamela 1340 page 925): the author contrasts the definite unjust people with an indefinite people who do not believe.\n\n[kashf-al-maani] ص 267 (Shamela 1403 page 186): قابل للقوم الظالمين بقوم لا يؤمنون."
       },
       {
         "ayah": "23:44",
@@ -132,8 +151,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -143,11 +163,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 940 (Shamela 1340 page 925): the author contrasts the definite unjust people with an indefinite people who do not believe."
+        "diff_evidence": "[durra] Vol. 1, p. 940 (Shamela 1340 page 925): the author contrasts the definite unjust people with an indefinite people who do not believe.\n\n[kashf-al-maani] ص 267 (Shamela 1403 page 186): قابل للقوم الظالمين بقوم لا يؤمنون."
       }
-    ]
+    ],
+    "note": "تعريف القوم للقرن المعروف وتنكيرهم للقرون غير المعينة."
   },
   {
     "id": "durra-muminun-promised-word-order",
@@ -155,16 +177,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 184-185, item 333; Shamela 3580 page 122-123"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 943-945; Shamela 1340 page 928-930"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 184-185, item 333; Shamela 3580 page 122-123"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 268–269، مسألة 297؛ Shamela 1403 page 187–188",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -183,8 +211,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -194,9 +223,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 943 (Shamela 1340 page 928): the author explicitly contrasts placing nahnu wa-abauna before the object hadha with the reverse order."
+        "diff_evidence": "[durra] Vol. 1, p. 943 (Shamela 1340 page 928): the author explicitly contrasts placing nahnu wa-abauna before the object hadha with the reverse order.\n\n[kashf-al-maani] ص 268–269 (Shamela 1403 page 187): نص على اختلاف ترتيب نحن وآباؤنا وهذا."
       },
       {
         "ayah": "27:68",
@@ -207,8 +237,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -218,11 +249,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 943 (Shamela 1340 page 928): the author explicitly contrasts placing nahnu wa-abauna before the object hadha with the reverse order."
+        "diff_evidence": "[durra] Vol. 1, p. 943 (Shamela 1340 page 928): the author explicitly contrasts placing nahnu wa-abauna before the object hadha with the reverse order.\n\n[kashf-al-maani] ص 268–269 (Shamela 1403 page 187): نص على اختلاف ترتيب نحن وآباؤنا وهذا."
       }
-    ]
+    ],
+    "note": "تقديم المؤكد والآباء في المؤمنون لتقدم ذكر الأولين، وتقديم الموعود في النمل."
   },
   {
     "id": "durra-muminun-confession-endings",
@@ -674,6 +707,12 @@
         "locator": "vol. 1, pp. 1297-1302; Shamela 1340 page 1282-1287"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 364، مسألة 448؛ Shamela 1403 page 283",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -826,6 +865,7 @@
           ]
         ],
         "source_ids": [
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -835,9 +875,10 @@
           ]
         ],
         "diff_source_ids": [
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "Vol. 2, p. 364 (Shamela 1419 page 358): the author enumerates the distinct qualities in each passage: humility, avoiding idle talk and zakat, versus constancy, specified recipients, belief in judgment, fear of punishment and testimony."
+        "diff_evidence": "[kashf-al-maani] ص 364 (Shamela 1403 page 283). يقابل دائمون بيحافظون ويفرق بين الإدامة والمحافظة.\n\n[milak] Vol. 2, p. 364 (Shamela 1419 page 358): the author enumerates the distinct qualities in each passage: humility, avoiding idle talk and zakat, versus constancy, specified recipients, belief in judgment, fear of punishment and testimony."
       },
       {
         "ayah": "70:24",
@@ -1041,10 +1082,71 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] ص 364 (Shamela 1403 page 283). يقابل دائمون بيحافظون ويفرق بين الإدامة والمحافظة."
+      }
+    ],
+    "note": "Ranges retain the shared sequence from guarding chastity through guarding prayers, including the intervening testimony clause. Earlier virtues and later rewards supply context; no inferred plural/singular prayer diff is added.\n\nThe family covers the compared lists of qualities, including their repeated clauses; introductory declarations and rewards are context. No highlight is claimed for the singular/plural prayer wording, which this discussion does not name as a difference.\n\nيفسر الدوام بالإدامة والمحافظة بالقيام بشروط الصلاة وفروضها وسننها، ويذكر احتمال التأكيد."
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "23:101",
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_evidence": "ص 269 (Shamela 1403 page 188): قابل نفي التساؤل في ولا يتساءلون بإثباته؛ موضع النفي هو ولا.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            5,
+            10
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "52:25",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
         ]
       }
     ],
-    "note": "Ranges retain the shared sequence from guarding chastity through guarding prayers, including the intervening testimony clause. Earlier virtues and later rewards supply context; no inferred plural/singular prayer diff is added.\n\nThe family covers the compared lists of qualities, including their repeated clauses; introductory declarations and rewards are context. No highlight is claimed for the singular/plural prayer wording, which this discussion does not name as a difference."
+    "note": "جمع المؤلف بين نفي التساؤل وإثباته باختلاف مواطن القيامة. 80:34 شاهد على انشغال كل إنسان بنفسه، واللفظ المثبت مع الرقم 25 يعين آية الطور.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 269، مسألة 298؛ Shamela 1403 page 188",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-8e1231e2e11ca148a43b4b0f5b954481"
   }
 ]

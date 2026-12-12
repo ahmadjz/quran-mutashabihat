@@ -17,6 +17,12 @@
         "locator": "vol. 1, pp. 1225-1228; Shamela 1340 page 1210-1213"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 345، مسألة ٤٢٠؛ Shamela 1403 page 264",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -47,6 +53,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -61,6 +68,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -77,6 +85,6 @@
         ]
       }
     ],
-    "note": "The opening question compares the two occurrences in the Ad narrative with the single occurrences in the Noah and Thamud narratives.\n\nThe question is specifically about the two occurrences in the Ad narrative; 54:16 and the surrounding refrains are explanatory context."
+    "note": "The opening question compares the two occurrences in the Ad narrative with the single occurrences in the Noah and Thamud narratives.\n\nThe question is specifically about the two occurrences in the Ad narrative; 54:16 and the surrounding refrains are explanatory context.\n\nتتكرر الخاتمة داخل قصة عاد في القمر 18 و21. يذكر الجواب عذاب قوم نوح لتفسير الخاتمة الأولى في قصة عاد."
   }
 ]

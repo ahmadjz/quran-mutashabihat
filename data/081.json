@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 246, item 551; Shamela 3580 page 184"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1335-1337; Shamela 1340 page 1320-1322"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 246, item 551; Shamela 3580 page 184"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 373–374، مسألة 465؛ Shamela 1403 page 292–293",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1335 (Shamela 1340 page 1320): the author contrasts sujjirat with fujjirat."
+        "diff_evidence": "[durra] Vol. 1, p. 1335 (Shamela 1340 page 1320): the author contrasts sujjirat with fujjirat.\n\n[kashf-al-maani] ص 373–374 (Shamela 1403 page 292–293). قابل سُجرت في التكوير بفُجرت في الانفطار."
       },
       {
         "ayah": "82:3",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,11 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1335 (Shamela 1340 page 1320): the author contrasts sujjirat with fujjirat."
+        "diff_evidence": "[durra] Vol. 1, p. 1335 (Shamela 1340 page 1320): the author contrasts sujjirat with fujjirat.\n\n[kashf-al-maani] ص 373–374 (Shamela 1403 page 292–293). قابل سُجرت في التكوير بفُجرت في الانفطار."
       }
-    ]
+    ],
+    "note": "يربط سجرت بتسعير الجحيم وفجرت بتغير أوصاف الأشياء."
   },
   {
     "id": "durra-takwir-soul-knows",
@@ -80,16 +91,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 246, item 552; Shamela 3580 page 184"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1338-1340; Shamela 1340 page 1323-1325"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 246, item 552; Shamela 3580 page 184"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 374–375، مسألة 466؛ Shamela 1403 page 293–294",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -108,8 +125,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -119,9 +137,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1338 (Shamela 1340 page 1323): the author contrasts ma ahdarat with ma qaddamat wa-akhkharat."
+        "diff_evidence": "[durra] Vol. 1, p. 1338 (Shamela 1340 page 1323): the author contrasts ma ahdarat with ma qaddamat wa-akhkharat.\n\n[kashf-al-maani] ص 374–375 (Shamela 1403 page 293–294). فسر أحضرت بالإجمال وقدمت وأخرت بالتفصيل."
       },
       {
         "ayah": "82:5",
@@ -132,8 +151,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -143,10 +163,12 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1338 (Shamela 1340 page 1323): the author contrasts ma ahdarat with ma qaddamat wa-akhkharat."
+        "diff_evidence": "[durra] Vol. 1, p. 1338 (Shamela 1340 page 1323): the author contrasts ma ahdarat with ma qaddamat wa-akhkharat.\n\n[kashf-al-maani] ص 374–375 (Shamela 1403 page 293–294). فسر أحضرت بالإجمال وقدمت وأخرت بالتفصيل."
       }
-    ]
+    ],
+    "note": "الإحضار مطلق في الأعمال والصحائف والجزاء، والتقديم والتأخير تفصيل للأعمال. ويذكر تفسيرهما بأعمال الدنيا والآخرة."
   }
 ]

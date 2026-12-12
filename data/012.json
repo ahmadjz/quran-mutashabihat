@@ -45,16 +45,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 148, item 223; Shamela 3580 page 86 / p. 194, item 364; Shamela 3580 page 132"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 795-798; Shamela 1340 page 780-783"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 148, item 223; Shamela 3580 page 86 / p. 194, item 364; Shamela 3580 page 132"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 215، المسألة 211؛ Shamela 1403 page 134",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-af79e8cd1e6d",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 284، مسألة 323؛ Shamela 1403 page 203",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -73,8 +85,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-af79e8cd1e6d",
           "milak"
         ]
       },
@@ -87,8 +101,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-af79e8cd1e6d",
           "milak"
         ],
         "diff": [
@@ -98,11 +114,14 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-af79e8cd1e6d"
         ],
-        "diff_evidence": "vol. 2, pp. 795-798; Shamela 1340 page 780-783: The author explicitly names the addition of wa-stawa in the account of Moses."
+        "diff_evidence": "[durra] vol. 2, pp. 795-798; Shamela 1340 page 780-783: The author explicitly names the addition of wa-stawa in the account of Moses.\n\n[kashf-al-maani-af79e8cd1e6d] الإحالة إلى مسألة يوسف 211 في ص 215، Shamela 1403 page 134، تعيّن زيادة واستوى في القصص عند ذكر بلوغ الأشد. (ص 284، Shamela 1403 page 203).\n\n[kashf-al-maani] ص 215 (Shamela 1403 page 134)، المسألة 211. عيّن زيادة واستوى في قصة موسى، وعللها بما تقدم ليوسف من التنبيه على شأنه. اللفظ المعيّن في 28:14: «وَٱسْتَوَىٰٓ»."
       }
-    ]
+    ],
+    "note": "إحالة صريحة إلى مسألة يوسف 211، وقد فحص نصها في Shamela 1403 page 134 (ص 215): اختلاف وقت التنبيه على الرسالة.\n\nزيادة واستوى في موسى لبلوغ كمال العقل، بخلاف ما تقدم ليوسف من التنبيه على شأنه."
   },
   {
     "id": "durra-yusuf-messengers-before",
@@ -266,6 +285,24 @@
         "locator": "vol. 1, pp. 1034-1040; Shamela 1340 page 1019-1025"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 216، المسألة 212؛ Shamela 1403 page 135؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-0e69e856f2ce",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 293–294، مسألة 338؛ Shamela 1403 page 212–213",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-1daf40ca06bb",
+        "locator": "ج 1، ص 323، مسألة ٣٨٨؛ Shamela 1403 page 242؛ تتمة ص 324؛ Shamela 1403 page 243",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -291,6 +328,7 @@
           "burhan",
           "burhan-86b1a68c5926",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -301,9 +339,10 @@
         ],
         "diff_source_ids": [
           "burhan-86b1a68c5926",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 12:109: «أَفَلَمْ»."
       },
       {
         "ayah": "22:46",
@@ -314,8 +353,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -325,16 +365,17 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 22:46: «أَفَلَمْ»."
       },
       {
         "ayah": "30:9",
         "ranges": [
           [
             1,
-            15
+            21
           ]
         ],
         "source_ids": [
@@ -343,6 +384,9 @@
           "burhan-8a8ee803942c",
           "durra",
           "durra-bf8a75c9be3a",
+          "kashf-al-maani",
+          "kashf-al-maani-0e69e856f2ce",
+          "kashf-al-maani-1daf40ca06bb",
           "milak",
           "milak-6014f75ead61"
         ],
@@ -359,9 +403,11 @@
         "diff_source_ids": [
           "burhan-86b1a68c5926",
           "durra",
-          "durra-bf8a75c9be3a"
+          "durra-bf8a75c9be3a",
+          "kashf-al-maani",
+          "kashf-al-maani-0e69e856f2ce"
         ],
-        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 30:9: «أَوَلَمْ»."
       },
       {
         "ayah": "35:44",
@@ -377,6 +423,9 @@
           "burhan-8a8ee803942c",
           "durra",
           "durra-bf8a75c9be3a",
+          "kashf-al-maani",
+          "kashf-al-maani-0e69e856f2ce",
+          "kashf-al-maani-1daf40ca06bb",
           "milak",
           "milak-6014f75ead61"
         ],
@@ -393,16 +442,18 @@
         "diff_source_ids": [
           "burhan-86b1a68c5926",
           "durra",
-          "durra-bf8a75c9be3a"
+          "durra-bf8a75c9be3a",
+          "kashf-al-maani",
+          "kashf-al-maani-0e69e856f2ce"
         ],
-        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 35:44: «أَوَلَمْ»."
       },
       {
         "ayah": "40:21",
         "ranges": [
           [
             1,
-            17
+            20
           ]
         ],
         "source_ids": [
@@ -410,6 +461,9 @@
           "burhan-8a8ee803942c",
           "durra",
           "durra-bf8a75c9be3a",
+          "kashf-al-maani",
+          "kashf-al-maani-0e69e856f2ce",
+          "kashf-al-maani-1daf40ca06bb",
           "milak",
           "milak-6014f75ead61"
         ],
@@ -429,16 +483,18 @@
         ],
         "diff_source_ids": [
           "durra",
-          "durra-bf8a75c9be3a"
+          "durra-bf8a75c9be3a",
+          "kashf-al-maani",
+          "kashf-al-maani-0e69e856f2ce"
         ],
-        "diff_evidence": "[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 40:21: «أَوَلَمْ»."
       },
       {
         "ayah": "40:82",
         "ranges": [
           [
             1,
-            16
+            19
           ]
         ],
         "source_ids": [
@@ -446,6 +502,8 @@
           "burhan-8a8ee803942c",
           "durra",
           "durra-bf8a75c9be3a",
+          "kashf-al-maani-0e69e856f2ce",
+          "kashf-al-maani-1daf40ca06bb",
           "milak",
           "milak-6014f75ead61"
         ],
@@ -456,14 +514,16 @@
           ],
           [
             12,
-            12
+            13
           ]
         ],
         "diff_source_ids": [
           "durra",
-          "durra-bf8a75c9be3a"
+          "durra-bf8a75c9be3a",
+          "kashf-al-maani-0e69e856f2ce",
+          "kashf-al-maani-1daf40ca06bb"
         ],
-        "diff_evidence": "[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani-1daf40ca06bb] سمّى الكثرة زائدة مع الشدة والآثار؛ منهم مشتركة مع المواضع الأخرى (ص 323؛ Shamela 1403 page 242)."
       },
       {
         "ayah": "47:10",
@@ -490,7 +550,7 @@
         "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
       }
     ],
-    "note": "Unnumbered discussion between items 230 and 232; no item number is supplied in the source."
+    "note": "Unnumbered discussion between items 230 and 232; no item number is supplied in the source.\n\nالفاء للسببية والواو للعطف. عين المؤلف يوسف والحج في شق الفاء، وعمّم صيغة أولم يسيروا في الأرض، ولها ثلاثة مواضع مطابقة يجمعها أيضا في مسألة الروم 338.\n\nالمواضع الأربعة المسماة في السؤال وجوابه. ذيل ص 293 في الجاثية 45:4–5 يتصل لفظه بإحياء الأرض المذكور في المسألة 336.\n\nالمواضع الأربعة مسماة في السؤال. وصف النص لبقية المواضع بأنها حالان لا يطابق تفصيل فاطر التي تذكر القوة وحدها؛ حُفظت المقارنة الصريحة دون تعميم ذلك العدد."
   },
   {
     "id": "burhan-yusuf-beautiful-patience",

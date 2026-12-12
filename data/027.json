@@ -423,6 +423,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 193, item 363; Shamela 3580 page 131"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 283، مسألة 321؛ Shamela 1403 page 202",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -435,7 +441,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -444,9 +451,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Al-Karmani, p. 193, item 363: The author contrasts terror with falling dead at the trumpet blast."
+        "diff_evidence": "[burhan] Al-Karmani, p. 193, item 363: The author contrasts terror with falling dead at the trumpet blast.\n\n[kashf-al-maani] يقابل ففزع بفصعق، ويستشهد بما بعد العبارة لتمييز نفخة البعث من نفخة الموت. (ص 283، Shamela 1403 page 202)."
       },
       {
         "ayah": "39:68",
@@ -457,7 +465,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -466,11 +475,13 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Al-Karmani, p. 193, item 363: The author contrasts terror with falling dead at the trumpet blast."
+        "diff_evidence": "[burhan] Al-Karmani, p. 193, item 363: The author contrasts terror with falling dead at the trumpet blast.\n\n[kashf-al-maani] يقابل ففزع بفصعق، ويستشهد بما بعد العبارة لتمييز نفخة البعث من نفخة الموت. (ص 283، Shamela 1403 page 202)."
       }
-    ]
+    ],
+    "note": "يفسر اختلاف النفختين: نفخة البعث في النمل ونفخة الموت في الزمر."
   },
   {
     "id": "milak-jinn-unseen-scope",
@@ -511,5 +522,55 @@
       }
     ],
     "note": "The author explicitly compares the general unseen-knowledge statement in Naml with the restricted statement in Jinn. Other unseen-knowledge verses are explanatory illustrations. No lexical substitution is highlighted."
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "27:84",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "41:20",
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_evidence": "يعلل زيادة ما في شرط فصلت وغيابها في النمل (ص 327؛ Shamela 1403 page 246).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "رقم ٣٩٢ مكرر في المصدر؛ هذه المسألة الثانية في الصفحة.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 327، مسألة ٣٩٢ الثانية: حتى إذا ما جاءوها؛ Shamela 1403 page 246؛ تتمة ص 328؛ Shamela 1403 page 247",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-0a440c1017e9e74ef6a85ec626b63371"
   }
 ]

@@ -70,16 +70,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 223, item 462; Shamela 3580 page 161"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1155-1157; Shamela 1340 page 1140-1142"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 223, item 462; Shamela 3580 page 161"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 329، مسألة ٣٩٦؛ Shamela 1403 page 248",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -98,8 +104,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -109,9 +116,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 1155-1157 (Shamela 1340 pages 1140-1142): The author explicitly contrasts thumma kafartum with wa-kafartum, explaining the two conjunctions."
+        "diff_evidence": "[durra] Vol. 1, pp. 1155-1157 (Shamela 1340 pages 1140-1142): The author explicitly contrasts thumma kafartum with wa-kafartum, explaining the two conjunctions.\n\n[kashf-al-maani] يقابل ثم بواو العطف المتصلة بكفرتم في الأحقاف (ص 329؛ Shamela 1403 page 248)."
       },
       {
         "ayah": "46:10",
@@ -122,8 +130,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -133,9 +142,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 1155-1157 (Shamela 1340 pages 1140-1142): The author explicitly contrasts thumma kafartum with wa-kafartum, explaining the two conjunctions."
+        "diff_evidence": "[durra] Vol. 1, pp. 1155-1157 (Shamela 1340 pages 1140-1142): The author explicitly contrasts thumma kafartum with wa-kafartum, explaining the two conjunctions.\n\n[kashf-al-maani] يقابل ثم بواو العطف المتصلة بكفرتم في الأحقاف (ص 329؛ Shamela 1403 page 248)."
       }
     ]
   },
@@ -256,5 +266,151 @@
         "diff_evidence": "P. 223 (Shamela 3580 page 161), item 460: The author contrasts the despairing response with the prolonged prayer response."
       }
     ]
+  },
+  {
+    "kind": "family",
+    "members": [
+      {
+        "ayah": "41:16",
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_evidence": "يعلّل العدول بين اليوم والأيام في ص 327، Shamela 1403 page 246 (ص 326؛ Shamela 1403 page 245).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "54:19",
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_evidence": "يعلّل العدول بين اليوم والأيام في ص 327، Shamela 1403 page 246 (ص 326؛ Shamela 1403 page 245).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            2,
+            9
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "69:7",
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_evidence": "ص 327 (Shamela 1403 page 246): أورد «ثمانية أيام حسومًا» في المقابلة، ثم قابل اليوم بالأيام.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "جمع المؤلف المواضع الثلاثة في وصف مدة الريح وبيّن أن اليوم قد يعبّر به عن الأيام أو يراد به أولها.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 326، مسألة ٣٩١؛ Shamela 1403 page 245؛ الجواب ص 327؛ Shamela 1403 page 246",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-8498fd57cc66a7425b73e371c52e1f2e"
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "41:30",
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_evidence": "ص 338 (Shamela 1403 page 257): قابل «فلا خوف عليهم» بـ«تتنزل عليهم الملائكة». «عليهم» مشتركة. في 41:30 التمييز للخليتين 8 و10 («تتنزل»، «الملائكة»)، وفي 46:13 للخليتين 8 و9 («فلا خوف»).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            19
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "46:13",
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_evidence": "ص 338 (Shamela 1403 page 257): قابل «فلا خوف عليهم» بـ«تتنزل عليهم الملائكة». «عليهم» مشتركة. في 41:30 التمييز للخليتين 8 و10 («تتنزل»، «الملائكة»)، وفي 46:13 للخليتين 8 و9 («فلا خوف»).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "قابل المؤلف تفصيل الوعد في فصلت بإيجازه في الأحقاف، وسمّى ابتداء كل تعقيب. تمتد نطاقات القراءة إلى آخر الآيتين.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 338، مسألة ٤١٠؛ Shamela 1403 page 257",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-c8e0af7e243b753d41510f131cbe2622"
   }
 ]

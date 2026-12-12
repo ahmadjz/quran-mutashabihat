@@ -17,6 +17,12 @@
         "locator": "vol. 1, pp. 1056-1059; Shamela 1340 page 1041-1044"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 296–297، مسألة 344؛ Shamela 1403 page 215–216",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -35,6 +41,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -45,9 +52,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions."
+        "diff_evidence": "[burhan] P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions.\n\n[kashf-al-maani] يقابل حرف الغاية إلى باللام المتصلة في لأجل؛ أجل نفسها مشتركة، وموضعها مستقل في لقمان. (ص 296–297، Shamela 1403 page 215–216)."
       },
       {
         "ayah": "35:13",
@@ -59,6 +67,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,9 +77,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions."
+        "diff_evidence": "[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions.\n\n[kashf-al-maani] يقابل حرف الغاية إلى باللام المتصلة في لأجل؛ أجل نفسها مشتركة، وموضعها مستقل في لقمان. (ص 296–297، Shamela 1403 page 215–216)."
       },
       {
         "ayah": "39:5",
@@ -83,6 +93,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -93,11 +104,13 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions."
+        "diff_evidence": "[burhan] P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions.\n\n[kashf-al-maani] يقابل حرف الغاية إلى باللام المتصلة في لأجل؛ أجل نفسها مشتركة، وموضعها مستقل في لقمان. (ص 296–297، Shamela 1403 page 215–216)."
       }
-    ]
+    ],
+    "note": "يقارن إلى أجل في لقمان ولأجل في فاطر والزمر."
   },
   {
     "id": "durra-jathiyah-arrogant-hearer",

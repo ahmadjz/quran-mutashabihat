@@ -1,73 +1,5 @@
 [
   {
-    "id": "durra-anam-listening-looking",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 2, pp. 506-507; Shamela 1340 page 495-496"
-      },
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 140, item 190; Shamela 3580 page 78"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "10:42",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 2, pp. 506-507 (Shamela 1340 pages 495-496): the objection asks why singular yanzuru is used beside plural yastamiun, and the answer explains their different numbers."
-      },
-      {
-        "ayah": "10:43",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 2, pp. 506-507 (Shamela 1340 pages 495-496): the objection asks why singular yanzuru is used beside plural yastamiun, and the answer explains their different numbers."
-      }
-    ],
-    "note": "Discussion 6, follow-up objection comparing the two Yunus passages."
-  },
-  {
     "id": "durra-yunus-word-fulfilled",
     "kind": "pair",
     "status": "verified",
@@ -77,6 +9,18 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 736-741; Shamela 1340 page 721-726"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 204، المسألة 191؛ Shamela 1403 page 123",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-a98e39b7cf3e",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 203، المسألة 190؛ Shamela 1403 page 122؛ تتمة ص 204 (Shamela 1403 page 123)؛ تتمة المسألة، ص 204",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -96,6 +40,8 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-a98e39b7cf3e",
           "milak"
         ],
         "diff": [
@@ -113,9 +59,11 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-a98e39b7cf3e"
         ],
-        "diff_evidence": "vol. 2, pp. 736-741; Shamela 1340 page 721-726: The three questions name waw on kadhalika, fasaqu versus kafaru, and the endings la yuminun versus ashab al-nar."
+        "diff_evidence": "[durra] vol. 2, pp. 736-741; Shamela 1340 page 721-726: The three questions name waw on kadhalika, fasaqu versus kafaru, and the endings la yuminun versus ashab al-nar.\n\n[kashf-al-maani-a98e39b7cf3e] ص 203–204 (Shamela 1403 page 122؛ Shamela 1403 page 123)، المسألة 190. قابل كذلك بلفظ وكذلك بالواو، وفسر العطف باختلاف المرجع في السياق. اللفظ المعيّن في 10:33: «كَذَٰلِكَ».\n\n[kashf-al-maani] ص 204 (Shamela 1403 page 123)، المسألة 191. قابل فسقوا بكفروا، وربط الثانية بذكر الذين كفروا قبلها. اللفظ المعيّن في 10:33: «فَسَقُوٓا۟»."
       },
       {
         "ayah": "40:6",
@@ -127,6 +75,8 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-a98e39b7cf3e",
           "milak"
         ],
         "diff": [
@@ -144,11 +94,14 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-a98e39b7cf3e"
         ],
-        "diff_evidence": "vol. 2, pp. 736-741; Shamela 1340 page 721-726: The three questions name waw on kadhalika, fasaqu versus kafaru, and the endings la yuminun versus ashab al-nar."
+        "diff_evidence": "[durra] vol. 2, pp. 736-741; Shamela 1340 page 721-726: The three questions name waw on kadhalika, fasaqu versus kafaru, and the endings la yuminun versus ashab al-nar.\n\n[kashf-al-maani-a98e39b7cf3e] ص 203–204 (Shamela 1403 page 122؛ Shamela 1403 page 123)، المسألة 190. قابل كذلك بلفظ وكذلك بالواو، وفسر العطف باختلاف المرجع في السياق. اللفظ المعيّن في 40:6: «وَكَذَٰلِكَ».\n\n[kashf-al-maani] ص 204 (Shamela 1403 page 123)، المسألة 191. قابل فسقوا بكفروا، وربط الثانية بذكر الذين كفروا قبلها. اللفظ المعيّن في 40:6: «كَفَرُوٓا۟»."
       }
-    ]
+    ],
+    "note": "اختلاف فسقوا وكفروا تابع للخطاب المتقدم؛ مسألة مستقلة عن مسألة الواو.\n\nبحث الواو في وكذلك وتركها في كذلك لاختلاف اتصال السياق."
   },
   {
     "id": "durra-yunus-guidance-straying",
@@ -333,6 +286,12 @@
         "locator": "vol. 2, pp. 748-749; Shamela 1340 page 733-734"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 207، المسألة 197؛ Shamela 1403 page 126",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -373,6 +332,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -383,9 +343,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 142-143, item 203; Shamela 3580 page 80-81: The author contrasts al-muminin with al-muslimin and explicitly identifies both Yunus formulations and the Naml counterpart.\n\n[durra] vol. 2, pp. 748-749; Shamela 1340 page 733-734: The author contrasts muminin with muslimin after the command to be among them."
+        "diff_evidence": "[burhan] pp. 142-143, item 203; Shamela 3580 page 80-81: The author contrasts al-muminin with al-muslimin and explicitly identifies both Yunus formulations and the Naml counterpart.\n\n[durra] vol. 2, pp. 748-749; Shamela 1340 page 733-734: The author contrasts muminin with muslimin after the command to be among them.\n\n[kashf-al-maani] ص 207 (Shamela 1403 page 126)، المسألة 197. قابل المؤمنين في يونس بالمسلمين في النمل. صيغة الجواب الأخير تكرر لفظ يونس، ويثبت طرف النمل من السؤال والنص القرآني. اللفظ المعيّن في 10:104: «ٱلْمُؤْمِنِينَ»."
       },
       {
         "ayah": "27:91",
@@ -398,6 +359,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -408,11 +370,13 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 142-143, item 203; Shamela 3580 page 80-81: The author contrasts al-muminin with al-muslimin and explicitly identifies both Yunus formulations and the Naml counterpart.\n\n[durra] vol. 2, pp. 748-749; Shamela 1340 page 733-734: The author contrasts muminin with muslimin after the command to be among them."
+        "diff_evidence": "[burhan] pp. 142-143, item 203; Shamela 3580 page 80-81: The author contrasts al-muminin with al-muslimin and explicitly identifies both Yunus formulations and the Naml counterpart.\n\n[durra] vol. 2, pp. 748-749; Shamela 1340 page 733-734: The author contrasts muminin with muslimin after the command to be among them.\n\n[kashf-al-maani] ص 207 (Shamela 1403 page 126)، المسألة 197. قابل المؤمنين في يونس بالمسلمين في النمل. صيغة الجواب الأخير تكرر لفظ يونس، ويثبت طرف النمل من السؤال والنص القرآني. اللفظ المعيّن في 27:91: «ٱلْمُسْلِمِينَ»."
       }
-    ]
+    ],
+    "note": "المؤمنين في يونس والمسلمين في النمل ملائمان للسياق؛ تكرار المؤمنين في آخر الجواب خطأ نقل ظاهر لا يغيّر المقابلة الصريحة."
   },
   {
     "id": "burhan-yunus-disagreement-pronoun",
@@ -487,6 +451,12 @@
         "locator": "vol. 2, pp. 742-747; Shamela 1340 page 727-732"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 204، المسألة 193؛ Shamela 1403 page 123؛ تتمة ص 205 (Shamela 1403 page 124)؛ تتمة المسألة، ص 205",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -506,6 +476,7 @@
           "burhan",
           "durra",
           "durra-98abca826391",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -531,6 +502,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -545,9 +517,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 141, item 193, 194, 195; Shamela 3580 page 79: The author contrasts ma and man, and the repeated relative before earth.\n\n[durra] vol. 2, pp. 742-745; Shamela 1340 page 727-730: The first two questions contrast ma with man and explicitly name the repeated wa-man before the earth."
+        "diff_evidence": "[burhan] p. 141, item 193, 194, 195; Shamela 3580 page 79: The author contrasts ma and man, and the repeated relative before earth.\n\n[durra] vol. 2, pp. 742-745; Shamela 1340 page 727-730: The first two questions contrast ma with man and explicitly name the repeated wa-man before the earth.\n\n[kashf-al-maani] ص 204–205 (Shamela 1403 page 123؛ Shamela 1403 page 124)، المسألة 193. عيّن حذف الموصول المعاد بعد السماوات في الأولى، وإثبات ومن في الثانية وما في الثالثة. الموصول الأول داخل الاقتباس والسؤال عن الموصول المعاد. اللفظ المعيّن في 10:66: «وَمَن»."
       },
       {
         "ayah": "10:68",
@@ -560,6 +533,7 @@
         "source_ids": [
           "burhan",
           "durra-98abca826391",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -574,11 +548,13 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra-98abca826391"
+          "durra-98abca826391",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 141, item 193, 194, 195; Shamela 3580 page 79: The author contrasts ma and man, and the repeated relative before earth.\n\n[durra-98abca826391] vol. 2, pp. 742-747; Shamela 1340 page 727-732: The third question contrasts omission of the repeated ma with its presence before the earth in 10:68."
+        "diff_evidence": "[burhan] p. 141, item 193, 194, 195; Shamela 3580 page 79: The author contrasts ma and man, and the repeated relative before earth.\n\n[durra-98abca826391] vol. 2, pp. 742-747; Shamela 1340 page 727-732: The third question contrasts omission of the repeated ma with its presence before the earth in 10:68.\n\n[kashf-al-maani] ص 204–205 (Shamela 1403 page 123؛ Shamela 1403 page 124)، المسألة 193. عيّن حذف الموصول المعاد بعد السماوات في الأولى، وإثبات ومن في الثانية وما في الثالثة. الموصول الأول داخل الاقتباس والسؤال عن الموصول المعاد. اللفظ المعيّن في 10:68: «وَمَا»."
       }
-    ]
+    ],
+    "note": "حذف الموصول المعاد قبل الأرض في الموضع الأول، وأثبت ومن في الثاني وما في الثالث."
   },
   {
     "id": "burhan-yunus-heavens-earth-repeated-preposition",
@@ -1233,6 +1209,18 @@
         "locator": "vol. 1, pp. 1074-1076; Shamela 1340 page 1059-1061"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 206، المسألة 195؛ Shamela 1403 page 125",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-462343fe61a0",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 301، مسألة 349؛ Shamela 1403 page 220",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -1251,6 +1239,8 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-462343fe61a0",
           "milak"
         ],
         "diff": [
@@ -1269,9 +1259,11 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-462343fe61a0",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1074-1076 (Shamela 1340 pages 1059-1061): The author explicitly contrasts placing the heavens before the earth in both Saba passages with the reverse order in Yunus.\n\n[milak] Vol. 1, pp. 247-248 (Shamela 241-242) names the order of earth and heaven and the added min expressing exhaustive negation; p. 248 explicitly compares Ibrahim and poses the al-Naml order as a further question, then contrasts the plural heavens in Saba."
+        "diff_evidence": "[durra] Vol. 1, pp. 1074-1076 (Shamela 1340 pages 1059-1061): The author explicitly contrasts placing the heavens before the earth in both Saba passages with the reverse order in Yunus.\n\n[kashf-al-maani-462343fe61a0] يصرح بترتيب الأرض والسماوات، وتؤكده مسألة يونس 195 في ص 206، Shamela 1403 page 125؛ «في … ولا في» إطار مشترك في الموضعين. (ص 301، Shamela 1403 page 220).\n\n[kashf-al-maani] ص 206 (Shamela 1403 page 125)، المسألة 195. عيّن تقديم الأرض في يونس وتقديم السماوات في سبأ. يقع التغاير المسمّى في الاسمين، وتتكرر في في طرفي الترتيب. اللفظ المعيّن في 10:61: «ٱلْأَرْضِ ٱلسَّمَآءِ».\n\n[milak] Vol. 1, pp. 247-248 (Shamela 241-242) names the order of earth and heaven and the added min expressing exhaustive negation; p. 248 explicitly compares Ibrahim and poses the al-Naml order as a further question, then contrasts the plural heavens in Saba."
       },
       {
         "ayah": "14:38",
@@ -1344,6 +1336,8 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-462343fe61a0",
           "milak"
         ],
         "diff": [
@@ -1358,9 +1352,11 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-462343fe61a0",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1074-1076 (Shamela 1340 pages 1059-1061): The author explicitly contrasts placing the heavens before the earth in both Saba passages with the reverse order in Yunus.\n\n[milak] Vol. 1, pp. 247-248 (Shamela 241-242) names the order of earth and heaven and the added min expressing exhaustive negation; p. 248 explicitly compares Ibrahim and poses the al-Naml order as a further question, then contrasts the plural heavens in Saba."
+        "diff_evidence": "[durra] Vol. 1, pp. 1074-1076 (Shamela 1340 pages 1059-1061): The author explicitly contrasts placing the heavens before the earth in both Saba passages with the reverse order in Yunus.\n\n[kashf-al-maani-462343fe61a0] يصرح بترتيب الأرض والسماوات، وتؤكده مسألة يونس 195 في ص 206، Shamela 1403 page 125؛ «في … ولا في» إطار مشترك في الموضعين. (ص 301، Shamela 1403 page 220).\n\n[kashf-al-maani] ص 206 (Shamela 1403 page 125)، المسألة 195. عيّن تقديم الأرض في يونس وتقديم السماوات في سبأ. يقع التغاير المسمّى في الاسمين، وتتكرر في في طرفي الترتيب. اللفظ المعيّن في 34:3: «ٱلسَّمَـٰوَٰتِ ٱلْأَرْضِ».\n\n[milak] Vol. 1, pp. 247-248 (Shamela 241-242) names the order of earth and heaven and the added min expressing exhaustive negation; p. 248 explicitly compares Ibrahim and poses the al-Naml order as a further question, then contrasts the plural heavens in Saba."
       },
       {
         "ayah": "34:22",
@@ -1392,6 +1388,380 @@
         "diff_evidence": "[durra] Vol. 1, pp. 1074-1076 (Shamela 1340 pages 1059-1061): The author explicitly contrasts placing the heavens before the earth in both Saba passages with the reverse order in Yunus.\n\n[milak] Vol. 1, pp. 247-248 (Shamela 241-242) names the order of earth and heaven and the added min expressing exhaustive negation; p. 248 explicitly compares Ibrahim and poses the al-Naml order as a further question, then contrasts the plural heavens in Saba."
       }
     ],
-    "note": "Includes the explicit follow-up comparison at 27:75 and the paired Ibrahim example developed in the answer, not the unrelated supporting citations."
+    "note": "Includes the explicit follow-up comparison at 27:75 and the paired Ibrahim example developed in the answer, not the unrelated supporting citations.\n\nإحالة مستقلة تصرّح بالموضعين. نص مسألة يونس 195 في ص 206، Shamela 1403 page 125، يشرح وجه تقديم الأرض.\n\nتقديم الأرض أو السماوات؛ جواب النص الرقمي مضطرب في التعليل، والمقابلة اللفظية صريحة."
+  },
+  {
+    "kind": "family",
+    "members": [
+      {
+        "ayah": "10:18",
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_evidence": "[kashf-al-maani-3fbd61cfe5d3] ص 202 (Shamela 1403 page 121)، المسألة 188. تقديم الضر على النفع في يونس، وعكسه في الفرقان. اللفظ المعيّن في 10:18: «يَضُرُّهُمْ يَنفَعُهُمْ».\n\n[kashf-al-maani] ص 274–275 (Shamela 1403 page 193): قارن تقديم النفع وتأخيره بحسب سياق النفي والإثبات؛ ولا مشتركة.",
+        "diff_source_ids": [
+          "kashf-al-maani",
+          "kashf-al-maani-3fbd61cfe5d3"
+        ],
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani",
+          "kashf-al-maani-3fbd61cfe5d3"
+        ]
+      },
+      {
+        "ayah": "10:49",
+        "diff": [
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_evidence": "ص 274–275 (Shamela 1403 page 193–194): أحال في تقديم الضر على النفع إلى الموضعين في يونس؛ وعينهما سابقا في مسألة 188 ص 202 (Shamela 1403 page 121).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            2,
+            7
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "13:16",
+        "diff": [
+          [
+            16,
+            16
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_evidence": "[durra] Vol. 1, p. 957 (Shamela 1340 page 942): the author explicitly contrasts the order of benefit and harm.\n\n[kashf-al-maani-62780ff20690] ص 273 (Shamela 1403 page 192): قابل ترتيب ضرا ولا نفعا بنفعا ولا ضرا؛ ولا مشتركة.\n\n[kashf-al-maani-a09ea99fea08] ص 218–219 (Shamela 1403 page 137؛ Shamela 1403 page 138)؛ تعيين طرف الفرقان في المسألة 305، ص 273 (Shamela 1403 page 192)، المسألة 215. سمّى تقديم النفع على الضر وأحال إلى الفرقان، حيث صرّح بالترتيب المعكوس في المسألة 305. اللفظ المعيّن في 13:16: «نَفْعًا ضَرًّا».\n\n[kashf-al-maani] ص 274–275 (Shamela 1403 page 193): قارن تقديم النفع وتأخيره بحسب سياق النفي والإثبات؛ ولا مشتركة.",
+        "diff_source_ids": [
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-62780ff20690",
+          "kashf-al-maani-a09ea99fea08"
+        ],
+        "ranges": [
+          [
+            13,
+            18
+          ]
+        ],
+        "source_ids": [
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-62780ff20690",
+          "kashf-al-maani-a09ea99fea08",
+          "milak"
+        ]
+      },
+      {
+        "ayah": "25:3",
+        "diff": [
+          [
+            13,
+            13
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_evidence": "[durra] Vol. 1, p. 957 (Shamela 1340 page 942): the author explicitly contrasts the order of benefit and harm.\n\n[kashf-al-maani-62780ff20690] ص 273 (Shamela 1403 page 192): قابل ترتيب ضرا ولا نفعا بنفعا ولا ضرا؛ ولا مشتركة.\n\n[kashf-al-maani-a09ea99fea08] ص 218–219 (Shamela 1403 page 137؛ Shamela 1403 page 138)؛ تعيين طرف الفرقان في المسألة 305، ص 273 (Shamela 1403 page 192)، المسألة 215. سمّى تقديم النفع على الضر وأحال إلى الفرقان، حيث صرّح بالترتيب المعكوس في المسألة 305. اللفظ المعيّن في 25:3: «ضَرًّا نَفْعًا».\n\n[kashf-al-maani] ص 274–275 (Shamela 1403 page 193): قارن تقديم النفع وتأخيره بحسب سياق النفي والإثبات؛ ولا مشتركة.",
+        "diff_source_ids": [
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-62780ff20690",
+          "kashf-al-maani-a09ea99fea08"
+        ],
+        "ranges": [
+          [
+            10,
+            15
+          ]
+        ],
+        "source_ids": [
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-62780ff20690",
+          "kashf-al-maani-a09ea99fea08",
+          "milak"
+        ]
+      },
+      {
+        "ayah": "25:55",
+        "diff": [
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_evidence": "[kashf-al-maani-3fbd61cfe5d3] ص 202 (Shamela 1403 page 121)، المسألة 188. تقديم الضر على النفع في يونس، وعكسه في الفرقان. اللفظ المعيّن في 25:55: «يَنفَعُهُمْ يَضُرُّهُمْ».\n\n[kashf-al-maani] ص 274–275 (Shamela 1403 page 193): قارن تقديم النفع وتأخيره بحسب سياق النفي والإثبات؛ ولا مشتركة.",
+        "diff_source_ids": [
+          "kashf-al-maani",
+          "kashf-al-maani-3fbd61cfe5d3"
+        ],
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani",
+          "kashf-al-maani-3fbd61cfe5d3"
+        ]
+      }
+    ],
+    "note": "تقديم الضر في يونس والنفع في الفرقان بحسب السياق؛ استُشهد بيونس 49 على تقديم الضر.\n\nقارن تقديم النفع والضر في موضعي الفرقان والرعد، وأحال في جواب موضعي يونس إلى مناقشته السابقة. كلا موضعي يونس معين بلفظه في مسألة 188 ص 202.\n\nقدم النفع في الرعد لمقام اتخاذ الأولياء؛ أحال إلى عكس الترتيب في الفرقان، وثبت تعيينه في المسألة 305.\n\nمقارنة مستقلة كاملة رغم إحالة المؤلف إلى جوابه في الرعد.",
+    "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 957-958; Shamela 1340 page 942-943"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 274–275، مسألة 307؛ Shamela 1403 page 193–194",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-3fbd61cfe5d3",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 202، المسألة 188؛ Shamela 1403 page 121",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-62780ff20690",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 273، مسألة 305؛ Shamela 1403 page 192",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-a09ea99fea08",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 218، المسألة 215؛ Shamela 1403 page 137؛ تتمة ص 219 (Shamela 1403 page 138)؛ تعيين إحالة الفرقان: ص 273، المسألة 305؛ Shamela 1403 page 192؛ تتمة المسألة، ص 219؛ تعيين طرف الفرقان في المسألة 305، ص 273",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 279-280, item 4; Shamela 1419 page 273-274"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-a762caa0c78a89c597b7115df7640475"
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "10:108",
+        "diff": [
+          [
+            11,
+            11
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_evidence": "يسمي فإنما في أول جواب هداية المهتدي في يونس، ويقابل أنت بأنا؛ فإنما في جواب الضلال مشتركة. (ص 315، Shamela 1403 page 234).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            9,
+            22
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "39:41",
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_evidence": "يسمي فإنما في أول جواب هداية المهتدي في يونس، ويقابل أنت بأنا؛ فإنما في جواب الضلال مشتركة. (ص 315، Shamela 1403 page 234).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            7,
+            18
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "إحالة مستقلة إلى يونس مع نص الفرق وتعيين الموضعين هنا.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 315، مسألة 372؛ Shamela 1403 page 234",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-de84448de26cd649c04e3a92b66ea63d"
+  },
+  {
+    "kind": "family",
+    "members": [
+      {
+        "ayah": "10:65",
+        "ranges": [
+          [
+            4,
+            7
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "35:10",
+        "ranges": [
+          [
+            5,
+            7
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "63:8",
+        "ranges": [
+          [
+            10,
+            13
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "جمع المواضع الثلاثة في نسبة العزة؛ عزة الرسول والمؤمنين عطاء من الله فلا تنافي اختصاصه بها.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 202، المسألة 189؛ Shamela 1403 page 121؛ تتمة ص 203 (Shamela 1403 page 122)؛ تتمة المسألة، ص 203",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-fbc6495ac54f9b7fc06c8324140658a7"
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "10:54",
+        "diff": [
+          [
+            3,
+            5
+          ]
+        ],
+        "diff_evidence": "ص 205–206 (Shamela 1403 page 124؛ Shamela 1403 page 125)، المسألة 194. قابل إفراد النفس بجمع الذين ظلموا، وربط الجمع بذكر مثله. انتهى تعيين الزيادة إلى مثله؛ معه من تتمة العبارة. اللفظ المعيّن في 10:54: «لِكُلِّ نَفْسٍ ظَلَمَتْ».",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "39:47",
+        "diff": [
+          [
+            3,
+            4
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_evidence": "ص 205–206 (Shamela 1403 page 124؛ Shamela 1403 page 125)، المسألة 194. قابل إفراد النفس بجمع الذين ظلموا، وربط الجمع بذكر مثله. انتهى تعيين الزيادة إلى مثله؛ معه من تتمة العبارة. اللفظ المعيّن في 39:47: «لِلَّذِينَ ظَلَمُوا۟ وَمِثْلَهُۥ».",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "ناسب إفراد النفس الاكتفاء بما في الأرض، وجمع الظالمين زيادة مثله معه.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 205، المسألة 194؛ Shamela 1403 page 124؛ تتمة ص 206 (Shamela 1403 page 125)؛ تتمة المسألة، ص 206",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-fc7c9e458d0131c61ea137f26cda70ff"
   }
 ]

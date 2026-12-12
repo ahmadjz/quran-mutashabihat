@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 241, item 537; Shamela 3580 page 179"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1305-1306; Shamela 1340 page 1290-1291"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 241, item 537; Shamela 3580 page 179"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 366–367، مسألة 452؛ Shamela 1403 page 285–286",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1305 (Shamela 1340 page 1290): the author contrasts the request for increased misguidance with the request for destruction, tabaran."
+        "diff_evidence": "[durra] Vol. 1, p. 1305 (Shamela 1340 page 1290): the author contrasts the request for increased misguidance with the request for destruction, tabaran.\n\n[kashf-al-maani] ص 366–367 (Shamela 1403 page 285–286). سأل عن تخصيص الدعاء مرة بضلالا ومرة بتبارا."
       },
       {
         "ayah": "71:28",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,11 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1305 (Shamela 1340 page 1290): the author contrasts the request for increased misguidance with the request for destruction, tabaran."
+        "diff_evidence": "[durra] Vol. 1, p. 1305 (Shamela 1340 page 1290): the author contrasts the request for increased misguidance with the request for destruction, tabaran.\n\n[kashf-al-maani] ص 366–367 (Shamela 1403 page 285–286). سأل عن تخصيص الدعاء مرة بضلالا ومرة بتبارا."
       }
-    ]
+    ],
+    "note": "يربط ضلالا بإضلالهم الكثير وتبارا بالدعاء بإهلاكهم."
   },
   {
     "id": "burhan-nuh-speech-conjunction",

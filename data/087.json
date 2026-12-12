@@ -23,6 +23,12 @@
         "locator": "vol. 1, pp. 1366-1367; Shamela 1340 page 1351-1352"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 377–378، مسألة 472؛ Shamela 1403 page 296–297",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -86,6 +92,7 @@
           "burhan",
           "burhan-1ff19c2f782f",
           "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -101,6 +108,7 @@
           "burhan",
           "burhan-1ff19c2f782f",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -115,6 +123,6 @@
         "diff_evidence": "[burhan] P. 248 (Shamela 3580 page 186): The author names the added al-Ala and contrasts the following creation clauses."
       }
     ],
-    "note": "The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.\n\nThe quoted openings and their creation continuations span two ayahs in each surah."
+    "note": "The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.\n\nThe quoted openings and their creation continuations span two ayahs in each surah.\n\nيفسر خلق الأولى بالعموم في كل مخلوق والثانية بالخصوص بالإنسان."
   }
 ]

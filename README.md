@@ -1,16 +1,16 @@
 # Quran mutashabihat
 
 Mutashabihat are Quran passages with similar wording that can be confused during memorization.
-This independently curated dataset gives 546 reviewed entries from three classical books and a
+This independently curated dataset gives 591 reviewed entries from four classical books and a
 memorizer, with Quran coordinates, full ayah text, selected words, and precise source citations.
 It is not exhaustive.
 
 ## Download
 
-- **[Download folder](export/)** — version **8** of the portable dataset, usable without QUL.
+- **[Download folder](export/)** — version **9** of the portable dataset, usable without QUL.
 - **[Browse tables by surah](export/csv/)** — small CSV files that open as tables on GitHub.
   An entry is filed under its lowest member surah, so its rows may include other surahs too.
-- **[Combined spreadsheet CSV](export/mutashabihat.csv)** — all 1,721 passage rows. Use GitHub's
+- **[Combined spreadsheet CSV](export/mutashabihat.csv)** — all 1,837 passage rows. Use GitHub's
   **Download raw file** button; the combined file is too large for GitHub's table preview.
 - **[Portable JSON](export/mutashabihat.json)** and its **[schema](export/schema.json)** — full
   ayahs, word IDs, exact selected tokens, citations, and evidence for differing-word claims.
@@ -60,15 +60,17 @@ it does not mean that an independent scholar has endorsed the dataset. The datas
 
 | Source | Surviving IDs introduced | Total entries citing source |
 | --- | ---: | ---: |
-| درة التنزيل وغرة التأويل — al-Khatib al-Iskafi | 200 | 265 |
-| البرهان في توجيه متشابه القرآن — al-Karmani | 234 | 423 |
-| ملاك التأويل — Ibn al-Zubayr al-Gharnati | 105 | 363 |
+| درة التنزيل وغرة التأويل — al-Khatib al-Iskafi | 194 | 264 |
+| البرهان في توجيه متشابه القرآن — al-Karmani | 234 | 422 |
+| ملاك التأويل — Ibn al-Zubayr al-Gharnati | 101 | 363 |
+| كشف المعاني في المتشابه من المثاني — Badr al-Din Ibn Jama'a | 55 | 286 |
 | Memorizer seed entries | 7 | 7 |
 
 Totals count each entry once per cited book, including citations retained from equal or contained
-entries. Release 8 folds 155 IDs into final targets; see the
-[retired-ID mapping and overlap report](reports/merge-release-8.json). Marked passages, differing
-words, evidence and distinct notes from every contributing entry are retained.
+entries. Release 9 folds 290 IDs into final targets, including 10 IDs from release 8. The merge
+reports for [release 9](reports/merge-release-9.json) and [release 8](reports/merge-release-8.json)
+map every retired ID to its surviving entries. Marked passages, differing words, evidence and
+distinct notes from every contributing entry are retained.
 
 ## Sources and editions
 
@@ -80,6 +82,9 @@ words, evidence and distinct notes from every contributing entry are retained.
 - **ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل**,
   Ibn al-Zubayr al-Gharnati: حواشي عبد الغني محمد علي الفاسي، دار الكتب العلمية.
   Citations include volume, printed page, item number, and Shamela page ID.
+- **كشف المعاني في المتشابه من المثاني**، بدر الدين محمد بن إبراهيم بن جماعة،
+  تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م.
+  Citations include printed pages and [Shamela book 1403](https://shamela.ws/book/1403) page IDs.
 
 Other references used for comparison and tooling:
 

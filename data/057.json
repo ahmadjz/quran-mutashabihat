@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 233, item 505; Shamela 3580 page 171"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1253-1254; Shamela 1340 page 1238-1239"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 233, item 505; Shamela 3580 page 171"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 351، مسألة ٤٢٩؛ Shamela 1403 page 270",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -46,7 +53,7 @@
         "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "Vol. 1, p. 1253 (Shamela 1340 page 1238): the author explicitly contrasts yuhyi wa-yumit with wa-ila Allahi turjau al-umur after the repeated sovereignty clause."
+        "diff_evidence": "[durra] Vol. 1, p. 1253 (Shamela 1340 page 1238): the author explicitly contrasts yuhyi wa-yumit with wa-ila Allahi turjau al-umur after the repeated sovereignty clause."
       },
       {
         "ayah": "57:5",
@@ -57,8 +64,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -70,9 +78,10 @@
         "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "Vol. 1, p. 1253 (Shamela 1340 page 1238): the author explicitly contrasts yuhyi wa-yumit with wa-ila Allahi turjau al-umur after the repeated sovereignty clause."
+        "diff_evidence": "[durra] Vol. 1, p. 1253 (Shamela 1340 page 1238): the author explicitly contrasts yuhyi wa-yumit with wa-ila Allahi turjau al-umur after the repeated sovereignty clause."
       }
-    ]
+    ],
+    "note": "المقارنة بين تكراري له ملك السماوات والأرض؛ التعقيبان يبينان اختلاف الغرض ولا يضافان كعضوين مستقلين."
   },
   {
     "id": "burhan-hadid-messengers",

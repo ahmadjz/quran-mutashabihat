@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 220, item 452; Shamela 3580 page 158"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1132-1134; Shamela 1340 page 1117-1119"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 220, item 452; Shamela 3580 page 158"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 322، مسألة ٣٨٥؛ Shamela 1403 page 241",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking."
+        "diff_evidence": "[durra] Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking.\n\n[kashf-al-maani] يقابل خواتيم العلم والإيمان والشكر بحسب سياق كل آية (ص 322؛ Shamela 1403 page 241)."
       },
       {
         "ayah": "40:59",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,9 +77,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking."
+        "diff_evidence": "[durra] Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking.\n\n[kashf-al-maani] يقابل خواتيم العلم والإيمان والشكر بحسب سياق كل آية (ص 322؛ Shamela 1403 page 241)."
       },
       {
         "ayah": "40:61",
@@ -81,8 +91,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -92,9 +103,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking."
+        "diff_evidence": "[durra] Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking.\n\n[kashf-al-maani] يقابل خواتيم العلم والإيمان والشكر بحسب سياق كل آية (ص 322؛ Shamela 1403 page 241)."
       }
     ]
   },
@@ -325,5 +337,65 @@
         "diff_evidence": "Vol. 2, p. 431 (Shamela 1419 page 425): The author contrasts forgiveness requested for believers with forgiveness requested for those on earth."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "40:28",
+        "diff": [
+          [
+            39,
+            39
+          ]
+        ],
+        "diff_evidence": "يصرح في الجواب بمناسبة كذاب للكذب ومرتاب للشك؛ مسرف مشترك. (ص 319–320، Shamela 1403 page 238–239).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            32,
+            39
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "40:34",
+        "diff": [
+          [
+            30,
+            30
+          ]
+        ],
+        "diff_evidence": "يصرح في الجواب بمناسبة كذاب للكذب ومرتاب للشك؛ مسرف مشترك. (ص 319–320، Shamela 1403 page 238–239).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            24,
+            30
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "يربط كذاب بالكذب المذكور قبلها ومرتاب بالشك المذكور قبلها.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 319–320، مسألة 381؛ Shamela 1403 page 238–239",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-ca1b5d64f355c018e90c95ced6891540"
   }
 ]

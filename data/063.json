@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 236-237, item 522; Shamela 3580 page 174-175"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1275-1277; Shamela 1340 page 1260-1262"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 236-237, item 522; Shamela 3580 page 174-175"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 357، مسألة رقمها المشوه «٣٩،»؛ Shamela 1403 page 276؛ تتمة ص 358؛ Shamela 1403 page 277",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1275 (Shamela 1340 page 1260): the author contrasts la yafqahun with la yalamun."
+        "diff_evidence": "[durra] Vol. 1, p. 1275 (Shamela 1340 page 1260): the author contrasts la yafqahun with la yalamun.\n\n[kashf-al-maani] يقابل لا يفقهون بلا يعلمون (ص 357؛ Shamela 1403 page 276)."
       },
       {
         "ayah": "63:8",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,9 +77,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1275 (Shamela 1340 page 1260): the author contrasts la yafqahun with la yalamun."
+        "diff_evidence": "[durra] Vol. 1, p. 1275 (Shamela 1340 page 1260): the author contrasts la yafqahun with la yalamun.\n\n[kashf-al-maani] يقابل لا يفقهون بلا يعلمون (ص 357؛ Shamela 1403 page 276)."
       }
     ]
   }

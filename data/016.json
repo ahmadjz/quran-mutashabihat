@@ -343,16 +343,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 158, item 259; Shamela 3580 page 96 / pp. 209-210, item 415; Shamela 3580 page 147-148"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 828-836; Shamela 1340 page 813-821"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 158, item 259; Shamela 3580 page 96 / pp. 209-210, item 415; Shamela 3580 page 147-148"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 225، المسألة 229؛ Shamela 1403 page 144؛ تتمة ص 226 (Shamela 1403 page 145)؛ تتمة المسألة، ص 226",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -366,59 +372,64 @@
         "ayah": "16:14",
         "ranges": [
           [
-            13,
+            5,
             21
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
           [
-            15,
-            16
+            6,
+            6
           ],
           [
-            17,
+            10,
+            10
+          ],
+          [
+            15,
             17
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 828-836; Shamela 1340 page 813-821: The author names the reversed order of mawakhir and fihi and the presence or absence of waw on li-tabtaghu."
+        "diff_evidence": "[durra] vol. 1, pp. 828-836; Shamela 1340 page 813-821: The author names the reversed order of mawakhir and fihi and the presence or absence of waw on li-tabtaghu.\n\n[kashf-al-maani] ص 225–226 (Shamela 1403 page 144؛ Shamela 1403 page 145)، المسألة 229. سمّى منه المتكررة في النحل وواو ولتبتغوا فيها، وعيّن تقديم مواخر أو فيه. لتبتغوا في فاطر باقية في نطاق العبارة، وموضع الواو المنصوص عليه في النحل. اللفظ المعيّن في 16:14: «مِنْهُ مِنْهُ مَوَاخِرَ فِيهِ وَلِتَبْتَغُوا۟»."
       },
       {
         "ayah": "35:12",
         "ranges": [
           [
-            20,
+            12,
             28
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
           [
             22,
-            23
-          ],
-          [
-            24,
             24
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 828-836; Shamela 1340 page 813-821: The author names the reversed order of mawakhir and fihi and the presence or absence of waw on li-tabtaghu."
+        "diff_evidence": "[durra] vol. 1, pp. 828-836; Shamela 1340 page 813-821: The author names the reversed order of mawakhir and fihi and the presence or absence of waw on li-tabtaghu.\n\n[kashf-al-maani] ص 225–226 (Shamela 1403 page 144؛ Shamela 1403 page 145)، المسألة 229. سمّى منه المتكررة في النحل وواو ولتبتغوا فيها، وعيّن تقديم مواخر أو فيه. لتبتغوا في فاطر باقية في نطاق العبارة، وموضع الواو المنصوص عليه في النحل. اللفظ المعيّن في 35:12: «فِيهِ مَوَاخِرَ»."
       }
-    ]
+    ],
+    "note": "بحث تكرار منه في النحل، والواو في ولتبتغوا، وتقديم مواخر أو فيه بحسب سياق النعمة والقدرة."
   },
   {
     "id": "durra-nahl-hell-dwelling",
@@ -430,6 +441,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 837-839; Shamela 1340 page 822-824"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 226، المسألة 230؛ Shamela 1403 page 145؛ تتمة ص 227 (Shamela 1403 page 146)؛ تتمة المسألة، ص 227",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -449,6 +466,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -458,9 +476,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 837-839; Shamela 1340 page 822-824: The author names the added lam in fa-la-bisa in Nahl, contrasting fa-bisa in Zumar and Ghafir."
+        "diff_evidence": "[durra] vol. 1, pp. 837-839; Shamela 1340 page 822-824: The author names the added lam in fa-la-bisa in Nahl, contrasting fa-bisa in Zumar and Ghafir.\n\n[kashf-al-maani] ص 226–227 (Shamela 1403 page 145؛ Shamela 1403 page 146)، المسألة 230. قابل فلبئس بفبئس وصرّح باللام في الأولى وحذفها في الثانية. اللفظ المعيّن في 16:29: «فَلَبِئْسَ»."
       },
       {
         "ayah": "39:72",
@@ -472,6 +491,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -481,9 +501,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 837-839; Shamela 1340 page 822-824: The author names the added lam in fa-la-bisa in Nahl, contrasting fa-bisa in Zumar and Ghafir."
+        "diff_evidence": "[durra] vol. 1, pp. 837-839; Shamela 1340 page 822-824: The author names the added lam in fa-la-bisa in Nahl, contrasting fa-bisa in Zumar and Ghafir.\n\n[kashf-al-maani] ص 226–227 (Shamela 1403 page 145؛ Shamela 1403 page 146)، المسألة 230. قابل فلبئس بفبئس وصرّح باللام في الأولى وحذفها في الثانية. اللفظ المعيّن في 39:72: «فَبِئْسَ»."
       },
       {
         "ayah": "40:76",
@@ -508,7 +529,8 @@
         ],
         "diff_evidence": "vol. 1, pp. 837-839; Shamela 1340 page 822-824: The author names the added lam in fa-la-bisa in Nahl, contrasting fa-bisa in Zumar and Ghafir."
       }
-    ]
+    ],
+    "note": "إثبات لام التوكيد في النحل وحذفها في الزمر بحسب شدة أوصاف الكفر المتقدمة."
   },
   {
     "id": "durra-nahl-enjoyment-warning",
@@ -516,16 +538,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 160, item 266; Shamela 3580 page 98"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 840-842; Shamela 1340 page 825-827"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 160, item 266; Shamela 3580 page 98"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 293، مسألة 337؛ Shamela 1403 page 212",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-c50a0e41eb62",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 228، المسألة 232؛ Shamela 1403 page 147",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -544,8 +578,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-c50a0e41eb62",
           "milak"
         ],
         "diff": [
@@ -555,9 +591,11 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-c50a0e41eb62"
         ],
-        "diff_evidence": "vol. 1, pp. 840-842; Shamela 1340 page 825-827: The author contrasts fa-tamattau with wa-li-yatamattau in the three warnings."
+        "diff_evidence": "[durra] vol. 1, pp. 840-842; Shamela 1340 page 825-827: The author contrasts fa-tamattau with wa-li-yatamattau in the three warnings.\n\n[kashf-al-maani-c50a0e41eb62] ص 228 (Shamela 1403 page 147)، المسألة 232. قابل فتمتعوا للمخاطبين في النحل والروم بوليتمتعوا للغائبين في العنكبوت. التعقيب بعدهما باق في النطاق. اللفظ المعيّن في 16:55: «فَتَمَتَّعُوا۟».\n\n[kashf-al-maani] الإحالة إلى مسألة 232 في ص 228، Shamela 1403 page 147، تقابل وليتمتعوا بفتمتعوا في النحل والروم وتعلل إثبات اللام للغائبين. (ص 293، Shamela 1403 page 212)."
       },
       {
         "ayah": "29:66",
@@ -568,8 +606,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-c50a0e41eb62",
           "milak"
         ],
         "diff": [
@@ -579,9 +619,11 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-c50a0e41eb62"
         ],
-        "diff_evidence": "vol. 1, pp. 840-842; Shamela 1340 page 825-827: The author contrasts fa-tamattau with wa-li-yatamattau in the three warnings."
+        "diff_evidence": "[durra] vol. 1, pp. 840-842; Shamela 1340 page 825-827: The author contrasts fa-tamattau with wa-li-yatamattau in the three warnings.\n\n[kashf-al-maani-c50a0e41eb62] ص 228 (Shamela 1403 page 147)، المسألة 232. قابل فتمتعوا للمخاطبين في النحل والروم بوليتمتعوا للغائبين في العنكبوت. التعقيب بعدهما باق في النطاق. اللفظ المعيّن في 29:66: «وَلِيَتَمَتَّعُوا۟».\n\n[kashf-al-maani] الإحالة إلى مسألة 232 في ص 228، Shamela 1403 page 147، تقابل وليتمتعوا بفتمتعوا في النحل والروم وتعلل إثبات اللام للغائبين. (ص 293، Shamela 1403 page 212)."
       },
       {
         "ayah": "30:34",
@@ -592,8 +634,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-c50a0e41eb62",
           "milak"
         ],
         "diff": [
@@ -603,11 +647,14 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-c50a0e41eb62"
         ],
-        "diff_evidence": "vol. 1, pp. 840-842; Shamela 1340 page 825-827: The author contrasts fa-tamattau with wa-li-yatamattau in the three warnings."
+        "diff_evidence": "[durra] vol. 1, pp. 840-842; Shamela 1340 page 825-827: The author contrasts fa-tamattau with wa-li-yatamattau in the three warnings.\n\n[kashf-al-maani-c50a0e41eb62] ص 228 (Shamela 1403 page 147)، المسألة 232. قابل فتمتعوا للمخاطبين في النحل والروم بوليتمتعوا للغائبين في العنكبوت. التعقيب بعدهما باق في النطاق. اللفظ المعيّن في 30:34: «فَتَمَتَّعُوا۟».\n\n[kashf-al-maani] الإحالة إلى مسألة 232 في ص 228، Shamela 1403 page 147، تقابل وليتمتعوا بفتمتعوا في النحل والروم وتعلل إثبات اللام للغائبين. (ص 293، Shamela 1403 page 212)."
       }
-    ]
+    ],
+    "note": "الشطر الأول من إحالة المسألة إلى النحل؛ تحقق جوابها في مسألة 232، Shamela 1403 page 147، ص 228.\n\nفتمتعوا للمخاطبين في النحل والروم ووليتمتعوا للغائبين في العنكبوت."
   },
   {
     "id": "durra-nahl-cattle-pronoun",
@@ -615,16 +662,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 162, item 268; Shamela 3580 page 100"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 848-853; Shamela 1340 page 833-838"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 162, item 268; Shamela 3580 page 100"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 229، المسألة 234؛ Shamela 1403 page 148",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -643,8 +696,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -654,9 +708,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 848-853; Shamela 1340 page 833-838: The third question contrasts masculine butunihi with feminine butuniha."
+        "diff_evidence": "[durra] vol. 1, pp. 848-853; Shamela 1340 page 833-838: The third question contrasts masculine butunihi with feminine butuniha.\n\n[kashf-al-maani] ص 229 (Shamela 1403 page 148)، المسألة 234. قابل ضمير بطونه في النحل بضمير بطونها في المؤمنين وربطهما بالبعض والجميع. اللفظ المعيّن في 16:66: «بُطُونِهِۦ»."
       },
       {
         "ayah": "23:21",
@@ -667,8 +722,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -678,11 +734,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 848-853; Shamela 1340 page 833-838: The third question contrasts masculine butunihi with feminine butuniha."
+        "diff_evidence": "[durra] vol. 1, pp. 848-853; Shamela 1340 page 833-838: The third question contrasts masculine butunihi with feminine butuniha.\n\n[kashf-al-maani] ص 229 (Shamela 1403 page 148)، المسألة 234. قابل ضمير بطونه في النحل بضمير بطونها في المؤمنين وربطهما بالبعض والجميع. اللفظ المعيّن في 23:21: «بُطُونِهَا»."
       }
-    ]
+    ],
+    "note": "تذكير الضمير في بطونه لبعض الأنعام، وتأنيث بطونها للجميع بحسب الجواب."
   },
   {
     "id": "durra-nahl-denying-favor",
@@ -690,16 +748,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 162, item 269; Shamela 3580 page 100"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 857-858; Shamela 1340 page 842-843"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 162, item 269; Shamela 3580 page 100"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 293، مسألة 337؛ Shamela 1403 page 212",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-17d4e113316a",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 230، المسألة 236؛ Shamela 1403 page 149",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -718,8 +788,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-17d4e113316a",
           "milak"
         ],
         "diff": [
@@ -729,9 +801,11 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-17d4e113316a"
         ],
-        "diff_evidence": "vol. 1, pp. 857-858; Shamela 1340 page 842-843: The author explicitly names the added hum in Nahl."
+        "diff_evidence": "[durra] vol. 1, pp. 857-858; Shamela 1340 page 842-843: The author explicitly names the added hum in Nahl.\n\n[kashf-al-maani-17d4e113316a] ص 230 (Shamela 1403 page 149)، المسألة 236. سمّى هم في النحل وتركها في العنكبوت بحسب الانتقال إلى الغيبة واستمرارها. اللفظ المعيّن في 16:72: «هُمْ».\n\n[kashf-al-maani] الإحالة إلى مسألة 236 في ص 230، Shamela 1403 page 149، تبين زيادة هم في النحل للتوكيد بعد الانتقال إلى الغيبة. (ص 293، Shamela 1403 page 212)."
       },
       {
         "ayah": "29:67",
@@ -742,12 +816,15 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-17d4e113316a",
           "milak"
         ]
       }
-    ]
+    ],
+    "note": "الشطر الثاني من الإحالة؛ تحقق نص مسألة 236 في Shamela 1403 page 149، ص 230، وتعليل هم بتوكيد الانتقال إلى الغيبة.\n\nزيادة هم في النحل لتوكيد الانتقال من الخطاب إلى الغيبة، وحذفها في العنكبوت لاستمرار الغيبة."
   },
   {
     "id": "durra-zumar-best-deeds-relative",
@@ -873,6 +950,12 @@
         "locator": "vol. 1, pp. 821-827; Shamela 1340 page 806-812"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 225، المسألة 228؛ Shamela 1403 page 144",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -897,6 +980,7 @@
         "source_ids": [
           "burhan",
           "durra-a37bd7853e03",
+          "kashf-al-maani",
           "milak-95dd4d4ff4e7"
         ],
         "diff": [
@@ -911,9 +995,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra-a37bd7853e03"
+          "durra-a37bd7853e03",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra-a37bd7853e03] vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun."
+        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra-a37bd7853e03] vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun.\n\n[kashf-al-maani] ص 225 (Shamela 1403 page 144)، المسألة 228. سمّى الآية والآيات وخواتيم يتفكرون ويعقلون ويذكرون؛ علّل العدد وذكر التذكر ثم أحال في التفكر والتعقل إلى الرعد. اللفظ المعيّن في 16:11: «لَـَٔايَةً يَتَفَكَّرُونَ»."
       },
       {
         "ayah": "16:12",
@@ -926,6 +1011,7 @@
         "source_ids": [
           "burhan",
           "durra-a37bd7853e03",
+          "kashf-al-maani",
           "milak-95dd4d4ff4e7"
         ],
         "diff": [
@@ -940,9 +1026,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra-a37bd7853e03"
+          "durra-a37bd7853e03",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra-a37bd7853e03] vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun."
+        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra-a37bd7853e03] vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun.\n\n[kashf-al-maani] ص 225 (Shamela 1403 page 144)، المسألة 228. سمّى الآية والآيات وخواتيم يتفكرون ويعقلون ويذكرون؛ علّل العدد وذكر التذكر ثم أحال في التفكر والتعقل إلى الرعد. اللفظ المعيّن في 16:12: «لَـَٔايَـٰتٍ يَعْقِلُونَ»."
       },
       {
         "ayah": "16:13",
@@ -955,6 +1042,7 @@
         "source_ids": [
           "burhan",
           "durra-a37bd7853e03",
+          "kashf-al-maani",
           "milak-95dd4d4ff4e7"
         ],
         "diff": [
@@ -969,9 +1057,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra-a37bd7853e03"
+          "durra-a37bd7853e03",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra-a37bd7853e03] vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun."
+        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra-a37bd7853e03] vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun.\n\n[kashf-al-maani] ص 225 (Shamela 1403 page 144)، المسألة 228. سمّى الآية والآيات وخواتيم يتفكرون ويعقلون ويذكرون؛ علّل العدد وذكر التذكر ثم أحال في التفكر والتعقل إلى الرعد. اللفظ المعيّن في 16:13: «لَـَٔايَةً يَذَّكَّرُونَ»."
       },
       {
         "ayah": "16:65",
@@ -1082,7 +1171,8 @@
         ],
         "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
       }
-    ]
+    ],
+    "note": "إفراد الآية وجمعها وتغاير يتفكرون ويعقلون ويذكرون؛ راعى تعدد الآيات والتذكر المقصود منها."
   },
   {
     "id": "burhan-nahl-revelation-replies",
@@ -1359,6 +1449,12 @@
         "locator": "vol. 1, pp. 854-856; Shamela 1340 page 839-841"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 229، المسألة 235؛ Shamela 1403 page 148؛ تتمة ص 230 (Shamela 1403 page 149)؛ تتمة المسألة، ص 230",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -1390,6 +1486,7 @@
           "burhan",
           "burhan-9d949b991732",
           "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -1405,6 +1502,7 @@
           "burhan",
           "burhan-9d949b991732",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1415,9 +1513,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 161-162, item 267 m; Shamela 3580 page 99-100: The supplementary item explicitly contrasts the omission of min in al-Nahl with its inclusion in al-Ankabut and al-Hajj.\n\n[durra] vol. 1, pp. 854-856; Shamela 1340 page 839-841: The author explicitly names the added min before bada ilm in Hajj."
+        "diff_evidence": "[burhan] pp. 161-162, item 267 m; Shamela 3580 page 99-100: The supplementary item explicitly contrasts the omission of min in al-Nahl with its inclusion in al-Ankabut and al-Hajj.\n\n[durra] vol. 1, pp. 854-856; Shamela 1340 page 839-841: The author explicitly names the added min before bada ilm in Hajj.\n\n[kashf-al-maani] ص 229–230 (Shamela 1403 page 148؛ Shamela 1403 page 149)، المسألة 235. سمّى من الزائدة قبل بعد في الحج، وربطها بتفصيل الأطوار السابق. اللفظ المعيّن في 22:5: «مِنۢ»."
       },
       {
         "ayah": "29:63",
@@ -1442,7 +1541,7 @@
         "diff_evidence": "pp. 161-162, item 267 m; Shamela 3580 page 99-100: The supplementary item explicitly contrasts the omission of min in al-Nahl with its inclusion in al-Ankabut and al-Hajj."
       }
     ],
-    "note": "One supplementary numbered item compares two pairs involving min; the supplied quote of 16:70 accidentally contains min, but its prose explicitly says it is omitted and the Hafs cells confirm omission."
+    "note": "One supplementary numbered item compares two pairs involving min; the supplied quote of 16:70 accidentally contains min, but its prose explicitly says it is omitted and the Hafs cells confirm omission.\n\nزيادة من في الحج مناسبة لتفصيل المراحل المتقدم، وحذفها في النحل مناسب للإجمال."
   },
   {
     "id": "burhan-nahl-repeated-inna",

@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 154, item 247; Shamela 3580 page 92 / pp. 154-193, items 247, 361; Shamela 3580 page 92-131"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 814-815; Shamela 1340 page 799-800"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 154, item 247; Shamela 3580 page 92 / pp. 154-193, items 247, 361; Shamela 3580 page 92-131"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 221، المسألة 221؛ Shamela 1403 page 140؛ تتمة ص 222 (Shamela 1403 page 141)؛ تتمة المسألة، ص 222",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -46,7 +53,7 @@
         "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "vol. 2, pp. 814-815; Shamela 1340 page 799-800: The author contrasts lakum after anzala with its later placement after rizqan in Ibrahim."
+        "diff_evidence": "[durra] vol. 2, pp. 814-815; Shamela 1340 page 799-800: The author contrasts lakum after anzala with its later placement after rizqan in Ibrahim."
       },
       {
         "ayah": "27:60",
@@ -57,8 +64,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,11 +76,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 814-815; Shamela 1340 page 799-800: The author contrasts lakum after anzala with its later placement after rizqan in Ibrahim."
+        "diff_evidence": "[durra] vol. 2, pp. 814-815; Shamela 1340 page 799-800: The author contrasts lakum after anzala with its later placement after rizqan in Ibrahim.\n\n[kashf-al-maani] ص 221–222 (Shamela 1403 page 140؛ Shamela 1403 page 141)، المسألة 221. قرن لكم بالإنزال في النمل وبالرزق في إبراهيم، فموضع الفرق داخل عبارة الإنزال هو لكم في النمل. اللفظ المعيّن في 27:60: «لَكُم»."
       }
-    ]
+    ],
+    "note": "ذكر لكم مع أنزل في النمل، وأغنى رزقا لكم المتأخر في إبراهيم عن ذكرها معه."
   },
   {
     "id": "burhan-ibrahim-reliance",
@@ -321,5 +331,55 @@
         "diff_evidence": "Shamela 1419 page 282 (vol. 2, p. 288): the author names the assimilated form liyadhdhakkara and the expanded liyatadhakkara with ta."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "14:1",
+        "diff": [
+          [
+            11,
+            12
+          ]
+        ],
+        "diff_evidence": "ص 219 (Shamela 1403 page 138)، المسألة 216. سمّى زيادة بإذن ربهم في خطاب النبي وقابلها بحذف العبارة في خطاب موسى. اللفظ المعيّن في 14:1: «بِإِذْنِ رَبِّهِمْ».",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            5,
+            12
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "14:5",
+        "ranges": [
+          [
+            5,
+            11
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "إثبات بإذن ربهم في خطاب النبي لتوكيد الرسالة، وحذفه في قصة موسى الماضية.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 219، المسألة 216؛ Shamela 1403 page 138",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-779e164d5aa8aeb5a6c5b8130e352b0f"
   }
 ]

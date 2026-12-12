@@ -5,16 +5,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 176-189, items 305, 348; Shamela 3580 page 114-127"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 961-964; Shamela 1340 page 946-949"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 176-189, items 305, 348; Shamela 3580 page 114-127"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 277، مسألة 311؛ Shamela 1403 page 196",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-7cedc32a54ff",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 253–254، مسألة 273؛ Shamela 1403 page 172–173",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +45,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-7cedc32a54ff",
           "milak"
         ],
         "diff": [
@@ -44,9 +58,11 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-7cedc32a54ff"
         ],
-        "diff_evidence": "Vol. 1, p. 961 (Shamela 1340 page 946): the author explicitly contrasts rabbihim with al-Rahman."
+        "diff_evidence": "[durra] Vol. 1, p. 961 (Shamela 1340 page 946): the author explicitly contrasts rabbihim with al-Rahman.\n\n[kashf-al-maani-7cedc32a54ff] ص 253–254 (Shamela 1403 page 172): قابل ربهم بالرحمن.\n\n[kashf-al-maani] ص 277 (Shamela 1403 page 196): قابل الرحمن بربهم."
       },
       {
         "ayah": "26:5",
@@ -57,8 +73,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-7cedc32a54ff",
           "milak"
         ],
         "diff": [
@@ -68,11 +86,14 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-7cedc32a54ff"
         ],
-        "diff_evidence": "Vol. 1, p. 961 (Shamela 1340 page 946): the author explicitly contrasts rabbihim with al-Rahman."
+        "diff_evidence": "[durra] Vol. 1, p. 961 (Shamela 1340 page 946): the author explicitly contrasts rabbihim with al-Rahman.\n\n[kashf-al-maani-7cedc32a54ff] ص 253–254 (Shamela 1403 page 172): قابل ربهم بالرحمن.\n\n[kashf-al-maani] ص 277 (Shamela 1403 page 196): قابل الرحمن بربهم."
       }
-    ]
+    ],
+    "note": "مقارنة مستقلة مكررة مع إحالة إلى شرح سابق؛ لم ينسب من ربهم إلى الأنعام.\n\nيربط الرب بالحساب والرحمن بعدم إنزال الآية الملجئة."
   },
   {
     "id": "durra-anbiya-mocking-the-prophet",
@@ -220,16 +241,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 178-179, item 310; Shamela 3580 page 116-117"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 905-906; Shamela 1340 page 890-891"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 178-179, item 310; Shamela 3580 page 116-117"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 256، مسألة 277؛ Shamela 1403 page 175",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -248,8 +275,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -259,9 +287,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 905 (Shamela 1340 page 890): the author explicitly contrasts al-akhsarin with al-asfalin."
+        "diff_evidence": "[durra] Vol. 1, p. 905 (Shamela 1340 page 890): the author explicitly contrasts al-akhsarin with al-asfalin.\n\n[kashf-al-maani] ص 256 (Shamela 1403 page 175): قابل الأخسرين بالأسفلين."
       },
       {
         "ayah": "37:98",
@@ -272,8 +301,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -283,11 +313,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 905 (Shamela 1340 page 890): the author explicitly contrasts al-akhsarin with al-asfalin."
+        "diff_evidence": "[durra] Vol. 1, p. 905 (Shamela 1340 page 890): the author explicitly contrasts al-akhsarin with al-asfalin.\n\n[kashf-al-maani] ص 256 (Shamela 1403 page 175): قابل الأخسرين بالأسفلين."
       }
-    ]
+    ],
+    "note": "يربط الخسران بالهلاك وكسر الأصنام، والأسفلين بقصد الإلقاء من علو."
   },
   {
     "id": "durra-anbiya-job-mercy",
@@ -379,16 +411,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 179-180, item 314; Shamela 3580 page 117-118 / p. 238, item 527; Shamela 3580 page 176"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 912-913; Shamela 1340 page 897-898"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 179-180, item 314; Shamela 3580 page 117-118 / p. 238, item 527; Shamela 3580 page 176"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 257، مسألة 279؛ Shamela 1403 page 176",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -407,8 +445,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -418,9 +457,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 912 (Shamela 1340 page 897): the author explicitly contrasts the feminine and masculine pronouns in fiha and fihi."
+        "diff_evidence": "[durra] Vol. 1, p. 912 (Shamela 1340 page 897): the author explicitly contrasts the feminine and masculine pronouns in fiha and fihi.\n\n[kashf-al-maani] ص 257 (Shamela 1403 page 176): قابل فيها بفيه."
       },
       {
         "ayah": "66:12",
@@ -431,8 +471,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -442,11 +483,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 912 (Shamela 1340 page 897): the author explicitly contrasts the feminine and masculine pronouns in fiha and fihi."
+        "diff_evidence": "[durra] Vol. 1, p. 912 (Shamela 1340 page 897): the author explicitly contrasts the feminine and masculine pronouns in fiha and fihi.\n\n[kashf-al-maani] ص 257 (Shamela 1403 page 176): قابل فيها بفيه."
       }
-    ]
+    ],
+    "note": "يعزو التذكير إلى تخفيف تكرر التأنيث في سياق التحريم."
   },
   {
     "id": "burhan-anbiya-messengers-before",
@@ -600,6 +643,12 @@
         "locator": "vol. 1, pp. 914-920; Shamela 1340 page 899-905"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 258، مسألة 280؛ Shamela 1403 page 177",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -618,6 +667,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -628,34 +678,41 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 179, item 313: The author contrasts worship with piety and the waw and fa prefixes of the following division clause.\n\n[durra] Vol. 1, p. 914 (Shamela 1340 page 899): the author explicitly contrasts the commands fa-budun and fattaqun."
+        "diff_evidence": "[burhan] Al-Karmani, p. 179, item 313: The author contrasts worship with piety and the waw and fa prefixes of the following division clause.\n\n[durra] Vol. 1, p. 914 (Shamela 1340 page 899): the author explicitly contrasts the commands fa-budun and fattaqun.\n\n[kashf-al-maani] ص 258 (Shamela 1403 page 177): قابل فاعبدون بفاتقون."
       },
       {
         "ayah": "21:93",
         "ranges": [
           [
             1,
-            3
+            6
           ]
         ],
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
           [
             1,
             1
+          ],
+          [
+            5,
+            6
           ]
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 179, item 313: The author contrasts worship with piety and the waw and fa prefixes of the following division clause.\n\n[durra] Vol. 1, p. 914 (Shamela 1340 page 899): the author explicitly contrasts waw and fa on the verb describing division."
+        "diff_evidence": "[burhan] Al-Karmani, p. 179, item 313: The author contrasts worship with piety and the waw and fa prefixes of the following division clause.\n\n[durra] Vol. 1, p. 914 (Shamela 1340 page 899): the author explicitly contrasts waw and fa on the verb describing division.\n\n[kashf-al-maani] ص 258 (Shamela 1403 page 177): قابل واو وتقطعوا بفاء فتقطعوا، ثم ربط اختلاف السياق بخاتمة الرجوع إلى الله في الأنبياء وفرح كل حزب بما لديه في المؤمنون."
       },
       {
         "ayah": "23:52",
@@ -668,6 +725,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -678,119 +736,44 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 179, item 313: The author contrasts worship with piety and the waw and fa prefixes of the following division clause.\n\n[durra] Vol. 1, p. 914 (Shamela 1340 page 899): the author explicitly contrasts the commands fa-budun and fattaqun."
+        "diff_evidence": "[burhan] Al-Karmani, p. 179, item 313: The author contrasts worship with piety and the waw and fa prefixes of the following division clause.\n\n[durra] Vol. 1, p. 914 (Shamela 1340 page 899): the author explicitly contrasts the commands fa-budun and fattaqun.\n\n[kashf-al-maani] ص 258 (Shamela 1403 page 177): قابل فاعبدون بفاتقون."
       },
       {
         "ayah": "23:53",
         "ranges": [
           [
             1,
-            4
+            9
           ]
         ],
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
           [
             1,
             1
+          ],
+          [
+            6,
+            9
           ]
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 179, item 313: The author contrasts worship with piety and the waw and fa prefixes of the following division clause.\n\n[durra] Vol. 1, p. 914 (Shamela 1340 page 899): the author explicitly contrasts waw and fa on the verb describing division."
+        "diff_evidence": "[burhan] Al-Karmani, p. 179, item 313: The author contrasts worship with piety and the waw and fa prefixes of the following division clause.\n\n[durra] Vol. 1, p. 914 (Shamela 1340 page 899): the author explicitly contrasts waw and fa on the verb describing division.\n\n[kashf-al-maani] ص 258 (Shamela 1403 page 177): قابل واو وتقطعوا بفاء فتقطعوا، ثم ربط اختلاف السياق بخاتمة الرجوع إلى الله في الأنبياء وفرح كل حزب بما لديه في المؤمنون."
       }
     ],
-    "note": "Discussion 6, first question. The question about the next ayahs has its own pair.\n\nDiscussion 6, second question; only the named conjunction contrast is highlighted."
-  },
-  {
-    "id": "milak-anbiya-deaf-hearing",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 347-348, item 3; Shamela 1419 page 341-342"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "21:45",
-        "ranges": [
-          [
-            5,
-            11
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            10,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 347 (Shamela 1419 page 341): the author contrasts the ending about being warned with the ending about turning away."
-      },
-      {
-        "ayah": "27:80",
-        "ranges": [
-          [
-            5,
-            11
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            10,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 347 (Shamela 1419 page 341): the author contrasts the ending about being warned with the ending about turning away."
-      },
-      {
-        "ayah": "30:52",
-        "ranges": [
-          [
-            5,
-            11
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            10,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 347 (Shamela 1419 page 341): the author contrasts the ending about being warned with the ending about turning away."
-      }
-    ],
-    "note": "Coordinates follow Hafs. The discussion mentions variant readings of the hearing verb, but its comparison question concerns the endings."
+    "note": "Discussion 6, first question. The question about the next ayahs has its own pair.\n\nDiscussion 6, second question; only the named conjunction contrast is highlighted.\n\nعلل الواو بعدم التعلق والفاء بتعلق التقطع بتبليغ الرسل، ونبه إلى اختلاف الخاتمة.\n\nيفرق بين خطاب سائر الخلق وخطاب الرسل؛ شواهد الأمر بالعبادة والتقوى ليست أعضاء."
   },
   {
     "id": "milak-anbiya-abraham-worship-question",
@@ -910,5 +893,171 @@
       }
     ],
     "note": "The opening comparison of mercy and remembrance is corroborated separately; this pair records the explicitly contrasted pleas in the explanation."
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "21:81",
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_evidence": "ص 256–257 (Shamela 1403 page 175): قابل عاصفة برخاء.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "38:36",
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_evidence": "ص 256–257 (Shamela 1403 page 175): قابل عاصفة برخاء.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "يجمع بين رخاوة الريح في نفسها وشدة مرورها، أو بين حالين بأمر سليمان؛ 34:12 شاهد لا عضو.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 256–257، مسألة 278؛ Shamela 1403 page 175–176",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-184a7179e5c5170233fca16af7d724b5"
+  },
+  {
+    "kind": "family",
+    "members": [
+      {
+        "ayah": "21:45",
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "diff_evidence": "[kashf-al-maani] ص 255–256 (Shamela 1403 page 174–175): قارن نسبة السماع بنسبة الإسماع، وقابل ما ينذرون بولوا مدبرين بعد إذا المشتركة.\n\n[milak] Vol. 2, p. 347 (Shamela 1419 page 341): the author contrasts the ending about being warned with the ending about turning away.",
+        "diff_source_ids": [
+          "kashf-al-maani",
+          "milak"
+        ],
+        "ranges": [
+          [
+            5,
+            11
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani",
+          "milak"
+        ]
+      },
+      {
+        "ayah": "27:80",
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "diff_evidence": "[kashf-al-maani] ص 255–256 (Shamela 1403 page 174–175): قارن نسبة السماع بنسبة الإسماع، وقابل ما ينذرون بولوا مدبرين بعد إذا المشتركة.\n\n[milak] Vol. 2, p. 347 (Shamela 1419 page 341): the author contrasts the ending about being warned with the ending about turning away.",
+        "diff_source_ids": [
+          "kashf-al-maani",
+          "milak"
+        ],
+        "ranges": [
+          [
+            5,
+            11
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani",
+          "milak"
+        ]
+      },
+      {
+        "ayah": "30:52",
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "diff_evidence": "[kashf-al-maani] ص 255–256 (Shamela 1403 page 174–175): قارن نسبة السماع بنسبة الإسماع، وقابل ما ينذرون بولوا مدبرين بعد إذا المشتركة.\n\n[milak] Vol. 2, p. 347 (Shamela 1419 page 341): the author contrasts the ending about being warned with the ending about turning away.",
+        "diff_source_ids": [
+          "kashf-al-maani",
+          "milak"
+        ],
+        "ranges": [
+          [
+            5,
+            11
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani",
+          "milak"
+        ]
+      }
+    ],
+    "note": "Coordinates follow Hafs. The discussion mentions variant readings of the hearing verb, but its comparison question concerns the endings.\n\nيفرق بين نسبة السماع إليهم ونسبة الإسماع إلى النبي، ويعلل المبالغة بالإدبار.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 255–256، مسألة 276؛ Shamela 1403 page 174–175",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 347-348, item 3; Shamela 1419 page 341-342"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-8b2726420ada83f57d68f0f23fd43ba9"
   }
 ]

@@ -124,5 +124,65 @@
         "diff_evidence": "P. 224 (Shamela 3580 page 162), item 464: The author contrasts wali with sabil and explains their distinct meanings."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "42:29",
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_evidence": "يقابل المضارع يبث بالماضي بث (ص 336؛ Shamela 1403 page 255).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            6,
+            10
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "45:4",
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_evidence": "يقابل المضارع يبث بالماضي بث (ص 336؛ Shamela 1403 page 255).",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "يتناول الجواب ابتداء بث الدواب في الشورى واستمراره في الجاثية.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 336، مسألة رقمها المشوه «٧.،»؛ Shamela 1403 page 255؛ تتمة ص 337؛ Shamela 1403 page 256",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-323ebfd26cb8b3cb179db9d30f2ce3b9"
   }
 ]

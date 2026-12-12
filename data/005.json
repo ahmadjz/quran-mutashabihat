@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 100, item 83; Shamela 3580 page 38"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 429-434; Shamela 1340 page 420-425"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 100, item 83; Shamela 3580 page 38"
+        "id": "kashf-al-maani",
+        "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 145–146، مسألة 100; Shamela 1403 page 64–65",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 429-434 (Shamela 1340 page 420-425): the author contrasts lahum and minhum and explicitly asks about the nominative versus accusative forgiveness-and-reward phrase."
+        "diff_evidence": "[durra] Vol. 1, pp. 429-434 (Shamela 1340 page 420-425): the author contrasts lahum and minhum and explicitly asks about the nominative versus accusative forgiveness-and-reward phrase.\n\n[kashf-al-maani] ص 145–146، مسألة 100: يقابل لهم بمنهم. (Shamela 1403 page 64–65)"
       },
       {
         "ayah": "48:29",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,88 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 429-434 (Shamela 1340 page 420-425): the author contrasts lahum and minhum and explicitly asks about the nominative versus accusative forgiveness-and-reward phrase."
-      }
-    ],
-    "note": "Discussion 36: the initial case question and the later nominal-clause versus single-object question concern the same pair. Case distinctions use whole app cells even where the simplified spelling is identical."
-  },
-  {
-    "id": "durra-maidah-distorting-words",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 435-441; Shamela 1340 page 426-432"
-      },
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 101, item 84; Shamela 3580 page 39"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 1, pp. 122-123, item 6; Shamela 1419 page 116-117"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "5:13",
-        "ranges": [
-          [
-            8,
-            11
-          ]
-        ],
-        "source_ids": [
           "durra",
-          "burhan",
-          "milak"
+          "kashf-al-maani"
         ],
-        "diff": [
-          [
-            10,
-            10
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 435-438 (Shamela 1340 page 426-429): the author explicitly contrasts an with min badi before mawadihi."
-      },
-      {
-        "ayah": "5:41",
-        "ranges": [
-          [
-            27,
-            31
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            29,
-            30
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 435-438 (Shamela 1340 page 426-429): the author explicitly contrasts an with min badi before mawadihi."
+        "diff_evidence": "[durra] Vol. 1, pp. 429-434 (Shamela 1340 page 420-425): the author contrasts lahum and minhum and explicitly asks about the nominative versus accusative forgiveness-and-reward phrase.\n\n[kashf-al-maani] ص 145–146، مسألة 100: يقابل لهم بمنهم. (Shamela 1403 page 64–65)"
       }
     ],
-    "note": "Discussion 37. Other quoted verses illustrate the explanation and are not additional members."
+    "note": "Discussion 36: the initial case question and the later nominal-clause versus single-object question concern the same pair. Case distinctions use whole app cells even where the simplified spelling is identical.\n\nالوعد عام في المائدة، ومخصوص بالمؤمنين من الصحابة في الفتح بحسب تعليل المؤلف."
   },
   {
     "id": "durra-maidah-messenger-clarifies",
@@ -213,16 +147,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 102, item 87; Shamela 3580 page 40"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 445-452; Shamela 1340 page 436-442"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 102, item 87; Shamela 3580 page 40"
+        "id": "kashf-al-maani",
+        "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 147–148، مسألة 103; Shamela 1403 page 66–67",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -241,8 +181,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -254,7 +195,7 @@
         "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "Vol. 1, pp. 445, 448, 452 (Shamela 1340 page 436, 439, 442): the author explicitly contrasts the conclusion about creating at will and omnipotence with the conclusion about return to Allah."
+        "diff_evidence": "[durra] Vol. 1, pp. 445, 448, 452 (Shamela 1340 page 436, 439, 442): the author explicitly contrasts the conclusion about creating at will and omnipotence with the conclusion about return to Allah."
       },
       {
         "ayah": "5:18",
@@ -265,8 +206,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -278,10 +220,10 @@
         "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "Vol. 1, pp. 445, 448, 452 (Shamela 1340 page 436, 439, 442): the author explicitly contrasts the conclusion about creating at will and omnipotence with the conclusion about return to Allah."
+        "diff_evidence": "[durra] Vol. 1, pp. 445, 448, 452 (Shamela 1340 page 436, 439, 442): the author explicitly contrasts the conclusion about creating at will and omnipotence with the conclusion about return to Allah."
       }
     ],
-    "note": "Discussion 39, first two questions combined: repetition of the dominion statement and its two conclusions."
+    "note": "Discussion 39, first two questions combined: repetition of the dominion statement and its two conclusions.\n\nتكرار ملك السماوات والأرض للرد أولاً على تأليه المسيح وثانياً على دعوى البنوة والمحبة."
   },
   {
     "id": "durra-maidah-who-can-avert",
@@ -289,16 +231,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 227-228, item 484; Shamela 3580 page 165-166"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 445-446; Shamela 1340 page 436-437"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 227-228, item 484; Shamela 3580 page 165-166"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 340، مسألة ٤١٤؛ Shamela 1403 page 259؛ تتمة ص 341؛ Shamela 1403 page 260",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-9fb05a4ca5b9",
+        "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 147، مسألة 102; Shamela 1403 page 66",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -317,8 +271,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9fb05a4ca5b9",
           "milak"
         ]
       },
@@ -331,8 +287,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9fb05a4ca5b9",
           "milak"
         ],
         "diff": [
@@ -342,12 +300,14 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9fb05a4ca5b9"
         ],
-        "diff_evidence": "Vol. 1, pp. 445-446 (Shamela 1340 page 436-437): the author explicitly identifies the added lakum in Fath and its absence in Maidah."
+        "diff_evidence": "[durra] Vol. 1, pp. 445-446 (Shamela 1340 page 436-437): the author explicitly identifies the added lakum in Fath and its absence in Maidah.\n\n[kashf-al-maani-9fb05a4ca5b9] ص 147، مسألة 102: ينص على زيادة لكم في الفتح. (Shamela 1403 page 66)\n\n[kashf-al-maani] ينص على زيادة لكم في الفتح وتخصيص الخطاب بها (ص 340؛ Shamela 1403 page 259)."
       }
     ],
-    "note": "Discussion 39, third question, a separate pair from the dominion comparison."
+    "note": "Discussion 39, third question, a separate pair from the dominion comparison.\n\nزيادة لكم لخطاب الأعراب المعينين في الفتح مقابل العموم في المائدة."
   },
   {
     "id": "durra-maidah-moses-reminds",
@@ -355,16 +315,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 103, item 88; Shamela 3580 page 41"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 453-461; Shamela 1340 page 443-451"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 103, item 88; Shamela 3580 page 41"
+        "id": "kashf-al-maani",
+        "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 148–149، مسألة 104; Shamela 1403 page 67–68",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-cff20ac4c839",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 220، المسألة 218؛ Shamela 1403 page 139؛ الإحالة: ص 148–149، المسألة 104؛ Shamela 1403 page 67; Shamela 1403 page 68؛ مسألة المائدة 104، ص 148–149",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -383,8 +355,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-cff20ac4c839",
           "milak"
         ],
         "diff": [
@@ -394,9 +368,11 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-cff20ac4c839"
         ],
-        "diff_evidence": "Vol. 1, pp. 453-457 (Shamela 1340 page 443-447): the author explicitly identifies the added vocative ya qawmi in Maidah."
+        "diff_evidence": "[durra] Vol. 1, pp. 453-457 (Shamela 1340 page 443-447): the author explicitly identifies the added vocative ya qawmi in Maidah.\n\n[kashf-al-maani-cff20ac4c839] ص 220 (Shamela 1403 page 139)؛ مسألة المائدة 104، ص 148–149 (Shamela 1403 page 67؛ Shamela 1403 page 68)، المسألة 218. أحال إلى مسألة المائدة 104، وفيها نصّ على ذكر يا قوم في المائدة وترك النداء في إبراهيم. اللفظ المعيّن في 5:20: «يَـٰقَوْمِ».\n\n[kashf-al-maani] ص 148–149، مسألة 104: ينص على زيادة يا قوم في المائدة. (Shamela 1403 page 67–68)"
       },
       {
         "ayah": "14:6",
@@ -407,13 +383,15 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-cff20ac4c839",
           "milak"
         ]
       }
     ],
-    "note": "Discussion 40. The vocative is one app cell. The subsequent explanations of kingship and favours do not add compared places."
+    "note": "Discussion 40. The vocative is one app cell. The subsequent explanations of kingship and favours do not add compared places.\n\nإحالة محلولة إلى مسألة المائدة 104: إثبات النداء يا قوم هناك وحذفه في إبراهيم بحسب مقام النعم.\n\nالنداء في المائدة لمزيد الاعتناء بالنعم المشهودة، وحذفه في إبراهيم عند ذكر النجاة السابقة."
   },
   {
     "id": "durra-maidah-judgment-conclusions",
@@ -421,16 +399,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 103, item 89; Shamela 3580 page 41"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 462-468; Shamela 1340 page 452-458"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 103, item 89; Shamela 3580 page 41"
+        "id": "kashf-al-maani",
+        "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]; Shamela 1403 page 69",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -449,8 +433,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -460,9 +445,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors."
+        "diff_evidence": "[durra] Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors.\n\n[kashf-al-maani] ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]: يقابل الكافرون والظالمون والفاسقون في خواتيم الشرط المتكرر. (Shamela 1403 page 69)"
       },
       {
         "ayah": "5:45",
@@ -473,8 +459,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -484,9 +471,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors."
+        "diff_evidence": "[durra] Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors.\n\n[kashf-al-maani] ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]: يقابل الكافرون والظالمون والفاسقون في خواتيم الشرط المتكرر. (Shamela 1403 page 69)"
       },
       {
         "ayah": "5:47",
@@ -497,8 +485,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -508,12 +497,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors."
+        "diff_evidence": "[durra] Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors.\n\n[kashf-al-maani] ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]: يقابل الكافرون والظالمون والفاسقون في خواتيم الشرط المتكرر. (Shamela 1403 page 69)"
       }
     ],
-    "note": "Discussion 41. The editorial discussion on Shamela page 457 is not evidence for membership or highlights."
+    "note": "Discussion 41. The editorial discussion on Shamela page 457 is not evidence for membership or highlights.\n\nترقيم السؤال مشوه. يناقش اختلاف وصف تاركي الحكم بالكفر والظلم والفسق."
   },
   {
     "id": "burhan-maidah-knowing-hearts-deeds",
@@ -1206,5 +1196,159 @@
         ]
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "5:38",
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_evidence": "ص 149–150، مسألة 106: يصرح بتقديم الرجال في السرقة والنساء في الزنا. (Shamela 1403 page 68–69)",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "24:2",
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_evidence": "ص 149–150، مسألة 106: يصرح بتقديم الرجال في السرقة والنساء في الزنا. (Shamela 1403 page 68–69)",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "مقارنة ترتيب المذكر والمؤنث في حكمي السرقة والزنا وفق تعليل المؤلف.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 149–150، مسألة 106; Shamela 1403 page 68–69",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-94b4ae1c62235c80a86fd0f11f1c84f9"
+  },
+  {
+    "kind": "family",
+    "members": [
+      {
+        "ayah": "5:76",
+        "diff": [
+          [
+            10,
+            10
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "diff_evidence": "ص 151، مسألة 109: يقارن ترتيب الضر والنفع بين المائدة والأنعام والأنبياء. (Shamela 1403 page 70)",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            6,
+            12
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "6:71",
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_evidence": "ص 151، مسألة 109: يقارن ترتيب الضر والنفع بين المائدة والأنعام والأنبياء. (Shamela 1403 page 70)",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            6,
+            10
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "21:66",
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_evidence": "ص 151، مسألة 109: يقارن ترتيب الضر والنفع بين المائدة والأنعام والأنبياء. (Shamela 1403 page 70)",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            6,
+            11
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "تقديم الضر في سياق الملك والقدرة، والنفع في سياق الدعاء والعبادة. آية الحج في الجواب شاهد لتعليل قصد الدعاء، لا عضو إضافي.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 151، مسألة 109; Shamela 1403 page 70",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d"
   }
 ]

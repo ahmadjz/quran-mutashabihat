@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 242, item 540; Shamela 3580 page 180"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1307-1309; Shamela 1340 page 1292-1294"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 242, item 540; Shamela 3580 page 180"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 367–368، مسألة 454؛ Shamela 1403 page 286–287",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -47,8 +54,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -61,13 +69,14 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       }
     ],
-    "note": "The question explicitly includes all three occurrences of the estimating verb; no conjunction diff is asserted."
+    "note": "The question explicitly includes all three occurrences of the estimating verb; no conjunction diff is asserted.\n\nيفسر التقديرات الثلاث بمراحل من رد الوليد على القرآن."
   },
   {
     "id": "burhan-muddaththir-reminder-gender",
@@ -140,6 +149,12 @@
         "locator": "vol. 1, pp. 1310-1311; Shamela 1340 page 1295-1296"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 371، مسألة 460؛ Shamela 1403 page 290",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -156,6 +171,7 @@
           ]
         ],
         "source_ids": [
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -165,9 +181,10 @@
           ]
         ],
         "diff_source_ids": [
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "Vol. 2, pp. 493-494 (Shamela 1419 pages 487-488): The author explicitly contrasts masculine reference in innahu with feminine reference in hadhihi, and dhakarahu with ittakhadha ila rabbihi sabila."
+        "diff_evidence": "[kashf-al-maani] ص 371 (Shamela 1403 page 290). قابل هذه العائدة إلى السورة أو الآيات بالضمير المتصل بإن العائد إلى القرآن.\n\n[milak] Vol. 2, pp. 493-494 (Shamela 1419 pages 487-488): The author explicitly contrasts masculine reference in innahu with feminine reference in hadhihi, and dhakarahu with ittakhadha ila rabbihi sabila."
       },
       {
         "ayah": "74:55",
@@ -203,6 +220,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -217,11 +235,12 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1310 (Shamela 1340 page 1295): the author contrasts dhakarahu with ittakhadha ila rabbihi sabilan after fa-man shaa.\n\n[milak] Vol. 2, pp. 493-494 (Shamela 1419 pages 487-488): The author explicitly contrasts masculine reference in innahu with feminine reference in hadhihi, and dhakarahu with ittakhadha ila rabbihi sabila."
+        "diff_evidence": "[durra] Vol. 1, p. 1310 (Shamela 1340 page 1295): the author contrasts dhakarahu with ittakhadha ila rabbihi sabilan after fa-man shaa.\n\n[kashf-al-maani] ص 371 (Shamela 1403 page 290). قابل هذه العائدة إلى السورة أو الآيات بالضمير المتصل بإن العائد إلى القرآن.\n\n[milak] Vol. 2, pp. 493-494 (Shamela 1419 pages 487-488): The author explicitly contrasts masculine reference in innahu with feminine reference in hadhihi, and dhakarahu with ittakhadha ila rabbihi sabila."
       }
     ],
-    "note": "The surrounding reminder and divine-will clauses are quoted as context; the actual question compares the two fa-man shaa clauses."
+    "note": "The surrounding reminder and divine-will clauses are quoted as context; the actual question compares the two fa-man shaa clauses.\n\nفي خام المدثر «إنه هذه تذكرة». اسم السورة والجواب يعيّنان 74:54، وفيه الضمير عائد إلى القرآن، والإشارة في الإنسان إلى السورة أو الآيات."
   }
 ]

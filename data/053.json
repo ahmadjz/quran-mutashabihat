@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 230, item 495; Shamela 3580 page 168"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1222-1224; Shamela 1340 page 1207-1209"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 230, item 495; Shamela 3580 page 168"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 344، مسألة ٤١٩؛ Shamela 1403 page 263؛ تتمة ص 345؛ Shamela 1403 page 264",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1223 (Shamela 1340 page 1208): the author distinguishes the appended desire of the selves from the later statement that conjecture cannot replace truth."
+        "diff_evidence": "[durra] Vol. 1, p. 1223 (Shamela 1340 page 1208): the author distinguishes the appended desire of the selves from the later statement that conjecture cannot replace truth.\n\n[kashf-al-maani] يقابل التعقيب بهوى الأنفس بالتعقيب بأن الظن لا يغني من الحق (ص 344؛ Shamela 1403 page 263)."
       },
       {
         "ayah": "53:28",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,9 +77,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1223 (Shamela 1340 page 1208): the author distinguishes the appended desire of the selves from the later statement that conjecture cannot replace truth."
+        "diff_evidence": "[durra] Vol. 1, p. 1223 (Shamela 1340 page 1208): the author distinguishes the appended desire of the selves from the later statement that conjecture cannot replace truth.\n\n[kashf-al-maani] يقابل التعقيب بهوى الأنفس بالتعقيب بأن الظن لا يغني من الحق (ص 344؛ Shamela 1403 page 263)."
       }
     ]
   }

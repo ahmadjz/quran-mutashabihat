@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 228-229, item 488; Shamela 3580 page 166-167"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1199-1201; Shamela 1340 page 1184-1186"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 228-229, item 488; Shamela 3580 page 166-167"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 342، مسألة رقمها «١٧٤»؛ Shamela 1403 page 261؛ تتمة ص 343؛ Shamela 1403 page 262",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -29,12 +35,13 @@
         "ranges": [
           [
             1,
-            2
+            6
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,21 +51,23 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1199 (Shamela 1340 page 1184): the author contrasts wa-qala qarinuhu with qala qarinuhu, explicitly identifying the conjunction."
+        "diff_evidence": "[durra] Vol. 1, p. 1199 (Shamela 1340 page 1184): the author contrasts wa-qala qarinuhu with qala qarinuhu, explicitly identifying the conjunction.\n\n[kashf-al-maani] يقابل وقال قرينه بقال قرينه من غير واو (ص 342؛ Shamela 1403 page 261)."
       },
       {
         "ayah": "50:27",
         "ranges": [
           [
             1,
-            2
+            5
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -70,7 +79,7 @@
         "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "Vol. 1, p. 1199 (Shamela 1340 page 1184): the author contrasts wa-qala qarinuhu with qala qarinuhu, explicitly identifying the conjunction."
+        "diff_evidence": "[durra] Vol. 1, p. 1199 (Shamela 1340 page 1184): the author contrasts wa-qala qarinuhu with qala qarinuhu, explicitly identifying the conjunction."
       }
     ]
   }

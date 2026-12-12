@@ -84,6 +84,12 @@
         "locator": "vol. 1, pp. 1190-1194; Shamela 1340 page 1175-1179"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 339، مسألة رقمها المشوه «١٣،»؛ Shamela 1403 page 258؛ الجواب ص 340؛ Shamela 1403 page 259",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -102,6 +108,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -112,9 +119,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences.\n\n[durra] Vol. 1, p. 1191 (Shamela 1340 page 1176): the author contrasts the endings aliman hakiman and azizan hakiman."
+        "diff_evidence": "[burhan] P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences.\n\n[durra] Vol. 1, p. 1191 (Shamela 1340 page 1176): the author contrasts the endings aliman hakiman and azizan hakiman.\n\n[kashf-al-maani] يقابل عليما بعزيزا بحسب ما قبل الخاتمتين (ص 339؛ Shamela 1403 page 258)."
       },
       {
         "ayah": "48:7",
@@ -127,6 +135,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -137,9 +146,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences.\n\n[durra] Vol. 1, p. 1191 (Shamela 1340 page 1176): the author contrasts the endings aliman hakiman and azizan hakiman."
+        "diff_evidence": "[burhan] P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences.\n\n[durra] Vol. 1, p. 1191 (Shamela 1340 page 1176): the author contrasts the endings aliman hakiman and azizan hakiman.\n\n[kashf-al-maani] يقابل عليما بعزيزا بحسب ما قبل الخاتمتين (ص 339؛ Shamela 1403 page 258)."
       },
       {
         "ayah": "48:19",

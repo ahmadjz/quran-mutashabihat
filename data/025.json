@@ -57,5 +57,165 @@
         "diff_evidence": "Al-Karmani, p. 189, item 347: The author contrasts the expressions that can serve as the predicate after the shared creation clause."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "25:49",
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_evidence": "ص 273–274 (Shamela 1403 page 192): نص على تذكير ميتا وتأنيث طيبة.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            3,
+            4
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "34:15",
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_evidence": "ص 273–274 (Shamela 1403 page 192): نص على تذكير ميتا وتأنيث طيبة.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            17,
+            18
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "يقارن تذكير النعت وتأنيثه؛ آيتا السماء في الجواب تمثيل لغوي وليستا من طرفي السؤال.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 273–274، مسألة 306؛ Shamela 1403 page 192–193",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-21881bb7f9ff4ed2214baf70e3aa9e2c"
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "25:70",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "25:71",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "سؤال عن تكرر التوبة والعمل الصالح في موضعين؛ الجواب يفسر الرجوع إلى الله وثوابه دون تعليل الفروق اللفظية تفصيلا.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 275–276، مسألة 309؛ Shamela 1403 page 194–195",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-740bbbb8d9757354a7ca05632bcda47e"
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "25:58",
+        "diff": [
+          [
+            3,
+            6
+          ]
+        ],
+        "diff_evidence": "ص 275 (Shamela 1403 page 194): قابل الحي الذي لا يموت بالعزيز الرحيم.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "26:217",
+        "diff": [
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_evidence": "ص 275 (Shamela 1403 page 194): قابل الحي الذي لا يموت بالعزيز الرحيم.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "يربط دوام النفع بالحياة، والقدرة على النفع بالعزة وإيصاله بالرحمة.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 275، مسألة 308؛ Shamela 1403 page 194",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-b220df50d4d30c3807f39b58973a631c"
   }
 ]

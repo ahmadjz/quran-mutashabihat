@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 173, item 293; Shamela 3580 page 111"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 885-886; Shamela 1340 page 870-871"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 173, item 293; Shamela 3580 page 111"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 247–248، مسألة 263؛ Shamela 1403 page 166–167",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -29,12 +35,13 @@
         "ranges": [
           [
             1,
-            7
+            11
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,21 +51,23 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 885 (Shamela 1340 page 870): the author explicitly contrasts kafaru with zalamu."
+        "diff_evidence": "[durra] Vol. 1, p. 885 (Shamela 1340 page 870): the author explicitly contrasts kafaru with zalamu.\n\n[kashf-al-maani] ص 247–248 (Shamela 1403 page 166): قابل كفروا بظلموا."
       },
       {
         "ayah": "43:65",
         "ranges": [
           [
             1,
-            7
+            11
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,11 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 885 (Shamela 1340 page 870): the author explicitly contrasts kafaru with zalamu."
+        "diff_evidence": "[durra] Vol. 1, p. 885 (Shamela 1340 page 870): the author explicitly contrasts kafaru with zalamu.\n\n[kashf-al-maani] ص 247–248 (Shamela 1403 page 166): قابل كفروا بظلموا."
       }
-    ]
+    ],
+    "note": "يربط وصف الكفر باتخاذ الولد ووصف الظلم باختلاف الأحزاب."
   },
   {
     "id": "durra-maryam-repentance-deed",
@@ -80,16 +91,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 173-189, items 294, 346; Shamela 3580 page 111-127"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 887-888; Shamela 1340 page 872-873"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 173-189, items 294, 346; Shamela 3580 page 111-127"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 276، مسألة 310؛ Shamela 1403 page 195",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -104,40 +121,58 @@
         "ranges": [
           [
             1,
-            6
+            9
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] ص 276 (Shamela 1403 page 195): قابل تبديل السيئات حسنات بدخول الجنة بعد فأولئك المشتركة."
       },
       {
         "ayah": "25:70",
         "ranges": [
           [
             1,
-            7
+            12
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
           [
             6,
             6
+          ],
+          [
+            9,
+            12
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 887 (Shamela 1340 page 872): the author names the extra verbal noun after the verb of doing righteous work."
+        "diff_evidence": "[durra] Vol. 1, p. 887 (Shamela 1340 page 872): the author names the extra verbal noun after the verb of doing righteous work.\n\n[kashf-al-maani] ص 276 (Shamela 1403 page 195): قابل تبديل السيئات حسنات بدخول الجنة بعد فأولئك المشتركة."
       }
-    ]
+    ],
+    "note": "ذكر في الفرقان سبب دخول الجنة وفي مريم المسبب."
   },
   {
     "id": "durra-yasin-gods-besides-allah",
@@ -157,6 +192,12 @@
         "locator": "vol. 1, pp. 1086-1088; Shamela 1340 page 1071-1073"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 305، مسألة بلا رقم (الأولى قبل 356)؛ Shamela 1403 page 224",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -173,8 +214,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
-          "burhan"
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -183,9 +225,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan."
+        "diff_evidence": "[durra] Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan.\n\n[kashf-al-maani] يقارن إظهار الاسم في دون الله في يس ومريم بإضماره في دونه في الفرقان، ويعلله بمناسبة الضمائر. (ص 305، Shamela 1403 page 224)."
       },
       {
         "ayah": "25:3",
@@ -198,6 +241,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -208,9 +252,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan.\n\n[milak] Vol. 2, p. 374 (Shamela 1419 page 368): the author contrasts the pronoun in dunihi with the explicit divine name in duni Allah."
+        "diff_evidence": "[durra] Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan.\n\n[kashf-al-maani] يقارن إظهار الاسم في دون الله في يس ومريم بإضماره في دونه في الفرقان، ويعلله بمناسبة الضمائر. (ص 305، Shamela 1403 page 224).\n\n[milak] Vol. 2, p. 374 (Shamela 1419 page 368): the author contrasts the pronoun in dunihi with the explicit divine name in duni Allah."
       },
       {
         "ayah": "36:74",
@@ -223,6 +268,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -233,11 +279,13 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan.\n\n[milak] Vol. 2, p. 374 (Shamela 1419 page 368): the author contrasts the pronoun in dunihi with the explicit divine name in duni Allah."
+        "diff_evidence": "[durra] Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan.\n\n[kashf-al-maani] يقارن إظهار الاسم في دون الله في يس ومريم بإضماره في دونه في الفرقان، ويعلله بمناسبة الضمائر. (ص 305، Shamela 1403 page 224).\n\n[milak] Vol. 2, p. 374 (Shamela 1419 page 368): the author contrasts the pronoun in dunihi with the explicit divine name in duni Allah."
       }
-    ]
+    ],
+    "note": "المسألة الأولى بلا رقم في المصدر؛ يقارن إظهار اسم الله في يس ومريم وإضماره في الفرقان لمناسبة الضمائر."
   },
   {
     "id": "burhan-maryam-tyrant-endings",
@@ -251,6 +299,12 @@
         "locator": "pp. 171-172, item 291; Shamela 3580 page 109-110"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 246–247، مسألة 261؛ Shamela 1403 page 165–166",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -262,12 +316,13 @@
         "ayah": "19:14",
         "ranges": [
           [
-            3,
+            1,
             6
           ]
         ],
         "source_ids": [
           "burhan",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -277,20 +332,22 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "pp. 171-172, item 291; Shamela 3580 page 109-110: The author explicitly contrasts asiyyan for Yahya with shaqiyyan for Isa."
+        "diff_evidence": "[burhan] pp. 171-172, item 291; Shamela 3580 page 109-110: The author explicitly contrasts asiyyan for Yahya with shaqiyyan for Isa.\n\n[kashf-al-maani] ص 246–247 (Shamela 1403 page 165): قابل عصيا بشقيا."
       },
       {
         "ayah": "19:32",
         "ranges": [
           [
-            3,
+            1,
             6
           ]
         ],
         "source_ids": [
           "burhan",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -300,11 +357,13 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "pp. 171-172, item 291; Shamela 3580 page 109-110: The author explicitly contrasts asiyyan for Yahya with shaqiyyan for Isa."
+        "diff_evidence": "[burhan] pp. 171-172, item 291; Shamela 3580 page 109-110: The author explicitly contrasts asiyyan for Yahya with shaqiyyan for Isa.\n\n[kashf-al-maani] ص 246–247 (Shamela 1403 page 165): قابل عصيا بشقيا."
       }
-    ]
+    ],
+    "note": "يميز بين خبر الله عن يحيى وخبر عيسى عن نفسه."
   },
   {
     "id": "burhan-maryam-peace-definiteness",
@@ -316,6 +375,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 172, item 292; Shamela 3580 page 110"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 246–247، مسألة 261؛ Shamela 1403 page 165–166",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -324,11 +389,12 @@
         "ranges": [
           [
             1,
-            4
+            9
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -337,20 +403,22 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "p. 172, item 292; Shamela 3580 page 110: The author explicitly contrasts indefinite salam with definite al-salam."
+        "diff_evidence": "[burhan] p. 172, item 292; Shamela 3580 page 110: The author explicitly contrasts indefinite salam with definite al-salam.\n\n[kashf-al-maani] ص 246–247 (Shamela 1403 page 165): قابل سلام بالتعريف في والسلام."
       },
       {
         "ayah": "19:33",
         "ranges": [
           [
             1,
-            4
+            9
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -359,11 +427,13 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "p. 172, item 292; Shamela 3580 page 110: The author explicitly contrasts indefinite salam with definite al-salam."
+        "diff_evidence": "[burhan] p. 172, item 292; Shamela 3580 page 110: The author explicitly contrasts indefinite salam with definite al-salam.\n\n[kashf-al-maani] ص 246–247 (Shamela 1403 page 165): قابل سلام بالتعريف في والسلام."
       }
-    ]
+    ],
+    "note": "فسر تعريف السلام بالإحالة إلى السلام المتقدم على يحيى."
   },
   {
     "id": "milak-maryam-day-warning",
@@ -482,5 +552,109 @@
         "diff_evidence": "Shamela 1419 pages 322-324 (vol. 2, pp. 328-330): the author explicitly contrasts Aarons description as nabiyyan with waziran."
       }
     ]
+  },
+  {
+    "kind": "family",
+    "members": [
+      {
+        "ayah": "19:41",
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_evidence": "ص 248–249 (Shamela 1403 page 167): نص على صديقا لإبراهيم وإدريس، ورسولا لموسى، وصادق الوعد لإسماعيل.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "19:51",
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_evidence": "ص 248–249 (Shamela 1403 page 167): نص على صديقا لإبراهيم وإدريس، ورسولا لموسى، وصادق الوعد لإسماعيل.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            5,
+            10
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "19:54",
+        "diff": [
+          [
+            7,
+            8
+          ]
+        ],
+        "diff_evidence": "ص 248–249 (Shamela 1403 page 167): نص على صديقا لإبراهيم وإدريس، ورسولا لموسى، وصادق الوعد لإسماعيل.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            5,
+            11
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "19:56",
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_evidence": "ص 248–249 (Shamela 1403 page 167): نص على صديقا لإبراهيم وإدريس، ورسولا لموسى، وصادق الوعد لإسماعيل.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "الرقم في النص ٢٤٦ بين ٢٦٣ و٢٦٥؛ حفظ كما ورد. يقارن تخصيص الأنبياء بأوصاف الصدق والرسالة وصدق الوعد.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 248–249، مسألة 246؛ Shamela 1403 page 167–168",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-ef021087d9e01013ad5f2fc960d7d927"
   }
 ]

@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 240, item 534; Shamela 3580 page 178"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1294-1296; Shamela 1340 page 1279-1281"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 240, item 534; Shamela 3580 page 178"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 362–363، مسألة 445؛ Shamela 1403 page 281–282",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -28,13 +34,14 @@
         "ayah": "69:41",
         "ranges": [
           [
-            5,
+            1,
             7
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,21 +51,23 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1294 (Shamela 1340 page 1279): the author contrasts qalilan ma tuminun after the poet accusation with qalilan ma tadhakkarun after the soothsayer accusation."
+        "diff_evidence": "[durra] Vol. 1, p. 1294 (Shamela 1340 page 1279): the author contrasts qalilan ma tuminun after the poet accusation with qalilan ma tadhakkarun after the soothsayer accusation.\n\n[kashf-al-maani] ص 362–363 (Shamela 1403 page 281–282). عيّن خاتمتي ما تؤمنون وما تذكرون. الفرق في الفعلين."
       },
       {
         "ayah": "69:42",
         "ranges": [
           [
-            4,
+            1,
             6
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,11 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1294 (Shamela 1340 page 1279): the author contrasts qalilan ma tuminun after the poet accusation with qalilan ma tadhakkarun after the soothsayer accusation."
+        "diff_evidence": "[durra] Vol. 1, p. 1294 (Shamela 1340 page 1279): the author contrasts qalilan ma tuminun after the poet accusation with qalilan ma tadhakkarun after the soothsayer accusation.\n\n[kashf-al-maani] ص 362–363 (Shamela 1403 page 281–282). عيّن خاتمتي ما تؤمنون وما تذكرون. الفرق في الفعلين."
       }
-    ]
+    ],
+    "note": "يعلل خاتمة الأولى بوضوح مخالفة القرآن للشعر، وخاتمة الثانية بحاجة تمييز القرآن من كلام الكهان إلى التدبر."
   },
   {
     "id": "burhan-haqqah-book-received",
@@ -132,5 +143,75 @@
         "diff_evidence": "P. 239-240 (Shamela 3580 page 177-178): The author explicitly contrasts fa in the first clause with waw in the second."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "69:25",
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_evidence": "[kashf-al-maani-3b8c20abd56e] ص 362 (Shamela 1403 page 281). يقابل بشماله بوراء ظهره ويبين إمكان اجتماعهما.\n\n[kashf-al-maani] ص 375 (Shamela 1403 page 294). قابل وراء ظهره ببشماله وأحال إلى جواب الحاقة في ص 362 (Shamela 1403 page 281).",
+        "diff_source_ids": [
+          "kashf-al-maani",
+          "kashf-al-maani-3b8c20abd56e"
+        ],
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani",
+          "kashf-al-maani-3b8c20abd56e"
+        ]
+      },
+      {
+        "ayah": "84:10",
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_evidence": "[kashf-al-maani-3b8c20abd56e] ص 362 (Shamela 1403 page 281). يقابل بشماله بوراء ظهره ويبين إمكان اجتماعهما.\n\n[kashf-al-maani] ص 375 (Shamela 1403 page 294). قابل وراء ظهره ببشماله وأحال إلى جواب الحاقة في ص 362 (Shamela 1403 page 281).",
+        "diff_source_ids": [
+          "kashf-al-maani",
+          "kashf-al-maani-3b8c20abd56e"
+        ],
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani",
+          "kashf-al-maani-3b8c20abd56e"
+        ]
+      }
+    ],
+    "note": "إحالة مستقلة إلى جواب الحاقة 444 في إمكان أخذ الكتاب بالشمال من وراء الظهر.\n\nيجمع بين أخذ الكتاب بالشمال وكون اليد وراء الظهر، ويورد صورتين لاجتماعهما.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 375، مسألة 467؛ Shamela 1403 page 294؛ بيان الإحالة: ص 362 (Shamela 1403 page 281)، مسألة 444",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-3b8c20abd56e",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 362، مسألة 444؛ Shamela 1403 page 281",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-16c8df5f3283e06a1eab7e786993b758"
   }
 ]

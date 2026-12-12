@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 169, item 284; Shamela 3580 page 107"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 874-875; Shamela 1340 page 859-860"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 169, item 284; Shamela 3580 page 107"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 239، المسألة 250؛ Shamela 1403 page 158؛ تتمة ص 240 (Shamela 1403 page 159)؛ تتمة المسألة، ص 240",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 874 (Shamela 1340 page 859): the author explicitly contrasts rudidtu with ruji'tu."
+        "diff_evidence": "[durra] Vol. 1, p. 874 (Shamela 1340 page 859): the author explicitly contrasts rudidtu with ruji'tu.\n\n[kashf-al-maani] ص 239–240 (Shamela 1403 page 158؛ Shamela 1403 page 159)، المسألة 250. قابل رددت برجعت وعلّل الأولى بكراهة مفارقة النعيم الموصوف في الكهف. اللفظ المعيّن في 18:36: «رُّدِدتُّ»."
       },
       {
         "ayah": "41:50",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,11 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 874 (Shamela 1340 page 859): the author explicitly contrasts rudidtu with ruji'tu."
+        "diff_evidence": "[durra] Vol. 1, p. 874 (Shamela 1340 page 859): the author explicitly contrasts rudidtu with ruji'tu.\n\n[kashf-al-maani] ص 239–240 (Shamela 1403 page 158؛ Shamela 1403 page 159)، المسألة 250. قابل رددت برجعت وعلّل الأولى بكراهة مفارقة النعيم الموصوف في الكهف. اللفظ المعيّن في 41:50: «رُّجِعْتُ»."
       }
-    ]
+    ],
+    "note": "رددت في الكهف أشد في كراهية مفارقة النعيم الموصوف من رجعت في فصلت."
   },
   {
     "id": "durra-kahf-turning-away",
@@ -80,16 +91,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 169-170, item 285; Shamela 3580 page 107-108"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 876-877; Shamela 1340 page 861-862"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 169-170, item 285; Shamela 3580 page 107-108"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 240، المسألة 252؛ Shamela 1403 page 159؛ تتمة ص 241 (Shamela 1403 page 160)؛ تتمة المسألة، ص 241",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -104,12 +121,13 @@
         "ranges": [
           [
             1,
-            8
+            12
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -119,9 +137,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 876 (Shamela 1340 page 861): the author contrasts the attached fa before turning away with the separate thumma."
+        "diff_evidence": "[durra] Vol. 1, p. 876 (Shamela 1340 page 861): the author contrasts the attached fa before turning away with the separate thumma.\n\n[kashf-al-maani] ص 240–241 (Shamela 1403 page 159؛ Shamela 1403 page 160)، المسألة 252. عيّن الفاء للتعقيب وثم للتراخي. أعرض في السجدة فعل مشترك؛ الفاء في الكهف متصلة بخلية فأعرض. اللفظ المعيّن في 18:57: «فَأَعْرَضَ»."
       },
       {
         "ayah": "32:22",
@@ -132,8 +151,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -143,11 +163,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 876 (Shamela 1340 page 861): the author contrasts the attached fa before turning away with the separate thumma."
+        "diff_evidence": "[durra] Vol. 1, p. 876 (Shamela 1340 page 861): the author contrasts the attached fa before turning away with the separate thumma.\n\n[kashf-al-maani] ص 240–241 (Shamela 1403 page 159؛ Shamela 1403 page 160)، المسألة 252. عيّن الفاء للتعقيب وثم للتراخي. أعرض في السجدة فعل مشترك؛ الفاء في الكهف متصلة بخلية فأعرض. اللفظ المعيّن في 32:22: «ثُمَّ»."
       }
-    ]
+    ],
+    "note": "الفاء في الكهف للتعقيب عند المجادلة، وثم في السجدة للتراخي مع استمرار الفسق."
   },
   {
     "id": "durra-kahf-grave-deed",
@@ -155,16 +177,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 170, item 287; Shamela 3580 page 108"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 878-880; Shamela 1340 page 863-865"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 170, item 287; Shamela 3580 page 108"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 242، مسألة 254؛ Shamela 1403 page 161",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -183,8 +211,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -194,9 +223,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 878 (Shamela 1340 page 863): the author explicitly contrasts imran with nukran."
+        "diff_evidence": "[durra] Vol. 1, p. 878 (Shamela 1340 page 863): the author explicitly contrasts imran with nukran.\n\n[kashf-al-maani] ص 242 (Shamela 1403 page 161): قابل المؤلف إمرا بنكرا."
       },
       {
         "ayah": "18:74",
@@ -207,8 +237,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -218,11 +249,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 878 (Shamela 1340 page 863): the author explicitly contrasts imran with nukran."
+        "diff_evidence": "[durra] Vol. 1, p. 878 (Shamela 1340 page 863): the author explicitly contrasts imran with nukran.\n\n[kashf-al-maani] ص 242 (Shamela 1403 page 161): قابل المؤلف إمرا بنكرا."
       }
-    ]
+    ],
+    "note": "يفرق بين خرق السفينة الذي يخشى منه وبين قتل الغلام المنكر."
   },
   {
     "id": "durra-kahf-did-i-not-tell",
@@ -230,16 +263,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 170, item 288; Shamela 3580 page 108"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 881-882; Shamela 1340 page 866-867"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 170, item 288; Shamela 3580 page 108"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 242–243، مسألة 255؛ Shamela 1403 page 161–162",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -253,13 +292,14 @@
         "ayah": "18:72",
         "ranges": [
           [
-            2,
+            1,
             8
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -267,13 +307,14 @@
         "ayah": "18:75",
         "ranges": [
           [
-            2,
+            1,
             9
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -283,11 +324,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 881 (Shamela 1340 page 866): the author names the added laka in the second warning."
+        "diff_evidence": "[durra] Vol. 1, p. 881 (Shamela 1340 page 866): the author names the added laka in the second warning.\n\n[kashf-al-maani] ص 242–243 (Shamela 1403 page 161): نص على زيادة لك في السؤال الثاني."
       }
-    ]
+    ],
+    "note": "زيادة الخطاب للتأكيد بعد تكرار الإنكار."
   },
   {
     "id": "burhan-kahf-fish-course",
@@ -358,6 +401,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 171; Shamela 3580 page 109"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 243–244، مسألة 257؛ Shamela 1403 page 162–163",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -365,12 +414,13 @@
         "ayah": "18:78",
         "ranges": [
           [
-            8,
+            6,
             12
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -379,20 +429,22 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "p. 171; Shamela 3580 page 109: The author contrasts the full and shortened forms of the ability verb."
+        "diff_evidence": "[burhan] p. 171; Shamela 3580 page 109: The author contrasts the full and shortened forms of the ability verb.\n\n[kashf-al-maani] ص 243–244 (Shamela 1403 page 162): نص على تستطع وتسطع."
       },
       {
         "ayah": "18:82",
         "ranges": [
           [
-            31,
+            29,
             35
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -401,12 +453,13 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "p. 171; Shamela 3580 page 109: The author contrasts the full and shortened forms of the ability verb."
+        "diff_evidence": "[burhan] p. 171; Shamela 3580 page 109: The author contrasts the full and shortened forms of the ability verb.\n\n[kashf-al-maani] ص 243–244 (Shamela 1403 page 162): نص على تستطع وتسطع."
       }
     ],
-    "note": "Unnumbered discussion following item 289. The supplied text reverses the two quotations while describing full form first and shortened form second; the Hafs cells determine the correct locations."
+    "note": "Unnumbered discussion following item 289. The supplied text reverses the two quotations while describing full form first and shortened form second; the Hafs cells determine the correct locations.\n\nعلل تخفيف الفعل الثاني بدلالة الأول؛ المقارنة داخل 18:97 مسجلة في الاستبعادات."
   },
   {
     "id": "burhan-kahf-intention-agents",
@@ -418,6 +471,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 170-171, item 289; Shamela 3580 page 108-109"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 243، مسألة 256؛ Shamela 1403 page 162",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -430,7 +489,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -439,20 +499,22 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "pp. 170-171, item 289; Shamela 3580 page 108-109: The author contrasts first-person singular, first-person plural and explicit attribution to the Lord in the three intention clauses."
+        "diff_evidence": "[burhan] pp. 170-171, item 289; Shamela 3580 page 108-109: The author contrasts first-person singular, first-person plural and explicit attribution to the Lord in the three intention clauses.\n\n[kashf-al-maani] ص 243 (Shamela 1403 page 162): قابل فأردت وفأردنا وفأراد ربك."
       },
       {
         "ayah": "18:81",
         "ranges": [
           [
             1,
-            4
+            9
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -461,20 +523,22 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "pp. 170-171, item 289; Shamela 3580 page 108-109: The author contrasts first-person singular, first-person plural and explicit attribution to the Lord in the three intention clauses."
+        "diff_evidence": "[burhan] pp. 170-171, item 289; Shamela 3580 page 108-109: The author contrasts first-person singular, first-person plural and explicit attribution to the Lord in the three intention clauses.\n\n[kashf-al-maani] ص 243 (Shamela 1403 page 162): قابل فأردت وفأردنا وفأراد ربك."
       },
       {
         "ayah": "18:82",
         "ranges": [
           [
             15,
-            19
+            21
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -483,11 +547,13 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "pp. 170-171, item 289; Shamela 3580 page 108-109: The author contrasts first-person singular, first-person plural and explicit attribution to the Lord in the three intention clauses."
+        "diff_evidence": "[burhan] pp. 170-171, item 289; Shamela 3580 page 108-109: The author contrasts first-person singular, first-person plural and explicit attribution to the Lord in the three intention clauses.\n\n[kashf-al-maani] ص 243 (Shamela 1403 page 162): قابل فأردت وفأردنا وفأراد ربك."
       }
-    ]
+    ],
+    "note": "ينسب العيب إلى نفسه، وما جمع ظاهرا وباطنا إلى الجمع، والخير المحض إلى الرب."
   },
   {
     "id": "milak-kahf-human-messenger",
@@ -537,5 +603,125 @@
         ]
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "18:56",
+        "diff": [
+          [
+            16,
+            17
+          ]
+        ],
+        "diff_evidence": "ص 245 (Shamela 1403 page 164): قابل ورسلي بوما أنذروا.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            14,
+            18
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "18:106",
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_evidence": "ص 245 (Shamela 1403 page 164): قابل ورسلي بوما أنذروا.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "يربط الإنذار بسياق الجدال، والرسل بسياق القصص، ويذكر تنويع كفر الكفار وجها آخر.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 245، مسألة 259؛ Shamela 1403 page 164",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-73e99f9fc3c7208665955632380663b7"
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "18:31",
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_evidence": "ص 239 (Shamela 1403 page 158)، المسألة 249. قابل الذهب في الكهف بالفضة في الإنسان. تعيين الزخرف غير صالح للإضافة لأن الأساور فيها في قول فرعون. اللفظ المعيّن في 18:31: «ذَهَبٍ».",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            9,
+            14
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "76:21",
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_evidence": "ص 239 (Shamela 1403 page 158)، المسألة 249. قابل الذهب في الكهف بالفضة في الإنسان. تعيين الزخرف غير صالح للإضافة لأن الأساور فيها في قول فرعون. اللفظ المعيّن في 76:21: «فِضَّةٍ».",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "قابل أساور الذهب في الكهف بأساور الفضة في الإنسان، وعرض أوجها منها اختلاف مرجع الضمير والجمع بين المعدنين واختلاف تفضيلهما في الدنيا.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 239، المسألة 249؛ Shamela 1403 page 158",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-b23103c0e6f1cd5569e198a21aaedf89"
   }
 ]

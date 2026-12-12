@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 237, item 523; Shamela 3580 page 175"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1278-1280; Shamela 1340 page 1263-1265"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 237, item 523; Shamela 3580 page 175"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 358، مسألة ٤٤٠؛ Shamela 1403 page 277؛ تتمة ص 359؛ Shamela 1403 page 278",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1278 (Shamela 1340 page 1263): the author identifies repetition of ma in the opening and in the secret/open clause, against its omission before the earth in the knowledge clause."
+        "diff_evidence": "[durra] Vol. 1, p. 1278 (Shamela 1340 page 1263): the author identifies repetition of ma in the opening and in the secret/open clause, against its omission before the earth in the knowledge clause.\n\n[kashf-al-maani] يعلل إثبات ما الثانية مع اختلاف متعلق التسبيح والإسرار والإعلان (ص 358؛ Shamela 1403 page 277)."
       },
       {
         "ayah": "64:4",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,12 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1278 (Shamela 1340 page 1263): the author identifies repetition of ma in the opening and in the secret/open clause, against its omission before the earth in the knowledge clause."
+        "diff_evidence": "[durra] Vol. 1, p. 1278 (Shamela 1340 page 1263): the author identifies repetition of ma in the opening and in the secret/open clause, against its omission before the earth in the knowledge clause.\n\n[kashf-al-maani] يعلل إثبات ما الثانية مع اختلاف متعلق التسبيح والإسرار والإعلان (ص 358؛ Shamela 1403 page 277)."
       }
     ],
-    "note": "The three compared clauses occupy two ayahs; 64:4 combines its adjacent clauses into one member range."
+    "note": "The three compared clauses occupy two ayahs; 64:4 combines its adjacent clauses into one member range.\n\nيحفظ العضو الثاني عبارتي العلم في الآية 4؛ المقارنة تشمل إثبات ما في التسبيح والإسرار والإعلان وحذفها قبل الأرض في العلم."
   },
   {
     "id": "durra-taghabun-remission",
@@ -81,16 +91,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 237, item 524; Shamela 3580 page 175"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1281-1282; Shamela 1340 page 1266-1267"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 237, item 524; Shamela 3580 page 175"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 359، مسألة ٤٤١؛ Shamela 1403 page 278؛ تتمة ص 360؛ Shamela 1403 page 279",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -109,8 +125,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -120,9 +137,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1281 (Shamela 1340 page 1266): the author explicitly identifies yukaffir anhu sayyiatihi as the addition in al-Taghabun."
+        "diff_evidence": "[durra] Vol. 1, p. 1281 (Shamela 1340 page 1266): the author explicitly identifies yukaffir anhu sayyiatihi as the addition in al-Taghabun.\n\n[kashf-al-maani] يقابل ذكر يكفر عنه سيئاته قبل الإدخال بتركه في الطلاق (ص 359؛ Shamela 1403 page 278)."
       },
       {
         "ayah": "65:11",
@@ -133,11 +151,13 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       }
-    ]
+    ],
+    "note": "الطلاق 5 قرينة لسبق ذكر التكفير وليست عضوا ثالثا في المقارنة."
   }
 ]

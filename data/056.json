@@ -11,6 +11,12 @@
         "locator": "vol. 1, pp. 1247-1248; Shamela 1340 page 1232-1233"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 348، مسألة ٤٢٥، المقارنة بين مطالع الاستفهامات؛ Shamela 1403 page 267؛ تتمة ص 349؛ Shamela 1403 page 268",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -28,6 +34,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -54,6 +61,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -80,6 +88,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -106,6 +115,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -123,7 +133,7 @@
         ]
       }
     ],
-    "note": "The author compares the order of four parallel two-ayah questions; the explanation concerns their sequence, without a lexical contrast for highlighting."
+    "note": "The author compares the order of four parallel two-ayah questions; the explanation concerns their sequence, without a lexical contrast for highlighting.\n\nيعالج ترتيب التذكير بنعم الإيجاد والطعام والشراب والنار؛ هذه المطالع الأربعة هي المواضع المسماة."
   },
   {
     "id": "durra-waqiah-remember-thank",
@@ -135,6 +145,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1248-1249; Shamela 1340 page 1233-1234"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 348، مسألة ٤٢٥، مقارنة الخاتمتين؛ Shamela 1403 page 267؛ الجواب ص 349؛ Shamela 1403 page 268",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -154,6 +170,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -163,9 +180,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1248 (Shamela 1340 page 1233): the author contrasts the calls to remember and to give thanks."
+        "diff_evidence": "[durra] Vol. 1, p. 1248 (Shamela 1340 page 1233): the author contrasts the calls to remember and to give thanks.\n\n[kashf-al-maani] يقابل التذكر في دليل الخلق بالشكر على نعمة الماء (ص 348؛ Shamela 1403 page 267)."
       },
       {
         "ayah": "56:70",
@@ -177,6 +195,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -186,9 +205,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 1248 (Shamela 1340 page 1233): the author contrasts the calls to remember and to give thanks."
+        "diff_evidence": "[durra] Vol. 1, p. 1248 (Shamela 1340 page 1233): the author contrasts the calls to remember and to give thanks.\n\n[kashf-al-maani] يقابل التذكر في دليل الخلق بالشكر على نعمة الماء (ص 348؛ Shamela 1403 page 267)."
       }
     ]
   },
@@ -274,6 +294,18 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 232, item 502; Shamela 3580 page 170"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 349، مسألة ٤٢٦؛ Shamela 1403 page 268؛ تتمة ص 350؛ Shamela 1403 page 269",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-af2848ac6a21",
+        "locator": "ج 1، ص 348، مسألة ٤٢٥، المقارنة بين مطالع الاستفهامات؛ Shamela 1403 page 267؛ تتمة ص 349؛ Shamela 1403 page 268",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -286,7 +318,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani-af2848ac6a21"
         ]
       },
       {
@@ -310,7 +343,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani-af2848ac6a21"
         ]
       },
       {
@@ -322,8 +356,19 @@
           ]
         ],
         "source_ids": [
-          "burhan"
-        ]
+          "burhan",
+          "kashf-al-maani"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] يقابل حطاما للزرع بأجاجا للماء (ص 349؛ Shamela 1403 page 268)."
       },
       {
         "ayah": "56:68",
@@ -334,7 +379,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani-af2848ac6a21"
         ]
       },
       {
@@ -346,8 +392,19 @@
           ]
         ],
         "source_ids": [
-          "burhan"
-        ]
+          "burhan",
+          "kashf-al-maani"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] يقابل حطاما للزرع بأجاجا للماء (ص 349؛ Shamela 1403 page 268)."
       },
       {
         "ayah": "56:71",
@@ -358,7 +415,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani-af2848ac6a21"
         ]
       },
       {
@@ -374,7 +432,7 @@
         ]
       }
     ],
-    "note": "Retains the four quoted questions and the four quoted follow-ups; the intervening creator questions are not cited in this item. No lexical highlight is inferred from the thematic explanation."
+    "note": "Retains the four quoted questions and the four quoted follow-ups; the intervening creator questions are not cited in this item. No lexical highlight is inferred from the thematic explanation.\n\nعلّل تفتيت الزرع وتغيّر صفة الماء بما يبقى من الانتفاع؛ نطاق القراءة يبيّن الشرط والجواب في الآيتين.\n\nيعالج ترتيب التذكير بنعم الإيجاد والطعام والشراب والنار؛ هذه المطالع الأربعة هي المواضع المسماة."
   },
   {
     "id": "milak-insan-circulation-and-vessels",

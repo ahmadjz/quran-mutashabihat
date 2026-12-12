@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 136, item 175; Shamela 3580 page 74 / p. 236, item 519; Shamela 3580 page 174"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 704-709; Shamela 1340 page 689-694"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 136, item 175; Shamela 3580 page 74 / p. 236, item 519; Shamela 3580 page 174"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 195، مسألة ١٨٠؛ Shamela 1403 page 114",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 704-709; Shamela 1340 page 689-694: The author contrasts an yutfiu with li-yutfiu, explaining the lam."
+        "diff_evidence": "[durra] vol. 2, pp. 704-709; Shamela 1340 page 689-694: The author contrasts an yutfiu with li-yutfiu, explaining the lam.\n\n[kashf-al-maani] ص 195 (Shamela 1403 page 114): يقابل «أن» في «أن يطفئوا» باللام المتصلة بالخلية «ليطفئوا»."
       },
       {
         "ayah": "61:8",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -68,11 +77,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 704-709; Shamela 1340 page 689-694: The author contrasts an yutfiu with li-yutfiu, explaining the lam."
+        "diff_evidence": "[durra] vol. 2, pp. 704-709; Shamela 1340 page 689-694: The author contrasts an yutfiu with li-yutfiu, explaining the lam.\n\n[kashf-al-maani] ص 195 (Shamela 1403 page 114): يقابل «أن» في «أن يطفئوا» باللام المتصلة بالخلية «ليطفئوا»."
       }
-    ]
+    ],
+    "note": "يقابل «أن» الداخلة على الفعل بلام التعليل المتصلة به. يذكر نهايتي الآيتين تأييدا نحويا دون تعيين مقابلة أخرى فيهما."
   },
   {
     "id": "durra-baraah-disbelief-preposition",
@@ -80,16 +91,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 134, item 170; Shamela 3580 page 72"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 710-711; Shamela 1340 page 695-696"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 134, item 170; Shamela 3580 page 72"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 195–196، مسألة ١٨١؛ Shamela 1403 page 114–115",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -108,8 +125,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -119,9 +137,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 710-711; Shamela 1340 page 695-696: The author contrasts the repeated preposition in wa-bi-rasulihi with wa-rasulihi."
+        "diff_evidence": "[durra] vol. 2, pp. 710-711; Shamela 1340 page 695-696: The author contrasts the repeated preposition in wa-bi-rasulihi with wa-rasulihi.\n\n[kashf-al-maani] ص 195–196 (Shamela 1403 page 114–115): يقابل إعادة الباء في «وبرسوله» بتركها في «ورسوله»."
       },
       {
         "ayah": "9:80",
@@ -132,8 +151,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -143,9 +163,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 710-711; Shamela 1340 page 695-696: The author contrasts the repeated preposition in wa-bi-rasulihi with wa-rasulihi."
+        "diff_evidence": "[durra] vol. 2, pp. 710-711; Shamela 1340 page 695-696: The author contrasts the repeated preposition in wa-bi-rasulihi with wa-rasulihi.\n\n[kashf-al-maani] ص 195–196 (Shamela 1403 page 114–115): يقابل إعادة الباء في «وبرسوله» بتركها في «ورسوله»."
       },
       {
         "ayah": "9:84",
@@ -156,8 +177,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -167,11 +189,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 710-711; Shamela 1340 page 695-696: The author contrasts the repeated preposition in wa-bi-rasulihi with wa-rasulihi."
+        "diff_evidence": "[durra] vol. 2, pp. 710-711; Shamela 1340 page 695-696: The author contrasts the repeated preposition in wa-bi-rasulihi with wa-rasulihi.\n\n[kashf-al-maani] ص 195–196 (Shamela 1403 page 114–115): يقابل إعادة الباء في «وبرسوله» بتركها في «ورسوله»."
       }
-    ]
+    ],
+    "note": "إعادة الباء في برسوله؛ المواضع اللاحقة في براءة محددة بالعبارة المطابقة."
   },
   {
     "id": "durra-baraah-wealth-children",
@@ -179,16 +203,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 134-136, item 171, 172, 173, 174; Shamela 3580 page 72-74"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 712-718; Shamela 1340 page 697-703"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 134-136, item 171, 172, 173, 174; Shamela 3580 page 72-74"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 196–197، مسألة ١٨٢؛ Shamela 1403 page 115–116",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -207,8 +237,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -230,9 +261,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 712-718; Shamela 1340 page 697-703: The four questions name fa/waw on the opening prohibition, repeated la before children, li-yuadhdhibahum versus an yuadhdhibahum, and the added hayah."
+        "diff_evidence": "[durra] vol. 2, pp. 712-718; Shamela 1340 page 697-703: The four questions name fa/waw on the opening prohibition, repeated la before children, li-yuadhdhibahum versus an yuadhdhibahum, and the added hayah.\n\n[kashf-al-maani] ص 196–197 (Shamela 1403 page 115–116): يعين الفاء والواو في البدء و«لا» الثانية ولام «ليعذبهم» مقابل «أن» وذكر «الحياة»."
       },
       {
         "ayah": "9:85",
@@ -243,8 +275,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -258,11 +291,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 712-718; Shamela 1340 page 697-703: The four questions name fa/waw on the opening prohibition, repeated la before children, li-yuadhdhibahum versus an yuadhdhibahum, and the added hayah."
+        "diff_evidence": "[durra] vol. 2, pp. 712-718; Shamela 1340 page 697-703: The four questions name fa/waw on the opening prohibition, repeated la before children, li-yuadhdhibahum versus an yuadhdhibahum, and the added hayah.\n\n[kashf-al-maani] ص 196–197 (Shamela 1403 page 115–116): يعين الفاء والواو في البدء و«لا» الثانية ولام «ليعذبهم» مقابل «أن» وذكر «الحياة»."
       }
-    ]
+    ],
+    "note": "يسمي الفاء والواو، و«لا» الثانية، ولام التعليل و«أن»، و«الحياة». أبقيت خاتمة الآيتين المشتركة ضمن المدى."
   },
   {
     "id": "durra-baraah-sealed-hearts",
@@ -270,16 +305,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 137, item 177; Shamela 3580 page 75"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 719-723; Shamela 1340 page 704-708"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 137, item 177; Shamela 3580 page 75"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 197–198، مسألة ١؛ Shamela 1403 page 116–117",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -298,8 +339,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -313,9 +355,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 719-723; Shamela 1340 page 704-708: The author contrasts passive tubia with active tabaa Allah and yafqahun with yalamun."
+        "diff_evidence": "[durra] vol. 2, pp. 719-723; Shamela 1340 page 704-708: The author contrasts passive tubia with active tabaa Allah and yafqahun with yalamun.\n\n[kashf-al-maani] ص 197–198 (Shamela 1403 page 116–117): يقابل «طبع» المبني للمجهول بـ«طبع الله» مع تسمية الفاعل، و«يفقهون» بـ«يعلمون»."
       },
       {
         "ayah": "9:93",
@@ -326,8 +369,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -341,11 +385,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 719-723; Shamela 1340 page 704-708: The author contrasts passive tubia with active tabaa Allah and yafqahun with yalamun."
+        "diff_evidence": "[durra] vol. 2, pp. 719-723; Shamela 1340 page 704-708: The author contrasts passive tubia with active tabaa Allah and yafqahun with yalamun.\n\n[kashf-al-maani] ص 197–198 (Shamela 1403 page 116–117): يقابل «طبع» المبني للمجهول بـ«طبع الله» مع تسمية الفاعل، و«يفقهون» بـ«يعلمون»."
       }
-    ]
+    ],
+    "note": "رقم المسألة في النقل ١؛ مقارنة بناء طبع للمجهول والمعلوم وخاتمتي لا يفقهون ولا يعلمون."
   },
   {
     "id": "durra-baraah-deeds-return",
@@ -353,16 +399,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 137-138, item 178; Shamela 3580 page 75-76"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 724-728; Shamela 1340 page 709-713"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 137-138, item 178; Shamela 3580 page 75-76"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 199–200، مسألة ١٥٨؛ Shamela 1403 page 118–119",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -381,8 +433,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -392,9 +445,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 724-728; Shamela 1340 page 709-713: The author names the added believers and contrasts thumma turaddun with wa-sa-turaddun."
+        "diff_evidence": "[durra] vol. 2, pp. 724-728; Shamela 1340 page 709-713: The author names the added believers and contrasts thumma turaddun with wa-sa-turaddun.\n\n[kashf-al-maani] ص 199–200 (Shamela 1403 page 118–119): يقابل «ثم» بواو العطف والسين في «وستردون»، ويعين زيادة «والمؤمنون»."
       },
       {
         "ayah": "9:105",
@@ -405,26 +459,25 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
           [
             7,
-            7
-          ],
-          [
-            8,
             8
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 724-728; Shamela 1340 page 709-713: The author names the added believers and contrasts thumma turaddun with wa-sa-turaddun."
+        "diff_evidence": "[durra] vol. 2, pp. 724-728; Shamela 1340 page 709-713: The author names the added believers and contrasts thumma turaddun with wa-sa-turaddun.\n\n[kashf-al-maani] ص 199–200 (Shamela 1403 page 118–119): يقابل «ثم» بواو العطف والسين في «وستردون»، ويعين زيادة «والمؤمنون»."
       }
-    ]
+    ],
+    "note": "رقم المسألة في النقل ١٥٨. عين المؤلف «ثم» في الأولى وواو العطف والسين في الثانية وزيادة «والمؤمنون»."
   },
   {
     "id": "durra-baraah-written-reward",
@@ -432,16 +485,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 138, item 179; Shamela 3580 page 76"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 729-732; Shamela 1340 page 714-717"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 138, item 179; Shamela 3580 page 76"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 201–202، مسألة ١٨٧؛ Shamela 1403 page 120–121",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -454,23 +513,21 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
-          "burhan"
+          "kashf-al-maani"
         ],
         "diff": [
           [
             45,
-            46
-          ],
-          [
-            47,
             52
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 729-732; Shamela 1340 page 714-717: The author names the added amal salih and contrasts the two concluding promises of reward."
+        "diff_evidence": "[durra] vol. 2, pp. 729-732; Shamela 1340 page 714-717: The author names the added amal salih and contrasts the two concluding promises of reward.\n\n[kashf-al-maani] ص 201–202 (Shamela 1403 page 120–121): يعين زيادة «عمل صالح» في الأولى في سياق كتابة ثواب العمل."
       },
       {
         "ayah": "9:121",
@@ -481,8 +538,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
-          "burhan"
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -493,9 +551,10 @@
         "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "vol. 2, pp. 729-732; Shamela 1340 page 714-717: The author names the added amal salih and contrasts the two concluding promises of reward."
+        "diff_evidence": "[durra] vol. 2, pp. 729-732; Shamela 1340 page 714-717: The author names the added amal salih and contrasts the two concluding promises of reward."
       }
-    ]
+    ],
+    "note": "يمتد الجواب إلى ص 202 (Shamela 1403 page 121). يحسم لفظ «عمل صالح» الصريح في الجواب فساد الاقتباس في السؤال."
   },
   {
     "id": "burhan-tawbah-cannot-escape",
@@ -1135,6 +1194,12 @@
         "locator": "vol. 2, pp. 700-703; Shamela 1340 page 685-688"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 194، مسألة ١٧٨؛ Shamela 1403 page 113",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -1152,6 +1217,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1162,9 +1228,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra] vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin.\n\n[milak] Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
+        "diff_evidence": "[durra] vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin.\n\n[kashf-al-maani] ص 194 (Shamela 1403 page 113): يقابل «الظالمين» و«الفاسقين» و«الكافرين» بعد «لا يهدي القوم».\n\n[milak] Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
       },
       {
         "ayah": "9:24",
@@ -1176,6 +1243,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1186,9 +1254,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra] vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin.\n\n[milak] Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
+        "diff_evidence": "[durra] vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin.\n\n[kashf-al-maani] ص 194 (Shamela 1403 page 113): يقابل «الظالمين» و«الفاسقين» و«الكافرين» بعد «لا يهدي القوم».\n\n[milak] Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
       },
       {
         "ayah": "9:37",
@@ -1200,6 +1269,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1210,9 +1280,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra] vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin.\n\n[milak] Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
+        "diff_evidence": "[durra] vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin.\n\n[kashf-al-maani] ص 194 (Shamela 1403 page 113): يقابل «الظالمين» و«الفاسقين» و«الكافرين» بعد «لا يهدي القوم».\n\n[milak] Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
       },
       {
         "ayah": "9:80",
@@ -1236,7 +1307,8 @@
         ],
         "diff_evidence": "Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
       }
-    ]
+    ],
+    "note": "خواتيم لا يهدي القوم في ثلاث آيات من براءة."
   },
   {
     "id": "milak-tawbah-knowing-witnessing-lies",
@@ -1340,5 +1412,65 @@
         "diff_evidence": "Vol. 1, pp. 229-230 (Shamela 223-224) explicitly contrasts knows in the first passage with bears witness in the other three."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "9:67",
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_evidence": "ص 198–199 (Shamela 1403 page 117–118): يقابل «بعضهم من بعض» بـ«بعضهم أولياء بعض».",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "9:71",
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_evidence": "ص 198–199 (Shamela 1403 page 117–118): يقابل «بعضهم من بعض» بـ«بعضهم أولياء بعض».",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "بعضهم من بعض وبعضهم أولياء بعض؛ الشواهد على الأخوة وتفرق القلوب ليست أعضاء.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 198–199، مسألة ١٨٤؛ Shamela 1403 page 117–118",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-cf1ce326f87975b7af021b3fea024135"
   }
 ]

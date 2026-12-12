@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 164-165, item 274; Shamela 3580 page 102-103"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 859-861; Shamela 1340 page 844-846"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 164-165, item 274; Shamela 3580 page 102-103"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 232، المسألة 239؛ Shamela 1403 page 151؛ تتمة ص 233 (Shamela 1403 page 152)؛ تتمة المسألة، ص 233",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -33,10 +39,21 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] ص 232–233 (Shamela 1403 page 151؛ Shamela 1403 page 152)، المسألة 239. سمّى ليذكروا في الأولى، وتقديم الناس في الثانية، وتقديم القرآن في الكهف. اقتصر الإبراز في كل صيغة على اللفظ الذي عيّنه التعليل. اللفظ المعيّن في 17:41: «لِيَذَّكَّرُوا۟»."
       },
       {
         "ayah": "17:89",
@@ -47,8 +64,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -62,9 +80,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 859-861; Shamela 1340 page 844-846: The author contrasts the shorter first statement with the added audience and examples, and the position of lil-nas before or after fi hadha al-Quran."
+        "diff_evidence": "[durra] vol. 1, pp. 859-861; Shamela 1340 page 844-846: The author contrasts the shorter first statement with the added audience and examples, and the position of lil-nas before or after fi hadha al-Quran.\n\n[kashf-al-maani] ص 232–233 (Shamela 1403 page 151؛ Shamela 1403 page 152)، المسألة 239. سمّى ليذكروا في الأولى، وتقديم الناس في الثانية، وتقديم القرآن في الكهف. اقتصر الإبراز في كل صيغة على اللفظ الذي عيّنه التعليل. اللفظ المعيّن في 17:89: «لِلنَّاسِ»."
       },
       {
         "ayah": "18:54",
@@ -75,26 +94,25 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
           [
-            6,
-            6
-          ],
-          [
-            7,
+            5,
             9
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 859-861; Shamela 1340 page 844-846: The author contrasts the shorter first statement with the added audience and examples, and the position of lil-nas before or after fi hadha al-Quran."
+        "diff_evidence": "[durra] vol. 1, pp. 859-861; Shamela 1340 page 844-846: The author contrasts the shorter first statement with the added audience and examples, and the position of lil-nas before or after fi hadha al-Quran.\n\n[kashf-al-maani] ص 232–233 (Shamela 1403 page 151؛ Shamela 1403 page 152)، المسألة 239. سمّى ليذكروا في الأولى، وتقديم الناس في الثانية، وتقديم القرآن في الكهف. اقتصر الإبراز في كل صيغة على اللفظ الذي عيّنه التعليل. اللفظ المعيّن في 18:54: «ٱلْقُرْءَانِ»."
       }
-    ]
+    ],
+    "note": "الموضع الأول للعظات والتذكر، والثاني لتقديم الناس وقيام الحجة، والثالث لتقديم القرآن الدال على عداوة إبليس."
   },
   {
     "id": "durra-bani-israil-no-protector",
@@ -106,6 +124,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 862-866; Shamela 1340 page 847-851"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 234، المسألة 241؛ Shamela 1403 page 153",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -125,6 +149,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -134,9 +159,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts."
+        "diff_evidence": "[durra] vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts.\n\n[kashf-al-maani] ص 234 (Shamela 1403 page 153)، المسألة 241. فسر خواتيم ثم لا تجد في السياقات الأربعة: وكيلا وتبيعا ونصيرا ووكيلا، وميّز الدفع والمطالبة والرد. اللفظ المعيّن في 17:68: «وَكِيلًا»."
       },
       {
         "ayah": "17:69",
@@ -148,6 +174,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -157,9 +184,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts."
+        "diff_evidence": "[durra] vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts.\n\n[kashf-al-maani] ص 234 (Shamela 1403 page 153)، المسألة 241. فسر خواتيم ثم لا تجد في السياقات الأربعة: وكيلا وتبيعا ونصيرا ووكيلا، وميّز الدفع والمطالبة والرد. اللفظ المعيّن في 17:69: «تَبِيعًا»."
       },
       {
         "ayah": "17:75",
@@ -171,6 +199,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -180,9 +209,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts."
+        "diff_evidence": "[durra] vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts.\n\n[kashf-al-maani] ص 234 (Shamela 1403 page 153)، المسألة 241. فسر خواتيم ثم لا تجد في السياقات الأربعة: وكيلا وتبيعا ونصيرا ووكيلا، وميّز الدفع والمطالبة والرد. اللفظ المعيّن في 17:75: «نَصِيرًا»."
       },
       {
         "ayah": "17:86",
@@ -194,6 +224,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -203,11 +234,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts."
+        "diff_evidence": "[durra] vol. 1, pp. 862-866; Shamela 1340 page 847-851: The author contrasts the four endings, explicitly explaining wakil, tabi and nasir in their respective contexts.\n\n[kashf-al-maani] ص 234 (Shamela 1403 page 153)، المسألة 241. فسر خواتيم ثم لا تجد في السياقات الأربعة: وكيلا وتبيعا ونصيرا ووكيلا، وميّز الدفع والمطالبة والرد. اللفظ المعيّن في 17:86: «وَكِيلًا»."
       }
-    ]
+    ],
+    "note": "فسر اختلاف ختام العبارات المتوازية: الوكيل في الدفع أو الرد، والتبيع في المطالبة، والنصير في الدفع."
   },
   {
     "id": "durra-saba-invoke-besides-him",
@@ -475,6 +508,12 @@
         "locator": "pp. 166-167, item 279; Shamela 3580 page 104-105"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 235، المسألة 243؛ Shamela 1403 page 154",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -487,38 +526,56 @@
         "ranges": [
           [
             1,
-            8
+            15
           ]
         ],
         "source_ids": [
           "burhan",
+          "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            11,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] ص 235 (Shamela 1403 page 154)، المسألة 243. قابل محصورَي المانع وقال إن الأول العادي والثاني الحقيقي. إلا أن افتتاح مشترك للمحصورَين. اللفظ المعيّن في 17:94: «قَالُوٓا۟ أَبَعَثَ ٱللَّهُ بَشَرًا رَّسُولًا»."
       },
       {
         "ayah": "18:55",
         "ranges": [
           [
             1,
-            10
+            19
           ]
         ],
         "source_ids": [
           "burhan",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
           [
             9,
             10
+          ],
+          [
+            13,
+            19
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "pp. 166-167, item 279; Shamela 3580 page 104-105: The author explicitly identifies wa-yastaghfiru rabbahum as the addition in al-Kahf."
+        "diff_evidence": "[burhan] pp. 166-167, item 279; Shamela 3580 page 104-105: The author explicitly identifies wa-yastaghfiru rabbahum as the addition in al-Kahf.\n\n[kashf-al-maani] ص 235 (Shamela 1403 page 154)، المسألة 243. قابل محصورَي المانع وقال إن الأول العادي والثاني الحقيقي. إلا أن افتتاح مشترك للمحصورَين. اللفظ المعيّن في 18:55: «تَأْتِيَهُمْ سُنَّةُ ٱلْأَوَّلِينَ أَوْ يَأْتِيَهُمُ ٱلْعَذَابُ قُبُلًا»."
       }
-    ]
+    ],
+    "note": "المقابلة الصريحة لعبارتي وما منع الناس: حصر المانع العادي في الإسراء والمانع الحقيقي في الكهف."
   },
   {
     "id": "burhan-isra-recompense-hell",
@@ -587,6 +644,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 167-168, item 281; Shamela 3580 page 105-106"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 236، المسألة 246؛ Shamela 1403 page 155؛ تتمة ص 237 (Shamela 1403 page 156)؛ تتمة المسألة، ص 237",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -595,11 +658,12 @@
         "ranges": [
           [
             1,
-            9
+            13
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -608,20 +672,22 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "pp. 167-168, item 281; Shamela 3580 page 105-106: The author contrasts qadir with bi-qadir and explains the prefixed ba in the negative constructions."
+        "diff_evidence": "[burhan] pp. 167-168, item 281; Shamela 3580 page 105-106: The author contrasts qadir with bi-qadir and explains the prefixed ba in the negative constructions.\n\n[kashf-al-maani] ص 236–237 (Shamela 1403 page 155؛ Shamela 1403 page 156)، المسألة 246. قابل قادر في الإسراء ببقادر في يس والأحقاف، وربط الباء بالنفي وتوكيده. اللفظ المعيّن في 17:99: «قَادِرٌ»."
       },
       {
         "ayah": "36:81",
         "ranges": [
           [
             1,
-            6
+            10
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -630,20 +696,22 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "pp. 167-168, item 281; Shamela 3580 page 105-106: The author contrasts qadir with bi-qadir and explains the prefixed ba in the negative constructions."
+        "diff_evidence": "[burhan] pp. 167-168, item 281; Shamela 3580 page 105-106: The author contrasts qadir with bi-qadir and explains the prefixed ba in the negative constructions.\n\n[kashf-al-maani] ص 236–237 (Shamela 1403 page 155؛ Shamela 1403 page 156)، المسألة 246. قابل قادر في الإسراء ببقادر في يس والأحقاف، وربط الباء بالنفي وتوكيده. اللفظ المعيّن في 36:81: «بِقَـٰدِرٍ»."
       },
       {
         "ayah": "46:33",
         "ranges": [
           [
             1,
-            12
+            16
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -652,11 +720,13 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "pp. 167-168, item 281; Shamela 3580 page 105-106: The author contrasts qadir with bi-qadir and explains the prefixed ba in the negative constructions."
+        "diff_evidence": "[burhan] pp. 167-168, item 281; Shamela 3580 page 105-106: The author contrasts qadir with bi-qadir and explains the prefixed ba in the negative constructions.\n\n[kashf-al-maani] ص 236–237 (Shamela 1403 page 155؛ Shamela 1403 page 156)، المسألة 246. قابل قادر في الإسراء ببقادر في يس والأحقاف، وربط الباء بالنفي وتوكيده. اللفظ المعيّن في 46:33: «بِقَـٰدِرٍ»."
       }
-    ]
+    ],
+    "note": "قادر بلا باء في الإسراء، وبالباء في يس والأحقاف بحسب النفي وتوكيده."
   },
   {
     "id": "burhan-isra-moses-pharaoh-response",
@@ -826,6 +896,18 @@
         "locator": "vol. 1, pp. 1250-1252; Shamela 1340 page 1235-1237"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 350، مسألة ٤٢٨؛ Shamela 1403 page 269؛ الجواب ص 351؛ Shamela 1403 page 270",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-9ccbfca3a58d",
+        "locator": "ج 1، ص 350، مسألة ٤٢٧؛ Shamela 1403 page 269",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -867,6 +949,8 @@
           "burhan",
           "burhan-f169d5868f16",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9ccbfca3a58d",
           "milak"
         ],
         "diff": [
@@ -876,9 +960,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani-9ccbfca3a58d"
         ],
-        "diff_evidence": "[burhan] P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification."
+        "diff_evidence": "[burhan] P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification.\n\n[kashf-al-maani-9ccbfca3a58d] يقابل صيغة الماضي سبح بصيغة المضارع يسبح (ص 350؛ Shamela 1403 page 269)."
       },
       {
         "ayah": "59:1",
@@ -892,6 +977,8 @@
           "burhan",
           "burhan-f169d5868f16",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9ccbfca3a58d",
           "milak"
         ],
         "diff": [
@@ -906,9 +993,11 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9ccbfca3a58d"
         ],
-        "diff_evidence": "[burhan] P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification.\n\n[durra] Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid."
+        "diff_evidence": "[burhan] P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification.\n\n[durra] Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid.\n\n[kashf-al-maani-9ccbfca3a58d] يقابل صيغة الماضي سبح بصيغة المضارع يسبح (ص 350؛ Shamela 1403 page 269).\n\n[kashf-al-maani] ينص على زيادة ما في وما في الأرض في بقية المطالع (ص 350؛ Shamela 1403 page 269)."
       },
       {
         "ayah": "61:1",
@@ -922,6 +1011,8 @@
           "burhan",
           "burhan-f169d5868f16",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9ccbfca3a58d",
           "milak"
         ],
         "diff": [
@@ -936,9 +1027,11 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9ccbfca3a58d"
         ],
-        "diff_evidence": "[burhan] P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification.\n\n[durra] Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid."
+        "diff_evidence": "[burhan] P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification.\n\n[durra] Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid.\n\n[kashf-al-maani-9ccbfca3a58d] يقابل صيغة الماضي سبح بصيغة المضارع يسبح (ص 350؛ Shamela 1403 page 269).\n\n[kashf-al-maani] ينص على زيادة ما في وما في الأرض في بقية المطالع (ص 350؛ Shamela 1403 page 269)."
       },
       {
         "ayah": "62:1",
@@ -952,6 +1045,8 @@
           "burhan",
           "burhan-f169d5868f16",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9ccbfca3a58d",
           "milak"
         ],
         "diff": [
@@ -966,9 +1061,11 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9ccbfca3a58d"
         ],
-        "diff_evidence": "[burhan] P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification.\n\n[durra] Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid."
+        "diff_evidence": "[burhan] P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification.\n\n[durra] Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid.\n\n[kashf-al-maani-9ccbfca3a58d] يقابل صيغة الماضي سبح بصيغة المضارع يسبح (ص 350؛ Shamela 1403 page 269).\n\n[kashf-al-maani] ينص على زيادة ما في وما في الأرض في بقية المطالع (ص 350؛ Shamela 1403 page 269)."
       },
       {
         "ayah": "64:1",
@@ -982,6 +1079,8 @@
           "burhan",
           "burhan-f169d5868f16",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9ccbfca3a58d",
           "milak"
         ],
         "diff": [
@@ -996,9 +1095,11 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-9ccbfca3a58d"
         ],
-        "diff_evidence": "[burhan] P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification.\n\n[durra] Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid."
+        "diff_evidence": "[burhan] P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification.\n\n[durra] Vol. 1, p. 1250 (Shamela 1340 page 1235): the author identifies the repeated ma before the earthly creatures in the other openings, absent in al-Hadid.\n\n[kashf-al-maani-9ccbfca3a58d] يقابل صيغة الماضي سبح بصيغة المضارع يسبح (ص 350؛ Shamela 1403 page 269).\n\n[kashf-al-maani] ينص على زيادة ما في وما في الأرض في بقية المطالع (ص 350؛ Shamela 1403 page 269)."
       },
       {
         "ayah": "87:1",
@@ -1023,6 +1124,6 @@
         "diff_evidence": "P. 232 (Shamela 3580 page 170): The author explicitly compares the verbal noun, past tense, present tense and imperative forms of glorification."
       }
     ],
-    "note": "The citation of 59:24 supports the explanation but is not one of the openings compared in the question. No tense difference is highlighted."
+    "note": "The citation of 59:24 supports the explanation but is not one of the openings compared in the question. No tense difference is highlighted.\n\nبواقيها تحيل إلى السور الأربع المسماة في المسألة السابقة مباشرة."
   }
 ]

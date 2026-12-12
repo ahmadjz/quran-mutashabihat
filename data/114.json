@@ -17,6 +17,12 @@
         "locator": "vol. 1, pp. 1372-1376; Shamela 1340 page 1357-1361"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 382–383، مسألة 481؛ Shamela 1403 page 301–302",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -28,43 +34,76 @@
         "ayah": "114:1",
         "ranges": [
           [
-            4,
+            3,
             4
           ]
         ],
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] ص 382–383 (Shamela 1403 page 301–302). نص على الترتيب من رب إلى ملك ثم إله."
       },
       {
         "ayah": "114:2",
         "ranges": [
           [
-            2,
+            1,
             2
           ]
         ],
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] ص 382–383 (Shamela 1403 page 301–302). نص على الترتيب من رب إلى ملك ثم إله."
       },
       {
         "ayah": "114:3",
         "ranges": [
           [
-            2,
+            1,
             2
           ]
         ],
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] ص 382–383 (Shamela 1403 page 301–302). نص على الترتيب من رب إلى ملك ثم إله."
       },
       {
         "ayah": "114:5",
@@ -93,6 +132,6 @@
         ]
       }
     ],
-    "note": "The question explicitly counts the five endings referring to people. The author distinguishes their referents; no lexical diff is asserted.\n\nThe question specifically concerns the repeated noun in the opening three ayahs. The final two occurrences elsewhere in the surah are not part of this comparison."
+    "note": "The question explicitly counts the five endings referring to people. The author distinguishes their referents; no lexical diff is asserted.\n\nThe question specifically concerns the repeated noun in the opening three ayahs. The final two occurrences elsewhere in the surah are not part of this comparison.\n\nيعلل الترقّي من الربوبية إلى الملك ثم الألوهية وإعادة الناس ظاهرا بعطف البيان أو موافقة رؤوس الآي."
   }
 ]

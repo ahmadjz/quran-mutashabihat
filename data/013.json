@@ -75,81 +75,6 @@
     ]
   },
   {
-    "id": "durra-furqan-benefit-harm-order",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 957-958; Shamela 1340 page 942-943"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 279-280, item 4; Shamela 1419 page 273-274"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "13:16",
-        "ranges": [
-          [
-            13,
-            18
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            16,
-            16
-          ],
-          [
-            18,
-            18
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 957 (Shamela 1340 page 942): the author explicitly contrasts the order of benefit and harm."
-      },
-      {
-        "ayah": "25:3",
-        "ranges": [
-          [
-            10,
-            15
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            13,
-            13
-          ],
-          [
-            15,
-            15
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 957 (Shamela 1340 page 942): the author explicitly contrasts the order of benefit and harm."
-      }
-    ]
-  },
-  {
     "id": "durra-ankabut-provision-expanded",
     "kind": "family",
     "status": "verified",
@@ -165,6 +90,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1018-1023; Shamela 1340 page 1003-1008"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 291–292، مسألة 335؛ Shamela 1403 page 210–211",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -199,6 +130,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -224,6 +156,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -238,9 +171,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision.\n\n[durra] Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage."
+        "diff_evidence": "[burhan] Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision.\n\n[durra] Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage.\n\n[kashf-al-maani] يسمي زيادة له في العنكبوت ويفسرها بتعاقب البسط والقبض للشخص نفسه؛ ونص القصص يخلو منها. (ص 291–292، Shamela 1403 page 210–211)."
       },
       {
         "ayah": "34:39",
@@ -284,7 +218,7 @@
         ]
       }
     ],
-    "note": "The opening lists four places; the answer at Shamela 1005 explicitly includes 34:39 as the same expanded formulation, making five members."
+    "note": "The opening lists four places; the answer at Shamela 1005 explicitly includes 34:39 as the same expanded formulation, making five members.\n\nأثبت الموضعين المسميين فقط؛ يفسر له في العنكبوت بتعاقب البسط والقبض للشخص نفسه."
   },
   {
     "id": "burhan-rad-appointed-course",
@@ -447,6 +381,12 @@
         "locator": "p. 181, item 320; Shamela 3580 page 119"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 217، المسألة 294؛ Shamela 1403 page 136؛ تتمة ص 218 (Shamela 1403 page 137)؛ تتمة المسألة، ص 218",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -465,6 +405,7 @@
         "source_ids": [
           "burhan",
           "burhan-795bfdf4f5ef",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -475,9 +416,10 @@
         ],
         "diff_source_ids": [
           "burhan",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[milak] Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
+        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[kashf-al-maani] ص 217–218 (Shamela 1403 page 136؛ Shamela 1403 page 137)، المسألة 294. قابل من في الرعد بما في النحل وفسر عموم ما. سجدة الحج شاهد على العموم والعطف. الرقم الرقمي للمسألة ٢٩٤. اللفظ المعيّن في 13:15: «مَن».\n\n[milak] Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
       },
       {
         "ayah": "16:49",
@@ -489,6 +431,7 @@
         ],
         "source_ids": [
           "burhan",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -507,9 +450,10 @@
         ],
         "diff_source_ids": [
           "burhan",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[milak] Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
+        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[kashf-al-maani] ص 217–218 (Shamela 1403 page 136؛ Shamela 1403 page 137)، المسألة 294. قابل من في الرعد بما في النحل وفسر عموم ما. سجدة الحج شاهد على العموم والعطف. الرقم الرقمي للمسألة ٢٩٤. اللفظ المعيّن في 16:49: «مَا».\n\n[milak] Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
       },
       {
         "ayah": "22:18",
@@ -538,7 +482,8 @@
         ],
         "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth."
       }
-    ]
+    ],
+    "note": "الرقم المنقول ٢٩٤: من لمن يعقل في الرعد وما للعموم في النحل؛ ذكر سجدة الحج في الجواب تمثيل تعليلي."
   },
   {
     "id": "burhan-rad-joining-command",
@@ -662,6 +607,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 167-200, items 280, 382; Shamela 3580 page 105-138"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 235، المسألة 244؛ Shamela 1403 page 154؛ تتمة ص 236 (Shamela 1403 page 155)؛ تتمة المسألة، ص 236",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -697,7 +648,8 @@
         ],
         "source_ids": [
           "burhan",
-          "burhan-9de805d61126"
+          "burhan-9de805d61126",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -707,9 +659,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "burhan-9de805d61126"
+          "burhan-9de805d61126",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan-9de805d61126] Al-Karmani, pp. 167, 200, items 280, 382: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum."
+        "diff_evidence": "[burhan-9de805d61126] Al-Karmani, pp. 167, 200, items 280, 382: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[kashf-al-maani] ص 235–236 (Shamela 1403 page 154؛ Shamela 1403 page 155)، المسألة 244. عيّن تقديم شهيدا وتأخيره لتليها صفتها يعلم في العنكبوت. بيني وبينكم باقية في نطاق المقابلة. اللفظ المعيّن في 17:96: «شَهِيدًۢا»."
       },
       {
         "ayah": "29:52",
@@ -721,7 +674,8 @@
         ],
         "source_ids": [
           "burhan",
-          "burhan-9de805d61126"
+          "burhan-9de805d61126",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -731,12 +685,13 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "burhan-9de805d61126"
+          "burhan-9de805d61126",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan-9de805d61126] Al-Karmani, pp. 167, 200, items 280, 382: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum."
+        "diff_evidence": "[burhan-9de805d61126] Al-Karmani, pp. 167, 200, items 280, 382: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[kashf-al-maani] ص 235–236 (Shamela 1403 page 154؛ Shamela 1403 page 155)، المسألة 244. عيّن تقديم شهيدا وتأخيره لتليها صفتها يعلم في العنكبوت. بيني وبينكم باقية في نطاق المقابلة. اللفظ المعيّن في 29:52: «شَهِيدًا»."
       }
     ],
-    "note": "48:28 and the nasiran/hasiban examples illustrate the basic predicate construction; they do not contain the intervening phrase being compared."
+    "note": "48:28 and the nasiran/hasiban examples illustrate the basic predicate construction; they do not contain the intervening phrase being compared.\n\nتأخير شهيدا في العنكبوت لتليه صفته يعلم، وتقديمه في الإسراء لعدم هذه الصفة."
   },
   {
     "id": "milak-rad-punishment",

@@ -89,16 +89,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 229, item 491; Shamela 3580 page 167"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1209-1210; Shamela 1340 page 1194-1195"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 229, item 491; Shamela 3580 page 167"
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 343، مسألة ٤١٨؛ Shamela 1403 page 262؛ تتمة ص 344؛ Shamela 1403 page 263",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -117,8 +123,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -131,12 +138,14 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       }
-    ]
+    ],
+    "note": "تكرار خاتمة واحدة في آيتين مستقلتين؛ يفرق المؤلف بين الإنذار من المعاصي والإنذار من الشرك."
   },
   {
     "id": "milak-dhariyat-oath-answers",
@@ -259,6 +268,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 364–365، مسألة غير مرقمة بعد 448؛ Shamela 1403 page 283–284",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -275,6 +290,7 @@
           ]
         ],
         "source_ids": [
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -287,6 +303,7 @@
           ]
         ],
         "source_ids": [
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -296,9 +313,10 @@
           ]
         ],
         "diff_source_ids": [
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "Vol. 2, p. 450 (Shamela 1419 page 444): The author explicitly identifies the added adjective malum in Maarij."
+        "diff_evidence": "[kashf-al-maani] ص 364 (Shamela 1403 page 283). نص على إسقاط معلوم في الذاريات، فأبرز القيد في المعارج.\n\n[milak] Vol. 2, p. 450 (Shamela 1419 page 444): The author explicitly identifies the added adjective malum in Maarij."
       },
       {
         "ayah": "70:25",
@@ -312,6 +330,7 @@
           "milak"
         ]
       }
-    ]
+    ],
+    "note": "يحمل الحق المعلوم في المعارج على الزكاة، وحق السائل والمحروم في الذاريات على صدقات النوافل."
   }
 ]

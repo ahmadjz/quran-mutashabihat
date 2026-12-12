@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 244, item 546; Shamela 3580 page 182"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 370–371، مسألة 459؛ Shamela 1403 page 289–290",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -30,9 +37,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "P. 244 (Shamela 3580 page 182): The author contrasts the first drink mixture, kafur, with the second, zanjabil."
+        "diff_evidence": "[burhan] P. 244 (Shamela 3580 page 182): The author contrasts the first drink mixture, kafur, with the second, zanjabil.\n\n[kashf-al-maani] ص 370–371 (Shamela 1403 page 289–290). قابل الكافور والزنجبيل في وصف المزاج."
       },
       {
         "ayah": "76:17",
@@ -43,7 +51,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -52,11 +61,94 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "P. 244 (Shamela 3580 page 182): The author contrasts the first drink mixture, kafur, with the second, zanjabil."
+        "diff_evidence": "[burhan] P. 244 (Shamela 3580 page 182): The author contrasts the first drink mixture, kafur, with the second, zanjabil.\n\n[kashf-al-maani] ص 370–371 (Shamela 1403 page 289–290). قابل الكافور والزنجبيل في وصف المزاج."
       }
     ],
-    "note": "Salsabil in 76:18 names or explains the second spring; it is not a third occurrence of the compared mixture formula."
+    "note": "Salsabil in 76:18 names or explains the second spring; it is not a third occurrence of the compared mixture formula.\n\nيربط الكافور بالبرودة والطيب والزنجبيل بالطعم واللذة، ويذكر تفسيرهما بعينين في الجنة."
+  },
+  {
+    "kind": "family",
+    "members": [
+      {
+        "ayah": "76:15",
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_evidence": "ص 370 (Shamela 1403 page 289). قابل الفعلين يطاف ويسقون بصيغة الفاعل يطوف.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "76:17",
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_evidence": "ص 370 (Shamela 1403 page 289). قابل الفعلين يطاف ويسقون بصيغة الفاعل يطوف.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "76:19",
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_evidence": "ص 370 (Shamela 1403 page 289). قابل الفعلين يطاف ويسقون بصيغة الفاعل يطوف.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "القصد من صيغتي المبني للمجهول وصف الآنية والمشروب، ومن صيغة الفاعل وصف الطائف.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 370، مسألة 458؛ Shamela 1403 page 289",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-ec5914732101378889bf85c6f6e05e9b"
   }
 ]

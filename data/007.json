@@ -29,6 +29,18 @@
         "locator": "vol. 2, pp. 816-817; Shamela 1340 page 801-802"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 222، المسألة 223؛ Shamela 1403 page 141؛ تتمة ص 223 (Shamela 1403 page 142)؛ تتمة المسألة، ص 223",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-b9f166a053b6",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 173–174، مسألة ١٤٤ — سؤال إبليس؛ Shamela 1403 page 92–93",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -107,6 +119,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani-b9f166a053b6",
           "milak-7ad1d055edcd"
         ],
         "diff": [
@@ -118,9 +131,10 @@
         "diff_source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani-b9f166a053b6",
           "milak-7ad1d055edcd"
         ],
-        "diff_evidence": "[burhan] pp. 116-117, item 119, 120; Shamela 3580 page 54-55: The author contrasts the explicit address to Iblis and the added negative in al-Araf.\n\n[durra] Vol. 2, p. 572 (Shamela 559) expressly contrasts the three formulations of the question about prostration.\n\n[milak-7ad1d055edcd] Vol. 1, pp. 177-178 (Shamela 171-172) explicitly contrasts the questions, the vocative, the replies about creation, and the commands to descend or depart with their concluding descriptions."
+        "diff_evidence": "[burhan] pp. 116-117, item 119, 120; Shamela 3580 page 54-55: The author contrasts the explicit address to Iblis and the added negative in al-Araf.\n\n[durra] Vol. 2, p. 572 (Shamela 559) expressly contrasts the three formulations of the question about prostration.\n\n[kashf-al-maani-b9f166a053b6] ص 174 (Shamela 1403 page 93): في قوله «مالك لا تسجد» تخص المقابلة «لك ألّا»، أي «لك لا» في نقل المؤلف.\n\n[milak-7ad1d055edcd] Vol. 1, pp. 177-178 (Shamela 171-172) explicitly contrasts the questions, the vocative, the replies about creation, and the commands to descend or depart with their concluding descriptions."
       },
       {
         "ayah": "15:33",
@@ -182,6 +196,7 @@
           "burhan-367b5b48d29d",
           "durra",
           "durra-99647ef35a55",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -192,9 +207,10 @@
         ],
         "diff_source_ids": [
           "durra",
-          "durra-99647ef35a55"
+          "durra-99647ef35a55",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[durra-99647ef35a55] vol. 2, pp. 816-817; Shamela 1340 page 801-802: The author contrasts definite al-lanah with possessive lanati.\n\n[durra] Vol. 2, p. 575 (Shamela 562) explicitly contrasts the definite curse noun with the possessive form in Sad."
+        "diff_evidence": "[durra-99647ef35a55] vol. 2, pp. 816-817; Shamela 1340 page 801-802: The author contrasts definite al-lanah with possessive lanati.\n\n[durra] Vol. 2, p. 575 (Shamela 562) explicitly contrasts the definite curse noun with the possessive form in Sad.\n\n[kashf-al-maani] ص 222–223 (Shamela 1403 page 141؛ Shamela 1403 page 142)، المسألة 223. قابل اللعنة بلعنتي، وعلل الإضافة إلى المتكلم بإضافة الخلق إليه في خطاب إبليس. اللفظ المعيّن في 15:35: «ٱللَّعْنَةَ»."
       },
       {
         "ayah": "38:75",
@@ -206,7 +222,8 @@
         ],
         "source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani-b9f166a053b6"
         ],
         "diff": [
           [
@@ -216,9 +233,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani-b9f166a053b6"
         ],
-        "diff_evidence": "[burhan] pp. 116-117, item 119, 120; Shamela 3580 page 54-55: The author contrasts the explicit address to Iblis and the added negative in al-Araf.\n\n[durra] Vol. 2, pp. 572-573 (Shamela 559-560) compares the question formulas and expressly identifies the additional question in Sad."
+        "diff_evidence": "[burhan] pp. 116-117, item 119, 120; Shamela 3580 page 54-55: The author contrasts the explicit address to Iblis and the added negative in al-Araf.\n\n[durra] Vol. 2, pp. 572-573 (Shamela 559-560) compares the question formulas and expressly identifies the additional question in Sad.\n\n[kashf-al-maani-b9f166a053b6] ص 174 (Shamela 1403 page 93): يقابل صيغة «ما لك» في الحجر بصيغة «ما منعك» في ص، ويذكر اتحاد المعنى."
       },
       {
         "ayah": "38:76",
@@ -276,6 +294,7 @@
           "burhan-367b5b48d29d",
           "durra",
           "durra-99647ef35a55",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -286,11 +305,13 @@
         ],
         "diff_source_ids": [
           "durra",
-          "durra-99647ef35a55"
+          "durra-99647ef35a55",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[durra-99647ef35a55] vol. 2, pp. 816-817; Shamela 1340 page 801-802: The author contrasts definite al-lanah with possessive lanati.\n\n[durra] Vol. 2, p. 575 (Shamela 562) explicitly contrasts the possessive curse noun with the definite form in Hijr."
+        "diff_evidence": "[durra-99647ef35a55] vol. 2, pp. 816-817; Shamela 1340 page 801-802: The author contrasts definite al-lanah with possessive lanati.\n\n[durra] Vol. 2, p. 575 (Shamela 562) explicitly contrasts the possessive curse noun with the definite form in Hijr.\n\n[kashf-al-maani] ص 222–223 (Shamela 1403 page 141؛ Shamela 1403 page 142)، المسألة 223. قابل اللعنة بلعنتي، وعلل الإضافة إلى المتكلم بإضافة الخلق إليه في خطاب إبليس. اللفظ المعيّن في 38:78: «لَعْنَتِىٓ»."
       }
-    ]
+    ],
+    "note": "إضافة اللعنة إلى الله في ص تناسب إضافة خلق آدم إليه تشريفا.\n\nيعطف المؤلف مثالا ثانيا على اتحاد المعنى مع تبديل اللفظ. «مالك لا تسجد» نقل بالمعنى للسؤال في الحجر 32 بعد ذكر الساجدين. «ما منعك أن تسجد» يطابق ص 75، وتقابل «أن» فيه «ألا» في الأعراف 12."
   },
   {
     "id": "durra-araf-iblis-oath",
@@ -558,6 +579,12 @@
         "locator": "vol. 2, pp. 627-628; Shamela 1340 page 614-615"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 182، مسألة ١٥٥؛ Shamela 1403 page 101",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -570,11 +597,12 @@
         "ranges": [
           [
             1,
-            2
+            6
           ]
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -584,20 +612,22 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 2, pp. 627-628 (Shamela 614-615) explicitly compares the quake, cry, and punishment of the day of the canopy in the accounts of Shuaybs people."
+        "diff_evidence": "[durra] Vol. 2, pp. 627-628 (Shamela 614-615) explicitly compares the quake, cry, and punishment of the day of the canopy in the accounts of Shuaybs people.\n\n[kashf-al-maani] ص 182 (Shamela 1403 page 101): يقابل «الرجفة» في مدين بـ«الصيحة» في هود."
       },
       {
         "ayah": "11:94",
         "ranges": [
           [
             11,
-            14
+            18
           ]
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -607,9 +637,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 2, pp. 627-628 (Shamela 614-615) explicitly compares the quake, cry, and punishment of the day of the canopy in the accounts of Shuaybs people."
+        "diff_evidence": "[durra] Vol. 2, pp. 627-628 (Shamela 614-615) explicitly compares the quake, cry, and punishment of the day of the canopy in the accounts of Shuaybs people.\n\n[kashf-al-maani] ص 182 (Shamela 1403 page 101): يقابل «الرجفة» في مدين بـ«الصيحة» في هود."
       },
       {
         "ayah": "26:189",
@@ -634,7 +665,8 @@
         ],
         "diff_evidence": "Vol. 2, pp. 627-628 (Shamela 614-615) explicitly compares the quake, cry, and punishment of the day of the canopy in the accounts of Shuaybs people."
       }
-    ]
+    ],
+    "note": "قصة مدين تعين الأعراف 91 وهود 94. لفظ هود مختصر في الكتاب، وأثبت المدى بلفظ المصحف. يذكر المؤلف الزلزلة والصيحة في وجهين للجمع."
   },
   {
     "id": "durra-araf-lot-peoples-answers",
@@ -660,6 +692,12 @@
         "locator": "vol. 2, pp. 630-636; Shamela 1340 page 617-623"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 181، مسألة ١٥٤؛ Shamela 1403 page 100",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -679,6 +717,7 @@
           "burhan",
           "durra",
           "durra-090ea41e256f",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -693,9 +732,10 @@
         ],
         "diff_source_ids": [
           "durra",
-          "durra-090ea41e256f"
+          "durra-090ea41e256f",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[durra-090ea41e256f] Vol. 2, pp. 631, 634-636 (Shamela 618, 621-623) explicitly contrasts waw and fa on the answer formula and the pronoun with the named household of Lot.\n\n[durra] Vol. 2, pp. 632, 639-640 (Shamela 619, 626-627) explicitly compares the replies demanding expulsion with the reply demanding the threatened punishment."
+        "diff_evidence": "[durra-090ea41e256f] Vol. 2, pp. 631, 634-636 (Shamela 618, 621-623) explicitly contrasts waw and fa on the answer formula and the pronoun with the named household of Lot.\n\n[durra] Vol. 2, pp. 632, 639-640 (Shamela 619, 626-627) explicitly compares the replies demanding expulsion with the reply demanding the threatened punishment.\n\n[kashf-al-maani] ص 181 (Shamela 1403 page 100): يقابل جواب الإخراج «أخرجوهم من قريتكم» بطلب العذاب «ائتنا بعذاب الله»."
       },
       {
         "ayah": "27:56",
@@ -736,8 +776,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -747,11 +788,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 2, pp. 632, 639-640 (Shamela 619, 626-627) explicitly compares the replies demanding expulsion with the reply demanding the threatened punishment."
+        "diff_evidence": "[durra] Vol. 2, pp. 632, 639-640 (Shamela 619, 626-627) explicitly compares the replies demanding expulsion with the reply demanding the threatened punishment.\n\n[kashf-al-maani] ص 181 (Shamela 1403 page 100): يقابل جواب الإخراج «أخرجوهم من قريتكم» بطلب العذاب «ائتنا بعذاب الله»."
       }
-    ]
+    ],
+    "note": "يحصر الجواب في الإخراج في الأعراف وفي استعجال العذاب في العنكبوت، ويوجه الاختلاف بتعدد المجالس أو الطوائف."
   },
   {
     "id": "durra-araf-pharaoh-chiefs-speaker",
@@ -759,16 +802,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 126-127, item 147; Shamela 3580 page 64-65"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 647-650; Shamela 1340 page 634-637"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 126-127, item 147; Shamela 3580 page 64-65"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 185–186، مسألة ١٦٣؛ Shamela 1403 page 104–105",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -787,8 +836,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -798,9 +848,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 2, pp. 647-650 (Shamela 634-637) expressly compares the chiefs speaking with Pharaoh speaking to the chiefs around him."
+        "diff_evidence": "[durra] Vol. 2, pp. 647-650 (Shamela 634-637) expressly compares the chiefs speaking with Pharaoh speaking to the chiefs around him.\n\n[kashf-al-maani] ص 185–186 (Shamela 1403 page 104–105): يقابل التصريح بأن الملأ قالوا الكلام في «الملأ من قوم فرعون» ببيان أن فرعون خاطب «الملإ حوله»."
       },
       {
         "ayah": "26:34",
@@ -811,8 +862,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -822,11 +874,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 2, pp. 647-650 (Shamela 634-637) expressly compares the chiefs speaking with Pharaoh speaking to the chiefs around him."
+        "diff_evidence": "[durra] Vol. 2, pp. 647-650 (Shamela 634-637) expressly compares the chiefs speaking with Pharaoh speaking to the chiefs around him.\n\n[kashf-al-maani] ص 185–186 (Shamela 1403 page 104–105): يقابل التصريح بأن الملأ قالوا الكلام في «الملأ من قوم فرعون» ببيان أن فرعون خاطب «الملإ حوله»."
       }
-    ]
+    ],
+    "note": "اللفظ يحدد قائلي العبارة في الأعراف والمخاطبين بها في الشعراء. يبين المؤلف أن القول صدر من فرعون ومن الملأ بحسب الموضع."
   },
   {
     "id": "durra-araf-expulsion-by-magic",
@@ -844,6 +898,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 651-653; Shamela 1340 page 638-640"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 182–183، مسألة ١٥٧؛ Shamela 1403 page 101–102",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -864,6 +924,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -900,6 +961,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -910,11 +972,13 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 127, item 148; Shamela 3580 page 65: The author explicitly identifies the added by-his-magic phrase in al-Shuara.\n\n[durra] Vol. 2, pp. 651-653 (Shamela 638-640) explicitly names the added means of expulsion, by his magic, and applies the same point to the dual form in the subsidiary objection from Taha."
+        "diff_evidence": "[burhan] p. 127, item 148; Shamela 3580 page 65: The author explicitly identifies the added by-his-magic phrase in al-Shuara.\n\n[durra] Vol. 2, pp. 651-653 (Shamela 638-640) explicitly names the added means of expulsion, by his magic, and applies the same point to the dual form in the subsidiary objection from Taha.\n\n[kashf-al-maani] ص 182–183 (Shamela 1403 page 101–102): يعين زيادة «بسحره» في حكاية كلام فرعون في الشعراء."
       }
-    ]
+    ],
+    "note": "زيادة بسحره في كلام فرعون في الشعراء؛ طه 57 شاهد على التعليل."
   },
   {
     "id": "durra-araf-send-gatherers",
@@ -922,16 +986,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 127, item 149; Shamela 3580 page 65"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 654-655; Shamela 1340 page 641-642"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 127, item 149; Shamela 3580 page 65"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 186–187، مسألة ١٦٤؛ Shamela 1403 page 105–106",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -950,8 +1020,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -961,9 +1032,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 2, pp. 654-655 (Shamela 641-642) explicitly contrasts the two verbs used to send the gatherers."
+        "diff_evidence": "[durra] Vol. 2, pp. 654-655 (Shamela 641-642) explicitly contrasts the two verbs used to send the gatherers.\n\n[kashf-al-maani] ص 186–187 (Shamela 1403 page 105–106): يقابل «وأرسل» بـ«وابعث»."
       },
       {
         "ayah": "26:36",
@@ -974,8 +1046,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -985,11 +1058,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 2, pp. 654-655 (Shamela 641-642) explicitly contrasts the two verbs used to send the gatherers."
+        "diff_evidence": "[durra] Vol. 2, pp. 654-655 (Shamela 641-642) explicitly contrasts the two verbs used to send the gatherers.\n\n[kashf-al-maani] ص 186–187 (Shamela 1403 page 105–106): يقابل «وأرسل» بـ«وابعث»."
       }
-    ]
+    ],
+    "note": "أرسل وابعث؛ فصلت عن مقارنة ساحر وسحار."
   },
   {
     "id": "durra-araf-promised-proximity",
@@ -1062,16 +1137,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 129, item 157; Shamela 3580 page 67"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 680-681; Shamela 1340 page 666-667"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 129, item 157; Shamela 3580 page 67"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 187–188، مسألة ١٦٦؛ Shamela 1403 page 106–107",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -1090,8 +1171,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ]
       },
@@ -1104,8 +1186,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1115,11 +1198,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 2, pp. 680-681 (Shamela 666-667) explicitly identifies the added denial of harm before the return-to-the-Lord statement."
+        "diff_evidence": "[durra] Vol. 2, pp. 680-681 (Shamela 666-667) explicitly identifies the added denial of harm before the return-to-the-Lord statement.\n\n[kashf-al-maani] ص 187–188 (Shamela 1403 page 106–107): يعين زيادة «لا ضير» في الشعراء."
       }
-    ]
+    ],
+    "note": "زيادة لا ضير في الشعراء."
   },
   {
     "id": "durra-araf-refuge-hearing-knowing",
@@ -1127,16 +1212,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 222, item 458; Shamela 3580 page 160"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 687-689; Shamela 1340 page 672-674"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 222, item 458; Shamela 3580 page 160"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 189، مسألة ١٦٨؛ Shamela 1403 page 108",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-f6d0369e1025",
+        "locator": "ج 1، ص 328، مسألة ٣٩٤؛ Shamela 1403 page 247؛ بيان الإحالة: ج 1، ص 189، مسألة ١٦٨؛ Shamela 1403 page 108",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -1155,8 +1252,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-f6d0369e1025",
           "milak"
         ],
         "diff": [
@@ -1166,9 +1265,11 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-f6d0369e1025"
         ],
-        "diff_evidence": "Vol. 2, pp. 687-689 (Shamela 672-674) explicitly contrasts indefinite with definite hearing and knowing attributes, and names the added emphatic pronoun in Fussilat."
+        "diff_evidence": "[durra] Vol. 2, pp. 687-689 (Shamela 672-674) explicitly contrasts indefinite with definite hearing and knowing attributes, and names the added emphatic pronoun in Fussilat.\n\n[kashf-al-maani-f6d0369e1025] يقابل هو السميع العليم بسميع عليم (ص 328؛ Shamela 1403 page 247).\n\n[kashf-al-maani] ص 189 (Shamela 1403 page 108): يسمي لام التعريف في «السميع العليم» مقابل «سميع عليم»."
       },
       {
         "ayah": "41:36",
@@ -1179,8 +1280,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-f6d0369e1025",
           "milak"
         ],
         "diff": [
@@ -1190,11 +1293,14 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-f6d0369e1025"
         ],
-        "diff_evidence": "Vol. 2, pp. 687-689 (Shamela 672-674) explicitly contrasts indefinite with definite hearing and knowing attributes, and names the added emphatic pronoun in Fussilat."
+        "diff_evidence": "[durra] Vol. 2, pp. 687-689 (Shamela 672-674) explicitly contrasts indefinite with definite hearing and knowing attributes, and names the added emphatic pronoun in Fussilat.\n\n[kashf-al-maani-f6d0369e1025] يقابل هو السميع العليم بسميع عليم (ص 328؛ Shamela 1403 page 247).\n\n[kashf-al-maani] ص 189 (Shamela 1403 page 108): يسمي لام التعريف في «السميع العليم» مقابل «سميع عليم»."
       }
-    ]
+    ],
+    "note": "التنكير والتعريف في سميع عليم والسميع العليم.\n\nالموضعان مصرح بهما؛ حُلّت إحالة المؤلف إلى جواب مسألة ١٦٨ في ص 189، Shamela 1403 page 108."
   },
   {
     "id": "durra-anfal-taste-punishment",
@@ -1206,6 +1312,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 691-695; Shamela 1340 page 676-680"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 190، مسألة ١٧١؛ Shamela 1403 page 109",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -1225,6 +1337,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1234,9 +1347,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 691-695; Shamela 1340 page 676-680: The author contrasts taksibun with takfurun as the reason for punishment."
+        "diff_evidence": "[durra] vol. 2, pp. 691-695; Shamela 1340 page 676-680: The author contrasts taksibun with takfurun as the reason for punishment.\n\n[kashf-al-maani] ص 190 (Shamela 1403 page 109): يقابل «تكفرون» في الأنفال 35 بـ«تكسبون» في الأعراف 39."
       },
       {
         "ayah": "8:35",
@@ -1248,6 +1362,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1257,11 +1372,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 691-695; Shamela 1340 page 676-680: The author contrasts taksibun with takfurun as the reason for punishment."
+        "diff_evidence": "[durra] vol. 2, pp. 691-695; Shamela 1340 page 676-680: The author contrasts taksibun with takfurun as the reason for punishment.\n\n[kashf-al-maani] ص 190 (Shamela 1403 page 109): يقابل «تكفرون» في الأنفال 35 بـ«تكسبون» في الأعراف 39."
       }
-    ]
+    ],
+    "note": "اختلاف تكفرون وتكسبون."
   },
   {
     "id": "durra-hud-shuayb-said",
@@ -1273,6 +1390,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 773-777; Shamela 1340 page 758-762"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 213، المسألة 209؛ Shamela 1403 page 132؛ تتمة ص 214 (Shamela 1403 page 133)؛ تتمة المسألة، ص 214",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -1315,6 +1438,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1324,9 +1448,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 773-777; Shamela 1340 page 758-762: The author contrasts qala in Araf and Hud with fa-qala in Ankabut."
+        "diff_evidence": "[durra] vol. 2, pp. 773-777; Shamela 1340 page 758-762: The author contrasts qala in Araf and Hud with fa-qala in Ankabut.\n\n[kashf-al-maani] ص 213–214 (Shamela 1403 page 132؛ Shamela 1403 page 133)، المسألة 209. قابل قال بلفظ فقال في قصة مدين، وعلل الفاء بسياق العنكبوت. اللفظ المعيّن في 11:84: «قَالَ»."
       },
       {
         "ayah": "29:36",
@@ -1338,6 +1463,7 @@
         ],
         "source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1347,11 +1473,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "vol. 2, pp. 773-777; Shamela 1340 page 758-762: The author contrasts qala in Araf and Hud with fa-qala in Ankabut."
+        "diff_evidence": "[durra] vol. 2, pp. 773-777; Shamela 1340 page 758-762: The author contrasts qala in Araf and Hud with fa-qala in Ankabut.\n\n[kashf-al-maani] ص 213–214 (Shamela 1403 page 132؛ Shamela 1403 page 133)، المسألة 209. قابل قال بلفظ فقال في قصة مدين، وعلل الفاء بسياق العنكبوت. اللفظ المعيّن في 29:36: «فَقَالَ»."
       }
-    ]
+    ],
+    "note": "قال في هود وفقال في العنكبوت يناسبان سياق القصص المتقدم."
   },
   {
     "id": "burhan-araf-appointed-term",
@@ -1375,6 +1503,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 843-847; Shamela 1340 page 828-832"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 228، المسألة 233؛ Shamela 1403 page 147؛ تتمة ص 229 (Shamela 1403 page 148)؛ تتمة المسألة، ص 229",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -1440,6 +1574,7 @@
           "burhan",
           "burhan-bb310eb0abf7",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1458,9 +1593,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 119, 140-141, item 126, 192; Shamela 3580 page 57, 78-79: The author contrasts initial fa before idha everywhere with its omission in Yunus.\n\n[durra] vol. 1, pp. 843-847; Shamela 1340 page 828-832: The author contrasts bi-zulmihim with bi-ma kasabu and alayha with ala zahriha."
+        "diff_evidence": "[burhan] pp. 119, 140-141, item 126, 192; Shamela 3580 page 57, 78-79: The author contrasts initial fa before idha everywhere with its omission in Yunus.\n\n[durra] vol. 1, pp. 843-847; Shamela 1340 page 828-832: The author contrasts bi-zulmihim with bi-ma kasabu and alayha with ala zahriha.\n\n[kashf-al-maani] ص 228–229 (Shamela 1403 page 147؛ Shamela 1403 page 148)، المسألة 233. قابل بظلمهم ببما كسبوا، وعليها بعلى ظهرها، وعلّل الصيغتين في النحل بأوصاف الظلم وثقل تكرار الظاء. اللفظ المعيّن في 16:61: «بِظُلْمِهِم عَلَيْهَا»."
       },
       {
         "ayah": "35:45",
@@ -1474,6 +1610,7 @@
           "burhan",
           "burhan-bb310eb0abf7",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -1492,11 +1629,13 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 119, 140-141, item 126, 192; Shamela 3580 page 57, 78-79: The author contrasts initial fa before idha everywhere with its omission in Yunus.\n\n[durra] vol. 1, pp. 843-847; Shamela 1340 page 828-832: The author contrasts bi-zulmihim with bi-ma kasabu and alayha with ala zahriha."
+        "diff_evidence": "[burhan] pp. 119, 140-141, item 126, 192; Shamela 3580 page 57, 78-79: The author contrasts initial fa before idha everywhere with its omission in Yunus.\n\n[durra] vol. 1, pp. 843-847; Shamela 1340 page 828-832: The author contrasts bi-zulmihim with bi-ma kasabu and alayha with ala zahriha.\n\n[kashf-al-maani] ص 228–229 (Shamela 1403 page 147؛ Shamela 1403 page 148)، المسألة 233. قابل بظلمهم ببما كسبوا، وعليها بعلى ظهرها، وعلّل الصيغتين في النحل بأوصاف الظلم وثقل تكرار الظاء. اللفظ المعيّن في 35:45: «بِمَا كَسَبُوا۟ عَلَىٰ ظَهْرِهَا»."
       }
-    ]
+    ],
+    "note": "بظلمهم وعليها في النحل مقابل بما كسبوا وعلى ظهرها في فاطر؛ ربط الأول بأوصاف الظلم وفسر العدول عن تكرار الظاء."
   },
   {
     "id": "burhan-araf-carved-houses",
@@ -1587,6 +1726,12 @@
         "locator": "vol. 2, pp. 601-603; Shamela 1340 page 588-590"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 178–179، مسألة ١٤٩؛ Shamela 1403 page 97–98",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -1611,6 +1756,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak",
           "milak-e9d163f13c7a"
         ],
@@ -1636,6 +1782,7 @@
         ],
         "source_ids": [
           "burhan",
+          "kashf-al-maani",
           "milak-e9d163f13c7a"
         ],
         "diff": [
@@ -1650,9 +1797,10 @@
         ],
         "diff_source_ids": [
           "burhan",
+          "kashf-al-maani",
           "milak-e9d163f13c7a"
         ],
-        "diff_evidence": "[burhan] p. 121, item 131; Shamela 3580 page 59: The author contrasts said with and without fa in the responses of the chiefs.\n\n[milak-e9d163f13c7a] Vol. 1, p. 198 (Shamela 192) asks why the chiefs answering Hud are explicitly described as disbelievers while the chiefs answering Noah are not."
+        "diff_evidence": "[burhan] p. 121, item 131; Shamela 3580 page 59: The author contrasts said with and without fa in the responses of the chiefs.\n\n[kashf-al-maani] ص 178–179 (Shamela 1403 page 97–98): يعين زيادة «الذين كفروا» في وصف ملأ هود.\n\n[milak-e9d163f13c7a] Vol. 1, p. 198 (Shamela 192) asks why the chiefs answering Hud are explicitly described as disbelievers while the chiefs answering Noah are not."
       },
       {
         "ayah": "11:27",
@@ -1704,7 +1852,8 @@
         ],
         "diff_evidence": "[burhan] p. 121, item 131; Shamela 3580 page 59: The author contrasts said with and without fa in the responses of the chiefs.\n\n[durra] Vol. 2, pp. 601-603 (Shamela 588-590) explicitly contrasts qala with fa-qala in the three compared chiefs responses."
       }
-    ]
+    ],
+    "note": "تقييد الملأ في قصة هود بالذين كفروا."
   },
   {
     "id": "burhan-araf-guided-ending",
@@ -2040,6 +2189,18 @@
         "locator": "vol. 2, pp. 604-606; Shamela 1340 page 591-593"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 179، مسألة ١٥٠؛ Shamela 1403 page 98",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-9504c62678bf",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 180، مسألة ١٥٢؛ Shamela 1403 page 99",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -2065,6 +2226,8 @@
           "burhan",
           "burhan-9bb1cda9fbe8",
           "durra-6941e4021966",
+          "kashf-al-maani",
+          "kashf-al-maani-9504c62678bf",
           "milak",
           "milak-db78d1c1f27c"
         ],
@@ -2080,9 +2243,11 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra-6941e4021966"
+          "durra-6941e4021966",
+          "kashf-al-maani",
+          "kashf-al-maani-9504c62678bf"
         ],
-        "diff_evidence": "[burhan] p. 122, item 133, 134; Shamela 3580 page 60: The author contrasts present and past delivery verbs, and the singular message of Salih with the plural messages.\n\n[durra-6941e4021966] Vol. 2, pp. 604-606 (Shamela 591-593) explicitly compares the verbal offer of sincere advice with the nominal description of a faithful adviser."
+        "diff_evidence": "[burhan] p. 122, item 133, 134; Shamela 3580 page 60: The author contrasts present and past delivery verbs, and the singular message of Salih with the plural messages.\n\n[durra-6941e4021966] Vol. 2, pp. 604-606 (Shamela 591-593) explicitly compares the verbal offer of sincere advice with the nominal description of a faithful adviser.\n\n[kashf-al-maani-9504c62678bf] ص 180 (Shamela 1403 page 99): يقابل جمع «رسالات» في قصتي نوح وشعيب بإفراد «رسالة» في قصة صالح.\n\n[kashf-al-maani] ص 179 (Shamela 1403 page 98): يقابل «وأنصح» بالفعل بـ«وأنا لكم ناصح» بالصفة."
       },
       {
         "ayah": "7:68",
@@ -2096,6 +2261,7 @@
           "burhan",
           "burhan-9bb1cda9fbe8",
           "durra-6941e4021966",
+          "kashf-al-maani",
           "milak",
           "milak-db78d1c1f27c"
         ],
@@ -2111,9 +2277,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra-6941e4021966"
+          "durra-6941e4021966",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 122, item 133, 134; Shamela 3580 page 60: The author contrasts present and past delivery verbs, and the singular message of Salih with the plural messages.\n\n[durra-6941e4021966] Vol. 2, pp. 604-606 (Shamela 591-593) explicitly compares the verbal offer of sincere advice with the nominal description of a faithful adviser."
+        "diff_evidence": "[burhan] p. 122, item 133, 134; Shamela 3580 page 60: The author contrasts present and past delivery verbs, and the singular message of Salih with the plural messages.\n\n[durra-6941e4021966] Vol. 2, pp. 604-606 (Shamela 591-593) explicitly compares the verbal offer of sincere advice with the nominal description of a faithful adviser.\n\n[kashf-al-maani] ص 179 (Shamela 1403 page 98): يقابل «وأنصح» بالفعل بـ«وأنا لكم ناصح» بالصفة."
       },
       {
         "ayah": "7:79",
@@ -2126,6 +2293,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani-9504c62678bf",
           "milak"
         ],
         "diff": [
@@ -2136,9 +2304,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani-9504c62678bf"
         ],
-        "diff_evidence": "[burhan] p. 122, item 133, 134; Shamela 3580 page 60: The author contrasts present and past delivery verbs, and the singular message of Salih with the plural messages.\n\n[durra] Vol. 2, pp. 623-626 (Shamela 610-613) explicitly contrasts the singular message attributed to Salih with the plural messages attributed to Shuayb."
+        "diff_evidence": "[burhan] p. 122, item 133, 134; Shamela 3580 page 60: The author contrasts present and past delivery verbs, and the singular message of Salih with the plural messages.\n\n[durra] Vol. 2, pp. 623-626 (Shamela 610-613) explicitly contrasts the singular message attributed to Salih with the plural messages attributed to Shuayb.\n\n[kashf-al-maani-9504c62678bf] ص 180 (Shamela 1403 page 99): يقابل جمع «رسالات» في قصتي نوح وشعيب بإفراد «رسالة» في قصة صالح."
       },
       {
         "ayah": "7:93",
@@ -2151,6 +2320,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani-9504c62678bf",
           "milak"
         ],
         "diff": [
@@ -2161,11 +2331,13 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani-9504c62678bf"
         ],
-        "diff_evidence": "[burhan] p. 122, item 133, 134; Shamela 3580 page 60: The author contrasts present and past delivery verbs, and the singular message of Salih with the plural messages.\n\n[durra] Vol. 2, pp. 623-626 (Shamela 610-613) explicitly contrasts the singular message attributed to Salih with the plural messages attributed to Shuayb."
+        "diff_evidence": "[burhan] p. 122, item 133, 134; Shamela 3580 page 60: The author contrasts present and past delivery verbs, and the singular message of Salih with the plural messages.\n\n[durra] Vol. 2, pp. 623-626 (Shamela 610-613) explicitly contrasts the singular message attributed to Salih with the plural messages attributed to Shuayb.\n\n[kashf-al-maani-9504c62678bf] ص 180 (Shamela 1403 page 99): يقابل جمع «رسالات» في قصتي نوح وشعيب بإفراد «رسالة» في قصة صالح."
       }
-    ]
+    ],
+    "note": "يقابل الفعل «وأنصح» بتركيب الصفة «وأنا لكم ناصح». لفظ «أمين» من تمام الاقتباس، ويتكرر «لكم» على الجانبين.\n\nيقارن جمع «رسالات» في قصة نوح وشعيب بإفراد «رسالة» في قصة صالح. فعل نوح في الأعراف 62 مضارع في المصحف. سُجل التعارض في نسبة المفرد إلى هود في التغطية."
   },
   {
     "id": "burhan-araf-messenger-speech",
@@ -2189,6 +2361,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 593-597; Shamela 1340 page 580-584"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 177–178، مسألة ١٤٨؛ Shamela 1403 page 96–97",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -2203,7 +2381,8 @@
         "source_ids": [
           "burhan",
           "burhan-69617f012db7",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -2217,9 +2396,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 121, item 130; Shamela 3580 page 59: The author contrasts fa-qala with qala or its omission and explicitly explains the omission of arsala in the Aad clause.\n\n[durra] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun."
+        "diff_evidence": "[burhan] p. 121, item 130; Shamela 3580 page 59: The author contrasts fa-qala with qala or its omission and explicitly explains the omission of arsala in the Aad clause.\n\n[durra] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun.\n\n[kashf-al-maani] ص 177–178 (Shamela 1403 page 96–97): يقابل «لقد» بغير واو في الأعراف بـ«ولقد» في هود والمؤمنون."
       },
       {
         "ayah": "7:65",
@@ -2254,7 +2434,8 @@
         "source_ids": [
           "burhan",
           "burhan-69617f012db7",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -2264,9 +2445,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 121, item 130; Shamela 3580 page 59: The author contrasts fa-qala with qala or its omission and explicitly explains the omission of arsala in the Aad clause.\n\n[durra] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun."
+        "diff_evidence": "[burhan] p. 121, item 130; Shamela 3580 page 59: The author contrasts fa-qala with qala or its omission and explicitly explains the omission of arsala in the Aad clause.\n\n[durra] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun.\n\n[kashf-al-maani] ص 177–178 (Shamela 1403 page 96–97): يقابل «لقد» بغير واو في الأعراف بـ«ولقد» في هود والمؤمنون."
       },
       {
         "ayah": "23:23",
@@ -2279,7 +2461,8 @@
         "source_ids": [
           "burhan",
           "burhan-69617f012db7",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -2293,11 +2476,13 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 121, item 130; Shamela 3580 page 59: The author contrasts fa-qala with qala or its omission and explicitly explains the omission of arsala in the Aad clause.\n\n[durra] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun."
+        "diff_evidence": "[burhan] p. 121, item 130; Shamela 3580 page 59: The author contrasts fa-qala with qala or its omission and explicitly explains the omission of arsala in the Aad clause.\n\n[durra] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun.\n\n[kashf-al-maani] ص 177–178 (Shamela 1403 page 96–97): يقابل «لقد» بغير واو في الأعراف بـ«ولقد» في هود والمؤمنون."
       }
-    ]
+    ],
+    "note": "أدخل المؤمنون لأن الجواب يذكرها صراحة ويشرح واوها."
   },
   {
     "id": "burhan-araf-quake-cry-dwellings",
@@ -2329,6 +2514,18 @@
         "locator": "vol. 2, pp. 764-767; Shamela 1340 page 749-752"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 182، مسألة ١٥٥؛ Shamela 1403 page 101",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-adf443f7910b",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 179–180، مسألة ١٥١؛ Shamela 1403 page 98–99",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -2346,7 +2543,8 @@
         ],
         "source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani-adf443f7910b"
         ],
         "diff": [
           [
@@ -2360,9 +2558,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani-adf443f7910b"
         ],
-        "diff_evidence": "[burhan] p. 123, item 137; Shamela 3580 page 61: The author contrasts singular dwelling with the earthquake and plural dwellings with the cry, wherever those clauses occur.\n\n[durra] Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas."
+        "diff_evidence": "[burhan] p. 123, item 137; Shamela 3580 page 61: The author contrasts singular dwelling with the earthquake and plural dwellings with the cry, wherever those clauses occur.\n\n[durra] Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas.\n\n[kashf-al-maani-adf443f7910b] ص 179–180 (Shamela 1403 page 98–99): يسأل عن إفراد «دارهم» في الأعراف وجمع «ديارهم» في هود."
       },
       {
         "ayah": "7:91",
@@ -2374,7 +2573,8 @@
         ],
         "source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -2388,9 +2588,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 123, item 137; Shamela 3580 page 61: The author contrasts singular dwelling with the earthquake and plural dwellings with the cry, wherever those clauses occur.\n\n[durra] Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas."
+        "diff_evidence": "[burhan] p. 123, item 137; Shamela 3580 page 61: The author contrasts singular dwelling with the earthquake and plural dwellings with the cry, wherever those clauses occur.\n\n[durra] Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas.\n\n[kashf-al-maani] ص 182 (Shamela 1403 page 101): يقابل «الرجفة» في مدين بـ«الصيحة» في هود."
       },
       {
         "ayah": "11:67",
@@ -2405,6 +2606,7 @@
           "burhan-50e5b5cc4bb6",
           "durra",
           "durra-fa4630b91814",
+          "kashf-al-maani-adf443f7910b",
           "milak"
         ],
         "diff": [
@@ -2424,9 +2626,10 @@
         "diff_source_ids": [
           "burhan",
           "durra",
-          "durra-fa4630b91814"
+          "durra-fa4630b91814",
+          "kashf-al-maani-adf443f7910b"
         ],
-        "diff_evidence": "[burhan] p. 123, item 137; Shamela 3580 page 61: The author contrasts singular dwelling with the earthquake and plural dwellings with the cry, wherever those clauses occur.\n\n[durra-fa4630b91814] vol. 2, pp. 764-767; Shamela 1340 page 749-752: The author contrasts akhadha with akhadhat, the presence or absence of the feminine verb ending.\n\n[durra] Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas."
+        "diff_evidence": "[burhan] p. 123, item 137; Shamela 3580 page 61: The author contrasts singular dwelling with the earthquake and plural dwellings with the cry, wherever those clauses occur.\n\n[durra-fa4630b91814] vol. 2, pp. 764-767; Shamela 1340 page 749-752: The author contrasts akhadha with akhadhat, the presence or absence of the feminine verb ending.\n\n[durra] Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas.\n\n[kashf-al-maani-adf443f7910b] ص 179–180 (Shamela 1403 page 98–99): يسأل عن إفراد «دارهم» في الأعراف وجمع «ديارهم» في هود."
       },
       {
         "ayah": "11:94",
@@ -2441,6 +2644,7 @@
           "burhan-50e5b5cc4bb6",
           "durra",
           "durra-fa4630b91814",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -2460,9 +2664,10 @@
         "diff_source_ids": [
           "burhan",
           "durra",
-          "durra-fa4630b91814"
+          "durra-fa4630b91814",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 123, item 137; Shamela 3580 page 61: The author contrasts singular dwelling with the earthquake and plural dwellings with the cry, wherever those clauses occur.\n\n[durra-fa4630b91814] vol. 2, pp. 764-767; Shamela 1340 page 749-752: The author contrasts akhadha with akhadhat, the presence or absence of the feminine verb ending.\n\n[durra] Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas."
+        "diff_evidence": "[burhan] p. 123, item 137; Shamela 3580 page 61: The author contrasts singular dwelling with the earthquake and plural dwellings with the cry, wherever those clauses occur.\n\n[durra-fa4630b91814] vol. 2, pp. 764-767; Shamela 1340 page 749-752: The author contrasts akhadha with akhadhat, the presence or absence of the feminine verb ending.\n\n[durra] Vol. 2, pp. 617-622 (Shamela 604-609) explicitly compares the singular and plural dwelling nouns in these four destruction formulas.\n\n[kashf-al-maani] ص 182 (Shamela 1403 page 101): يقابل «الرجفة» في مدين بـ«الصيحة» في هود."
       },
       {
         "ayah": "29:37",
@@ -2490,7 +2695,8 @@
         ],
         "diff_evidence": "p. 123, item 137; Shamela 3580 page 61: The author contrasts singular dwelling with the earthquake and plural dwellings with the cry, wherever those clauses occur."
       }
-    ]
+    ],
+    "note": "الاستفهام عن إفراد الدار وجمعها. صيغة «وأخذ الذين ظلموا الصيحة» وتتابع مسائل القصص يعينان قصة صالح في الأعراف 78 وهود 67.\n\nقصة مدين تعين الأعراف 91 وهود 94. لفظ هود مختصر في الكتاب، وأثبت المدى بلفظ المصحف. يذكر المؤلف الزلزلة والصيحة في وجهين للجمع."
   },
   {
     "id": "burhan-araf-rain-conclusions",
@@ -2674,6 +2880,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 127, item 150; Shamela 3580 page 65"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 186–187، مسألة ١٦٤؛ Shamela 1403 page 105–106",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       }
     ],
     "members": [
@@ -2686,7 +2898,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -2695,9 +2908,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "p. 127, item 150; Shamela 3580 page 65: The author contrasts the simple and intensive nouns for sorcerer; the cells follow Hafs."
+        "diff_evidence": "[burhan] p. 127, item 150; Shamela 3580 page 65: The author contrasts the simple and intensive nouns for sorcerer; the cells follow Hafs.\n\n[kashf-al-maani] ص 186–187 (Shamela 1403 page 105–106): يقابل «ساحر» بـ«سحار» بصيغة المبالغة."
       },
       {
         "ayah": "26:37",
@@ -2708,7 +2922,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
         "diff": [
           [
@@ -2717,11 +2932,13 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "p. 127, item 150; Shamela 3580 page 65: The author contrasts the simple and intensive nouns for sorcerer; the cells follow Hafs."
+        "diff_evidence": "[burhan] p. 127, item 150; Shamela 3580 page 65: The author contrasts the simple and intensive nouns for sorcerer; the cells follow Hafs.\n\n[kashf-al-maani] ص 186–187 (Shamela 1403 page 105–106): يقابل «ساحر» بـ«سحار» بصيغة المبالغة."
       }
-    ]
+    ],
+    "note": "ساحر وسحار مقارنة ثانية في المسألة نفسها."
   },
   {
     "id": "burhan-araf-sorcerers-narrative-endings",
@@ -2775,6 +2992,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 664-667; Shamela 1340 page 651-654"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 183، مسألة ١٥٨؛ Shamela 1403 page 102",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -2922,6 +3145,7 @@
           "burhan-6e8dcc86f1dc",
           "durra-5213f67a290d",
           "durra-983f340decc6",
+          "kashf-al-maani",
           "milak-b2be6a091f87",
           "milak-e0482ff97035"
         ],
@@ -2942,9 +3166,10 @@
         "diff_source_ids": [
           "burhan",
           "durra-5213f67a290d",
-          "durra-983f340decc6"
+          "durra-983f340decc6",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 128, item 153; Shamela 3580 page 66: The author explicitly compares the endings of the throwing, prostration, confession, warning, and crucifixion clauses across the three narratives.\n\n[durra-5213f67a290d] Vol. 2, pp. 674-677 (Shamela 660-663) explicitly contrasts the future-warning particles, fa on the cutting threat in Taha, and its concluding emphatic knowing verb.\n\n[durra-983f340decc6] Vol. 2, pp. 668-672 (Shamela 655-659) explicitly contrasts naming Pharaoh with leaving him implicit, and the prepositions ba and lam attached to the belief pronoun."
+        "diff_evidence": "[burhan] p. 128, item 153; Shamela 3580 page 66: The author explicitly compares the endings of the throwing, prostration, confession, warning, and crucifixion clauses across the three narratives.\n\n[durra-5213f67a290d] Vol. 2, pp. 674-677 (Shamela 660-663) explicitly contrasts the future-warning particles, fa on the cutting threat in Taha, and its concluding emphatic knowing verb.\n\n[durra-983f340decc6] Vol. 2, pp. 668-672 (Shamela 655-659) explicitly contrasts naming Pharaoh with leaving him implicit, and the prepositions ba and lam attached to the belief pronoun.\n\n[kashf-al-maani] ص 183 (Shamela 1403 page 102): يقابل الجار والمجرور «به» و«له» بعد «آمنتم»."
       },
       {
         "ayah": "7:124",
@@ -3173,6 +3398,7 @@
           "durra",
           "durra-5213f67a290d",
           "durra-983f340decc6",
+          "kashf-al-maani",
           "milak",
           "milak-b2be6a091f87",
           "milak-e0482ff97035"
@@ -3199,11 +3425,13 @@
           "burhan",
           "durra",
           "durra-5213f67a290d",
-          "durra-983f340decc6"
+          "durra-983f340decc6",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] p. 128, item 153; Shamela 3580 page 66: The author explicitly compares the endings of the throwing, prostration, confession, warning, and crucifixion clauses across the three narratives.\n\n[durra-5213f67a290d] Vol. 2, pp. 674-677 (Shamela 660-663) explicitly contrasts the future-warning particles, fa on the cutting threat in Taha, and its concluding emphatic knowing verb.\n\n[durra-983f340decc6] Vol. 2, pp. 668-672 (Shamela 655-659) explicitly contrasts naming Pharaoh with leaving him implicit, and the prepositions ba and lam attached to the belief pronoun.\n\n[durra] Vol. 2, pp. 678-679 (Shamela 664-665) explicitly contrasts thumma before crucifixion in Araf with the attached waw in Taha and Shuara."
+        "diff_evidence": "[burhan] p. 128, item 153; Shamela 3580 page 66: The author explicitly compares the endings of the throwing, prostration, confession, warning, and crucifixion clauses across the three narratives.\n\n[durra-5213f67a290d] Vol. 2, pp. 674-677 (Shamela 660-663) explicitly contrasts the future-warning particles, fa on the cutting threat in Taha, and its concluding emphatic knowing verb.\n\n[durra-983f340decc6] Vol. 2, pp. 668-672 (Shamela 655-659) explicitly contrasts naming Pharaoh with leaving him implicit, and the prepositions ba and lam attached to the belief pronoun.\n\n[durra] Vol. 2, pp. 678-679 (Shamela 664-665) explicitly contrasts thumma before crucifixion in Araf with the attached waw in Taha and Shuara.\n\n[kashf-al-maani] ص 183 (Shamela 1403 page 102): يقابل الجار والمجرور «به» و«له» بعد «آمنتم»."
       }
-    ]
+    ],
+    "note": "اختلاف حرف الجر في آمنتم به وله."
   },
   {
     "id": "burhan-yunus-noah-rescue-and-parallels",
@@ -3553,6 +3781,18 @@
         "locator": "vol. 2, pp. 641-646; Shamela 1340 page 628-633"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 184–185، مسألة ١٦١؛ Shamela 1403 page 103–104",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-f1be5bb008c1",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 185، مسألة ١٦٢؛ Shamela 1403 page 104",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -3572,6 +3812,8 @@
           "burhan",
           "burhan-6d50a7067ac8",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-f1be5bb008c1",
           "milak"
         ],
         "diff": [
@@ -3590,9 +3832,11 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-f1be5bb008c1"
         ],
-        "diff_evidence": "[burhan] p. 139, item 182; Shamela 3580 page 77: The author contrasts the conjunction waw in Yunus 13 with fa in the other occurrences of this clause.\n\n[durra] Vol. 2, pp. 641-646 (Shamela 628-633) explicitly names the added object pronoun, the change from an explicit divine subject to first-person plural, and unbelievers versus transgressors."
+        "diff_evidence": "[burhan] p. 139, item 182; Shamela 3580 page 77: The author contrasts the conjunction waw in Yunus 13 with fa in the other occurrences of this clause.\n\n[durra] Vol. 2, pp. 641-646 (Shamela 628-633) explicitly names the added object pronoun, the change from an explicit divine subject to first-person plural, and unbelievers versus transgressors.\n\n[kashf-al-maani-f1be5bb008c1] ص 185 (Shamela 1403 page 104): يقابل إسناد «يطبع» إلى اسم الله الظاهر بإسناد «نطبع» إلى نون المتكلم.\n\n[kashf-al-maani] ص 184–185 (Shamela 1403 page 103–104): يعين «به» في يونس و«يطبع الله» مقابل «نطبع» و«الكافرين» مقابل «المعتدين»."
       },
       {
         "ayah": "10:13",
@@ -3629,6 +3873,8 @@
           "burhan",
           "burhan-6d50a7067ac8",
           "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-f1be5bb008c1",
           "milak"
         ],
         "diff": [
@@ -3651,11 +3897,14 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-f1be5bb008c1"
         ],
-        "diff_evidence": "[burhan] p. 139, item 182; Shamela 3580 page 77: The author contrasts the conjunction waw in Yunus 13 with fa in the other occurrences of this clause.\n\n[durra] Vol. 2, pp. 641-646 (Shamela 628-633) explicitly names the added object pronoun, the change from an explicit divine subject to first-person plural, and unbelievers versus transgressors."
+        "diff_evidence": "[burhan] p. 139, item 182; Shamela 3580 page 77: The author contrasts the conjunction waw in Yunus 13 with fa in the other occurrences of this clause.\n\n[durra] Vol. 2, pp. 641-646 (Shamela 628-633) explicitly names the added object pronoun, the change from an explicit divine subject to first-person plural, and unbelievers versus transgressors.\n\n[kashf-al-maani-f1be5bb008c1] ص 185 (Shamela 1403 page 104): يقابل إسناد «يطبع» إلى اسم الله الظاهر بإسناد «نطبع» إلى نون المتكلم.\n\n[kashf-al-maani] ص 184–185 (Shamela 1403 page 103–104): يعين «به» في يونس و«يطبع الله» مقابل «نطبع» و«الكافرين» مقابل «المعتدين»."
       }
-    ]
+    ],
+    "note": "مقارنة الإسناد مكررة في مسألة مستقلة، أبقيت كمساهمة تامة.\n\nمقارنة مستقلة تشمل الباء والإسناد والخاتمة."
   },
   {
     "id": "burhan-hijr-brotherhood",
@@ -3730,6 +3979,12 @@
         "locator": "vol. 2, pp. 576-578; Shamela 1340 page 563-565"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 174–175، مسألة ١٤٥؛ Shamela 1403 page 93–94",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -3748,6 +4003,7 @@
         "source_ids": [
           "burhan-b1aed094dbfe",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -3759,9 +4015,10 @@
         "diff_source_ids": [
           "burhan-b1aed094dbfe",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[burhan-b1aed094dbfe] pp. 117-118, item 121; Shamela 3580 page 55-56: The author names the added address to the Lord and the conjunction attached to the request.\n\n[durra] Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer.\n\n[milak] Vol. 1, p. 178 (Shamela 172) names the added address to the Lord and the fa attached to the request and its answer in al-Hijr and Sad."
+        "diff_evidence": "[burhan-b1aed094dbfe] pp. 117-118, item 121; Shamela 3580 page 55-56: The author names the added address to the Lord and the conjunction attached to the request.\n\n[durra] Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer.\n\n[kashf-al-maani] ص 174–175 (Shamela 1403 page 93–94): يقابل «أنظرني» في الأعراف بـ«فأنظرني» بالفاء في الحجر.\n\n[milak] Vol. 1, p. 178 (Shamela 172) names the added address to the Lord and the fa attached to the request and its answer in al-Hijr and Sad."
       },
       {
         "ayah": "7:15",
@@ -3774,6 +4031,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -3785,9 +4043,10 @@
         "diff_source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[burhan] p. 118, item 122; Shamela 3580 page 56: The author explicitly contrasts the presence and absence of fa in the answer.\n\n[durra] Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer.\n\n[milak] Vol. 1, p. 178 (Shamela 172) names the added address to the Lord and the fa attached to the request and its answer in al-Hijr and Sad."
+        "diff_evidence": "[burhan] p. 118, item 122; Shamela 3580 page 56: The author explicitly contrasts the presence and absence of fa in the answer.\n\n[durra] Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer.\n\n[kashf-al-maani] ص 175 (Shamela 1403 page 94): يقابل «إنك» في الأعراف بـ«فإنك» بالفاء في الحجر.\n\n[milak] Vol. 1, p. 178 (Shamela 172) names the added address to the Lord and the fa attached to the request and its answer in al-Hijr and Sad."
       },
       {
         "ayah": "15:36",
@@ -3800,6 +4059,7 @@
         "source_ids": [
           "burhan-b1aed094dbfe",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -3811,9 +4071,10 @@
         "diff_source_ids": [
           "burhan-b1aed094dbfe",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[burhan-b1aed094dbfe] pp. 117-118, item 121; Shamela 3580 page 55-56: The author names the added address to the Lord and the conjunction attached to the request.\n\n[durra] Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer.\n\n[milak] Vol. 1, p. 178 (Shamela 172) names the added address to the Lord and the fa attached to the request and its answer in al-Hijr and Sad."
+        "diff_evidence": "[burhan-b1aed094dbfe] pp. 117-118, item 121; Shamela 3580 page 55-56: The author names the added address to the Lord and the conjunction attached to the request.\n\n[durra] Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer.\n\n[kashf-al-maani] ص 174–175 (Shamela 1403 page 93–94): يقابل «أنظرني» في الأعراف بـ«فأنظرني» بالفاء في الحجر.\n\n[milak] Vol. 1, p. 178 (Shamela 172) names the added address to the Lord and the fa attached to the request and its answer in al-Hijr and Sad."
       },
       {
         "ayah": "15:37",
@@ -3826,6 +4087,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -3837,9 +4099,10 @@
         "diff_source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[burhan] p. 118, item 122; Shamela 3580 page 56: The author explicitly contrasts the presence and absence of fa in the answer.\n\n[durra] Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer.\n\n[milak] Vol. 1, p. 178 (Shamela 172) names the added address to the Lord and the fa attached to the request and its answer in al-Hijr and Sad."
+        "diff_evidence": "[burhan] p. 118, item 122; Shamela 3580 page 56: The author explicitly contrasts the presence and absence of fa in the answer.\n\n[durra] Vol. 2, pp. 576-578 (Shamela 563-565) explicitly compares the presence or absence of fa on both the request for respite and its answer.\n\n[kashf-al-maani] ص 175 (Shamela 1403 page 94): يقابل «إنك» في الأعراف بـ«فإنك» بالفاء في الحجر.\n\n[milak] Vol. 1, p. 178 (Shamela 172) names the added address to the Lord and the fa attached to the request and its answer in al-Hijr and Sad."
       },
       {
         "ayah": "15:38",
@@ -3917,7 +4180,8 @@
           "milak"
         ]
       }
-    ]
+    ],
+    "note": "جواب الإنظار المقارن صراحة في جواب المسألة.\n\nطلب الإنظار في الأعراف والحجر؛ فصل عن جواب الإنظار لأنه مقارنة أخرى."
   },
   {
     "id": "milak-araf-iblis-temptation",
@@ -4079,6 +4343,12 @@
         "locator": "vol. 2, pp. 588-592; Shamela 1340 page 575-579"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 176–177، مسألة ١٤٧؛ Shamela 1403 page 95–96",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -4097,6 +4367,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -4111,9 +4382,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places.\n\n[milak] Vol. 1, p. 182 (Shamela 176) enumerates the differing sending verbs, description of the winds, cloud and rain clauses, and results; pp. 187-189 (Shamela 181-183) explicitly explain the differing transport, resurrection, and remembrance clauses."
+        "diff_evidence": "[durra] Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places.\n\n[kashf-al-maani] ص 176–177 (Shamela 1403 page 95–96): يقارن «يرسل» المضارع و«أرسل» الماضي في إرسال الرياح.\n\n[milak] Vol. 1, p. 182 (Shamela 176) enumerates the differing sending verbs, description of the winds, cloud and rain clauses, and results; pp. 187-189 (Shamela 181-183) explicitly explain the differing transport, resurrection, and remembrance clauses."
       },
       {
         "ayah": "25:48",
@@ -4126,6 +4398,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -4140,9 +4413,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places.\n\n[milak] Vol. 1, p. 182 (Shamela 176) enumerates the differing sending verbs, description of the winds, cloud and rain clauses, and results; pp. 187-189 (Shamela 181-183) explicitly explain the differing transport, resurrection, and remembrance clauses."
+        "diff_evidence": "[durra] Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places.\n\n[kashf-al-maani] ص 176–177 (Shamela 1403 page 95–96): يقارن «يرسل» المضارع و«أرسل» الماضي في إرسال الرياح.\n\n[milak] Vol. 1, p. 182 (Shamela 176) enumerates the differing sending verbs, description of the winds, cloud and rain clauses, and results; pp. 187-189 (Shamela 181-183) explicitly explain the differing transport, resurrection, and remembrance clauses."
       },
       {
         "ayah": "25:49",
@@ -4177,6 +4451,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -4191,9 +4466,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places.\n\n[milak] Vol. 1, p. 182 (Shamela 176) enumerates the differing sending verbs, description of the winds, cloud and rain clauses, and results; pp. 187-189 (Shamela 181-183) explicitly explain the differing transport, resurrection, and remembrance clauses."
+        "diff_evidence": "[durra] Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places.\n\n[kashf-al-maani] ص 176–177 (Shamela 1403 page 95–96): يقارن «يرسل» المضارع و«أرسل» الماضي في إرسال الرياح.\n\n[milak] Vol. 1, p. 182 (Shamela 176) enumerates the differing sending verbs, description of the winds, cloud and rain clauses, and results; pp. 187-189 (Shamela 181-183) explicitly explain the differing transport, resurrection, and remembrance clauses."
       },
       {
         "ayah": "35:9",
@@ -4206,6 +4482,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -4220,12 +4497,13 @@
         ],
         "diff_source_ids": [
           "durra",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places.\n\n[milak] Vol. 1, p. 182 (Shamela 176) enumerates the differing sending verbs, description of the winds, cloud and rain clauses, and results; pp. 187-189 (Shamela 181-183) explicitly explain the differing transport, resurrection, and remembrance clauses."
+        "diff_evidence": "[durra] Vol. 2, pp. 588-592 (Shamela 575-579) explicitly contrasts the present-tense and past-tense verbs for sending the winds in these four places.\n\n[kashf-al-maani] ص 176–177 (Shamela 1403 page 95–96): يقارن «يرسل» المضارع و«أرسل» الماضي في إرسال الرياح.\n\n[milak] Vol. 1, p. 182 (Shamela 176) enumerates the differing sending verbs, description of the winds, cloud and rain clauses, and results; pp. 187-189 (Shamela 181-183) explicitly explain the differing transport, resurrection, and remembrance clauses."
       }
     ],
-    "note": "The rain and revival comparison explicitly includes the continuation at 25:49. Coordinates follow Hafs, including bushran in 7:57 and 25:48."
+    "note": "The rain and revival comparison explicitly includes the continuation at 25:49. Coordinates follow Hafs, including bushran in 7:57 and 25:48.\n\nيقارن المضارع في الأعراف والروم بالماضي في الفرقان وفاطر. يسند الجواب «وهو الذي» إلى الفرقان وفق المصحف، ويذكر الروم 46 لبيان السياق قبل الروم 48."
   },
   {
     "id": "milak-araf-noah-mission-warning",
@@ -4251,6 +4529,12 @@
         "locator": "vol. 2, pp. 593-597; Shamela 1340 page 580-584"
       },
       {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 177–178، مسألة ١٤٨؛ Shamela 1403 page 96–97",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -4270,6 +4554,7 @@
           "burhan",
           "durra",
           "durra-7adf9883db44",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -4285,9 +4570,10 @@
         "diff_source_ids": [
           "durra",
           "durra-7adf9883db44",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra-7adf9883db44] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun.\n\n[durra] Vol. 2, p. 598 (Shamela 585) explicitly compares the great-day and painful-day warnings with the concluding appeal to fear God.\n\n[milak] Vol. 1, p. 189 (Shamela 183) names the conjunction, differing speeches and warnings, the vocative, and the warning before the command to worship; pp. 190-192 explain these six questions."
+        "diff_evidence": "[durra-7adf9883db44] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun.\n\n[durra] Vol. 2, p. 598 (Shamela 585) explicitly compares the great-day and painful-day warnings with the concluding appeal to fear God.\n\n[kashf-al-maani] ص 177–178 (Shamela 1403 page 96–97): يقابل «لقد» بغير واو في الأعراف بـ«ولقد» في هود والمؤمنون.\n\n[milak] Vol. 1, p. 189 (Shamela 183) names the conjunction, differing speeches and warnings, the vocative, and the warning before the command to worship; pp. 190-192 explain these six questions."
       },
       {
         "ayah": "11:25",
@@ -4300,6 +4586,7 @@
         "source_ids": [
           "burhan",
           "durra-7adf9883db44",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -4314,9 +4601,10 @@
         ],
         "diff_source_ids": [
           "durra-7adf9883db44",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra-7adf9883db44] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun.\n\n[milak] Vol. 1, p. 189 (Shamela 183) names the conjunction, differing speeches and warnings, the vocative, and the warning before the command to worship; pp. 190-192 explain these six questions."
+        "diff_evidence": "[durra-7adf9883db44] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun.\n\n[kashf-al-maani] ص 177–178 (Shamela 1403 page 96–97): يقابل «لقد» بغير واو في الأعراف بـ«ولقد» في هود والمؤمنون.\n\n[milak] Vol. 1, p. 189 (Shamela 183) names the conjunction, differing speeches and warnings, the vocative, and the warning before the command to worship; pp. 190-192 explain these six questions."
       },
       {
         "ayah": "11:26",
@@ -4354,6 +4642,7 @@
           "burhan",
           "durra",
           "durra-7adf9883db44",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -4369,17 +4658,25 @@
         "diff_source_ids": [
           "durra",
           "durra-7adf9883db44",
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[durra-7adf9883db44] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun.\n\n[durra] Vol. 2, p. 598 (Shamela 585) explicitly compares the great-day and painful-day warnings with the concluding appeal to fear God.\n\n[milak] Vol. 1, p. 189 (Shamela 183) names the conjunction, differing speeches and warnings, the vocative, and the warning before the command to worship; pp. 190-192 explain these six questions."
+        "diff_evidence": "[durra-7adf9883db44] Vol. 2, pp. 593-597 (Shamela 580-584) names the absence of waw on the opening particle in Araf and its presence in Hud and Muminun.\n\n[durra] Vol. 2, p. 598 (Shamela 585) explicitly compares the great-day and painful-day warnings with the concluding appeal to fear God.\n\n[kashf-al-maani] ص 177–178 (Shamela 1403 page 96–97): يقابل «لقد» بغير واو في الأعراف بـ«ولقد» في هود والمؤمنون.\n\n[milak] Vol. 1, p. 189 (Shamela 183) names the conjunction, differing speeches and warnings, the vocative, and the warning before the command to worship; pp. 190-192 explain these six questions."
       }
-    ]
+    ],
+    "note": "أدخل المؤمنون لأن الجواب يذكرها صراحة ويشرح واوها."
   },
   {
     "id": "milak-araf-dwelling-number",
     "kind": "family",
     "status": "verified",
     "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 182، مسألة ١٥٥؛ Shamela 1403 page 101",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
       {
         "id": "milak",
         "type": "book",
@@ -4423,6 +4720,7 @@
           ]
         ],
         "source_ids": [
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -4436,9 +4734,10 @@
           ]
         ],
         "diff_source_ids": [
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 200-201 (Shamela 194-195) explicitly contrasts the singular dwelling with plural dwellings and the earthquake with the cry."
+        "diff_evidence": "[kashf-al-maani] ص 182 (Shamela 1403 page 101): يقابل «الرجفة» في مدين بـ«الصيحة» في هود.\n\n[milak] Vol. 1, pp. 200-201 (Shamela 194-195) explicitly contrasts the singular dwelling with plural dwellings and the earthquake with the cry."
       },
       {
         "ayah": "11:65",
@@ -4471,6 +4770,7 @@
           ]
         ],
         "source_ids": [
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -4484,12 +4784,13 @@
           ]
         ],
         "diff_source_ids": [
+          "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 200-201 (Shamela 194-195) explicitly contrasts the singular dwelling with plural dwellings and the earthquake with the cry."
+        "diff_evidence": "[kashf-al-maani] ص 182 (Shamela 1403 page 101): يقابل «الرجفة» في مدين بـ«الصيحة» في هود.\n\n[milak] Vol. 1, pp. 200-201 (Shamela 194-195) explicitly contrasts the singular dwelling with plural dwellings and the earthquake with the cry."
       }
     ],
-    "note": "The author expressly quotes the singular dwelling in 11:65. The superficially similar punishment in 11:67 is not substituted for that quotation."
+    "note": "The author expressly quotes the singular dwelling in 11:65. The superficially similar punishment in 11:67 is not substituted for that quotation.\n\nقصة مدين تعين الأعراف 91 وهود 94. لفظ هود مختصر في الكتاب، وأثبت المدى بلفظ المصحف. يذكر المؤلف الزلزلة والصيحة في وجهين للجمع."
   },
   {
     "id": "milak-araf-lot-wife",
@@ -4894,5 +5195,65 @@
         ]
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "members": [
+      {
+        "ayah": "7:105",
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_evidence": "ص 182 (Shamela 1403 page 101): يقابل «معي» لموسى بـ«معنا» لموسى وهارون.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            15,
+            18
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      },
+      {
+        "ayah": "20:47",
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_evidence": "ص 182 (Shamela 1403 page 101): يقابل «معي» لموسى بـ«معنا» لموسى وهارون.",
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "note": "معي لموسى ومعنا لموسى وهارون.",
+    "sources": [
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 182، مسألة ١٥٦؛ Shamela 1403 page 101",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "status": "verified",
+    "id": "kashf-al-maani-de29daa57e90c8ac191a3a2a38c6bfe5"
   }
 ]

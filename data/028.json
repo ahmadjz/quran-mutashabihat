@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 196, items 370, 371; Shamela 3580 page 134"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 987-991; Shamela 1340 page 972-976"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 196, items 370, 371; Shamela 3580 page 134"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 286، مسألة 327؛ Shamela 1403 page 205",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -29,12 +35,13 @@
         "ranges": [
           [
             1,
-            13
+            15
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -48,21 +55,23 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 987 (Shamela 1340 page 972): the author contrasts the opening waw and fa and names the additional word for adornment in Qasas."
+        "diff_evidence": "[durra] Vol. 1, p. 987 (Shamela 1340 page 972): the author contrasts the opening waw and fa and names the additional word for adornment in Qasas.\n\n[kashf-al-maani] يعلل إثبات وزينتها في القصص وغيابها في الشورى؛ يستدل بالخاتمتين على اختلاف السياق. (ص 286، Shamela 1403 page 205)."
       },
       {
         "ayah": "42:36",
         "ranges": [
           [
             1,
-            12
+            17
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -74,10 +83,10 @@
         "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "Vol. 1, p. 987 (Shamela 1340 page 972): the author contrasts the opening waw and fa and names the additional word for adornment in Qasas."
+        "diff_evidence": "[durra] Vol. 1, p. 987 (Shamela 1340 page 972): the author contrasts the opening waw and fa and names the additional word for adornment in Qasas."
       }
     ],
-    "note": "Discussion 1 combines its two questions about the same places. The following page, Shamela 977, is blank."
+    "note": "Discussion 1 combines its two questions about the same places. The following page, Shamela 977, is blank.\n\nيربط ذكر الزينة بسياق الكفار في القصص، وعدم ذكرها بسياق المؤمنين في الشورى، ويستدل بخاتمتي الآيتين."
   },
   {
     "id": "durra-qasas-perpetual-night-day",
@@ -85,16 +94,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 196-197, item 372; Shamela 3580 page 134-135"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 993-994; Shamela 1340 page 978-979"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 196-197, item 372; Shamela 3580 page 134-135"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 286–287، مسألة 328؛ Shamela 1403 page 205–206",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -113,8 +128,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -128,9 +144,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 993 (Shamela 1340 page 978): the author asks why night precedes day in these two passages and explicitly contrasts the concluding hearing and seeing verbs."
+        "diff_evidence": "[durra] Vol. 1, p. 993 (Shamela 1340 page 978): the author asks why night precedes day in these two passages and explicitly contrasts the concluding hearing and seeing verbs.\n\n[kashf-al-maani] يسمي تقديم الليل على النهار، وختم الأولى بتسمعون والثانية بتبصرون. (ص 286–287، Shamela 1403 page 205–206)."
       },
       {
         "ayah": "28:72",
@@ -141,8 +158,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
           "milak"
         ],
         "diff": [
@@ -156,12 +174,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani"
         ],
-        "diff_evidence": "Vol. 1, p. 993 (Shamela 1340 page 978): the author asks why night precedes day in these two passages and explicitly contrasts the concluding hearing and seeing verbs."
+        "diff_evidence": "[durra] Vol. 1, p. 993 (Shamela 1340 page 978): the author asks why night precedes day in these two passages and explicitly contrasts the concluding hearing and seeing verbs.\n\n[kashf-al-maani] يسمي تقديم الليل على النهار، وختم الأولى بتسمعون والثانية بتبصرون. (ص 286–287، Shamela 1403 page 205–206)."
       }
     ],
-    "note": "Discussion 2 combines its question about the sequence of night and day with its question about the concluding verbs."
+    "note": "Discussion 2 combines its question about the sequence of night and day with its question about the concluding verbs.\n\nيقارن آيتي دوام الليل والنهار وخاتمتي السمع والبصر."
   },
   {
     "id": "durra-yasin-farthest-city",
@@ -169,16 +188,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 194, item 365; Shamela 3580 page 132 / p. 211, item 421; Shamela 3580 page 149"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1083-1085; Shamela 1340 page 1068-1070"
       },
       {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 194, item 365; Shamela 3580 page 132 / p. 211, item 421; Shamela 3580 page 149"
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 304، مسألة «٣٥» كما في النص؛ Shamela 1403 page 223",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-752ecb94edc5",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 284–285، مسألة 324؛ Shamela 1403 page 203–204",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
       },
       {
         "id": "milak",
@@ -197,24 +228,24 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-752ecb94edc5",
           "milak"
         ],
         "diff": [
           [
             2,
-            2
-          ],
-          [
-            3,
             5
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-752ecb94edc5"
         ],
-        "diff_evidence": "Vol. 1, p. 1083 (Shamela 1340 page 1068): The author explicitly contrasts placing min aqsa al-madinah before rajul with placing it after the subject."
+        "diff_evidence": "[durra] Vol. 1, p. 1083 (Shamela 1340 page 1068): The author explicitly contrasts placing min aqsa al-madinah before rajul with placing it after the subject.\n\n[kashf-al-maani-752ecb94edc5] يقارن موضع رجل وموضع من أقصى المدينة؛ قدّم الجار والمجرور في يس لبيان قصد النصيحة من البعد. (ص 284–285، Shamela 1403 page 203–204).\n\n[kashf-al-maani] يسمي تقديم ذكر البعد في يس وتقديم الفاعل رجل في القصص؛ هاتان وحدتا الترتيب في الموضعين. (ص 304، Shamela 1403 page 223)."
       },
       {
         "ayah": "36:20",
@@ -225,26 +256,27 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-752ecb94edc5",
           "milak"
         ],
         "diff": [
           [
             2,
-            4
-          ],
-          [
-            5,
             5
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "kashf-al-maani",
+          "kashf-al-maani-752ecb94edc5"
         ],
-        "diff_evidence": "Vol. 1, p. 1083 (Shamela 1340 page 1068): The author explicitly contrasts placing min aqsa al-madinah before rajul with placing it after the subject."
+        "diff_evidence": "[durra] Vol. 1, p. 1083 (Shamela 1340 page 1068): The author explicitly contrasts placing min aqsa al-madinah before rajul with placing it after the subject.\n\n[kashf-al-maani-752ecb94edc5] يقارن موضع رجل وموضع من أقصى المدينة؛ قدّم الجار والمجرور في يس لبيان قصد النصيحة من البعد. (ص 284–285، Shamela 1403 page 203–204).\n\n[kashf-al-maani] يسمي تقديم ذكر البعد في يس وتقديم الفاعل رجل في القصص؛ هاتان وحدتا الترتيب في الموضعين. (ص 304، Shamela 1403 page 223)."
       }
-    ]
+    ],
+    "note": "رقم المسألة في المصدر «، ٣٥»؛ لم يصحح افتراضا إلى 354. يضيف أن تقديم البعد في يس أدفع لتهمة التواطؤ.\n\nيعلل تقديم البعد في يس بقصد الرجل النصيحة من أقصى المدينة."
   },
   {
     "id": "burhan-qasas-righteous-patient",
