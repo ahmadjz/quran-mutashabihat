@@ -243,7 +243,8 @@ def combine_entries(target, contributors, aliases):
                                                  for s in m['diff_source_ids']})
             member['diff_evidence'] = '\n\n'.join(sorted({block for e, m in differing
                                                         for block in evidence_blocks(m, maps[e['id']])}))
-    notes = sorted({e['note'] for e in contributors if 'note' in e})
+    notes = sorted({block for e in contributors if 'note' in e
+                    for block in e['note'].split('\n\n') if block})
     if notes:
         result['note'] = '\n\n'.join(notes)
     return result

@@ -181,3 +181,42 @@ def test_invalid_staging_does_not_write_data_or_report(tmp_path):
                              '--data', str(data), '--report', str(report)], capture_output=True)
     assert result.returncode != 0
     assert source.read_bytes() == before and not report.exists()
+
+
+def test_sequential_imports_deduplicate_canonical_note_blocks():
+    a = entry('a', ['2:11', '2:12'])
+    b = entry('b', ['2:11', '2:12', '2:13'])
+    a['note'], b['note'] = 'A', 'B'
+    first, _ = dataset.merge_entries([a, b])
+    a_again = copy.deepcopy(a)
+    a_again.update(id='another-import', note='A\n\nC\n\nA')
+    actual, _ = dataset.merge_entries([*first, a_again])
+    assert actual[0]['note'] == 'A\n\nB\n\nC'
+    assert dataset.merge_entries([a_again, *first])[0] == actual
+
+
+def test_union_keeps_a_separated_gap_in_ranges_and_highlights():
+    child = entry('child', ['2:11', '2:12'])
+    target = entry('target', ['2:11', '2:12', '2:13'])
+    for member in child['members']:
+        member.update(ranges=[[4, 5]], diff=[[5, 5]])
+    merged, _ = dataset.merge_entries([child, target])
+    for member in merged[0]['members'][:2]:
+        assert member['ranges'] == [[1, 2], [4, 5]]
+        assert member['diff'] == [[2, 2], [5, 5]]
+        assert 3 not in dataset.positions(member['ranges'])
+
+
+def test_cross_file_survivor_keeps_id_and_original_owner_file(tmp_path):
+    data = tmp_path / 'data'; data.mkdir()
+    child = entry('a-child', ['3:2', '3:3'])
+    target = entry('z-survivor', ['2:11', '3:2', '3:3'])
+    (data / '002.json').write_text(json.dumps([target]))
+    (data / '003.json').write_text(json.dumps([child]))
+    result = subprocess.run([sys.executable, str(ROOT / 'tools/dataset.py'), 'merge',
+                             '--data', str(data), '--report', str(tmp_path / 'report.json')],
+                            capture_output=True)
+    assert result.returncode == 0, result.stderr
+    assert json.loads((data / '003.json').read_text()) == []
+    assert [row['id'] for row in json.loads((data / '002.json').read_text())] == ['z-survivor']
+    assert [row['id'] for row in dataset.load_entries(data)] == ['z-survivor']

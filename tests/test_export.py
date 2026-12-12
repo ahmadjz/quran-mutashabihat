@@ -37,12 +37,12 @@ def release(tmp_path_factory):
     corpus = tanzil.load()
     entries = dataset.load_entries(ROOT / 'data')
     dataset.build(entries, None, 8, path / 'dist', path / 'export')
-    return path, entries, corpus
+    return path, [e for e in entries if e['status'] == 'verified'], corpus
 
 
 def test_default_validation_and_optional_crosscheck(tmp_path):
     entries = dataset.load_entries(ROOT / 'data')
-    assert len(entries) == 546
+    assert entries
     result = subprocess.run([sys.executable, str(ROOT / 'tools/dataset.py'), 'validate'],
                             capture_output=True)
     assert result.returncode == 0, result.stderr
@@ -61,11 +61,12 @@ def test_every_entry_and_member_in_both_outputs(release):
     assert portable['version'] == app['version'] == 8
     assert portable['tanzil'] == corpus.provenance
     assert app['entries'] == sorted(entries, key=lambda e: e['id'])
-    assert len(portable['entries']) == 546
+    assert len(portable['entries']) == len(entries)
     sheet = {(r['entry_id'], f"{r['surah']}:{r['ayah']}"): r
              for r in rows(path / 'export/mutashabihat.csv')}
-    assert len(sheet) == sum(len(e['members']) for e in entries) == 1721
-    assert sum('diff' in m for e in entries for m in e['members']) == 1230
+    assert len(sheet) == sum(len(e['members']) for e in entries)
+    assert sum(bool(row['differing_words']) for row in sheet.values()) == sum(
+        'diff' in m for e in entries for m in e['members'])
     originals = {e['id']: e for e in entries}
     for entry in portable['entries']:
         original = originals[entry['id']]
@@ -130,10 +131,11 @@ def test_per_surah_tables_cover_combined_exactly(release):
 
 
 def test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release):
-    path, _, corpus = release
+    path, entries, corpus = release
     notices = '\n'.join(corpus.provenance[key]['notice'] for key in ('uthmani', 'plain'))
     files = sorted((path / 'export').rglob('*.csv'))
-    assert len(files) == 99
+    assert len(files) == 1 + len({min(int(m['ayah'].split(':')[0]) for m in e['members'])
+                                 for e in entries})
     for file in files:
         parsed = rows(file)
         assert parsed[0]['text_source'] == ATTRIBUTION + '\n\n' + notices + 'See LICENSE-TANZIL.txt.', file
@@ -142,8 +144,9 @@ def test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release):
         assert all(row['text_source'] == ATTRIBUTION for row in parsed[1:]), file
 
 
-def test_app_bytes_match_reviewed_release_8(tmp_path):
-    dataset.build(dataset.load_entries(ROOT / 'data'), None, 8, tmp_path / 'dist', tmp_path / 'export')
+def test_app_bytes_match_reviewed_release_8(tmp_path, release8_snapshot):
+    dataset.build(release8_snapshot['after'], None, 8, tmp_path / 'dist', tmp_path / 'export')
+    assert len(list((tmp_path / 'export').rglob('*.csv'))) == 99
     for name, size, digest in [
         ('mutashabihat.json', 1411683, '44ac81e5f331afc94af175ef7366b978cb99c227f283a57815a002ce17677356'),
         ('version.json', 154, '90a034e6fccffa743505dfca9fbbd95b1b422ae29a73b24d8d076b2b543e798f'),
@@ -237,3 +240,25 @@ def test_rebuild_removes_obsolete_generated_tables(release, tmp_path):
     dataset.build(entries, None, 8, tmp_path / 'dist', output)
     assert not (output / 'csv/999.csv').exists()
     assert (output / 'csv/README.md').read_text() == 'keep'
+
+
+def test_release_8_bytes_are_independent_of_future_imports(tmp_path, monkeypatch, release8_snapshot):
+    future = tmp_path / 'future'
+    shutil.copytree(ROOT / 'data', future / 'data')
+    added = {'id': 'future-import-example', 'kind': 'pair', 'status': 'verified',
+             'sources': [{'id': 'future', 'type': 'book', 'ref': 'Future book', 'locator': 'p. 1'}],
+             'members': [{'ayah': ayah, 'ranges': [[1, 1]], 'source_ids': ['future']}
+                         for ayah in ('46:1', '114:6')]}
+    target = future / 'data/046.json'
+    target.write_text(json.dumps([*(json.loads(target.read_text()) if target.exists() else []), added]))
+    # The current dataset remains valid and grows; historical byte proofs must not.
+    current = dataset.load_entries(future / 'data')
+    assert len(current) == len(dataset.load_entries(ROOT / 'data')) + 1
+    monkeypatch.setitem(globals(), 'ROOT', future)
+    test_app_bytes_match_reviewed_release_8(tmp_path / 'historical', release8_snapshot)
+    path = tmp_path / 'current'
+    # Version is an explicit build input in these generic coverage proofs.
+    dataset.build(current, None, 8, path / 'dist', path / 'export')
+    release = (path, [e for e in current if e['status'] == 'verified'], tanzil.load())
+    test_every_entry_and_member_in_both_outputs(release)
+    test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release)
