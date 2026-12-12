@@ -1,5 +1,7 @@
 import argparse
+import copy
 import hashlib
+import itertools
 import json
 from pathlib import Path
 import re
@@ -85,7 +87,7 @@ def validate_entries(entries, words=None, *, corpus=None):
     return _validate_entries(entries, validation_cells(corpus, words))
 
 
-def _validate_entries(entries, cells):
+def _validate_entries(entries, cells, *, relationships=True):
     if not isinstance(entries, list):
         raise ValueError('Dataset must be a list')
     seen = set()
@@ -120,7 +122,173 @@ def _validate_entries(entries, cells):
             if 'diff' in member:
                 if not positions(member['diff']) <= span or not member['diff_evidence'].strip():
                     raise ValueError('Diff requires contained cells and explicit source evidence')
+    if relationships:
+        for a, b, relation in related_entries(entries):
+            if not merge_skips(a, b):
+                raise ValueError(f'Unmerged {relation}: {a["id"]} -> {b["id"]}')
     return entries
+
+
+def ayah_set(entry):
+    return frozenset(m['ayah'] for m in entry['members'])
+
+
+def related_entries(entries):
+    for a, b in itertools.combinations(sorted(entries, key=lambda e: e['id']), 2):
+        left, right = ayah_set(a), ayah_set(b)
+        if left == right:
+            yield b, a, 'equal'
+        elif left < right:
+            yield a, b, 'contained'
+        elif right < left:
+            yield b, a, 'contained'
+
+
+def merge_skips(a, b):
+    reasons = []
+    if (a['kind'] == 'continuation') != (b['kind'] == 'continuation'):
+        reasons.append('kind_mismatch')
+    if a['status'] != b['status']:
+        reasons.append('mixed_status')
+    return reasons
+
+
+def overlap_summary(entries):
+    relations = list(related_entries(entries))
+    return {'entries': len(entries), 'members': sum(len(e['members']) for e in entries),
+            'identical_sets': sum(r == 'equal' for _, _, r in relations),
+            'strict_subsets': sum(r == 'contained' for _, _, r in relations),
+            'mergeable_pairs': sum(not merge_skips(a, b) for a, b, _ in relations)}
+
+
+def partial_overlaps(entries):
+    result = []
+    for a, b in itertools.combinations(sorted(entries, key=lambda e: e['id']), 2):
+        left, right = ayah_set(a), ayah_set(b)
+        shared = left & right
+        if len(shared) >= 2 and not (left <= right or right <= left):
+            result.append({'left': a['id'], 'right': b['id'],
+                           'shared_ayahs': sorted(shared, key=lambda x: tuple(map(int, x.split(':'))))})
+    return result
+
+
+def cell_ranges(cells):
+    result = []
+    for cell in sorted(cells):
+        if result and result[-1][1] + 1 == cell:
+            result[-1][1] = cell
+        else:
+            result.append([cell, cell])
+    return result
+
+
+def citation(source):
+    return tuple(source[k] for k in ('type', 'ref', 'locator'))
+
+
+def evidence_blocks(member, mapping):
+    def replace(match):
+        labels = match[1].split(',')
+        return ('[' + ','.join(sorted({mapping[s] for s in labels})) + ']'
+                if all(s in mapping for s in labels) else match[0])
+
+    labels = ','.join(sorted({mapping[s] for s in member['diff_source_ids']}))
+    blocks = []
+    for block in member['diff_evidence'].split('\n\n'):
+        tagged = re.match(r'^\[([a-z0-9,-]+)\] ', block)
+        known = tagged and all(s in mapping for s in tagged[1].split(','))
+        block = re.sub(r'\[([a-z0-9,-]+)\]', replace, block)
+        blocks.append(block if known else f'[{labels}] {block}')
+    return blocks
+
+
+def combine_entries(target, contributors, aliases):
+    if len(contributors) == 1:
+        return copy.deepcopy(target)
+    result = copy.deepcopy(target)
+    reserved = {s['id'] for e in contributors for s in e['sources']}
+    sources, identities, maps = {}, {}, {}
+    ordered = [target] + sorted((e for e in contributors if e['id'] != target['id']),
+                                key=lambda e: e['id'])
+    for entry in ordered:
+        mapping = maps[entry['id']] = {}
+        for source in sorted(entry['sources'], key=lambda s: s['id']):
+            identity, original = citation(source), source['id']
+            chosen = identities.get(identity)
+            if chosen is None:
+                chosen = original
+                if chosen in sources:
+                    suffix = hashlib.sha256(encode(identity)).hexdigest()[:12]
+                    chosen = f'{original}-{suffix}'
+                    while chosen in reserved or chosen in sources:
+                        chosen += '-x'
+                sources[chosen] = dict(source, id=chosen)
+                identities[identity] = chosen
+            mapping[original] = chosen
+            if original != chosen:
+                aliases.append({'entry': entry['id'], 'source_id': original,
+                                'target': target['id'], 'alias': chosen,
+                                'citation': list(identity)})
+    result['sources'] = [sources[k] for k in sorted(sources)]
+    for member in result['members']:
+        support = [(e, m) for e in contributors for m in e['members'] if m['ayah'] == member['ayah']]
+        if len(support) == 1 and all(k == v for k, v in maps[target['id']].items()):
+            continue
+        member['ranges'] = cell_ranges(set().union(*(positions(m['ranges']) for _, m in support)))
+        member['source_ids'] = sorted({maps[e['id']][s] for e, m in support for s in m['source_ids']})
+        differing = [(e, m) for e, m in support if 'diff' in m]
+        if differing:
+            member['diff'] = cell_ranges(set().union(*(positions(m['diff']) for _, m in differing)))
+            member['diff_source_ids'] = sorted({maps[e['id']][s] for e, m in differing
+                                                 for s in m['diff_source_ids']})
+            member['diff_evidence'] = '\n\n'.join(sorted({block for e, m in differing
+                                                        for block in evidence_blocks(m, maps[e['id']])}))
+    notes = sorted({e['note'] for e in contributors if 'note' in e})
+    if notes:
+        result['note'] = '\n\n'.join(notes)
+    return result
+
+
+def merge_entries(entries, words=None, *, corpus=None):
+    """Losslessly consolidate compatible equal/contained ayah sets without mutating input.
+
+    Equal sets retain the lexical minimum ID. Maximal sets are the fixpoint of
+    smallest-first containment merging. Collect original contributions once per
+    final target so chains, diamonds and multiple targets cannot lose evidence.
+    """
+    corpus = tanzil.load() if corpus is None else corpus
+    cells = validation_cells(corpus, words)
+    _validate_entries(entries, cells, relationships=False)
+    relations = list(related_entries(entries))
+    merges, skips = [], []
+    for child, target, relation in relations:
+        reasons = merge_skips(child, target)
+        record = {'child': child['id'], 'target': target['id'], 'relation': relation}
+        if reasons:
+            skips.append(dict(record, reasons=reasons))
+        else:
+            merges.append(record)
+    removed = {m['child'] for m in merges}
+    survivors = sorted((e for e in entries if e['id'] not in removed), key=lambda e: e['id'])
+    contributions = {e['id']: [e] for e in survivors}
+    final = {}
+    for child in sorted((e for e in entries if e['id'] in removed),
+                        key=lambda e: (len(e['members']), e['id'])):
+        targets = [e for e in survivors if ayah_set(child) <= ayah_set(e) and not merge_skips(child, e)]
+        final[child['id']] = [e['id'] for e in targets]
+        for target in targets:
+            contributions[target['id']].append(child)
+    aliases = []
+    merged = [combine_entries(e, contributions[e['id']], aliases) for e in survivors]
+    _validate_entries(merged, cells)
+    report = {'schema': 1, 'input_sha256': hashlib.sha256(encode(sorted(entries, key=lambda e: e['id']))).hexdigest(),
+              'policy': {'equal_sets': 'lexical-minimum-id', 'kinds': 'pair/family or continuation/continuation',
+                         'status': 'same-status-only'},
+              'before': overlap_summary(entries), 'after': overlap_summary(merged),
+              'merges': merges, 'removed_to_final': final, 'source_aliases': aliases, 'skips': skips,
+              'partial_overlaps_before': partial_overlaps(entries),
+              'partial_overlaps_after': partial_overlaps(merged)}
+    return merged, report
 
 
 def load_entries(directory, words=None, *, corpus=None):
@@ -128,7 +296,7 @@ def load_entries(directory, words=None, *, corpus=None):
     return _load_entries(directory, validation_cells(corpus, words))
 
 
-def _load_entries(directory, cells):
+def _load_entries(directory, cells, *, relationships=True):
     entries = []
     files = sorted(Path(directory).glob('*.json'))
     if not files:
@@ -139,13 +307,13 @@ def _load_entries(directory, cells):
         rows = json.loads(path.read_text())
         if not isinstance(rows, list):
             raise ValueError('Each entry file must contain an array')
-        _validate_entries(rows, cells)
+        _validate_entries(rows, cells, relationships=False)
         for entry in rows:
             owner_surah = min(int(m['ayah'].split(':')[0]) for m in entry['members'])
             if path.stem != f'{owner_surah:03}':
                 raise ValueError('Store a cross-surah entry once under its lowest surah')
         entries.extend(rows)
-    return _validate_entries(entries, cells)
+    return _validate_entries(entries, cells, relationships=relationships)
 
 
 def encode(value):
@@ -183,15 +351,38 @@ def build(entries, words, version, output, export_output=ROOT / 'export', *, cor
 
 def main():
     parser = argparse.ArgumentParser(description='Validate coordinates against pinned Tanzil text and build app/portable datasets.')
-    parser.add_argument('action', choices=['validate', 'build'])
+    parser.add_argument('action', choices=['validate', 'build', 'merge'])
     parser.add_argument('--words', type=Path, help='Optional full QUL cross-check: private imlaei[-simple].db or its ZIP (not qul.zip)')
     parser.add_argument('--data', type=Path, default=ROOT / 'data')
     parser.add_argument('--version', type=int)
     parser.add_argument('--output', type=Path, default=ROOT / 'dist')
     parser.add_argument('--export-output', type=Path, default=ROOT / 'export')
+    parser.add_argument('--report', type=Path, help='Merge report; default reports/merge-<input-sha256>.json')
     args = parser.parse_args()
     try:
         corpus = tanzil.load()
+        if args.action == 'merge':
+            entries = _load_entries(args.data, validation_cells(corpus, args.words), relationships=False)
+            merged, report = merge_entries(entries, corpus=corpus)
+            report_path = args.report or ROOT / 'reports' / f'merge-{report["input_sha256"]}.json'
+            if report_path.resolve().is_relative_to(args.data.resolve()) or report_path.is_symlink():
+                raise ValueError('Merge report must be outside data and must not be a symlink')
+            report_path.parent.mkdir(parents=True, exist_ok=True)
+            report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+            by_file = {path: [] for path in sorted(args.data.glob('*.json'))}
+            by_id = {entry['id']: entry for entry in merged}
+            for original in entries:
+                if original['id'] not in by_id:
+                    continue
+                entry = by_id[original['id']]
+                owner = min(int(m['ayah'].split(':')[0]) for m in entry['members'])
+                by_file[args.data / f'{owner:03}.json'].append(entry)
+            for path, rows in by_file.items():
+                raw = json.dumps(rows, ensure_ascii=False, indent=2) + '\n'
+                if path.read_text() != raw:
+                    path.write_text(raw)
+            print(json.dumps({'report': str(report_path), 'before': report['before'], 'after': report['after']}))
+            return
         entries = load_entries(args.data, args.words, corpus=corpus)
         if args.action == 'build':
             print(json.dumps(build(entries, None, args.version, args.output,
