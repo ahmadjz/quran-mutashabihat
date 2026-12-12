@@ -1,0 +1,217 @@
+import copy
+import csv
+import hashlib
+import io
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+from jsonschema import Draft202012Validator
+import pytest
+from tools import dataset, tanzil
+
+
+ROOT = Path(__file__).resolve().parents[1]
+COLUMNS = ['entry_id', 'kind', 'surah', 'ayah', 'ayah_text_uthmani',
+           'ayah_text_plain', 'similar_words', 'differing_words', 'sources',
+           'note', 'word_ranges', 'diff_ranges', 'text_source']
+
+
+def rows(path):
+    raw = path.read_bytes()
+    assert raw.startswith(b'\xef\xbb\xbf')
+    reader = csv.DictReader(io.StringIO(raw.decode('utf-8-sig'), newline=''))
+    assert reader.fieldnames == COLUMNS
+    result = list(reader)
+    assert all(None not in row and None not in row.values() for row in result)
+    return result
+
+
+@pytest.fixture(scope='module')
+def release(tmp_path_factory):
+    path = tmp_path_factory.mktemp('release')
+    corpus = tanzil.load()
+    entries = dataset.load_entries(ROOT / 'data')
+    dataset.build(entries, None, 7, path / 'dist', path / 'export')
+    return path, entries, corpus
+
+
+def test_default_validation_and_optional_crosscheck(tmp_path):
+    entries = dataset.load_entries(ROOT / 'data')
+    assert len(entries) == 701
+    result = subprocess.run([sys.executable, str(ROOT / 'tools/dataset.py'), 'validate'],
+                            capture_output=True)
+    assert result.returncode == 0, result.stderr
+    with pytest.raises(ValueError, match='Missing word table'):
+        dataset.validate_entries(entries, tmp_path / 'absent.db')
+
+
+def test_every_entry_and_member_in_both_outputs(release):
+    path, entries, corpus = release
+    app = json.loads((path / 'dist/mutashabihat.json').read_text())
+    portable = json.loads((path / 'export/mutashabihat.json').read_text())
+    schema = json.loads((path / 'export/schema.json').read_text())
+    Draft202012Validator.check_schema(schema)
+    Draft202012Validator(schema).validate(portable)
+    assert portable['schema'] == 'mutashabihat-portable-v1'
+    assert portable['version'] == app['version'] == 7
+    assert portable['tanzil'] == corpus.provenance
+    assert app['entries'] == sorted(entries, key=lambda e: e['id'])
+    assert len(portable['entries']) == 701
+    sheet = {(r['entry_id'], f"{r['surah']}:{r['ayah']}"): r
+             for r in rows(path / 'export/mutashabihat.csv')}
+    assert len(sheet) == sum(len(e['members']) for e in entries) == 2152
+    assert sum('diff' in m for e in entries for m in e['members']) == 1549
+    originals = {e['id']: e for e in entries}
+    for entry in portable['entries']:
+        original = originals[entry['id']]
+        assert {k: v for k, v in entry.items() if k != 'members'} == {
+            k: v for k, v in original.items() if k != 'members'}
+        assert len(entry['members']) == len(original['members'])
+        for member, old in zip(entry['members'], original['members']):
+            assert {k: member[k] for k in old} == old
+            ayah = member['ayah']
+            row = sheet.pop((entry['id'], ayah))
+            assert row['kind'] == entry['kind']
+            assert member['ayah_text_uthmani'] == row['ayah_text_uthmani'] == corpus.uthmani[ayah]
+            assert member['ayah_text_plain'] == row['ayah_text_plain'] == corpus.plain[ayah]
+            for ranges_key, words_key, csv_key in [('ranges', 'passage_words', 'similar_words'),
+                                                   ('diff', 'differing_words', 'differing_words')]:
+                if ranges_key not in old:
+                    assert words_key not in member and row[csv_key] == ''
+                    continue
+                expected = [{'id': f'{ayah}:{w}', 'word': w, 'tokens': list(corpus.cells[ayah][w])}
+                            for lo, hi in old[ranges_key] for w in range(lo, hi + 1)]
+                assert member[words_key] == expected
+                phrase = ' … '.join(' '.join(t for w in range(lo, hi + 1)
+                                             for t in corpus.cells[ayah][w])
+                                    for lo, hi in old[ranges_key])
+                assert row[csv_key] == phrase
+            assert row['word_ranges'] == ';'.join(f'{a}-{b}' for a, b in old['ranges'])
+            assert row['diff_ranges'] == ';'.join(f'{a}-{b}' for a, b in old.get('diff', []))
+            assert row['note'] == entry.get('note', '')
+            support = set(old['source_ids']) | set(old.get('diff_source_ids', []))
+            expected_sources = [s for s in entry['sources'] if s['id'] in support]
+            assert len(row['sources'].split(' | ')) == len(expected_sources)
+            for source in expected_sources:
+                assert source['locator'] in row['sources']
+            assert 'tanzil.net' in row['text_source'] and 'CC BY 3.0' in row['text_source']
+    assert not sheet
+    license_text = (path / 'export/LICENSE-TANZIL.txt').read_text()
+    assert all(p['notice'] in license_text for p in corpus.provenance.values())
+
+
+def test_per_surah_tables_cover_combined_exactly(release):
+    path, entries, _ = release
+    combined = rows(path / 'export/mutashabihat.csv')
+    owners = {e['id']: min(int(m['ayah'].split(':')[0]) for m in e['members']) for e in entries}
+    files = sorted((path / 'export/csv').glob('*.csv'))
+    assert {p.stem for p in files} == {f'{owner:03}' for owner in owners.values()}
+    parts = []
+    for file in files:
+        assert file.stat().st_size < 512_000, f'{file}: {file.stat().st_size} bytes'
+        part = rows(file)
+        assert all(owners[row['entry_id']] == int(file.stem) for row in part)
+        parts.extend(part)
+    key = lambda r: (r['entry_id'], int(r['surah']), int(r['ayah']))
+    assert sorted(parts, key=key) == sorted(combined, key=key)
+
+
+def test_app_bytes_match_legacy_release_6(tmp_path):
+    dataset.build(dataset.load_entries(ROOT / 'data'), None, 6, tmp_path / 'dist', tmp_path / 'export')
+    for name, size, digest in [
+        ('mutashabihat.json', 1525273, '6836705cc0ebeff46ae738e420058268ff8e6c0a18ac51ff955baf34fdcbcc47'),
+        ('version.json', 154, 'd8177ad3d00f9e3fce9b135aac4229ec551cc631e4afb23e555131e61d734d44'),
+    ]:
+        raw = (tmp_path / 'dist' / name).read_bytes()
+        assert len(raw) == size and hashlib.sha256(raw).hexdigest() == digest
+
+
+def test_deterministic_exports_and_no_entry_mutation(release, tmp_path):
+    path, entries, _ = release
+    before = copy.deepcopy(entries)
+    dataset.build(list(reversed(entries)), None, 7, tmp_path / 'dist', tmp_path / 'export')
+    assert entries == before
+    expected = {p.relative_to(path / 'export'): p.read_bytes()
+                for p in (path / 'export').rglob('*') if p.is_file()}
+    actual = {p.relative_to(tmp_path / 'export'): p.read_bytes()
+              for p in (tmp_path / 'export').rglob('*') if p.is_file()}
+    assert actual == expected
+
+
+def test_csv_roundtrip_disjoint_ranges_and_candidates(release, tmp_path):
+    _, entries, _ = release
+    entry = copy.deepcopy(next(e for e in entries if e['id'] == 'burhan-fajr-trial'))
+    entry['note'] = 'عربي، "quoted", comma\nsecond line'
+    entry['members'][0]['ranges'] = [[1, 2], [4, 4]]
+    candidate = copy.deepcopy(entry)
+    candidate.update(id='candidate', status='candidate')
+    dataset.build([candidate, entry], None, 7, tmp_path / 'dist', tmp_path / 'export')
+    result = rows(tmp_path / 'export/mutashabihat.csv')
+    assert len(result) == 2 and all(r['entry_id'] == entry['id'] for r in result)
+    assert all(r['note'] == entry['note'] for r in result)
+    assert result[0]['similar_words'] == 'فَأَمَّا ٱلْإِنسَـٰنُ … مَا'
+    assert result[0]['differing_words'] == 'ٱلْإِنسَـٰنُ'
+    assert result[0]['word_ranges'] == '1-2;4-4'
+    assert result[1]['differing_words'] == result[1]['diff_ranges'] == ''
+    for folder in ('dist', 'export'):
+        assert 'candidate' not in (tmp_path / folder / 'mutashabihat.json').read_text()
+
+
+def test_clean_build_without_qul(release, tmp_path):
+    path, _, _ = release
+    # Copy only public inputs/tools; no sibling Quran checkout, DB or network needed.
+    checkout = tmp_path / 'checkout'
+    for name in ('tools', 'data', 'third_party'):
+        shutil.copytree(ROOT / name, checkout / name, ignore=shutil.ignore_patterns('__pycache__'))
+    shutil.copyfile(ROOT / 'schema.json', checkout / 'schema.json')
+    (checkout / 'export').mkdir()
+    shutil.copyfile(ROOT / 'export/schema.json', checkout / 'export/schema.json')
+    assert not list(checkout.rglob('*.db'))
+    for args in (['validate'], ['build', '--version', '7']):
+        result = subprocess.run([sys.executable, 'tools/dataset.py', *args], cwd=checkout,
+                                capture_output=True)
+        assert result.returncode == 0, result.stderr
+    for p in (path / 'export').rglob('*'):
+        if p.is_file():
+            assert (checkout / 'export' / p.relative_to(path / 'export')).read_bytes() == p.read_bytes()
+
+
+def test_invalid_build_leaves_outputs_untouched(release, tmp_path):
+    _, entries, _ = release
+    invalid = copy.deepcopy(entries[:1])
+    invalid[0]['members'][0]['ranges'] = [[999, 999]]
+    for version, data in [(7, invalid), (None, entries), (True, entries)]:
+        with pytest.raises(ValueError):
+            dataset.build(data, None, version, tmp_path / 'dist', tmp_path / 'export')
+        assert not (tmp_path / 'dist').exists() and not (tmp_path / 'export').exists()
+
+
+def test_app_and_portable_outputs_cannot_overwrite_each_other(release, tmp_path):
+    _, entries, _ = release
+    output = tmp_path / 'same'
+    with pytest.raises(ValueError, match='distinct'):
+        dataset.build(entries, None, 7, output, output)
+    assert not output.exists()
+
+
+def test_oversized_table_reports_without_truncating_or_writing(release, tmp_path):
+    _, entries, _ = release
+    entry = copy.deepcopy(entries[0])
+    entry['note'] = 'x' * 512_000
+    with pytest.raises(ValueError, match='no rows truncated'):
+        dataset.build([entry], None, 7, tmp_path / 'dist', tmp_path / 'export')
+    assert not (tmp_path / 'dist').exists() and not (tmp_path / 'export').exists()
+
+
+def test_rebuild_removes_obsolete_generated_tables(release, tmp_path):
+    _, entries, _ = release
+    output = tmp_path / 'export'
+    (output / 'csv').mkdir(parents=True)
+    (output / 'csv/999.csv').write_text('obsolete')
+    (output / 'csv/README.md').write_text('keep')
+    dataset.build(entries, None, 7, tmp_path / 'dist', output)
+    assert not (output / 'csv/999.csv').exists()
+    assert (output / 'csv/README.md').read_text() == 'keep'

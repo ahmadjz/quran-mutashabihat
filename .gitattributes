@@ -1,0 +1,6 @@
+# Preserve pinned source hashes and deterministic export encodings on checkout.
+third_party/tanzil/*.txt -text
+export/*.json -text
+export/LICENSE-TANZIL.txt -text
+export/**/*.csv -text
+export/*.csv -text

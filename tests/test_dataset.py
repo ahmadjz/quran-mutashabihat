@@ -8,10 +8,9 @@ import sys
 import zipfile
 
 import pytest
-from tools import dataset
+from tools import dataset, tanzil
 
 ROOT = Path(__file__).resolve().parents[1]
-WORDS = ROOT.parent / 'Quran/assets-src/qul-v4/words/imlaei-simple.db'
 
 
 @pytest.fixture
@@ -37,7 +36,7 @@ def entry():
 
 
 def test_cells_and_archive(db, entry, tmp_path):
-    dataset.validate_entries([entry], db)
+    dataset._validate_entries([entry], dataset.read_words(db))
     cells = dataset.read_words(db)
     assert cells['8:15'][1] == 'يا ايها' and 4 not in cells['8:15']
     assert cells['9:1'] == {1: 'اول', 3: 'اخر'}
@@ -66,7 +65,7 @@ def test_cells_and_archive(db, entry, tmp_path):
 def test_invalid_contract(db, entry, change):
     change(entry)
     with pytest.raises(ValueError):
-        dataset.validate_entries([entry], db)
+        dataset._validate_entries([entry], dataset.read_words(db))
 
 
 def test_missing_db_and_cross_file_ids(db, entry, tmp_path):
@@ -79,15 +78,26 @@ def test_missing_db_and_cross_file_ids(db, entry, tmp_path):
                         for ayah in ['9:1', '9:2']]
     (data / '009.json').write_text(json.dumps([other]))
     with pytest.raises(ValueError, match='Duplicate entry id'):
-        dataset.load_entries(data, db)
-    result = subprocess.run([sys.executable, str(ROOT / 'tools/dataset.py'), 'validate'], capture_output=True)
-    assert result.returncode != 0 and b'--words' in result.stderr
+        dataset._load_entries(data, dataset.read_words(db))
+    result = subprocess.run([sys.executable, str(ROOT / 'tools/dataset.py'), 'validate',
+                             '--words', str(tmp_path / 'absent.db')], capture_output=True)
+    assert result.returncode != 0 and b'Missing word table' in result.stderr
+    with pytest.raises(ValueError, match='QUL/Tanzil ayah coverage mismatch'):
+        dataset.validate_entries([entry], db)
+
+
+def test_optional_crosscheck_rejects_changed_cell_ids(db):
+    corpus = tanzil.Corpus({}, {}, dataset.read_words(db), {})
+    assert dataset.validation_cells(corpus, db) == corpus.cells
+    del corpus.cells['9:1'][3]
+    with pytest.raises(ValueError, match='word-cell mismatch: 9:1'):
+        dataset.validation_cells(corpus, db)
 
 
 def test_build_indexes_verified_only_deterministic(db, entry, tmp_path):
     candidate = copy.deepcopy(entry); candidate.update(id='candidate', status='candidate')
-    first = dataset.build([entry, candidate], db, 1, tmp_path / 'a')
-    second = dataset.build([candidate, entry], db, 1, tmp_path / 'b')
+    first = dataset.build([entry, candidate], None, 1, tmp_path / 'a', tmp_path / 'export-a')
+    second = dataset.build([candidate, entry], None, 1, tmp_path / 'b', tmp_path / 'export-b')
     assert first == second
     payload = json.loads((tmp_path / 'a/mutashabihat.json').read_text())
     assert [e['id'] for e in payload['entries']] == ['example']
@@ -100,27 +110,34 @@ def test_build_indexes_verified_only_deterministic(db, entry, tmp_path):
 
 
 def test_seed_semantics_and_highlight_evidence():
-    entries = [e for e in dataset.load_entries(ROOT / 'data', WORDS)
+    entries = [e for e in dataset.load_entries(ROOT / 'data')
                if any(s['id'] == 'owner' for s in e['sources'])]
     assert len(entries) == 7 and all(e['status'] == 'verified' for e in entries)
-    cells = dataset.read_words(WORDS)
+    cells = tanzil.load().cells
     by_id = {e['id']: e for e in entries}
     expected = {
-        'yusuf-guardians': {'12:11': 'وانا له لناصحون', '12:12': 'وانا له لحافظون'},
-        'nahl-witness': {'16:84': 'ويوم نبعث من كل امة شهيدا', '16:89': 'ويوم نبعث في كل امة شهيدا'},
-        'nahl-guidance': {'16:89': 'وهدى ورحمة وبشرى للمسلمين', '16:102': 'وهدى وبشرى للمسلمين'},
-        'nahl-naml-grief': {'16:127': 'ولا تحزن عليهم ولا تك في ضيق مما يمكرون', '27:70': 'ولا تحزن عليهم ولا تكن في ضيق مما يمكرون'},
-        'anfal-believers': {f'8:{a}': 'يا ايها الذين امنوا' for a in [15, 20, 24, 27, 29, 45]},
-        'anfal-prophet': {f'8:{a}': 'يا ايها النبي' for a in [64, 65, 70]},
-        'ma-kasabat-amilat': {**{a: 'ما كسبت' for a in ['2:134','2:141','2:281','2:286','3:25','3:161','14:51']},
-                              **{a: 'ما عملت' for a in ['3:30','16:111','39:70']}},
+        'yusuf-guardians': {'12:11': 'وَإِنَّا لَهُۥ لَنَـٰصِحُونَ', '12:12': 'وَإِنَّا لَهُۥ لَحَـٰفِظُونَ'},
+        'nahl-witness': {'16:84': 'وَيَوْمَ نَبْعَثُ مِن كُلِّ أُمَّةٍ شَهِيدًا',
+                         '16:89': 'وَيَوْمَ نَبْعَثُ فِى كُلِّ أُمَّةٍ شَهِيدًا'},
+        'nahl-guidance': {'16:89': 'وَهُدًى وَرَحْمَةً وَبُشْرَىٰ لِلْمُسْلِمِينَ',
+                          '16:102': 'وَهُدًى وَبُشْرَىٰ لِلْمُسْلِمِينَ'},
+        'nahl-naml-grief': {'16:127': 'وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُ فِى ضَيْقٍ مِّمَّا يَمْكُرُونَ',
+                            '27:70': 'وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُن فِى ضَيْقٍ مِّمَّا يَمْكُرُونَ'},
+        'anfal-believers': {f'8:{a}': 'يَـٰٓأَيُّهَا ٱلَّذِينَ ' +
+                           ('ءَامَنُوا۟' if a in (24, 27) else 'ءَامَنُوٓا۟')
+                           for a in [15, 20, 24, 27, 29, 45]},
+        'anfal-prophet': {f'8:{a}': 'يَـٰٓأَيُّهَا ٱلنَّبِىُّ' for a in [64, 65, 70]},
+        'ma-kasabat-amilat': {**{a: 'مَا كَسَبَتْ' for a in ['2:134','2:141','2:286']},
+                              **{a: 'مَّا كَسَبَتْ' for a in ['2:281','3:25','3:161','14:51']},
+                              **{a: 'مَّا عَمِلَتْ' for a in ['3:30','16:111','39:70']}},
     }
     assert by_id.keys() == expected.keys()
     for ident, phrases in expected.items():
         members = by_id[ident]['members']
         assert {m['ayah'] for m in members} == phrases.keys()
         for member in members:
-            actual = ' '.join(cells[member['ayah']][w] for lo, hi in member['ranges'] for w in range(lo, hi + 1))
+            actual = ' '.join(t for lo, hi in member['ranges'] for w in range(lo, hi + 1)
+                              for t in cells[member['ayah']][w])
             assert actual == phrases[member['ayah']]
             if ident == 'ma-kasabat-amilat':
                 assert member['diff'] == [[member['ranges'][0][1]] * 2]
