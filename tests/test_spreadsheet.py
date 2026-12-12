@@ -13,7 +13,7 @@ from tools import dataset
 
 ROOT = Path(__file__).resolve().parents[1]
 CSV_UTF8_TEXT_WITH_NUMERIC_SURAH_AYAH = (
-    '44,34,76,1,1/2/2/2/3/1/4/1/5/2/6/2/7/2/8/2/9/2/10/2/11/2/12/2/13/2,'
+    '44,34,76,1,1/2/2/2/3/1/4/1/5/2/6/2/7/2/8/2/9/2/10/2/11/2/12/2/13/2/14/2,'
     '1033,false,false,true,false,false,0,false,false,false')
 NS = {'table': 'urn:oasis:names:tc:opendocument:xmlns:table:1.0',
       'text': 'urn:oasis:names:tc:opendocument:xmlns:text:1.0',
@@ -28,6 +28,8 @@ def test_libreoffice_utf8_import_preserves_text_numeric_coordinates_and_no_formu
     if future_import:
         added = {'id': 'spreadsheet-future-verified', 'kind': 'pair', 'status': 'verified',
                  'sources': [{'id': 'future', 'type': 'book', 'ref': 'Future book', 'locator': 'p. 1'}],
+                 'explanations': [{'source_id': 'future', 'ayahs': ['46:1', '114:6'],
+                                   'quote': 'نص، "مقتبس"\nثانٍ', 'summary': 'يحتمل هذا الوجه.'}],
                  'members': [{'ayah': ayah, 'ranges': [[1, 1]], 'source_ids': ['future']}
                              for ayah in ('46:1', '114:6')]}
         candidate = copy.deepcopy(added)
@@ -47,6 +49,7 @@ def test_libreoffice_utf8_import_preserves_text_numeric_coordinates_and_no_formu
     with zipfile.ZipFile(out / 'mutashabihat.ods') as archive:
         xml = ET.fromstring(archive.read('content.xml'))
     actual = []
+    column_count = len(expected[0])
     for row in xml.findall('.//table:table-row', NS):
         cells = []
         for cell in row.findall('table:table-cell', NS):
@@ -54,8 +57,8 @@ def test_libreoffice_utf8_import_preserves_text_numeric_coordinates_and_no_formu
             value_type = cell.get(f'{{{NS["office"]}}}value-type')
             assert cell.get(f'{{{NS["table"]}}}formula') is None
             repeats = int(cell.get(f'{{{NS["table"]}}}number-columns-repeated', '1'))
-            cells.extend([(text, value_type)] * min(repeats, 13 - len(cells)))
-            if len(cells) == 13:
+            cells.extend([(text, value_type)] * min(repeats, column_count - len(cells)))
+            if len(cells) == column_count:
                 break
         actual.append(cells)
     expected_rows = 1 + sum(len(entry['members']) for entry in entries if entry['status'] == 'verified')

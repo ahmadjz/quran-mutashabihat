@@ -220,3 +220,38 @@ def test_cross_file_survivor_keeps_id_and_original_owner_file(tmp_path):
     assert json.loads((data / '003.json').read_text()) == []
     assert [row['id'] for row in json.loads((data / '002.json').read_text())] == ['z-survivor']
     assert [row['id'] for row in dataset.load_entries(data)] == ['z-survivor']
+
+
+def test_explanations_remap_and_deduplicate_on_every_fanout_survivor():
+    child = entry('child', ['2:11', '2:12'])
+    twin = copy.deepcopy(child)
+    twin['id'] = 'twin'
+    first = entry('first', ['2:11', '2:12', '2:13'])
+    second = entry('second', ['2:11', '2:12', '2:14'])
+    explanation = {'source_id': 'book', 'ayahs': ['2:11', '2:12'],
+                   'quote': 'ويحتمل ذلك', 'summary': 'ذكر احتمالاً.'}
+    child['explanations'] = [explanation]
+    twin['explanations'] = [dict(explanation, ayahs=['2:12', '2:11']),
+                            dict(explanation, summary='عرض احتمالاً آخر.')]
+    merged, report = dataset.merge_entries([second, child, first, twin])
+    assert report['removed_to_final']['child'] == ['first', 'second']
+    for target in merged:
+        alias = next(s['id'] for s in target['sources'] if s['locator'] == 'child')
+        assert target['explanations'] == [
+            dict(explanation, source_id=alias),
+            dict(explanation, source_id=alias, summary='عرض احتمالاً آخر.')]
+    assert dataset.merge_entries(merged)[0] == merged
+
+
+@pytest.mark.parametrize('change', [
+    {'source_id': 'unknown'}, {'ayahs': ['2:13']}, {'ayahs': ['2:11', '2:11']},
+    {'quote': '  '}, {'summary': '\n'},
+])
+def test_explanation_requires_book_citation_scope_and_nonblank_text(change):
+    row = entry('test', ['2:11', '2:12', '2:13'])
+    row['sources'].append(dict(row['sources'][0], id='another'))
+    row['members'][2]['source_ids'] = ['another']
+    row['explanations'] = [dict({'source_id': 'book', 'ayahs': ['2:11', '2:12'],
+                                 'quote': 'نص', 'summary': 'ملخص'}, **change)]
+    with pytest.raises(ValueError):
+        dataset.validate_entries([row])

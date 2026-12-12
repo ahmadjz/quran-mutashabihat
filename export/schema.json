@@ -12,7 +12,7 @@
   ],
   "properties": {
     "schema": {
-      "const": "mutashabihat-portable-v1"
+      "const": "mutashabihat-portable-v2"
     },
     "version": {
       "type": "integer",
@@ -214,6 +214,44 @@
         "note": {
           "type": "string",
           "minLength": 1
+        },
+        "explanations": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source_id",
+              "ayahs",
+              "quote",
+              "summary"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$"
+              },
+              "ayahs": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[1-9][0-9]{0,2}:[1-9][0-9]{0,2}$"
+                }
+              },
+              "quote": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "summary": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            }
+          }
         },
         "sources": {
           "type": "array",

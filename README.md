@@ -115,4 +115,4 @@ and do not change the Quran text. The portable JSON embeds the complete notices.
 the first data row's `text_source` cell contains both complete notices; other rows keep the short
 credit. Keep [LICENSE-TANZIL.txt](export/LICENSE-TANZIL.txt) with redistributed CSVs too.
 Source files retain their original notices; [provenance and hashes](third_party/tanzil/README.md)
-are included. Cited books and QUL assets are not relicensed by this project.
+are included. Author quotations have their own rights status and are attributed to the cited edition. Cited books and QUL assets are not relicensed by this project.

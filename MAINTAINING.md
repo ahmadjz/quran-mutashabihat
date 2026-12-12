@@ -131,7 +131,7 @@ For a manual headless conversion after building (use a fresh temporary profile/o
 ```sh
 libreoffice -env:UserInstallation=file:///tmp/mutashabihat-calc-profile \
   --headless \
-  --infilter='Text - txt - csv (StarCalc):44,34,76,1,1/2/2/2/3/1/4/1/5/2/6/2/7/2/8/2/9/2/10/2/11/2/12/2/13/2,1033,false,false,true,false,false,0,false,false,false' \
+  --infilter='Text - txt - csv (StarCalc):44,34,76,1,1/2/2/2/3/1/4/1/5/2/6/2/7/2/8/2/9/2/10/2/11/2/12/2/13/2/14/2,1033,false,false,true,false,false,0,false,false,false' \
   --convert-to ods --outdir /tmp/mutashabihat-calc-proof export/mutashabihat.csv
 ```
 
@@ -139,6 +139,16 @@ These [filter options](https://help.libreoffice.org/latest/en-US/text/shared/gui
 specify comma, double quote, UTF-8, numeric columns 3/4, and text elsewhere. Special-number and
 scientific-notation detection, whitespace trimming, and formula evaluation are disabled.
 README instructions cover interactive Excel, Google Sheets, and LibreOffice imports.
+
+Run the compatibility proof with frozen v9 and the staged explained v10 dist
+directories. The proof checks a download, cache reopen, and schema-1 index equality
+against the unchanged app reader. It fails if either input is missing.
+
+```sh
+cd /path/to/Quran/app
+MUTASHABIHAT_V9_DIST=/absolute/v9/dist MUTASHABIHAT_V10_DIST=/absolute/v10/dist \
+  flutter test ../../quran-mutashabihat/tests/app_explanations_payload_test.dart
+```
 
 ## GitHub release after the closing gate
 

@@ -16,7 +16,7 @@ from tools import dataset, tanzil
 ROOT = Path(__file__).resolve().parents[1]
 COLUMNS = ['entry_id', 'kind', 'surah', 'ayah', 'ayah_text_uthmani',
            'ayah_text_plain', 'similar_words', 'differing_words', 'sources',
-           'note', 'word_ranges', 'diff_ranges', 'text_source']
+           'note', 'word_ranges', 'diff_ranges', 'text_source', 'explanations']
 ATTRIBUTION = ('Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, '
                'CC BY 3.0, unchanged; see LICENSE-TANZIL.txt')
 
@@ -57,7 +57,7 @@ def test_every_entry_and_member_in_both_outputs(release):
     schema = json.loads((path / 'export/schema.json').read_text())
     Draft202012Validator.check_schema(schema)
     Draft202012Validator(schema).validate(portable)
-    assert portable['schema'] == 'mutashabihat-portable-v1'
+    assert portable['schema'] == 'mutashabihat-portable-v2'
     assert portable['version'] == app['version'] == 8
     assert portable['tanzil'] == corpus.provenance
     assert app['entries'] == sorted(entries, key=lambda e: e['id'])
@@ -236,9 +236,11 @@ def test_rebuild_removes_obsolete_generated_tables(release, tmp_path):
     output = tmp_path / 'export'
     (output / 'csv').mkdir(parents=True)
     (output / 'csv/999.csv').write_text('obsolete')
+    (output / 'csv/002-02.csv').write_text('obsolete numbered part')
     (output / 'csv/README.md').write_text('keep')
     dataset.build(entries, None, 8, tmp_path / 'dist', output)
     assert not (output / 'csv/999.csv').exists()
+    assert not (output / 'csv/002-02.csv').exists()
     assert (output / 'csv/README.md').read_text() == 'keep'
 
 
@@ -258,3 +260,53 @@ def test_future_imports_keep_current_export_coverage(tmp_path):
     release = (path, [e for e in current if e['status'] == 'verified'], tanzil.load())
     test_every_entry_and_member_in_both_outputs(release)
     test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release)
+
+
+def test_explanations_export_only_on_covered_rows(release, tmp_path):
+    _, entries, _ = release
+    entry = copy.deepcopy(next(e for e in entries if e['id'] == 'burhan-baqarah-slaughter-conjunction'))
+    entry['explanations'] = [{'source_id': 'milak-2a6656a64a0c', 'ayahs': ['2:49', '7:141'],
+                              'quote': 'نص، "مقتبس"\nثانٍ', 'summary': 'يحتمل هذا الوجه.'}]
+    dataset.build([entry], None, 10, tmp_path / 'dist', tmp_path / 'export')
+    for folder in ('dist', 'export'):
+        payload = json.loads((tmp_path / folder / 'mutashabihat.json').read_text())
+        assert payload['entries'][0]['explanations'] == entry['explanations']
+    covered = {f"{r['surah']}:{r['ayah']}": r['explanations']
+               for r in rows(tmp_path / 'export/mutashabihat.csv')}
+    assert covered['14:6'] == ''
+    for key in ('2:49', '7:141'):
+        assert 'ملخص بالذكاء الاصطناعي' in covered[key]
+        assert '2:49، 7:141' in covered[key]
+        assert entry['explanations'][0]['quote'] in covered[key]
+
+
+def test_numbered_parts_reconstruct_combined_losslessly(release, tmp_path):
+    _, entries, _ = release
+    entry = copy.deepcopy(entries[0])
+    entry['note'] = 'ع' * 130_000
+    dataset.build([entry], None, 10, tmp_path / 'dist', tmp_path / 'export')
+    output = tmp_path / 'export'
+    parts = sorted((output / 'csv').glob('*.csv'))
+    assert len(parts) == len(entry['members'])
+    assert parts[0].stem.endswith('-01')
+    assert parts[1].stem == parts[0].stem[:-2] + '02'
+    assert all(p.stat().st_size < 512_000 for p in parts)
+    combined = rows(output / 'mutashabihat.csv')
+    stitched = [r for p in parts for r in rows(p)]
+    for row in stitched[1:]:
+        assert 'See LICENSE-TANZIL.txt.' in row['text_source']
+        row['text_source'] = ATTRIBUTION
+    assert stitched == combined
+
+
+def test_single_row_at_exact_byte_limit_is_refused(release, tmp_path):
+    _, entries, _ = release
+    entry = copy.deepcopy(entries[0])
+    entry['note'] = 'x' * 260_000
+    output = tmp_path / 'export'
+    dataset.build([entry], None, 10, tmp_path / 'dist', output)
+    largest = max(p.stat().st_size for p in (output / 'csv').glob('*.csv'))
+    entry['note'] += 'x' * (512_000 - largest)
+    with pytest.raises(ValueError, match='no rows truncated'):
+        dataset.build([entry], None, 10, tmp_path / 'dist2', tmp_path / 'export2')
+    assert not (tmp_path / 'export2').exists()

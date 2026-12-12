@@ -122,6 +122,12 @@ def _validate_entries(entries, cells, *, relationships=True):
             if 'diff' in member:
                 if not positions(member['diff']) <= span or not member['diff_evidence'].strip():
                     raise ValueError('Diff requires contained cells and explicit source evidence')
+        books = {s['id'] for s in entry['sources'] if s['type'] == 'book'}
+        for explanation in entry.get('explanations', []):
+            source_id = explanation['source_id']
+            supported = {m['ayah'] for m in entry['members'] if source_id in m['source_ids']}
+            if source_id not in books or not set(explanation['ayahs']) <= supported:
+                raise ValueError(f'Explanation requires a book citation supporting every covered ayah: {source_id}')
     if relationships:
         for a, b, relation in related_entries(entries):
             if not merge_skips(a, b):
@@ -230,6 +236,16 @@ def combine_entries(target, contributors, aliases):
                                 'target': target['id'], 'alias': chosen,
                                 'citation': list(identity)})
     result['sources'] = [sources[k] for k in sorted(sources)]
+    explanations = {}
+    for entry in ordered:
+        for explanation in entry.get('explanations', []):
+            source = maps[entry['id']][explanation['source_id']]
+            ayahs = sorted(explanation['ayahs'], key=lambda ayah: tuple(map(int, ayah.split(':'))))
+            item = dict(explanation, source_id=source, ayahs=ayahs)
+            key = (source, tuple(ayahs), item['quote'], item['summary'])
+            explanations[key] = item
+    if explanations:
+        result['explanations'] = [explanations[key] for key in sorted(explanations)]
     for member in result['members']:
         support = [(e, m) for e in contributors for m in e['members'] if m['ayah'] == member['ayah']]
         if len(support) == 1 and all(k == v for k, v in maps[target['id']].items()):
@@ -334,6 +350,8 @@ def build(entries, words, version, output, export_output=ROOT / 'export', *, cor
     payload = {'schema': 1, 'version': version, 'word_system': 'qul-v4-hafs',
                'entries': shipped, 'by_surah': by_surah, 'by_word': by_word}
     raw = encode(payload)
+    if len(raw) > 10_000_000:
+        raise ValueError(f'App payload exceeds the schema-1 reader limit: {len(raw)} bytes')
     manifest = {'schema': 1, 'version': version, 'url': f'releases/{version}/mutashabihat.json',
                 'sha256': hashlib.sha256(raw).hexdigest(), 'bytes': len(raw)}
     exports = portable.artifacts(shipped, corpus, version)
