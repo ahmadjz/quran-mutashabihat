@@ -136,11 +136,15 @@ def test_seed_semantics_and_highlight_evidence():
         members = by_id[ident]['members']
         assert {m['ayah'] for m in members} == phrases.keys()
         for member in members:
-            actual = ' '.join(t for lo, hi in member['ranges'] for w in range(lo, hi + 1)
+            seed_ranges = member['ranges']
+            if ident == 'ma-kasabat-amilat' and member['ayah'] in ('2:134', '2:141'):
+                assert member['ranges'] == [[1, 15]]
+                seed_ranges = [[6, 7]]
+            actual = ' '.join(t for lo, hi in seed_ranges for w in range(lo, hi + 1)
                               for t in cells[member['ayah']][w])
             assert actual == phrases[member['ayah']]
             if ident == 'ma-kasabat-amilat':
-                assert member['diff'] == [[member['ranges'][0][1]] * 2]
+                assert member['diff'] == [[seed_ranges[0][1]] * 2]
                 assert member['diff_source_ids'] == ['owner'] and 'ما كسبت / ما عملت' in member['diff_evidence']
             else:
                 assert 'diff' not in member

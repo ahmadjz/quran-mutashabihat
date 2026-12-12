@@ -22,7 +22,7 @@ NS = {'table': 'urn:oasis:names:tc:opendocument:xmlns:table:1.0',
 @pytest.mark.skipif(shutil.which('libreoffice') is None,
                     reason='LibreOffice not installed; run the documented import proof separately')
 def test_libreoffice_utf8_import_preserves_text_numeric_coordinates_and_no_formulas(tmp_path):
-    dataset.build(dataset.load_entries(ROOT / 'data'), None, 7,
+    dataset.build(dataset.load_entries(ROOT / 'data'), None, 8,
                   tmp_path / 'dist', tmp_path / 'export')
     source = tmp_path / 'export/mutashabihat.csv'
     expected = list(csv.reader(io.StringIO(source.read_text(encoding='utf-8-sig'), newline='')))
@@ -47,7 +47,7 @@ def test_libreoffice_utf8_import_preserves_text_numeric_coordinates_and_no_formu
             if len(cells) == 13:
                 break
         actual.append(cells)
-    assert len(actual) == len(expected) == 2153
+    assert len(actual) == len(expected) == 1722
     for index, (got, want) in enumerate(zip(actual, expected)):
         assert [text for text, _ in got] == want, index
         if index:

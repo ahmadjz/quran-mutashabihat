@@ -12,6 +12,36 @@ The seven seed entries are the maintainer's examples and are sourced from the ma
 
 An ayah is `surah:ayah`; ranges and optional `diff` use **1-based inclusive app cells** in the `qul-v4-hafs` location system. A multi-token cell such as `يا ايها` or `يا ابانا` counts once. Number-only ayah-circle rows are excluded without renumbering remaining cells. Ranges must be sorted and disjoint; diffs must be contained in ranges and have explicit evidence. Authoring files contain coordinates and citations. Portable exports add verbatim Tanzil text and token selections. Membership ranges supply lookup cells; absent `diff` means no differing-word highlight is claimed.
 
+## Consolidate imports and existing entries
+
+Run `python3 tools/dataset.py merge` before strict validation/build. It structurally validates
+staging data first, then consolidates equal ayah sets and strict subsets. Pair/family entries
+are compatible; continuation only merges with continuation. Mixed-status relationships are
+skipped and reported: candidates never promote or modify verified entries. The strict validator
+rejects remaining mergeable equal/subset relationships; skipped kind/status mismatches are allowed.
+
+Equal sets retain the lexically smallest ID (not import order or an inferred age). Strict subsets
+retire into every compatible maximal superset. Original contributions are collected smallest-first
+at the fixpoint, once per final target, avoiding evidence duplication through diamond chains.
+Survivors keep their IDs and owning files. All marked cells, diffs, full citations, evidence and
+distinct notes survive. See [the field guide](docs/format.md) for aliases and evidence labels.
+
+Every run, including a no-op, writes a report to `reports/merge-<input-sha256>.json` by default;
+`--report reports/<unique-run-name>.json` selects a run-specific path outside `data/`. Commit each
+report and retain earlier reports: they are the public retired-ID to final-target mapping. Reports
+include direct child/target operations, final targets, source aliases, status/kind skips, and
+partial overlaps sharing at least two ayahs before and after consolidation. Partial overlaps
+are not merged. The release-8 migration is [recorded here](reports/merge-release-8.json).
+
+App compatibility proof (from the grey-mushaf `app/` directory, with Flutter on PATH):
+
+```sh
+MUTASHABIHAT_DIST=/absolute/quran-mutashabihat/dist heavy flutter test --concurrency=2 ../../quran-mutashabihat/tests/app_payload_test.dart
+```
+
+This loads the exact generated version-8 manifest and payload through the app repository, checks
+all indexes/cells, rejects a forged index, and proves cached restart with 546 entries.
+
 ## Validate and build
 
 Python 3.11+ on Linux. Install `requirements-dev.txt` in a virtual environment, or use the
@@ -22,7 +52,7 @@ Run commands from the repository root:
 ```sh
 uv run --no-project --with jsonschema python3 tools/dataset.py validate
 uv run --no-project --with pytest --with jsonschema python3 -m pytest -q tests/
-uv run --no-project --with jsonschema python3 tools/dataset.py build --version 7
+uv run --no-project --with jsonschema python3 tools/dataset.py build --version 8
 ```
 
 The build checks both [pinned Tanzil files](third_party/tanzil/README.md) by SHA-256, then validates

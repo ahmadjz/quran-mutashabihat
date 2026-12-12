@@ -1,16 +1,16 @@
 # Quran mutashabihat
 
 Mutashabihat are Quran passages with similar wording that can be confused during memorization.
-This independently curated dataset gives 701 reviewed entries from three classical books and a
+This independently curated dataset gives 546 reviewed entries from three classical books and a
 memorizer, with Quran coordinates, full ayah text, selected words, and precise source citations.
 It is not exhaustive.
 
 ## Download
 
-- **[Download folder](export/)** — version **7** of the portable dataset, usable without QUL.
+- **[Download folder](export/)** — version **8** of the portable dataset, usable without QUL.
 - **[Browse tables by surah](export/csv/)** — small CSV files that open as tables on GitHub.
   An entry is filed under its lowest member surah, so its rows may include other surahs too.
-- **[Combined spreadsheet CSV](export/mutashabihat.csv)** — all 2,152 passage rows. Use GitHub's
+- **[Combined spreadsheet CSV](export/mutashabihat.csv)** — all 1,721 passage rows. Use GitHub's
   **Download raw file** button; the combined file is too large for GitHub's table preview.
 - **[Portable JSON](export/mutashabihat.json)** and its **[schema](export/schema.json)** — full
   ayahs, word IDs, exact selected tokens, citations, and evidence for differing-word claims.
@@ -58,15 +58,17 @@ All entries are `verified`. This means that the cited inclusion and coordinates 
 it does not mean that an independent scholar has endorsed the dataset. The dataset is used by
 [مصحف التثبيت (Thabit Mushaf)](https://mushaf.ahmadjz.tech/app).
 
-| Source | Entries introduced | Total entries citing source |
+| Source | Surviving IDs introduced | Total entries citing source |
 | --- | ---: | ---: |
-| درة التنزيل وغرة التأويل — al-Khatib al-Iskafi | 288 | 288 |
-| البرهان في توجيه متشابه القرآن — al-Karmani | 271 | 459 |
-| ملاك التأويل — Ibn al-Zubayr al-Gharnati | 135 | 393 |
+| درة التنزيل وغرة التأويل — al-Khatib al-Iskafi | 200 | 265 |
+| البرهان في توجيه متشابه القرآن — al-Karmani | 234 | 423 |
+| ملاك التأويل — Ibn al-Zubayr al-Gharnati | 105 | 363 |
 | Memorizer seed entries | 7 | 7 |
 
-The larger totals include a book as an additional source for an existing entry with the same set
-of ayahs: 188 such citations for *al-Burhan* and 258 for *Milak al-Ta'wil*.
+Totals count each entry once per cited book, including citations retained from equal or contained
+entries. Release 8 folds 155 IDs into final targets; see the
+[retired-ID mapping and overlap report](reports/merge-release-8.json). Marked passages, differing
+words, evidence and distinct notes from every contributing entry are retained.
 
 ## Sources and editions
 

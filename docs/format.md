@@ -12,7 +12,7 @@ in several entries, so use `entry_id`, `surah`, and `ayah` together to identify 
 
 | Column | Meaning |
 | --- | --- |
-| `entry_id` | Stable relationship ID, retained when books add supporting citations. |
+| `entry_id` | Relationship ID; retained on the surviving entry, retired when consolidated into another entry (see merge reports). |
 | `kind` | `pair` (two passages), `family` (a larger group), or `continuation`. |
 | `surah` | Surah number as a decimal integer, 1–114. |
 | `ayah` | Ayah number within that surah, as a decimal integer. |
@@ -59,6 +59,14 @@ requires `diff_source_ids` and nonempty `diff_evidence`. Source-ID lists point t
 sources. Every member retains its original fields and gains `ayah_text_uthmani`,
 `ayah_text_plain`, and `passage_words`. A member with `diff` also gains `differing_words`.
 Absence of `diff` means no differing-word claim, not identical wording.
+
+Merge reports in `reports/` publish every retired ID and all final target IDs. Equal ayah sets
+retain the lexically smallest ID; strict subsets retire into every compatible maximal superset.
+Pair and family are compatible; continuation is separate. Only matching statuses merge.
+Word ranges and differing-word cells are unioned without filling gaps; notes and source-labelled
+evidence are deduplicated and joined. Citation identity is `(type, ref, locator)`: distinct
+citations sharing an ID receive deterministic aliases, with all member references and evidence
+labels remapped. CSV citations use book titles or full references, never opaque alias IDs.
 
 Here is a complete example entry; the enclosing release supplies the Tanzil notices:
 

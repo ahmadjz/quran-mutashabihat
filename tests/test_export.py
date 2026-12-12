@@ -36,13 +36,13 @@ def release(tmp_path_factory):
     path = tmp_path_factory.mktemp('release')
     corpus = tanzil.load()
     entries = dataset.load_entries(ROOT / 'data')
-    dataset.build(entries, None, 7, path / 'dist', path / 'export')
+    dataset.build(entries, None, 8, path / 'dist', path / 'export')
     return path, entries, corpus
 
 
 def test_default_validation_and_optional_crosscheck(tmp_path):
     entries = dataset.load_entries(ROOT / 'data')
-    assert len(entries) == 701
+    assert len(entries) == 546
     result = subprocess.run([sys.executable, str(ROOT / 'tools/dataset.py'), 'validate'],
                             capture_output=True)
     assert result.returncode == 0, result.stderr
@@ -58,14 +58,14 @@ def test_every_entry_and_member_in_both_outputs(release):
     Draft202012Validator.check_schema(schema)
     Draft202012Validator(schema).validate(portable)
     assert portable['schema'] == 'mutashabihat-portable-v1'
-    assert portable['version'] == app['version'] == 7
+    assert portable['version'] == app['version'] == 8
     assert portable['tanzil'] == corpus.provenance
     assert app['entries'] == sorted(entries, key=lambda e: e['id'])
-    assert len(portable['entries']) == 701
+    assert len(portable['entries']) == 546
     sheet = {(r['entry_id'], f"{r['surah']}:{r['ayah']}"): r
              for r in rows(path / 'export/mutashabihat.csv')}
-    assert len(sheet) == sum(len(e['members']) for e in entries) == 2152
-    assert sum('diff' in m for e in entries for m in e['members']) == 1549
+    assert len(sheet) == sum(len(e['members']) for e in entries) == 1721
+    assert sum('diff' in m for e in entries for m in e['members']) == 1230
     originals = {e['id']: e for e in entries}
     for entry in portable['entries']:
         original = originals[entry['id']]
@@ -97,6 +97,10 @@ def test_every_entry_and_member_in_both_outputs(release):
             support = set(old['source_ids']) | set(old.get('diff_source_ids', []))
             expected_sources = [s for s in entry['sources'] if s['id'] in support]
             assert len(row['sources'].split(' | ')) == len(expected_sources)
+            for source in expected_sources:
+                if '-' in source['id']:
+                    assert source['ref'] in row['sources']
+                    assert source['id'] not in row['sources']
             for source in expected_sources:
                 assert source['locator'] in row['sources']
             assert 'tanzil.net' in row['text_source'] and 'CC BY 3.0' in row['text_source']
@@ -138,11 +142,11 @@ def test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release):
         assert all(row['text_source'] == ATTRIBUTION for row in parsed[1:]), file
 
 
-def test_app_bytes_match_legacy_release_6(tmp_path):
-    dataset.build(dataset.load_entries(ROOT / 'data'), None, 6, tmp_path / 'dist', tmp_path / 'export')
+def test_app_bytes_match_reviewed_release_8(tmp_path):
+    dataset.build(dataset.load_entries(ROOT / 'data'), None, 8, tmp_path / 'dist', tmp_path / 'export')
     for name, size, digest in [
-        ('mutashabihat.json', 1525273, '6836705cc0ebeff46ae738e420058268ff8e6c0a18ac51ff955baf34fdcbcc47'),
-        ('version.json', 154, 'd8177ad3d00f9e3fce9b135aac4229ec551cc631e4afb23e555131e61d734d44'),
+        ('mutashabihat.json', 1411683, '44ac81e5f331afc94af175ef7366b978cb99c227f283a57815a002ce17677356'),
+        ('version.json', 154, '90a034e6fccffa743505dfca9fbbd95b1b422ae29a73b24d8d076b2b543e798f'),
     ]:
         raw = (tmp_path / 'dist' / name).read_bytes()
         assert len(raw) == size and hashlib.sha256(raw).hexdigest() == digest
@@ -151,7 +155,7 @@ def test_app_bytes_match_legacy_release_6(tmp_path):
 def test_deterministic_exports_and_no_entry_mutation(release, tmp_path):
     path, entries, _ = release
     before = copy.deepcopy(entries)
-    dataset.build(list(reversed(entries)), None, 7, tmp_path / 'dist', tmp_path / 'export')
+    dataset.build(list(reversed(entries)), None, 8, tmp_path / 'dist', tmp_path / 'export')
     assert entries == before
     expected = {p.relative_to(path / 'export'): p.read_bytes()
                 for p in (path / 'export').rglob('*') if p.is_file()}
@@ -167,7 +171,7 @@ def test_csv_roundtrip_disjoint_ranges_and_candidates(release, tmp_path):
     entry['members'][0]['ranges'] = [[1, 2], [4, 4]]
     candidate = copy.deepcopy(entry)
     candidate.update(id='candidate', status='candidate')
-    dataset.build([candidate, entry], None, 7, tmp_path / 'dist', tmp_path / 'export')
+    dataset.build([candidate, entry], None, 8, tmp_path / 'dist', tmp_path / 'export')
     result = rows(tmp_path / 'export/mutashabihat.csv')
     assert len(result) == 2 and all(r['entry_id'] == entry['id'] for r in result)
     assert all(r['note'] == entry['note'] for r in result)
@@ -188,7 +192,7 @@ def test_clean_build_without_qul(release, tmp_path):
     (checkout / 'export').mkdir()
     shutil.copyfile(ROOT / 'export/schema.json', checkout / 'export/schema.json')
     assert not list(checkout.rglob('*.db'))
-    for args in (['validate'], ['build', '--version', '7']):
+    for args in (['validate'], ['build', '--version', '8']):
         result = subprocess.run([sys.executable, 'tools/dataset.py', *args], cwd=checkout,
                                 capture_output=True)
         assert result.returncode == 0, result.stderr
@@ -201,7 +205,7 @@ def test_invalid_build_leaves_outputs_untouched(release, tmp_path):
     _, entries, _ = release
     invalid = copy.deepcopy(entries[:1])
     invalid[0]['members'][0]['ranges'] = [[999, 999]]
-    for version, data in [(7, invalid), (None, entries), (True, entries)]:
+    for version, data in [(8, invalid), (None, entries), (True, entries)]:
         with pytest.raises(ValueError):
             dataset.build(data, None, version, tmp_path / 'dist', tmp_path / 'export')
         assert not (tmp_path / 'dist').exists() and not (tmp_path / 'export').exists()
@@ -211,7 +215,7 @@ def test_app_and_portable_outputs_cannot_overwrite_each_other(release, tmp_path)
     _, entries, _ = release
     output = tmp_path / 'same'
     with pytest.raises(ValueError, match='distinct'):
-        dataset.build(entries, None, 7, output, output)
+        dataset.build(entries, None, 8, output, output)
     assert not output.exists()
 
 
@@ -220,7 +224,7 @@ def test_oversized_table_reports_without_truncating_or_writing(release, tmp_path
     entry = copy.deepcopy(entries[0])
     entry['note'] = 'x' * 512_000
     with pytest.raises(ValueError, match='no rows truncated'):
-        dataset.build([entry], None, 7, tmp_path / 'dist', tmp_path / 'export')
+        dataset.build([entry], None, 8, tmp_path / 'dist', tmp_path / 'export')
     assert not (tmp_path / 'dist').exists() and not (tmp_path / 'export').exists()
 
 
@@ -230,6 +234,6 @@ def test_rebuild_removes_obsolete_generated_tables(release, tmp_path):
     (output / 'csv').mkdir(parents=True)
     (output / 'csv/999.csv').write_text('obsolete')
     (output / 'csv/README.md').write_text('keep')
-    dataset.build(entries, None, 7, tmp_path / 'dist', output)
+    dataset.build(entries, None, 8, tmp_path / 'dist', output)
     assert not (output / 'csv/999.csv').exists()
     assert (output / 'csv/README.md').read_text() == 'keep'
