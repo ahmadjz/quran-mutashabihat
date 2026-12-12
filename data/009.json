@@ -1,86 +1,5 @@
 [
   {
-    "id": "durra-baraah-unguided-people",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 2, pp. 700-703; Shamela 1340 page 685-688"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "9:19",
-        "ranges": [
-          [
-            20,
-            24
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            24,
-            24
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin."
-      },
-      {
-        "ayah": "9:24",
-        "ranges": [
-          [
-            29,
-            33
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            33,
-            33
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin."
-      },
-      {
-        "ayah": "9:37",
-        "ranges": [
-          [
-            27,
-            31
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            31,
-            31
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin."
-      }
-    ]
-  },
-  {
     "id": "durra-baraah-extinguishing-light",
     "kind": "pair",
     "status": "verified",
@@ -1041,6 +960,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 146, item 214; Shamela 3580 page 84"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 236, item 9; Shamela 1419 page 230"
       }
     ],
     "members": [
@@ -1053,7 +978,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1062,9 +988,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
-        "diff_evidence": "p. 146, item 214; Shamela 3580 page 84: The author contrasts qarib mujib with rahim wadud, and the ordering and addition in halim/awwah/munib, relating them to verse endings."
+        "diff_evidence": "[burhan] p. 146, item 214; Shamela 3580 page 84: The author contrasts qarib mujib with rahim wadud, and the ordering and addition in halim/awwah/munib, relating them to verse endings.\n\n[milak] Vol. 1, p. 236 (Shamela 230) expressly contrasts the order of compassionate and forbearing; the additional munib is not singled out for a highlight."
       },
       {
         "ayah": "11:61",
@@ -1097,7 +1024,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1106,9 +1034,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
-        "diff_evidence": "p. 146, item 214; Shamela 3580 page 84: The author contrasts qarib mujib with rahim wadud, and the ordering and addition in halim/awwah/munib, relating them to verse endings."
+        "diff_evidence": "[burhan] p. 146, item 214; Shamela 3580 page 84: The author contrasts qarib mujib with rahim wadud, and the ordering and addition in halim/awwah/munib, relating them to verse endings.\n\n[milak] Vol. 1, p. 236 (Shamela 230) expressly contrasts the order of compassionate and forbearing; the additional munib is not singled out for a highlight."
       },
       {
         "ayah": "11:90",
@@ -1200,6 +1129,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 700-703; Shamela 1340 page 685-688"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -1216,6 +1151,7 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
@@ -1225,9 +1161,10 @@
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
+        "diff_evidence": "[durra] vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin.\n\n[milak] Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
       },
       {
         "ayah": "9:24",
@@ -1238,6 +1175,7 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
@@ -1247,9 +1185,10 @@
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
+        "diff_evidence": "[durra] vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin.\n\n[milak] Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
       },
       {
         "ayah": "9:37",
@@ -1260,6 +1199,7 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
@@ -1269,9 +1209,10 @@
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
+        "diff_evidence": "[durra] vol. 2, pp. 700-703; Shamela 1340 page 685-688: The author contrasts the descriptions zalimin, fasiqin and kafirin.\n\n[milak] Vol. 1, pp. 227-228 (Shamela 221-222) explicitly compares the descriptions wrongdoers, defiantly disobedient people, and disbelievers in four conclusions; the final passage is identified by its preceding disbelief in God and His messenger."
       },
       {
         "ayah": "9:80",
@@ -1397,65 +1338,6 @@
           "milak"
         ],
         "diff_evidence": "Vol. 1, pp. 229-230 (Shamela 223-224) explicitly contrasts knows in the first passage with bears witness in the other three."
-      }
-    ]
-  },
-  {
-    "id": "milak-tawbah-abraham-attributes-order",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 1, p. 236, item 9; Shamela 1419 page 230"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "9:114",
-        "ranges": [
-          [
-            19,
-            22
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            21,
-            22
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, p. 236 (Shamela 230) expressly contrasts the order of compassionate and forbearing; the additional munib is not singled out for a highlight."
-      },
-      {
-        "ayah": "11:75",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            4
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, p. 236 (Shamela 230) expressly contrasts the order of compassionate and forbearing; the additional munib is not singled out for a highlight."
       }
     ]
   }

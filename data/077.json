@@ -1,15 +1,9 @@
 [
   {
-    "id": "durra-mursalat-repeated-woe",
+    "id": "durra-mutaffifin-woe-comparison",
     "kind": "family",
     "status": "verified",
     "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1319-1327; Shamela 1340 page 1304-1312"
-      },
       {
         "id": "burhan",
         "type": "book",
@@ -17,167 +11,18 @@
         "locator": "pp. 244-245, item 547; Shamela 3580 page 182-183"
       },
       {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 498-499, item 1; Shamela 1419 page 492-493"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "77:15",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "77:19",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "77:24",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "77:28",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "77:34",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "77:37",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "77:40",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "77:45",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "77:47",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "77:49",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "durra-mutaffifin-woe-comparison",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1349-1350; Shamela 1340 page 1334-1335"
       },
       {
+        "id": "durra-2d6b7d5e8df4",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1319-1327; Shamela 1340 page 1304-1312"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -194,7 +39,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-2d6b7d5e8df4",
           "milak"
         ]
       },
@@ -207,7 +54,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-2d6b7d5e8df4",
           "milak"
         ]
       },
@@ -220,7 +69,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-2d6b7d5e8df4",
           "milak"
         ]
       },
@@ -233,7 +84,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-2d6b7d5e8df4",
           "milak"
         ]
       },
@@ -246,7 +99,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-2d6b7d5e8df4",
           "milak"
         ]
       },
@@ -259,7 +114,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-2d6b7d5e8df4",
           "milak"
         ]
       },
@@ -272,7 +129,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-2d6b7d5e8df4",
           "milak"
         ]
       },
@@ -285,7 +144,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-2d6b7d5e8df4",
           "milak"
         ]
       },
@@ -298,7 +159,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-2d6b7d5e8df4",
           "milak"
         ]
       },
@@ -311,7 +174,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-2d6b7d5e8df4",
           "milak"
         ]
       },

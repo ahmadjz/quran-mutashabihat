@@ -1,88 +1,5 @@
 [
   {
-    "id": "durra-mutaffifin-inscribed-book",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1341-1348; Shamela 1340 page 1326-1333"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "83:9",
-        "ranges": [
-          [
-            1,
-            2
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ]
-      },
-      {
-        "ayah": "83:10",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            1,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 1341 (Shamela 1340 page 1326): the author explicitly contrasts the clauses following kitabun marqum: woe to the deniers and witness by those brought near."
-      },
-      {
-        "ayah": "83:20",
-        "ranges": [
-          [
-            1,
-            2
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ]
-      },
-      {
-        "ayah": "83:21",
-        "ranges": [
-          [
-            1,
-            2
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            1,
-            2
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 1341 (Shamela 1340 page 1326): the author explicitly contrasts the clauses following kitabun marqum: woe to the deniers and witness by those brought near."
-      }
-    ]
-  },
-  {
     "id": "burhan-mutaffifin-inscribed-records",
     "kind": "family",
     "status": "verified",
@@ -92,6 +9,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 247, item 554 (printed 544); Shamela 3580 page 185"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1341-1348; Shamela 1340 page 1326-1333"
       }
     ],
     "members": [
@@ -152,7 +75,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ]
       },
       {
@@ -164,7 +88,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
         "diff": [
           [
@@ -173,9 +98,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "P. 247 (Shamela 3580 page 185): The author contrasts the records of the wicked and righteous, their locations, and the two expressly named conclusions."
+        "diff_evidence": "[burhan] P. 247 (Shamela 3580 page 185): The author contrasts the records of the wicked and righteous, their locations, and the two expressly named conclusions.\n\n[durra] Vol. 1, p. 1341 (Shamela 1340 page 1326): the author explicitly contrasts the clauses following kitabun marqum: woe to the deniers and witness by those brought near."
       },
       {
         "ayah": "83:18",
@@ -234,7 +160,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ]
       },
       {
@@ -246,7 +173,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
         "diff": [
           [
@@ -255,9 +183,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "P. 247 (Shamela 3580 page 185): The author contrasts the records of the wicked and righteous, their locations, and the two expressly named conclusions."
+        "diff_evidence": "[burhan] P. 247 (Shamela 3580 page 185): The author contrasts the records of the wicked and righteous, their locations, and the two expressly named conclusions.\n\n[durra] Vol. 1, p. 1341 (Shamela 1340 page 1326): the author explicitly contrasts the clauses following kitabun marqum: woe to the deniers and witness by those brought near."
       }
     ],
     "note": "The item is printed as 544 between 553 and 555. The full two quoted sequences are retained, so this is larger than the existing Durra inscribed-book group."

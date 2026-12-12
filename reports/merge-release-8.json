@@ -1,0 +1,3138 @@
+{
+  "schema": 1,
+  "input_sha256": "ac891f29346ac7b92f2ff42457a65a16106a113a4350099d2656a3d20891a26a",
+  "policy": {
+    "equal_sets": "lexical-minimum-id",
+    "kinds": "pair/family or continuation/continuation",
+    "status": "same-status-only"
+  },
+  "before": {
+    "entries": 701,
+    "members": 2152,
+    "identical_sets": 0,
+    "strict_subsets": 184,
+    "mergeable_pairs": 184
+  },
+  "after": {
+    "entries": 546,
+    "members": 1721,
+    "identical_sets": 0,
+    "strict_subsets": 0,
+    "mergeable_pairs": 0
+  },
+  "merges": [
+    {
+      "child": "milak-ahzab-divine-practice-endings",
+      "target": "burhan-ahzab-divine-precedent",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-alaq-created",
+      "target": "burhan-ala-name-and-creation",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-play-and-diversion",
+      "target": "burhan-anam-play-and-diversion",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-fatir-successors-earth",
+      "target": "burhan-anam-successors-earth",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-travel-and-look",
+      "target": "burhan-anam-travel-and-look",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anbiya-divided-affair",
+      "target": "burhan-anbiya-community-divided",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anbiya-one-community",
+      "target": "burhan-anbiya-community-divided",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anfal-striving-order",
+      "target": "burhan-anfal-striving-progressive-omission",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-ankabut-cannot-escape",
+      "target": "burhan-ankabut-cannot-escape",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-ankabut-earth-revived",
+      "target": "burhan-ankabut-earth-after-death",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-ankabut-lot-interrogative",
+      "target": "burhan-araf-lot-questions",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-lot-rebuke",
+      "target": "burhan-ankabut-lot-interrogative",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-ankabut-parents-counsel",
+      "target": "durra-ankabut-parents-counsel",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-ankabut-parents-pressure",
+      "target": "durra-ankabut-parents-counsel",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-ankabut-provision-expanded",
+      "target": "durra-ankabut-provision-expanded",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-ankabut-witness-order",
+      "target": "burhan-isra-witness-order",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-nahl-accountability",
+      "target": "burhan-araf-appointed-term",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-benefit-harm-order",
+      "target": "burhan-araf-benefit-harm-order",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-yunus-harm-benefit",
+      "target": "burhan-araf-benefit-harm-order",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-yunus-harm-benefit-order",
+      "target": "burhan-araf-benefit-harm-order",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-chiefs-response",
+      "target": "burhan-araf-chiefs-response",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-araf-chiefs-disbelief",
+      "target": "burhan-araf-chiefs-response",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-araf-expulsion-magic",
+      "target": "durra-araf-expulsion-by-magic",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-araf-granted-respite",
+      "target": "durra-araf-iblis-respite",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-araf-granted-respite",
+      "target": "milak-araf-iblis-respite",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-araf-iblis-address",
+      "target": "durra-araf-iblis-refusal",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-lot-indecency",
+      "target": "burhan-araf-lot-questions",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-lot-rebuke",
+      "target": "burhan-araf-lot-questions",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-araf-lot-indecency",
+      "target": "burhan-araf-lot-questions",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-message-number",
+      "target": "burhan-araf-messages-delivered",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-sincere-adviser",
+      "target": "burhan-araf-messages-delivered",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-sending-noah",
+      "target": "burhan-araf-messenger-speech",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-dwelling-number",
+      "target": "burhan-araf-quake-cry-dwellings",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-hud-seized-by-cry",
+      "target": "burhan-araf-quake-cry-dwellings",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-araf-lot-rain",
+      "target": "burhan-araf-rain-conclusions",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-araf-request-respite",
+      "target": "durra-araf-iblis-respite",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-araf-request-respite",
+      "target": "milak-araf-iblis-respite",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-crucifixion-conjunction",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-first-to-throw",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-lord-moses-aaron",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-pharaoh-belief-rebuke",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-pharaoh-threat",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baqarah-fathers-found",
+      "target": "burhan-baqarah-fathers-found",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baqarah-fathers-understanding",
+      "target": "burhan-baqarah-fathers-found",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-baqarah-following-guidance",
+      "target": "milak-baqarah-descent-enmity",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-baqarah-forgiving-lord",
+      "target": "durra-baqarah-dedicated-offering",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-baqarah-forgiving-lord",
+      "target": "durra-baqarah-necessity-forgiveness",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-maidah-punishment-forgiveness",
+      "target": "burhan-baqarah-forgiving-punishing-order",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baqarah-following-desires",
+      "target": "burhan-baqarah-knowledge-received",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-baqarah-opening-letters",
+      "target": "milak-baqarah-opening-letters",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baqarah-intercession-ransom",
+      "target": "burhan-baqarah-reminder-and-day-repeated",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baqarah-slaughter-conjunction",
+      "target": "burhan-baqarah-slaughter-conjunction",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-baqarah-rescue-killing",
+      "target": "burhan-baqarah-slaughter-conjunction",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-baqarah-surah-challenge",
+      "target": "burhan-yunus-challenge-helpers",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-baqarah-surah-challenge",
+      "target": "milak-baqarah-challenge-surahs-witnesses",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baqarah-changed-command",
+      "target": "burhan-baqarah-village-and-changed-command",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baqarah-village-commands",
+      "target": "burhan-baqarah-village-and-changed-command",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-falaq-qualified-evils",
+      "target": "burhan-falaq-four-evils",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-fath-knowing-mighty",
+      "target": "burhan-fath-knowing-mighty",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-fussilat-arrival-particle",
+      "target": "durra-fussilat-arrival-emphasis",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-ghafir-hour-coming",
+      "target": "durra-mumin-hour-coming",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-hadid-glorification",
+      "target": "burhan-hadid-glorification-forms",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-hajj-false-deities",
+      "target": "burhan-hajj-emphatic-pronouns",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-hajj-rich-praiseworthy",
+      "target": "burhan-hajj-emphatic-pronouns",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-hajj-prostration",
+      "target": "burhan-rad-prostration-relatives",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-hajj-religious-groups",
+      "target": "durra-baqarah-religious-groups",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-hijr-signs-number",
+      "target": "burhan-hijr-signs-number",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-hud-command-conjunction",
+      "target": "durra-hud-when-command-came",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-hud-mercy-order",
+      "target": "burhan-hud-mercy-provision-order",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-tawbah-abraham-attributes-order",
+      "target": "burhan-hud-verse-endings",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-jumuah-wishing-death",
+      "target": "durra-baqarah-wishing-death",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-luqman-appointed-term",
+      "target": "durra-luqman-appointed-term",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-mutaffifin-inscribed-book",
+      "target": "burhan-mutaffifin-inscribed-records",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-nahl-old-age",
+      "target": "burhan-nahl-after-insertion",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-zumar-evils-earned-done",
+      "target": "burhan-nahl-deeds-earned",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-nahl-deeds-consequences",
+      "target": "burhan-nahl-deeds-earned",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-zumar-evils-earned-done",
+      "target": "burhan-nahl-deeds-earned",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-nahl-hearing-understanding-reflection",
+      "target": "burhan-nahl-seven-signs",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-nahl-signs-reflection",
+      "target": "burhan-nahl-seven-signs",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-naml-staff-and-reassurance",
+      "target": "durra-naml-moses-reassurance",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-naml-staff-and-reassurance",
+      "target": "durra-taha-moses-fire-call",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-naml-staff-and-reassurance",
+      "target": "milak-naml-moses-reassurance",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-nisa-chastity",
+      "target": "burhan-nisa-chastity-companions",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-nisa-great-success-conjunction",
+      "target": "durra-maidah-gardens-success",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-nisa-great-success-conjunction",
+      "target": "milak-nisa-gardens-reward",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-nisa-heavens-earth",
+      "target": "burhan-nisa-heavens-earth-relative",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-qasas-pharaoh-liar",
+      "target": "burhan-qasas-pharaoh-ascent",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-rad-prostration",
+      "target": "burhan-rad-prostration-relatives",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-who-more-unjust",
+      "target": "burhan-saff-invented-lie",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-wrongdoers-criminals",
+      "target": "burhan-saff-invented-lie",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-saff-invented-lie",
+      "target": "burhan-saff-invented-lie",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-anam-invented-lie",
+      "target": "burhan-saff-invented-lie",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-saffat-child-qualities",
+      "target": "burhan-saffat-promised-boy",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-saffat-watch-pronoun",
+      "target": "durra-saffat-watch-them",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-sajdah-day-measure",
+      "target": "durra-sajdah-day-measure",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-denied-truth",
+      "target": "burhan-shuara-denial-and-seeing",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-anam-seeing-conjunction",
+      "target": "burhan-shuara-denial-and-seeing",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-shuara-divine-actions-emphasis",
+      "target": "burhan-shuara-divine-actions-emphasis",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-taha-aaron-helper",
+      "target": "durra-taha-moses-commission",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-taha-arrival-at-fire",
+      "target": "durra-taha-moses-fire-call",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-taha-fear-of-killing",
+      "target": "durra-taha-moses-commission",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-taha-moses-fire",
+      "target": "durra-taha-moses-fire-call",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-taha-tongue",
+      "target": "durra-taha-moses-commission",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-taha-two-messengers",
+      "target": "milak-taha-two-messengers",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-takathur-repeated-warning",
+      "target": "burhan-takathur-three-rebukes",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anfal-striving-order",
+      "target": "burhan-tawbah-striving-order",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-tur-patience-command",
+      "target": "milak-sad-patience-instructions",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-yunus-surah-challenge-number",
+      "target": "burhan-yunus-challenge-helpers",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-baqarah-challenge-surahs-witnesses",
+      "target": "burhan-yunus-challenge-helpers",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-yunus-commanded-faith",
+      "target": "burhan-yunus-commanded-believers-muslims",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-yunus-heavens-ma-man",
+      "target": "burhan-yunus-heavens-earth-relatives",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-yunus-heavens-repeated-ma",
+      "target": "burhan-yunus-heavens-earth-relatives",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-mumin-most-people-ungrateful",
+      "target": "burhan-yunus-most-ungrateful",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-noah-rescue",
+      "target": "burhan-yunus-noah-rescue-and-parallels",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-yunus-surah-challenge-number",
+      "target": "milak-baqarah-challenge-surahs-witnesses",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-sealed-hearts",
+      "target": "burhan-yunus-would-not-believe",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-yusuf-abode-hereafter",
+      "target": "durra-yusuf-abode-hereafter",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-yusuf-messengers-before",
+      "target": "durra-yusuf-messengers-before",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-yusuf-messengers-before",
+      "target": "milak-yusuf-messengers-before",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-yusuf-travel-conjunction",
+      "target": "durra-yusuf-travel-conjunction",
+      "relation": "contained"
+    },
+    {
+      "child": "burhan-zumar-best-deeds",
+      "target": "durra-zumar-best-deeds-relative",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-al-imran-pharaoh-divine-name",
+      "target": "durra-al-imran-pharaoh-signs",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-al-imran-pharaoh-repetition",
+      "target": "durra-al-imran-pharaoh-signs",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-knowing-strayers",
+      "target": "milak-anam-knowing-strayers",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-anam-seeing-conjunction",
+      "target": "durra-anam-seeing-conjunction",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-wrongdoers-criminals",
+      "target": "durra-anam-who-more-unjust",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-who-more-unjust",
+      "target": "durra-saff-invented-lie",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-who-more-unjust",
+      "target": "milak-anam-invented-lie",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-wrongdoers-criminals",
+      "target": "durra-saff-invented-lie",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-anam-wrongdoers-criminals",
+      "target": "milak-anam-invented-lie",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-ankabut-praise-understanding",
+      "target": "milak-ankabut-confession-conclusions",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-crucifixion-conjunction",
+      "target": "durra-araf-pharaoh-threat",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-hud-seized-by-cry",
+      "target": "durra-araf-dwelling-number",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-hijr-curse-possession",
+      "target": "durra-araf-iblis-refusal",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-araf-iblis-refusal",
+      "target": "durra-araf-iblis-refusal",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-iblis-respite",
+      "target": "milak-araf-iblis-respite",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-lot-expulsion",
+      "target": "durra-araf-lot-peoples-answers",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-lot-indecency",
+      "target": "milak-araf-lot-indecency",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-lot-wife",
+      "target": "milak-araf-lot-wife",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-noah-warning",
+      "target": "milak-araf-noah-mission-warning",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-pharaoh-belief-rebuke",
+      "target": "durra-araf-pharaoh-threat",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-sending-noah",
+      "target": "milak-araf-noah-mission-warning",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-sending-winds",
+      "target": "milak-araf-winds-rain-revival",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-sorcerers-arrival",
+      "target": "durra-araf-sorcerers-gathering",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-sorcerers-arrival",
+      "target": "milak-araf-sorcerers-gathering",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-araf-sorcerers-gathering",
+      "target": "milak-araf-sorcerers-gathering",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baqarah-concealment-warning",
+      "target": "milak-baqarah-concealment-recompense",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baqarah-necessity-forgiveness",
+      "target": "durra-baqarah-dedicated-offering",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-baqarah-humiliation-poverty",
+      "target": "durra-baqarah-killing-prophets",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baqarah-repeated-nation",
+      "target": "ma-kasabat-amilat",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-baraah-unguided-people",
+      "target": "milak-tawbah-unguided-people",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-zumar-opened-gates",
+      "target": "durra-fussilat-arrival-emphasis",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-hud-moses-authority",
+      "target": "milak-hud-moses-authority",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-insan-circulating",
+      "target": "milak-insan-circulation-and-vessels",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-jathiyah-signs-endings",
+      "target": "milak-jathiyah-signs-endings",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-maarij-testimonies",
+      "target": "milak-muminun-believers-qualities",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-maidah-gardens-success",
+      "target": "milak-nisa-gardens-reward",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-muddaththir-choosing-remembrance",
+      "target": "milak-muddaththir-reminder-and-choice",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-mulk-two-threats",
+      "target": "milak-mulk-threats-order",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-mursalat-repeated-woe",
+      "target": "durra-mutaffifin-woe-comparison",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-naml-moses-reassurance",
+      "target": "durra-naml-moses-reassurance",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-nas-repeated-people",
+      "target": "durra-nas-repeated-people",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-nisa-heavens-earth",
+      "target": "milak-nisa-heavens-earth-endings",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-qaf-sunset",
+      "target": "milak-taha-patience-praise",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-qamar-ad-warning",
+      "target": "milak-qamar-repeated-warning",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-rum-earlier-nations",
+      "target": "durra-yusuf-travel-conjunction",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-saba-heavens-earth-order",
+      "target": "milak-yunus-earth-heaven-order",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-sad-denying-nations",
+      "target": "milak-sad-denying-nations-order",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-anam-invented-lie",
+      "target": "durra-saff-invented-lie",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-shura-resolute-affairs",
+      "target": "milak-al-imran-resolute-affairs",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-taha-former-generations",
+      "target": "milak-anam-earlier-generations",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-tur-unseen-continuations",
+      "target": "durra-tur-repeated-challenges",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-furqan-deities-besides-him",
+      "target": "durra-yasin-gods-besides-allah",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-yunus-harm-benefit",
+      "target": "milak-yunus-harm-benefit-order",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-yusuf-messengers-before",
+      "target": "durra-yusuf-messengers-before",
+      "relation": "contained"
+    },
+    {
+      "child": "durra-zumar-evils-earned-done",
+      "target": "milak-zumar-evils-earned-done",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-zumar-revealed-to-upon",
+      "target": "durra-zumar-revealed-to-upon",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-al-imran-messenger-from-them",
+      "target": "milak-baqarah-teaching-purification",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-hijr-book-quran",
+      "target": "milak-baqarah-opening-letters",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-rad-book-quran",
+      "target": "milak-baqarah-opening-letters",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-rad-opening-letters",
+      "target": "milak-baqarah-opening-letters",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-fatihah-praise-openings",
+      "target": "milak-fatihah-praise-conclusions",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-fatihah-praise-openings",
+      "target": "milak-fatihah-praise-order",
+      "relation": "contained"
+    },
+    {
+      "child": "milak-hijr-book-quran",
+      "target": "milak-rad-book-quran",
+      "relation": "contained"
+    }
+  ],
+  "removed_to_final": {
+    "burhan-ankabut-parents-pressure": [
+      "durra-ankabut-parents-counsel"
+    ],
+    "burhan-ankabut-witness-order": [
+      "burhan-isra-witness-order"
+    ],
+    "burhan-araf-expulsion-magic": [
+      "durra-araf-expulsion-by-magic"
+    ],
+    "burhan-baqarah-following-guidance": [
+      "milak-baqarah-descent-enmity"
+    ],
+    "burhan-baqarah-forgiving-lord": [
+      "durra-baqarah-dedicated-offering"
+    ],
+    "burhan-baqarah-surah-challenge": [
+      "burhan-yunus-challenge-helpers"
+    ],
+    "burhan-fussilat-arrival-particle": [
+      "durra-fussilat-arrival-emphasis"
+    ],
+    "burhan-ghafir-hour-coming": [
+      "durra-mumin-hour-coming"
+    ],
+    "burhan-hajj-prostration": [
+      "burhan-rad-prostration-relatives"
+    ],
+    "burhan-hajj-religious-groups": [
+      "durra-baqarah-religious-groups"
+    ],
+    "burhan-jumuah-wishing-death": [
+      "durra-baqarah-wishing-death"
+    ],
+    "burhan-luqman-appointed-term": [
+      "durra-luqman-appointed-term"
+    ],
+    "burhan-naml-staff-and-reassurance": [
+      "durra-naml-moses-reassurance",
+      "durra-taha-moses-fire-call"
+    ],
+    "burhan-nisa-great-success-conjunction": [
+      "milak-nisa-gardens-reward"
+    ],
+    "burhan-qasas-pharaoh-liar": [
+      "burhan-qasas-pharaoh-ascent"
+    ],
+    "burhan-saffat-watch-pronoun": [
+      "durra-saffat-watch-them"
+    ],
+    "burhan-sajdah-day-measure": [
+      "durra-sajdah-day-measure"
+    ],
+    "burhan-taha-fear-of-killing": [
+      "durra-taha-moses-commission"
+    ],
+    "burhan-taha-two-messengers": [
+      "milak-taha-two-messengers"
+    ],
+    "burhan-tur-patience-command": [
+      "milak-sad-patience-instructions"
+    ],
+    "burhan-yunus-surah-challenge-number": [
+      "burhan-yunus-challenge-helpers"
+    ],
+    "burhan-yusuf-abode-hereafter": [
+      "durra-yusuf-abode-hereafter"
+    ],
+    "burhan-yusuf-messengers-before": [
+      "durra-yusuf-messengers-before"
+    ],
+    "burhan-zumar-best-deeds": [
+      "durra-zumar-best-deeds-relative"
+    ],
+    "durra-al-imran-pharaoh-divine-name": [
+      "durra-al-imran-pharaoh-signs"
+    ],
+    "durra-al-imran-pharaoh-repetition": [
+      "durra-al-imran-pharaoh-signs"
+    ],
+    "durra-alaq-created": [
+      "burhan-ala-name-and-creation"
+    ],
+    "durra-anam-denied-truth": [
+      "burhan-shuara-denial-and-seeing"
+    ],
+    "durra-anam-knowing-strayers": [
+      "milak-anam-knowing-strayers"
+    ],
+    "durra-anam-wrongdoers-criminals": [
+      "burhan-saff-invented-lie"
+    ],
+    "durra-anbiya-divided-affair": [
+      "burhan-anbiya-community-divided"
+    ],
+    "durra-anbiya-one-community": [
+      "burhan-anbiya-community-divided"
+    ],
+    "durra-anfal-striving-order": [
+      "burhan-anfal-striving-progressive-omission",
+      "burhan-tawbah-striving-order"
+    ],
+    "durra-ankabut-cannot-escape": [
+      "burhan-ankabut-cannot-escape"
+    ],
+    "durra-ankabut-praise-understanding": [
+      "milak-ankabut-confession-conclusions"
+    ],
+    "durra-araf-benefit-harm-order": [
+      "burhan-araf-benefit-harm-order"
+    ],
+    "durra-araf-first-to-throw": [
+      "burhan-araf-sorcerers-narrative-endings"
+    ],
+    "durra-araf-lot-expulsion": [
+      "durra-araf-lot-peoples-answers"
+    ],
+    "durra-araf-lot-indecency": [
+      "burhan-araf-lot-questions"
+    ],
+    "durra-araf-lot-rebuke": [
+      "burhan-araf-lot-questions"
+    ],
+    "durra-araf-lot-wife": [
+      "milak-araf-lot-wife"
+    ],
+    "durra-araf-message-number": [
+      "burhan-araf-messages-delivered"
+    ],
+    "durra-araf-noah-rescue": [
+      "burhan-yunus-noah-rescue-and-parallels"
+    ],
+    "durra-araf-sealed-hearts": [
+      "burhan-yunus-would-not-believe"
+    ],
+    "durra-araf-sincere-adviser": [
+      "burhan-araf-messages-delivered"
+    ],
+    "durra-araf-sorcerers-arrival": [
+      "milak-araf-sorcerers-gathering"
+    ],
+    "durra-baqarah-changed-command": [
+      "burhan-baqarah-village-and-changed-command"
+    ],
+    "durra-baqarah-concealment-warning": [
+      "milak-baqarah-concealment-recompense"
+    ],
+    "durra-baqarah-fathers-found": [
+      "burhan-baqarah-fathers-found"
+    ],
+    "durra-baqarah-fathers-understanding": [
+      "burhan-baqarah-fathers-found"
+    ],
+    "durra-baqarah-intercession-ransom": [
+      "burhan-baqarah-reminder-and-day-repeated"
+    ],
+    "durra-baqarah-repeated-nation": [
+      "ma-kasabat-amilat"
+    ],
+    "durra-baqarah-slaughter-conjunction": [
+      "burhan-baqarah-slaughter-conjunction"
+    ],
+    "durra-baqarah-village-commands": [
+      "burhan-baqarah-village-and-changed-command"
+    ],
+    "durra-fath-knowing-mighty": [
+      "burhan-fath-knowing-mighty"
+    ],
+    "durra-fatir-successors-earth": [
+      "burhan-anam-successors-earth"
+    ],
+    "durra-hajj-false-deities": [
+      "burhan-hajj-emphatic-pronouns"
+    ],
+    "durra-hajj-rich-praiseworthy": [
+      "burhan-hajj-emphatic-pronouns"
+    ],
+    "durra-hijr-curse-possession": [
+      "durra-araf-iblis-refusal"
+    ],
+    "durra-hijr-signs-number": [
+      "burhan-hijr-signs-number"
+    ],
+    "durra-hud-mercy-order": [
+      "burhan-hud-mercy-provision-order"
+    ],
+    "durra-hud-seized-by-cry": [
+      "burhan-araf-quake-cry-dwellings"
+    ],
+    "durra-insan-circulating": [
+      "milak-insan-circulation-and-vessels"
+    ],
+    "durra-muddaththir-choosing-remembrance": [
+      "milak-muddaththir-reminder-and-choice"
+    ],
+    "durra-mulk-two-threats": [
+      "milak-mulk-threats-order"
+    ],
+    "durra-mumin-most-people-ungrateful": [
+      "burhan-yunus-most-ungrateful"
+    ],
+    "durra-nahl-accountability": [
+      "burhan-araf-appointed-term"
+    ],
+    "durra-nahl-old-age": [
+      "burhan-nahl-after-insertion"
+    ],
+    "durra-nisa-heavens-earth": [
+      "burhan-nisa-heavens-earth-relative",
+      "milak-nisa-heavens-earth-endings"
+    ],
+    "durra-qaf-sunset": [
+      "milak-taha-patience-praise"
+    ],
+    "durra-qamar-ad-warning": [
+      "milak-qamar-repeated-warning"
+    ],
+    "durra-shura-resolute-affairs": [
+      "milak-al-imran-resolute-affairs"
+    ],
+    "durra-taha-former-generations": [
+      "milak-anam-earlier-generations"
+    ],
+    "durra-takathur-repeated-warning": [
+      "burhan-takathur-three-rebukes"
+    ],
+    "durra-yunus-commanded-faith": [
+      "burhan-yunus-commanded-believers-muslims"
+    ],
+    "durra-yunus-harm-benefit": [
+      "burhan-araf-benefit-harm-order"
+    ],
+    "durra-yunus-heavens-ma-man": [
+      "burhan-yunus-heavens-earth-relatives"
+    ],
+    "durra-yunus-heavens-repeated-ma": [
+      "burhan-yunus-heavens-earth-relatives"
+    ],
+    "durra-zumar-evils-earned-done": [
+      "burhan-nahl-deeds-earned"
+    ],
+    "durra-zumar-opened-gates": [
+      "durra-fussilat-arrival-emphasis"
+    ],
+    "milak-ahzab-divine-practice-endings": [
+      "burhan-ahzab-divine-precedent"
+    ],
+    "milak-al-imran-messenger-from-them": [
+      "milak-baqarah-teaching-purification"
+    ],
+    "milak-anam-seeing-conjunction": [
+      "burhan-shuara-denial-and-seeing",
+      "durra-anam-seeing-conjunction"
+    ],
+    "milak-araf-chiefs-disbelief": [
+      "burhan-araf-chiefs-response"
+    ],
+    "milak-araf-lot-rain": [
+      "burhan-araf-rain-conclusions"
+    ],
+    "milak-baqarah-humiliation-poverty": [
+      "durra-baqarah-killing-prophets"
+    ],
+    "milak-baqarah-rescue-killing": [
+      "burhan-baqarah-slaughter-conjunction"
+    ],
+    "milak-furqan-deities-besides-him": [
+      "durra-yasin-gods-besides-allah"
+    ],
+    "milak-hijr-book-quran": [
+      "milak-baqarah-opening-letters"
+    ],
+    "milak-maidah-punishment-forgiveness": [
+      "burhan-baqarah-forgiving-punishing-order"
+    ],
+    "milak-nahl-deeds-consequences": [
+      "burhan-nahl-deeds-earned"
+    ],
+    "milak-nisa-chastity": [
+      "burhan-nisa-chastity-companions"
+    ],
+    "milak-rad-prostration": [
+      "burhan-rad-prostration-relatives"
+    ],
+    "milak-saffat-child-qualities": [
+      "burhan-saffat-promised-boy"
+    ],
+    "milak-tawbah-abraham-attributes-order": [
+      "burhan-hud-verse-endings"
+    ],
+    "milak-zumar-revealed-to-upon": [
+      "durra-zumar-revealed-to-upon"
+    ],
+    "burhan-ankabut-lot-interrogative": [
+      "burhan-araf-lot-questions"
+    ],
+    "burhan-ankabut-parents-counsel": [
+      "durra-ankabut-parents-counsel"
+    ],
+    "burhan-araf-granted-respite": [
+      "milak-araf-iblis-respite"
+    ],
+    "burhan-araf-iblis-address": [
+      "durra-araf-iblis-refusal"
+    ],
+    "burhan-araf-request-respite": [
+      "milak-araf-iblis-respite"
+    ],
+    "burhan-taha-arrival-at-fire": [
+      "durra-taha-moses-fire-call"
+    ],
+    "burhan-taha-moses-fire": [
+      "durra-taha-moses-fire-call"
+    ],
+    "burhan-taha-tongue": [
+      "durra-taha-moses-commission"
+    ],
+    "burhan-yusuf-travel-conjunction": [
+      "durra-yusuf-travel-conjunction"
+    ],
+    "durra-anam-who-more-unjust": [
+      "burhan-saff-invented-lie"
+    ],
+    "durra-ankabut-earth-revived": [
+      "burhan-ankabut-earth-after-death"
+    ],
+    "durra-araf-chiefs-response": [
+      "burhan-araf-chiefs-response"
+    ],
+    "durra-araf-crucifixion-conjunction": [
+      "burhan-araf-sorcerers-narrative-endings"
+    ],
+    "durra-araf-noah-warning": [
+      "milak-araf-noah-mission-warning"
+    ],
+    "durra-araf-pharaoh-belief-rebuke": [
+      "burhan-araf-sorcerers-narrative-endings"
+    ],
+    "durra-araf-sending-noah": [
+      "burhan-araf-messenger-speech",
+      "milak-araf-noah-mission-warning"
+    ],
+    "durra-araf-sorcerers-gathering": [
+      "milak-araf-sorcerers-gathering"
+    ],
+    "durra-baqarah-following-desires": [
+      "burhan-baqarah-knowledge-received"
+    ],
+    "durra-baqarah-necessity-forgiveness": [
+      "durra-baqarah-dedicated-offering"
+    ],
+    "durra-baraah-unguided-people": [
+      "milak-tawbah-unguided-people"
+    ],
+    "durra-jathiyah-signs-endings": [
+      "milak-jathiyah-signs-endings"
+    ],
+    "durra-nahl-hearing-understanding-reflection": [
+      "burhan-nahl-seven-signs"
+    ],
+    "durra-nahl-signs-reflection": [
+      "burhan-nahl-seven-signs"
+    ],
+    "durra-saba-heavens-earth-order": [
+      "milak-yunus-earth-heaven-order"
+    ],
+    "durra-shuara-divine-actions-emphasis": [
+      "burhan-shuara-divine-actions-emphasis"
+    ],
+    "milak-araf-lot-indecency": [
+      "burhan-araf-lot-questions"
+    ],
+    "milak-baqarah-challenge-surahs-witnesses": [
+      "burhan-yunus-challenge-helpers"
+    ],
+    "milak-falaq-qualified-evils": [
+      "burhan-falaq-four-evils"
+    ],
+    "milak-naml-moses-reassurance": [
+      "durra-naml-moses-reassurance"
+    ],
+    "milak-nas-repeated-people": [
+      "durra-nas-repeated-people"
+    ],
+    "milak-rad-book-quran": [
+      "milak-baqarah-opening-letters"
+    ],
+    "milak-yunus-harm-benefit-order": [
+      "burhan-araf-benefit-harm-order"
+    ],
+    "milak-zumar-evils-earned-done": [
+      "burhan-nahl-deeds-earned"
+    ],
+    "burhan-ankabut-provision-expanded": [
+      "durra-ankabut-provision-expanded"
+    ],
+    "burhan-hud-command-conjunction": [
+      "durra-hud-when-command-came"
+    ],
+    "burhan-taha-aaron-helper": [
+      "durra-taha-moses-commission"
+    ],
+    "durra-anam-play-and-diversion": [
+      "burhan-anam-play-and-diversion"
+    ],
+    "durra-anam-travel-and-look": [
+      "burhan-anam-travel-and-look"
+    ],
+    "durra-araf-dwelling-number": [
+      "burhan-araf-quake-cry-dwellings"
+    ],
+    "durra-araf-pharaoh-threat": [
+      "burhan-araf-sorcerers-narrative-endings"
+    ],
+    "durra-araf-sending-winds": [
+      "milak-araf-winds-rain-revival"
+    ],
+    "durra-hud-moses-authority": [
+      "milak-hud-moses-authority"
+    ],
+    "durra-mutaffifin-inscribed-book": [
+      "burhan-mutaffifin-inscribed-records"
+    ],
+    "durra-rum-earlier-nations": [
+      "durra-yusuf-travel-conjunction"
+    ],
+    "milak-tur-unseen-continuations": [
+      "durra-tur-repeated-challenges"
+    ],
+    "milak-yusuf-messengers-before": [
+      "durra-yusuf-messengers-before"
+    ],
+    "durra-araf-lord-moses-aaron": [
+      "burhan-araf-sorcerers-narrative-endings"
+    ],
+    "durra-hadid-glorification": [
+      "burhan-hadid-glorification-forms"
+    ],
+    "milak-araf-iblis-refusal": [
+      "durra-araf-iblis-refusal"
+    ],
+    "milak-fatihah-praise-openings": [
+      "milak-fatihah-praise-conclusions",
+      "milak-fatihah-praise-order"
+    ],
+    "durra-araf-iblis-respite": [
+      "milak-araf-iblis-respite"
+    ],
+    "durra-sad-denying-nations": [
+      "milak-sad-denying-nations-order"
+    ],
+    "milak-anam-invented-lie": [
+      "burhan-saff-invented-lie"
+    ],
+    "milak-rad-opening-letters": [
+      "milak-baqarah-opening-letters"
+    ],
+    "durra-maidah-gardens-success": [
+      "milak-nisa-gardens-reward"
+    ],
+    "burhan-baqarah-opening-letters": [
+      "milak-baqarah-opening-letters"
+    ],
+    "durra-saff-invented-lie": [
+      "burhan-saff-invented-lie"
+    ],
+    "durra-mursalat-repeated-woe": [
+      "durra-mutaffifin-woe-comparison"
+    ],
+    "durra-maarij-testimonies": [
+      "milak-muminun-believers-qualities"
+    ]
+  },
+  "source_aliases": [
+    {
+      "entry": "durra-alaq-created",
+      "source_id": "burhan",
+      "target": "burhan-ala-name-and-creation",
+      "alias": "burhan-1ff19c2f782f",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 252, item 569; Shamela 3580 page 190"
+      ]
+    },
+    {
+      "entry": "durra-nahl-accountability",
+      "source_id": "burhan",
+      "target": "burhan-araf-appointed-term",
+      "alias": "burhan-bb310eb0abf7",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 160-161, item 267; Shamela 3580 page 98-99 / p. 210, item 419 (accountability reference); Shamela 3580 page 148"
+      ]
+    },
+    {
+      "entry": "durra-yunus-harm-benefit",
+      "source_id": "durra",
+      "target": "burhan-araf-benefit-harm-order",
+      "alias": "durra-7491f5ef3cfd",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 733-735; Shamela 1340 page 718-720"
+      ]
+    },
+    {
+      "entry": "milak-yunus-harm-benefit-order",
+      "source_id": "milak",
+      "target": "burhan-araf-benefit-harm-order",
+      "alias": "milak-211d1c44421c",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, p. 240, item 2; Shamela 1419 page 234"
+      ]
+    },
+    {
+      "entry": "milak-araf-chiefs-disbelief",
+      "source_id": "milak",
+      "target": "burhan-araf-chiefs-response",
+      "alias": "milak-e9d163f13c7a",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, p. 198, item 9; Shamela 1419 page 192"
+      ]
+    },
+    {
+      "entry": "burhan-ankabut-lot-interrogative",
+      "source_id": "burhan",
+      "target": "burhan-araf-lot-questions",
+      "alias": "burhan-52f4290bcd93",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 124-199, items 141, 379; Shamela 3580 page 62-137"
+      ]
+    },
+    {
+      "entry": "durra-araf-lot-rebuke",
+      "source_id": "burhan",
+      "target": "burhan-araf-lot-questions",
+      "alias": "burhan-8d8aa836a983",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 124-125, item 142; Shamela 3580 page 62-63"
+      ]
+    },
+    {
+      "entry": "durra-araf-lot-rebuke",
+      "source_id": "durra",
+      "target": "burhan-araf-lot-questions",
+      "alias": "durra-470b96cb2e9e",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 630-634; Shamela 1340 page 617-621"
+      ]
+    },
+    {
+      "entry": "durra-araf-sincere-adviser",
+      "source_id": "burhan",
+      "target": "burhan-araf-messages-delivered",
+      "alias": "burhan-9bb1cda9fbe8",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 121-122, item 132; Shamela 3580 page 59-60"
+      ]
+    },
+    {
+      "entry": "durra-araf-sincere-adviser",
+      "source_id": "durra",
+      "target": "burhan-araf-messages-delivered",
+      "alias": "durra-6941e4021966",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 604-606; Shamela 1340 page 591-593"
+      ]
+    },
+    {
+      "entry": "durra-araf-sincere-adviser",
+      "source_id": "milak",
+      "target": "burhan-araf-messages-delivered",
+      "alias": "milak-db78d1c1f27c",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 196-198, item 9; Shamela 1419 page 190-192"
+      ]
+    },
+    {
+      "entry": "durra-araf-sending-noah",
+      "source_id": "burhan",
+      "target": "burhan-araf-messenger-speech",
+      "alias": "burhan-69617f012db7",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 120-121, item 129; Shamela 3580 page 58-59"
+      ]
+    },
+    {
+      "entry": "durra-hud-seized-by-cry",
+      "source_id": "burhan",
+      "target": "burhan-araf-quake-cry-dwellings",
+      "alias": "burhan-50e5b5cc4bb6",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 146, item 216; Shamela 3580 page 84"
+      ]
+    },
+    {
+      "entry": "durra-hud-seized-by-cry",
+      "source_id": "durra",
+      "target": "burhan-araf-quake-cry-dwellings",
+      "alias": "durra-fa4630b91814",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 764-767; Shamela 1340 page 749-752"
+      ]
+    },
+    {
+      "entry": "durra-araf-crucifixion-conjunction",
+      "source_id": "burhan",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "alias": "burhan-e7b4bf5017c9",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 129, item 156; Shamela 3580 page 67"
+      ]
+    },
+    {
+      "entry": "durra-araf-first-to-throw",
+      "source_id": "durra",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "alias": "durra-451ddd381075",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 663-665; Shamela 1340 page 650-652"
+      ]
+    },
+    {
+      "entry": "durra-araf-first-to-throw",
+      "source_id": "milak",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "alias": "milak-eb681be6cbc5",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, p. 218, item 19; Shamela 1419 page 212"
+      ]
+    },
+    {
+      "entry": "durra-araf-lord-moses-aaron",
+      "source_id": "durra",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "alias": "durra-98e2ac5283a6",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 664-667; Shamela 1340 page 651-654"
+      ]
+    },
+    {
+      "entry": "durra-araf-lord-moses-aaron",
+      "source_id": "milak",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "alias": "milak-a1c3c2f51795",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 218-219, item 20; Shamela 1419 page 212-213"
+      ]
+    },
+    {
+      "entry": "durra-araf-pharaoh-belief-rebuke",
+      "source_id": "burhan",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "alias": "burhan-6e8dcc86f1dc",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 128-129, item 154, 155; Shamela 3580 page 66-67"
+      ]
+    },
+    {
+      "entry": "durra-araf-pharaoh-belief-rebuke",
+      "source_id": "durra",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "alias": "durra-983f340decc6",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 668-672; Shamela 1340 page 655-659"
+      ]
+    },
+    {
+      "entry": "durra-araf-pharaoh-belief-rebuke",
+      "source_id": "milak",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "alias": "milak-e0482ff97035",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 219-220, item 21; Shamela 1419 page 213-214"
+      ]
+    },
+    {
+      "entry": "durra-araf-pharaoh-threat",
+      "source_id": "durra",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "alias": "durra-5213f67a290d",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 674-677; Shamela 1340 page 660-663"
+      ]
+    },
+    {
+      "entry": "durra-araf-pharaoh-threat",
+      "source_id": "milak",
+      "target": "burhan-araf-sorcerers-narrative-endings",
+      "alias": "milak-b2be6a091f87",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, p. 220, item 22; Shamela 1419 page 214"
+      ]
+    },
+    {
+      "entry": "durra-baqarah-fathers-understanding",
+      "source_id": "burhan",
+      "target": "burhan-baqarah-fathers-found",
+      "alias": "burhan-8b59716f1dfa",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 81, item 32; Shamela 3580 page 19"
+      ]
+    },
+    {
+      "entry": "durra-baqarah-fathers-understanding",
+      "source_id": "durra",
+      "target": "burhan-baqarah-fathers-found",
+      "alias": "durra-ce594ce384d9",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 310-315; Shamela 1340 page 302-307"
+      ]
+    },
+    {
+      "entry": "milak-maidah-punishment-forgiveness",
+      "source_id": "milak",
+      "target": "burhan-baqarah-forgiving-punishing-order",
+      "alias": "milak-efe9a13ab51d",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 126-127, item 11; Shamela 1419 page 120-121"
+      ]
+    },
+    {
+      "entry": "durra-baqarah-intercession-ransom",
+      "source_id": "burhan",
+      "target": "burhan-baqarah-reminder-and-day-repeated",
+      "alias": "burhan-437398c43fd9",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 71-72, item 14; Shamela 3580 page 9-10"
+      ]
+    },
+    {
+      "entry": "milak-baqarah-rescue-killing",
+      "source_id": "milak",
+      "target": "burhan-baqarah-slaughter-conjunction",
+      "alias": "milak-2a6656a64a0c",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 33-34, item 11; Shamela 1419 page 27-28"
+      ]
+    },
+    {
+      "entry": "durra-baqarah-village-commands",
+      "source_id": "durra",
+      "target": "burhan-baqarah-village-and-changed-command",
+      "alias": "durra-6eb077a4249f",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 223, 233-242; Shamela 1340 page 216, 226-235"
+      ]
+    },
+    {
+      "entry": "durra-baqarah-village-commands",
+      "source_id": "milak",
+      "target": "burhan-baqarah-village-and-changed-command",
+      "alias": "milak-a42cb5e79ece",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 36-38, item 12; Shamela 1419 page 30-32"
+      ]
+    },
+    {
+      "entry": "durra-hadid-glorification",
+      "source_id": "burhan",
+      "target": "burhan-hadid-glorification-forms",
+      "alias": "burhan-f169d5868f16",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 232-233, item 504; Shamela 3580 page 170-171"
+      ]
+    },
+    {
+      "entry": "durra-hajj-rich-praiseworthy",
+      "source_id": "durra",
+      "target": "burhan-hajj-emphatic-pronouns",
+      "alias": "durra-9edaf65fa437",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 932-933; Shamela 1340 page 917-918"
+      ]
+    },
+    {
+      "entry": "durra-hajj-rich-praiseworthy",
+      "source_id": "milak",
+      "target": "burhan-hajj-emphatic-pronouns",
+      "alias": "milak-4b54bc6b26a5",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, p. 363, item 7; Shamela 1419 page 357"
+      ]
+    },
+    {
+      "entry": "burhan-ankabut-witness-order",
+      "source_id": "burhan",
+      "target": "burhan-isra-witness-order",
+      "alias": "burhan-9de805d61126",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 167-200, items 280, 382; Shamela 3580 page 105-138"
+      ]
+    },
+    {
+      "entry": "durra-nahl-old-age",
+      "source_id": "burhan",
+      "target": "burhan-nahl-after-insertion",
+      "alias": "burhan-9d949b991732",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 180, item 317; Shamela 3580 page 118"
+      ]
+    },
+    {
+      "entry": "durra-zumar-evils-earned-done",
+      "source_id": "burhan",
+      "target": "burhan-nahl-deeds-earned",
+      "alias": "burhan-6a3bb3e4b761",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 218-226, item 443, 478; Shamela 3580 page 156-164"
+      ]
+    },
+    {
+      "entry": "milak-zumar-evils-earned-done",
+      "source_id": "milak",
+      "target": "burhan-nahl-deeds-earned",
+      "alias": "milak-3684236de1b2",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, pp. 426-428, item 4; Shamela 1419 page 420-422"
+      ]
+    },
+    {
+      "entry": "durra-nahl-signs-reflection",
+      "source_id": "durra",
+      "target": "burhan-nahl-seven-signs",
+      "alias": "durra-a37bd7853e03",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 821-827; Shamela 1340 page 806-812"
+      ]
+    },
+    {
+      "entry": "durra-nahl-signs-reflection",
+      "source_id": "milak",
+      "target": "burhan-nahl-seven-signs",
+      "alias": "milak-95dd4d4ff4e7",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, pp. 294-295, item 1; Shamela 1419 page 288-289"
+      ]
+    },
+    {
+      "entry": "burhan-qasas-pharaoh-liar",
+      "source_id": "burhan",
+      "target": "burhan-qasas-pharaoh-ascent",
+      "alias": "burhan-f838e25a09ae",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 196, item 369; Shamela 3580 page 134"
+      ]
+    },
+    {
+      "entry": "burhan-hajj-prostration",
+      "source_id": "burhan",
+      "target": "burhan-rad-prostration-relatives",
+      "alias": "burhan-795bfdf4f5ef",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 181, item 320; Shamela 3580 page 119"
+      ]
+    },
+    {
+      "entry": "durra-anam-wrongdoers-criminals",
+      "source_id": "burhan",
+      "target": "burhan-saff-invented-lie",
+      "alias": "burhan-cbf012e4aa76",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 106, item 96; Shamela 3580 page 44 / p. 139, item 183; Shamela 3580 page 77"
+      ]
+    },
+    {
+      "entry": "durra-anam-wrongdoers-criminals",
+      "source_id": "durra",
+      "target": "burhan-saff-invented-lie",
+      "alias": "durra-b8b303d01716",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 498-502; Shamela 1340 page 487-491"
+      ]
+    },
+    {
+      "entry": "durra-saff-invented-lie",
+      "source_id": "durra",
+      "target": "burhan-saff-invented-lie",
+      "alias": "durra-96d954a970ae",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 1269-1274; Shamela 1340 page 1254-1259"
+      ]
+    },
+    {
+      "entry": "milak-saffat-child-qualities",
+      "source_id": "milak",
+      "target": "burhan-saffat-promised-boy",
+      "alias": "milak-6c2eacc229b1",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, pp. 411-412, item 3; Shamela 1419 page 405-406"
+      ]
+    },
+    {
+      "entry": "durra-anam-denied-truth",
+      "source_id": "burhan",
+      "target": "burhan-shuara-denial-and-seeing",
+      "alias": "burhan-ebc63b1d32f5",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 104, item 92; Shamela 3580 page 42"
+      ]
+    },
+    {
+      "entry": "milak-anam-seeing-conjunction",
+      "source_id": "milak",
+      "target": "burhan-shuara-denial-and-seeing",
+      "alias": "milak-1a9b39b81c25",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 140-141, item 2; Shamela 1419 page 134-135"
+      ]
+    },
+    {
+      "entry": "durra-takathur-repeated-warning",
+      "source_id": "burhan",
+      "target": "burhan-takathur-three-rebukes",
+      "alias": "burhan-a5c29ea20252",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 254, item 576; Shamela 3580 page 192"
+      ]
+    },
+    {
+      "entry": "burhan-baqarah-surah-challenge",
+      "source_id": "burhan",
+      "target": "burhan-yunus-challenge-helpers",
+      "alias": "burhan-4ff510685296",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 69-70, item 9; Shamela 3580 page 7-8"
+      ]
+    },
+    {
+      "entry": "burhan-yunus-surah-challenge-number",
+      "source_id": "burhan",
+      "target": "burhan-yunus-challenge-helpers",
+      "alias": "burhan-a59755a96273",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 140, item 188; Shamela 3580 page 78"
+      ]
+    },
+    {
+      "entry": "milak-baqarah-challenge-surahs-witnesses",
+      "source_id": "milak",
+      "target": "burhan-yunus-challenge-helpers",
+      "alias": "milak-40fedc4b69f0",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 26-28, item 5; Shamela 1419 page 20-22"
+      ]
+    },
+    {
+      "entry": "durra-yunus-heavens-repeated-ma",
+      "source_id": "durra",
+      "target": "burhan-yunus-heavens-earth-relatives",
+      "alias": "durra-98abca826391",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 742-747; Shamela 1340 page 727-732"
+      ]
+    },
+    {
+      "entry": "durra-mumin-most-people-ungrateful",
+      "source_id": "burhan",
+      "target": "burhan-yunus-most-ungrateful",
+      "alias": "burhan-7b425f25c5ed",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 220, item 451; Shamela 3580 page 158"
+      ]
+    },
+    {
+      "entry": "durra-araf-noah-rescue",
+      "source_id": "burhan",
+      "target": "burhan-yunus-noah-rescue-and-parallels",
+      "alias": "burhan-37f46b6cd756",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 122-123, item 135; Shamela 3580 page 60-61"
+      ]
+    },
+    {
+      "entry": "durra-araf-sealed-hearts",
+      "source_id": "burhan",
+      "target": "burhan-yunus-would-not-believe",
+      "alias": "burhan-6d50a7067ac8",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 125-126, 142, item 145, 146, 201; Shamela 3580 page 63-64, 80"
+      ]
+    },
+    {
+      "entry": "durra-al-imran-pharaoh-divine-name",
+      "source_id": "durra",
+      "target": "durra-al-imran-pharaoh-signs",
+      "alias": "durra-aced67d5303c",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 356-365; Shamela 1340 page 348-357"
+      ]
+    },
+    {
+      "entry": "durra-al-imran-pharaoh-repetition",
+      "source_id": "durra",
+      "target": "durra-al-imran-pharaoh-signs",
+      "alias": "durra-0185155f035d",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 356-371; Shamela 1340 page 348-363"
+      ]
+    },
+    {
+      "entry": "burhan-ankabut-parents-pressure",
+      "source_id": "burhan",
+      "target": "durra-ankabut-parents-counsel",
+      "alias": "burhan-f1069c67b799",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 198, item 375; Shamela 3580 page 136"
+      ]
+    },
+    {
+      "entry": "durra-hijr-curse-possession",
+      "source_id": "burhan",
+      "target": "durra-araf-iblis-refusal",
+      "alias": "burhan-367b5b48d29d",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 155, item 252; Shamela 3580 page 93"
+      ]
+    },
+    {
+      "entry": "durra-hijr-curse-possession",
+      "source_id": "durra",
+      "target": "durra-araf-iblis-refusal",
+      "alias": "durra-99647ef35a55",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 816-817; Shamela 1340 page 801-802"
+      ]
+    },
+    {
+      "entry": "milak-araf-iblis-refusal",
+      "source_id": "milak",
+      "target": "durra-araf-iblis-refusal",
+      "alias": "milak-7ad1d055edcd",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 177-178, item 1; Shamela 1419 page 171-172"
+      ]
+    },
+    {
+      "entry": "durra-araf-lot-expulsion",
+      "source_id": "durra",
+      "target": "durra-araf-lot-peoples-answers",
+      "alias": "durra-090ea41e256f",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 630-636; Shamela 1340 page 617-623"
+      ]
+    },
+    {
+      "entry": "burhan-baqarah-forgiving-lord",
+      "source_id": "burhan",
+      "target": "durra-baqarah-dedicated-offering",
+      "alias": "burhan-82ea4b6b6e39",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 82, item 35; Shamela 3580 page 20"
+      ]
+    },
+    {
+      "entry": "durra-baqarah-necessity-forgiveness",
+      "source_id": "durra",
+      "target": "durra-baqarah-dedicated-offering",
+      "alias": "durra-7e8c367f485b",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 320-323; Shamela 1340 page 312-315"
+      ]
+    },
+    {
+      "entry": "milak-baqarah-humiliation-poverty",
+      "source_id": "milak",
+      "target": "durra-baqarah-killing-prophets",
+      "alias": "milak-1519ade400e6",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 40-41, item 14; Shamela 1419 page 34-35"
+      ]
+    },
+    {
+      "entry": "burhan-hajj-religious-groups",
+      "source_id": "burhan",
+      "target": "durra-baqarah-religious-groups",
+      "alias": "burhan-5baecea13b2b",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 180-181, item 319; Shamela 3580 page 118-119"
+      ]
+    },
+    {
+      "entry": "burhan-jumuah-wishing-death",
+      "source_id": "burhan",
+      "target": "durra-baqarah-wishing-death",
+      "alias": "burhan-d150b0e619ad",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 236, item 521; Shamela 3580 page 174"
+      ]
+    },
+    {
+      "entry": "durra-zumar-opened-gates",
+      "source_id": "burhan",
+      "target": "durra-fussilat-arrival-emphasis",
+      "alias": "burhan-e0d1cbf074c8",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 219, item 445; Shamela 3580 page 157"
+      ]
+    },
+    {
+      "entry": "durra-zumar-opened-gates",
+      "source_id": "durra",
+      "target": "durra-fussilat-arrival-emphasis",
+      "alias": "durra-de11f62a91fd",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 1119-1124; Shamela 1340 page 1104-1109"
+      ]
+    },
+    {
+      "entry": "durra-zumar-opened-gates",
+      "source_id": "milak",
+      "target": "durra-fussilat-arrival-emphasis",
+      "alias": "milak-2ea324d10865",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, pp. 428-430, item 5; Shamela 1419 page 422-424"
+      ]
+    },
+    {
+      "entry": "durra-mursalat-repeated-woe",
+      "source_id": "durra",
+      "target": "durra-mutaffifin-woe-comparison",
+      "alias": "durra-2d6b7d5e8df4",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 1319-1327; Shamela 1340 page 1304-1312"
+      ]
+    },
+    {
+      "entry": "burhan-taha-fear-of-killing",
+      "source_id": "burhan",
+      "target": "durra-taha-moses-commission",
+      "alias": "burhan-1090b781acca",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 176, item 301; Shamela 3580 page 114"
+      ]
+    },
+    {
+      "entry": "burhan-taha-tongue",
+      "source_id": "burhan",
+      "target": "durra-taha-moses-commission",
+      "alias": "burhan-6af49f5c65f4",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 175, item 300; Shamela 3580 page 113"
+      ]
+    },
+    {
+      "entry": "burhan-taha-arrival-at-fire",
+      "source_id": "burhan",
+      "target": "durra-taha-moses-fire-call",
+      "alias": "burhan-de965cf74ea2",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 174-191, items 296, 355; Shamela 3580 page 112-129"
+      ]
+    },
+    {
+      "entry": "burhan-taha-moses-fire",
+      "source_id": "burhan",
+      "target": "durra-taha-moses-fire-call",
+      "alias": "burhan-17b3e7f3657b",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 173-174, item 295; Shamela 3580 page 111-112"
+      ]
+    },
+    {
+      "entry": "burhan-yusuf-travel-conjunction",
+      "source_id": "burhan",
+      "target": "durra-yusuf-travel-conjunction",
+      "alias": "burhan-86b1a68c5926",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "p. 150; Shamela 3580 page 88"
+      ]
+    },
+    {
+      "entry": "durra-rum-earlier-nations",
+      "source_id": "burhan",
+      "target": "durra-yusuf-travel-conjunction",
+      "alias": "burhan-8a8ee803942c",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 201-202, item 387; Shamela 3580 page 139-140"
+      ]
+    },
+    {
+      "entry": "durra-rum-earlier-nations",
+      "source_id": "durra",
+      "target": "durra-yusuf-travel-conjunction",
+      "alias": "durra-bf8a75c9be3a",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 1, pp. 1034-1040; Shamela 1340 page 1019-1025"
+      ]
+    },
+    {
+      "entry": "durra-rum-earlier-nations",
+      "source_id": "milak",
+      "target": "durra-yusuf-travel-conjunction",
+      "alias": "milak-6014f75ead61",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, pp. 394-397, item 1; Shamela 1419 page 388-391"
+      ]
+    },
+    {
+      "entry": "durra-shura-resolute-affairs",
+      "source_id": "milak",
+      "target": "milak-al-imran-resolute-affairs",
+      "alias": "milak-dcd7735822ff",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, pp. 402-403, item 2; Shamela 1419 page 396-397"
+      ]
+    },
+    {
+      "entry": "durra-taha-former-generations",
+      "source_id": "milak",
+      "target": "milak-anam-earlier-generations",
+      "alias": "milak-32c53535d9be",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, pp. 342-343, item 7; Shamela 1419 page 336-337"
+      ]
+    },
+    {
+      "entry": "burhan-araf-request-respite",
+      "source_id": "burhan",
+      "target": "milak-araf-iblis-respite",
+      "alias": "burhan-b1aed094dbfe",
+      "citation": [
+        "book",
+        "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "pp. 117-118, item 121; Shamela 3580 page 55-56"
+      ]
+    },
+    {
+      "entry": "durra-araf-sending-noah",
+      "source_id": "durra",
+      "target": "milak-araf-noah-mission-warning",
+      "alias": "durra-7adf9883db44",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 593-597; Shamela 1340 page 580-584"
+      ]
+    },
+    {
+      "entry": "durra-araf-sorcerers-arrival",
+      "source_id": "milak",
+      "target": "milak-araf-sorcerers-gathering",
+      "alias": "milak-d826e54028e2",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 217-218, item 18; Shamela 1419 page 211-212"
+      ]
+    },
+    {
+      "entry": "durra-araf-sorcerers-gathering",
+      "source_id": "durra",
+      "target": "milak-araf-sorcerers-gathering",
+      "alias": "durra-1bf075d2010c",
+      "citation": [
+        "book",
+        "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "vol. 2, pp. 656-658; Shamela 1340 page 643-645"
+      ]
+    },
+    {
+      "entry": "burhan-baqarah-following-guidance",
+      "source_id": "milak",
+      "target": "milak-baqarah-descent-enmity",
+      "alias": "milak-18b43ed5ede6",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, pp. 30-32, item 8; Shamela 1419 page 24-26"
+      ]
+    },
+    {
+      "entry": "milak-hijr-book-quran",
+      "source_id": "milak",
+      "target": "milak-baqarah-opening-letters",
+      "alias": "milak-7e7af86b9a04",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, p. 289, item 1; Shamela 1419 page 283"
+      ]
+    },
+    {
+      "entry": "milak-rad-book-quran",
+      "source_id": "milak",
+      "target": "milak-baqarah-opening-letters",
+      "alias": "milak-d777d3274cd7",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, pp. 272-278, item 1; Shamela 1419 page 266-272"
+      ]
+    },
+    {
+      "entry": "milak-rad-opening-letters",
+      "source_id": "milak",
+      "target": "milak-baqarah-opening-letters",
+      "alias": "milak-d777d3274cd7",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 2, pp. 272-278, item 1; Shamela 1419 page 266-272"
+      ]
+    },
+    {
+      "entry": "milak-al-imran-messenger-from-them",
+      "source_id": "milak",
+      "target": "milak-baqarah-teaching-purification",
+      "alias": "milak-167bea771c86",
+      "citation": [
+        "book",
+        "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "vol. 1, p. 93, item 15; Shamela 1419 page 87"
+      ]
+    }
+  ],
+  "skips": [],
+  "partial_overlaps_before": [
+    {
+      "left": "burhan-anbiya-messengers-before",
+      "right": "durra-yusuf-messengers-before",
+      "shared_ayahs": [
+        "21:7",
+        "25:20"
+      ]
+    },
+    {
+      "left": "burhan-anbiya-messengers-before",
+      "right": "milak-yusuf-messengers-before",
+      "shared_ayahs": [
+        "21:7",
+        "25:20"
+      ]
+    },
+    {
+      "left": "burhan-anfal-striving-progressive-omission",
+      "right": "burhan-tawbah-striving-order",
+      "shared_ayahs": [
+        "8:72",
+        "9:20"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "burhan-baqarah-signs-understanding",
+      "shared_ayahs": [
+        "2:164",
+        "30:24"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "milak-jathiyah-signs-endings",
+      "shared_ayahs": [
+        "2:164",
+        "45:5"
+      ]
+    },
+    {
+      "left": "burhan-araf-iblis-address",
+      "right": "milak-araf-iblis-refusal",
+      "shared_ayahs": [
+        "7:12",
+        "15:32"
+      ]
+    },
+    {
+      "left": "burhan-araf-messenger-speech",
+      "right": "durra-araf-noah-warning",
+      "shared_ayahs": [
+        "7:59",
+        "23:23"
+      ]
+    },
+    {
+      "left": "burhan-araf-messenger-speech",
+      "right": "milak-araf-noah-mission-warning",
+      "shared_ayahs": [
+        "7:59",
+        "11:25",
+        "23:23"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "durra-araf-shuayb-punishment",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:78",
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-killing-prophets",
+      "right": "durra-baqarah-killing-prophets",
+      "shared_ayahs": [
+        "2:61",
+        "3:21"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-questions-and-answers",
+      "right": "burhan-baqarah-reflection-object",
+      "shared_ayahs": [
+        "2:219",
+        "2:220"
+      ]
+    },
+    {
+      "left": "burhan-nisa-heavens-earth-relative",
+      "right": "milak-nisa-heavens-earth-endings",
+      "shared_ayahs": [
+        "4:131",
+        "4:132"
+      ]
+    },
+    {
+      "left": "burhan-rad-appointed-course",
+      "right": "durra-luqman-appointed-term",
+      "shared_ayahs": [
+        "31:29",
+        "35:13"
+      ]
+    },
+    {
+      "left": "burhan-shuara-denial-and-seeing",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "burhan-taha-aaron-helper",
+      "right": "burhan-taha-tongue",
+      "shared_ayahs": [
+        "26:13",
+        "28:34"
+      ]
+    },
+    {
+      "left": "burhan-tawbah-great-success",
+      "right": "durra-maidah-gardens-success",
+      "shared_ayahs": [
+        "9:89",
+        "9:100",
+        "57:12"
+      ]
+    },
+    {
+      "left": "burhan-tawbah-great-success",
+      "right": "milak-nisa-gardens-reward",
+      "shared_ayahs": [
+        "9:89",
+        "9:100",
+        "57:12"
+      ]
+    },
+    {
+      "left": "burhan-tur-circulating-servants",
+      "right": "milak-insan-circulation-and-vessels",
+      "shared_ayahs": [
+        "56:17",
+        "76:19"
+      ]
+    },
+    {
+      "left": "burhan-tur-repeated-challenges",
+      "right": "durra-tur-repeated-challenges",
+      "shared_ayahs": [
+        "52:40",
+        "52:41",
+        "52:42"
+      ]
+    },
+    {
+      "left": "burhan-tur-repeated-challenges",
+      "right": "milak-tur-unseen-continuations",
+      "shared_ayahs": [
+        "52:41",
+        "52:42"
+      ]
+    },
+    {
+      "left": "burhan-waqiah-ordered-signs",
+      "right": "durra-waqiah-ordered-signs",
+      "shared_ayahs": [
+        "56:58",
+        "56:63",
+        "56:68",
+        "56:71"
+      ]
+    },
+    {
+      "left": "burhan-yunus-heavens-earth-repeated-preposition",
+      "right": "durra-saba-heavens-earth-order",
+      "shared_ayahs": [
+        "34:3",
+        "34:22"
+      ]
+    },
+    {
+      "left": "burhan-yunus-heavens-earth-repeated-preposition",
+      "right": "milak-yunus-earth-heaven-order",
+      "shared_ayahs": [
+        "34:3",
+        "34:22"
+      ]
+    },
+    {
+      "left": "burhan-yunus-pharaoh-chiefs-pronoun",
+      "right": "milak-hud-moses-authority",
+      "shared_ayahs": [
+        "7:103",
+        "10:75",
+        "43:46"
+      ]
+    },
+    {
+      "left": "burhan-yusuf-travel-conjunction",
+      "right": "durra-rum-earlier-nations",
+      "shared_ayahs": [
+        "30:9",
+        "35:44"
+      ]
+    },
+    {
+      "left": "durra-al-imran-first-person-forms",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "20:10",
+        "20:12",
+        "20:14"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "durra-anam-seeing-fa",
+      "shared_ayahs": [
+        "16:48",
+        "26:7",
+        "67:19"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-ankabut-earth-revived",
+      "right": "milak-jathiyah-signs-endings",
+      "shared_ayahs": [
+        "2:164",
+        "45:5"
+      ]
+    },
+    {
+      "left": "durra-araf-crucifixion-conjunction",
+      "right": "durra-araf-pharaoh-belief-rebuke",
+      "shared_ayahs": [
+        "20:71",
+        "26:49"
+      ]
+    },
+    {
+      "left": "durra-araf-dwelling-number",
+      "right": "durra-araf-shuayb-punishment",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "durra-araf-dwelling-number",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:78",
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "durra-araf-iblis-oath",
+      "right": "milak-araf-iblis-temptation",
+      "shared_ayahs": [
+        "7:16",
+        "15:39"
+      ]
+    },
+    {
+      "left": "durra-araf-noah-warning",
+      "right": "durra-araf-sending-noah",
+      "shared_ayahs": [
+        "7:59",
+        "23:23"
+      ]
+    },
+    {
+      "left": "durra-araf-shuayb-punishment",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "durra-maarij-testimonies",
+      "right": "milak-anam-guarding-prayers",
+      "shared_ayahs": [
+        "23:9",
+        "70:34"
+      ]
+    },
+    {
+      "left": "durra-naml-moses-reassurance",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "27:10",
+        "28:31"
+      ]
+    },
+    {
+      "left": "durra-nur-clarifying-signs",
+      "right": "milak-nur-clarifying-signs",
+      "shared_ayahs": [
+        "24:58",
+        "24:59"
+      ]
+    },
+    {
+      "left": "durra-qalam-tales-of-ancients",
+      "right": "milak-qalam-tales-continuations",
+      "shared_ayahs": [
+        "68:15",
+        "68:16",
+        "83:13"
+      ]
+    },
+    {
+      "left": "durra-taha-moses-fire-call",
+      "right": "milak-naml-moses-reassurance",
+      "shared_ayahs": [
+        "27:10",
+        "28:31"
+      ]
+    },
+    {
+      "left": "milak-anam-guarding-prayers",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "23:9",
+        "70:34"
+      ]
+    },
+    {
+      "left": "milak-baqarah-opening-letters",
+      "right": "milak-yunus-book-openings",
+      "shared_ayahs": [
+        "10:1",
+        "12:1",
+        "31:1"
+      ]
+    },
+    {
+      "left": "milak-dhariyat-wealth-right",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "70:24",
+        "70:25"
+      ]
+    },
+    {
+      "left": "milak-fatihah-attribute-case",
+      "right": "milak-fatihah-king-and-owner",
+      "shared_ayahs": [
+        "1:2",
+        "1:4"
+      ]
+    },
+    {
+      "left": "milak-fatihah-praise-conclusions",
+      "right": "milak-fatihah-praise-order",
+      "shared_ayahs": [
+        "1:2",
+        "6:1",
+        "18:1",
+        "34:1",
+        "35:1"
+      ]
+    },
+    {
+      "left": "milak-rad-book-quran",
+      "right": "milak-rad-opening-letters",
+      "shared_ayahs": [
+        "13:1",
+        "15:1"
+      ]
+    },
+    {
+      "left": "milak-rad-opening-letters",
+      "right": "milak-yunus-book-openings",
+      "shared_ayahs": [
+        "10:1",
+        "12:1"
+      ]
+    },
+    {
+      "left": "milak-sad-patience-instructions",
+      "right": "milak-taha-patience-praise",
+      "shared_ayahs": [
+        "38:17",
+        "50:39",
+        "52:48"
+      ]
+    }
+  ],
+  "partial_overlaps_after": [
+    {
+      "left": "burhan-anbiya-messengers-before",
+      "right": "durra-yusuf-messengers-before",
+      "shared_ayahs": [
+        "21:7",
+        "25:20"
+      ]
+    },
+    {
+      "left": "burhan-anfal-striving-progressive-omission",
+      "right": "burhan-tawbah-striving-order",
+      "shared_ayahs": [
+        "8:72",
+        "9:20"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "burhan-baqarah-signs-understanding",
+      "shared_ayahs": [
+        "2:164",
+        "30:24"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "milak-jathiyah-signs-endings",
+      "shared_ayahs": [
+        "2:164",
+        "45:5"
+      ]
+    },
+    {
+      "left": "burhan-araf-messenger-speech",
+      "right": "milak-araf-noah-mission-warning",
+      "shared_ayahs": [
+        "7:59",
+        "11:25",
+        "23:23"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "durra-araf-shuayb-punishment",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:78",
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-killing-prophets",
+      "right": "durra-baqarah-killing-prophets",
+      "shared_ayahs": [
+        "2:61",
+        "3:21"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-questions-and-answers",
+      "right": "burhan-baqarah-reflection-object",
+      "shared_ayahs": [
+        "2:219",
+        "2:220"
+      ]
+    },
+    {
+      "left": "burhan-nisa-heavens-earth-relative",
+      "right": "milak-nisa-heavens-earth-endings",
+      "shared_ayahs": [
+        "4:131",
+        "4:132"
+      ]
+    },
+    {
+      "left": "burhan-rad-appointed-course",
+      "right": "durra-luqman-appointed-term",
+      "shared_ayahs": [
+        "31:29",
+        "35:13"
+      ]
+    },
+    {
+      "left": "burhan-shuara-denial-and-seeing",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "burhan-tawbah-great-success",
+      "right": "milak-nisa-gardens-reward",
+      "shared_ayahs": [
+        "9:89",
+        "9:100",
+        "57:12"
+      ]
+    },
+    {
+      "left": "burhan-tur-circulating-servants",
+      "right": "milak-insan-circulation-and-vessels",
+      "shared_ayahs": [
+        "56:17",
+        "76:19"
+      ]
+    },
+    {
+      "left": "burhan-tur-repeated-challenges",
+      "right": "durra-tur-repeated-challenges",
+      "shared_ayahs": [
+        "52:40",
+        "52:41",
+        "52:42"
+      ]
+    },
+    {
+      "left": "burhan-waqiah-ordered-signs",
+      "right": "durra-waqiah-ordered-signs",
+      "shared_ayahs": [
+        "56:58",
+        "56:63",
+        "56:68",
+        "56:71"
+      ]
+    },
+    {
+      "left": "burhan-yunus-heavens-earth-repeated-preposition",
+      "right": "milak-yunus-earth-heaven-order",
+      "shared_ayahs": [
+        "34:3",
+        "34:22"
+      ]
+    },
+    {
+      "left": "burhan-yunus-pharaoh-chiefs-pronoun",
+      "right": "milak-hud-moses-authority",
+      "shared_ayahs": [
+        "7:103",
+        "10:75",
+        "43:46"
+      ]
+    },
+    {
+      "left": "durra-al-imran-first-person-forms",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "20:10",
+        "20:12",
+        "20:14"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "durra-anam-seeing-fa",
+      "shared_ayahs": [
+        "16:48",
+        "26:7",
+        "67:19"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-araf-iblis-oath",
+      "right": "milak-araf-iblis-temptation",
+      "shared_ayahs": [
+        "7:16",
+        "15:39"
+      ]
+    },
+    {
+      "left": "durra-araf-shuayb-punishment",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "durra-naml-moses-reassurance",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "27:10",
+        "28:31"
+      ]
+    },
+    {
+      "left": "durra-nur-clarifying-signs",
+      "right": "milak-nur-clarifying-signs",
+      "shared_ayahs": [
+        "24:58",
+        "24:59"
+      ]
+    },
+    {
+      "left": "durra-qalam-tales-of-ancients",
+      "right": "milak-qalam-tales-continuations",
+      "shared_ayahs": [
+        "68:15",
+        "68:16",
+        "83:13"
+      ]
+    },
+    {
+      "left": "milak-anam-guarding-prayers",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "23:9",
+        "70:34"
+      ]
+    },
+    {
+      "left": "milak-baqarah-opening-letters",
+      "right": "milak-yunus-book-openings",
+      "shared_ayahs": [
+        "10:1",
+        "12:1",
+        "31:1"
+      ]
+    },
+    {
+      "left": "milak-dhariyat-wealth-right",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "70:24",
+        "70:25"
+      ]
+    },
+    {
+      "left": "milak-fatihah-attribute-case",
+      "right": "milak-fatihah-king-and-owner",
+      "shared_ayahs": [
+        "1:2",
+        "1:4"
+      ]
+    },
+    {
+      "left": "milak-fatihah-praise-conclusions",
+      "right": "milak-fatihah-praise-order",
+      "shared_ayahs": [
+        "1:2",
+        "6:1",
+        "18:1",
+        "34:1",
+        "35:1"
+      ]
+    },
+    {
+      "left": "milak-sad-patience-instructions",
+      "right": "milak-taha-patience-praise",
+      "shared_ayahs": [
+        "38:17",
+        "50:39",
+        "52:48"
+      ]
+    }
+  ]
+}

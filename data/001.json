@@ -361,7 +361,7 @@
         "diff_source_ids": [
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 12, 15 (Shamela 1419 pages 6, 9), item 1, contrasts the repeated Lord-of-the-worlds description in concluding praise with the varied descriptions in the five openings."
+        "diff_evidence": "[milak] Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings.\n\n[milak] Vol. 1, pp. 12, 15 (Shamela 1419 pages 6, 9), item 1, contrasts the repeated Lord-of-the-worlds description in concluding praise with the varied descriptions in the five openings."
       },
       {
         "ayah": "6:1",
@@ -383,7 +383,7 @@
         "diff_source_ids": [
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 12, 15 (Shamela 1419 pages 6, 9), item 1, contrasts the repeated Lord-of-the-worlds description in concluding praise with the varied descriptions in the five openings."
+        "diff_evidence": "[milak] Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings.\n\n[milak] Vol. 1, pp. 12, 15 (Shamela 1419 pages 6, 9), item 1, contrasts the repeated Lord-of-the-worlds description in concluding praise with the varied descriptions in the five openings."
       },
       {
         "ayah": "6:45",
@@ -449,7 +449,7 @@
         "diff_source_ids": [
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 12, 15 (Shamela 1419 pages 6, 9), item 1, contrasts the repeated Lord-of-the-worlds description in concluding praise with the varied descriptions in the five openings."
+        "diff_evidence": "[milak] Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings.\n\n[milak] Vol. 1, pp. 12, 15 (Shamela 1419 pages 6, 9), item 1, contrasts the repeated Lord-of-the-worlds description in concluding praise with the varied descriptions in the five openings."
       },
       {
         "ayah": "34:1",
@@ -471,7 +471,7 @@
         "diff_source_ids": [
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 12, 15 (Shamela 1419 pages 6, 9), item 1, contrasts the repeated Lord-of-the-worlds description in concluding praise with the varied descriptions in the five openings."
+        "diff_evidence": "[milak] Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings.\n\n[milak] Vol. 1, pp. 12, 15 (Shamela 1419 pages 6, 9), item 1, contrasts the repeated Lord-of-the-worlds description in concluding praise with the varied descriptions in the five openings."
       },
       {
         "ayah": "35:1",
@@ -493,7 +493,7 @@
         "diff_source_ids": [
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 12, 15 (Shamela 1419 pages 6, 9), item 1, contrasts the repeated Lord-of-the-worlds description in concluding praise with the varied descriptions in the five openings."
+        "diff_evidence": "[milak] Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings.\n\n[milak] Vol. 1, pp. 12, 15 (Shamela 1419 pages 6, 9), item 1, contrasts the repeated Lord-of-the-worlds description in concluding praise with the varied descriptions in the five openings."
       },
       {
         "ayah": "37:182",
@@ -542,131 +542,6 @@
     ]
   },
   {
-    "id": "milak-fatihah-praise-openings",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 1, pp. 11-15, item 1; Shamela 1419 page 5-9"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "1:2",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            4
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings."
-      },
-      {
-        "ayah": "6:1",
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            9
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings."
-      },
-      {
-        "ayah": "18:1",
-        "ranges": [
-          [
-            1,
-            11
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings."
-      },
-      {
-        "ayah": "34:1",
-        "ranges": [
-          [
-            1,
-            10
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            10
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings."
-      },
-      {
-        "ayah": "35:1",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings."
-      }
-    ]
-  },
-  {
     "id": "milak-fatihah-praise-order",
     "kind": "family",
     "status": "verified",
@@ -684,7 +559,7 @@
         "ranges": [
           [
             1,
-            2
+            4
           ]
         ],
         "source_ids": [
@@ -693,20 +568,20 @@
         "diff": [
           [
             1,
-            2
+            4
           ]
         ],
         "diff_source_ids": [
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 11-13 (Shamela 1419 pages 5-7), item 1, explicitly contrasts the order of the praise noun and the divine-name phrase in the five openings and Jathiyah."
+        "diff_evidence": "[milak] Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings.\n\n[milak] Vol. 1, pp. 11-13 (Shamela 1419 pages 5-7), item 1, explicitly contrasts the order of the praise noun and the divine-name phrase in the five openings and Jathiyah."
       },
       {
         "ayah": "6:1",
         "ranges": [
           [
             1,
-            2
+            9
           ]
         ],
         "source_ids": [
@@ -715,20 +590,20 @@
         "diff": [
           [
             1,
-            2
+            9
           ]
         ],
         "diff_source_ids": [
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 11-13 (Shamela 1419 pages 5-7), item 1, explicitly contrasts the order of the praise noun and the divine-name phrase in the five openings and Jathiyah."
+        "diff_evidence": "[milak] Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings.\n\n[milak] Vol. 1, pp. 11-13 (Shamela 1419 pages 5-7), item 1, explicitly contrasts the order of the praise noun and the divine-name phrase in the five openings and Jathiyah."
       },
       {
         "ayah": "18:1",
         "ranges": [
           [
             1,
-            2
+            11
           ]
         ],
         "source_ids": [
@@ -737,20 +612,20 @@
         "diff": [
           [
             1,
-            2
+            11
           ]
         ],
         "diff_source_ids": [
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 11-13 (Shamela 1419 pages 5-7), item 1, explicitly contrasts the order of the praise noun and the divine-name phrase in the five openings and Jathiyah."
+        "diff_evidence": "[milak] Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings.\n\n[milak] Vol. 1, pp. 11-13 (Shamela 1419 pages 5-7), item 1, explicitly contrasts the order of the praise noun and the divine-name phrase in the five openings and Jathiyah."
       },
       {
         "ayah": "34:1",
         "ranges": [
           [
             1,
-            2
+            10
           ]
         ],
         "source_ids": [
@@ -759,20 +634,20 @@
         "diff": [
           [
             1,
-            2
+            10
           ]
         ],
         "diff_source_ids": [
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 11-13 (Shamela 1419 pages 5-7), item 1, explicitly contrasts the order of the praise noun and the divine-name phrase in the five openings and Jathiyah."
+        "diff_evidence": "[milak] Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings.\n\n[milak] Vol. 1, pp. 11-13 (Shamela 1419 pages 5-7), item 1, explicitly contrasts the order of the praise noun and the divine-name phrase in the five openings and Jathiyah."
       },
       {
         "ayah": "35:1",
         "ranges": [
           [
             1,
-            2
+            5
           ]
         ],
         "source_ids": [
@@ -781,13 +656,13 @@
         "diff": [
           [
             1,
-            2
+            5
           ]
         ],
         "diff_source_ids": [
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 11-13 (Shamela 1419 pages 5-7), item 1, explicitly contrasts the order of the praise noun and the divine-name phrase in the five openings and Jathiyah."
+        "diff_evidence": "[milak] Vol. 1, pp. 11, 14-15 (Shamela 1419 pages 5, 8-9), item 1, names the different divine descriptions following praise in the five surah openings.\n\n[milak] Vol. 1, pp. 11-13 (Shamela 1419 pages 5-7), item 1, explicitly contrasts the order of the praise noun and the divine-name phrase in the five openings and Jathiyah."
       },
       {
         "ayah": "45:36",

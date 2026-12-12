@@ -9,6 +9,24 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 248, item 559; Shamela 3580 page 186"
+      },
+      {
+        "id": "burhan-1ff19c2f782f",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 252, item 569; Shamela 3580 page 190"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1366-1367; Shamela 1340 page 1351-1352"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 509, item 1; Shamela 1419 page 503"
       }
     ],
     "members": [
@@ -65,7 +83,10 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-1ff19c2f782f",
+          "durra",
+          "milak"
         ]
       },
       {
@@ -77,7 +98,10 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-1ff19c2f782f",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -88,9 +112,9 @@
         "diff_source_ids": [
           "burhan"
         ],
-        "diff_evidence": "P. 248 (Shamela 3580 page 186): The author names the added al-Ala and contrasts the following creation clauses."
+        "diff_evidence": "[burhan] P. 248 (Shamela 3580 page 186): The author names the added al-Ala and contrasts the following creation clauses."
       }
     ],
-    "note": "The quoted openings and their creation continuations span two ayahs in each surah."
+    "note": "The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.\n\nThe quoted openings and their creation continuations span two ayahs in each surah."
   }
 ]

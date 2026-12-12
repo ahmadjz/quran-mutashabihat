@@ -324,181 +324,6 @@
     ]
   },
   {
-    "id": "durra-maarij-testimonies",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1297-1302; Shamela 1340 page 1282-1287"
-      },
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 240-241, item 535; Shamela 3580 page 178-179"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "23:5",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "23:6",
-        "ranges": [
-          [
-            1,
-            10
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "23:7",
-        "ranges": [
-          [
-            1,
-            7
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "23:8",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "23:9",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "70:29",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "70:30",
-        "ranges": [
-          [
-            1,
-            10
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "70:31",
-        "ranges": [
-          [
-            1,
-            7
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "70:32",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "70:33",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            4
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 1298 (Shamela 1340 page 1283): the author explicitly identifies the additional testimony clause in al-Maarij, absent from the corresponding sequence in al-Muminun."
-      },
-      {
-        "ayah": "70:34",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      }
-    ],
-    "note": "Ranges retain the shared sequence from guarding chastity through guarding prayers, including the intervening testimony clause. Earlier virtues and later rewards supply context; no inferred plural/singular prayer diff is added."
-  },
-  {
     "id": "burhan-furqan-blessed-refrain",
     "kind": "family",
     "status": "verified",
@@ -837,6 +662,18 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 240-241, item 535; Shamela 3580 page 178-179"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1297-1302; Shamela 1340 page 1282-1287"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -919,6 +756,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -931,6 +770,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -943,6 +784,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -955,6 +798,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -967,6 +812,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -1111,6 +958,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -1123,6 +972,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -1135,6 +986,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -1147,6 +1000,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -1159,18 +1014,21 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ],
         "diff": [
           [
-            3,
+            1,
             4
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 2, p. 364 (Shamela 1419 page 358): the author enumerates the distinct qualities in each passage: humility, avoiding idle talk and zakat, versus constancy, specified recipients, belief in judgment, fear of punishment and testimony."
+        "diff_evidence": "[durra] Vol. 1, p. 1298 (Shamela 1340 page 1283): the author explicitly identifies the additional testimony clause in al-Maarij, absent from the corresponding sequence in al-Muminun.\n\n[milak] Vol. 2, p. 364 (Shamela 1419 page 358): the author enumerates the distinct qualities in each passage: humility, avoiding idle talk and zakat, versus constancy, specified recipients, belief in judgment, fear of punishment and testimony."
       },
       {
         "ayah": "70:34",
@@ -1181,10 +1039,12 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       }
     ],
-    "note": "The family covers the compared lists of qualities, including their repeated clauses; introductory declarations and rewards are context. No highlight is claimed for the singular/plural prayer wording, which this discussion does not name as a difference."
+    "note": "Ranges retain the shared sequence from guarding chastity through guarding prayers, including the intervening testimony clause. Earlier virtues and later rewards supply context; no inferred plural/singular prayer diff is added.\n\nThe family covers the compared lists of qualities, including their repeated clauses; introductory declarations and rewards are context. No highlight is claimed for the singular/plural prayer wording, which this discussion does not name as a difference."
   }
 ]

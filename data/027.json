@@ -5,10 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 191-192, items 356, 357; Shamela 3580 page 129-130"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 975-978; Shamela 1340 page 960-963"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 379-380, item 1; Shamela 1419 page 373-374"
       }
     ],
     "members": [
@@ -16,12 +28,14 @@
         "ayah": "27:10",
         "ranges": [
           [
-            3,
+            1,
             19
           ]
         ],
         "source_ids": [
-          "durra"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -30,9 +44,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas."
+        "diff_evidence": "[durra] Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas.\n\n[milak] Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
       },
       {
         "ayah": "27:11",
@@ -43,7 +58,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -52,22 +68,29 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas."
+        "diff_evidence": "[durra] Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas.\n\n[milak] Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
       },
       {
         "ayah": "28:31",
         "ranges": [
           [
-            4,
+            1,
             19
           ]
         ],
         "source_ids": [
-          "durra"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
+          [
+            1,
+            1
+          ],
           [
             14,
             14
@@ -78,9 +101,11 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "burhan",
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas."
+        "diff_evidence": "[burhan] Al-Karmani, p. 191, item 356: The author explicitly names the additional an before the command to throw the staff. Al-Karmani, pp. 191-192, item 357: The author singles out the additional command to approach before the reassurance.\n\n[durra] Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas.\n\n[milak] Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
       },
       {
         "ayah": "28:32",
@@ -105,7 +130,7 @@
         "diff_evidence": "Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas."
       }
     ],
-    "note": "The comparison spans the end of 27:10 through 27:11 and the end of 28:31 through the quoted hand command in 28:32. The source quotation paraphrases 27:11; stored cells follow Hafs."
+    "note": "The compared reassurance occupies three ayahs. Qasas 28:32 is not included in this discussion, unlike the existing Durra family.\n\nThe comparison spans the end of 27:10 through 27:11 and the end of 28:31 through the quoted hand command in 28:32. The source quotation paraphrases 27:11; stored cells follow Hafs."
   },
   {
     "id": "durra-naml-god-beside-allah",
@@ -251,67 +276,6 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
-      }
-    ]
-  },
-  {
-    "id": "burhan-naml-staff-and-reassurance",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 191-192, items 356, 357; Shamela 3580 page 129-130"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "27:10",
-        "ranges": [
-          [
-            1,
-            2
-          ],
-          [
-            12,
-            19
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "28:31",
-        "ranges": [
-          [
-            1,
-            3
-          ],
-          [
-            13,
-            19
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ],
-          [
-            14,
-            14
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 191, item 356: The author explicitly names the additional an before the command to throw the staff. Al-Karmani, pp. 191-192, item 357: The author singles out the additional command to approach before the reassurance."
       }
     ]
   },
@@ -507,88 +471,6 @@
         "diff_evidence": "Al-Karmani, p. 193, item 363: The author contrasts terror with falling dead at the trumpet blast."
       }
     ]
-  },
-  {
-    "id": "milak-naml-moses-reassurance",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 379-380, item 1; Shamela 1419 page 373-374"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "27:10",
-        "ranges": [
-          [
-            3,
-            19
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            15,
-            19
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
-      },
-      {
-        "ayah": "27:11",
-        "ranges": [
-          [
-            1,
-            11
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            1,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
-      },
-      {
-        "ayah": "28:31",
-        "ranges": [
-          [
-            4,
-            19
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            17,
-            19
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
-      }
-    ],
-    "note": "The compared reassurance occupies three ayahs. Qasas 28:32 is not included in this discussion, unlike the existing Durra family."
   },
   {
     "id": "milak-jinn-unseen-scope",

@@ -155,6 +155,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 200, item 383; Shamela 3580 page 138"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
@@ -172,11 +178,12 @@
         "ayah": "13:26",
         "ranges": [
           [
-            2,
+            1,
             6
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ]
@@ -185,11 +192,12 @@
         "ayah": "28:82",
         "ranges": [
           [
-            9,
+            8,
             15
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ],
@@ -200,19 +208,21 @@
           ]
         ],
         "diff_source_ids": [
+          "burhan",
           "durra"
         ],
-        "diff_evidence": "Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage."
+        "diff_evidence": "[burhan] Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision.\n\n[durra] Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage."
       },
       {
         "ayah": "29:62",
         "ranges": [
           [
-            2,
+            1,
             9
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ],
@@ -227,9 +237,10 @@
           ]
         ],
         "diff_source_ids": [
+          "burhan",
           "durra"
         ],
-        "diff_evidence": "Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage."
+        "diff_evidence": "[burhan] Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision.\n\n[durra] Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage."
       },
       {
         "ayah": "34:39",
@@ -267,6 +278,7 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ]
@@ -427,6 +439,18 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98"
+      },
+      {
+        "id": "burhan-795bfdf4f5ef",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 181, item 320; Shamela 3580 page 119"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 278-279, item 3; Shamela 1419 page 272-273"
       }
     ],
     "members": [
@@ -435,11 +459,13 @@
         "ranges": [
           [
             1,
-            6
+            8
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-795bfdf4f5ef",
+          "milak"
         ],
         "diff": [
           [
@@ -448,20 +474,22 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
-        "diff_evidence": "pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth."
+        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[milak] Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
       },
       {
         "ayah": "16:49",
         "ranges": [
           [
             1,
-            8
+            11
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -471,12 +499,17 @@
           [
             6,
             6
+          ],
+          [
+            11,
+            11
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
-        "diff_evidence": "pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth."
+        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[milak] Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
       },
       {
         "ayah": "22:18",
@@ -487,7 +520,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-795bfdf4f5ef"
         ],
         "diff": [
           [
@@ -502,7 +536,7 @@
         "diff_source_ids": [
           "burhan"
         ],
-        "diff_evidence": "pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth."
+        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth."
       }
     ]
   },
@@ -622,6 +656,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 167, item 280; Shamela 3580 page 105"
+      },
+      {
+        "id": "burhan-9de805d61126",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 167-200, items 280, 382; Shamela 3580 page 105-138"
       }
     ],
     "members": [
@@ -656,18 +696,20 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-9de805d61126"
         ],
         "diff": [
           [
             4,
-            4
+            6
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-9de805d61126"
         ],
-        "diff_evidence": "p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum."
+        "diff_evidence": "[burhan-9de805d61126] Al-Karmani, pp. 167, 200, items 280, 382: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum."
       },
       {
         "ayah": "29:52",
@@ -678,291 +720,23 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-9de805d61126"
         ],
         "diff": [
           [
-            6,
+            4,
             6
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-9de805d61126"
         ],
-        "diff_evidence": "p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum."
+        "diff_evidence": "[burhan-9de805d61126] Al-Karmani, pp. 167, 200, items 280, 382: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum."
       }
     ],
     "note": "48:28 and the nasiran/hasiban examples illustrate the basic predicate construction; they do not contain the intervening phrase being compared."
-  },
-  {
-    "id": "burhan-hajj-prostration",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 181, item 320; Shamela 3580 page 119"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "13:15",
-        "ranges": [
-          [
-            1,
-            6
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "22:18",
-        "ranges": [
-          [
-            3,
-            12
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "burhan-ankabut-provision-expanded",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 200, item 383; Shamela 3580 page 138"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "13:26",
-        "ranges": [
-          [
-            1,
-            6
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "28:82",
-        "ranges": [
-          [
-            8,
-            15
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            13,
-            14
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision."
-      },
-      {
-        "ayah": "29:62",
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            6,
-            7
-          ],
-          [
-            9,
-            9
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision."
-      },
-      {
-        "ayah": "42:12",
-        "ranges": [
-          [
-            5,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "milak-rad-book-quran",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 272-278, item 1; Shamela 1419 page 266-272"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "13:1",
-        "ranges": [
-          [
-            2,
-            10
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            5,
-            10
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 pages 268-269 (vol. 2, pp. 274-275): the author distinguishes the separate relative clause in Rad from the coordinated book and Quran nouns in Hijr and Naml, explicitly noting their reversed order."
-      },
-      {
-        "ayah": "15:1",
-        "ranges": [
-          [
-            2,
-            6
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            4,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 pages 268-269 (vol. 2, pp. 274-275): the author distinguishes the separate relative clause in Rad from the coordinated book and Quran nouns in Hijr and Naml, explicitly noting their reversed order."
-      },
-      {
-        "ayah": "27:1",
-        "ranges": [
-          [
-            2,
-            6
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            4,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 pages 268-269 (vol. 2, pp. 274-275): the author distinguishes the separate relative clause in Rad from the coordinated book and Quran nouns in Hijr and Naml, explicitly noting their reversed order."
-      }
-    ]
-  },
-  {
-    "id": "milak-rad-prostration",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 278-279, item 3; Shamela 1419 page 272-273"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "13:15",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
-      },
-      {
-        "ayah": "16:49",
-        "ranges": [
-          [
-            1,
-            11
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ],
-          [
-            11,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
-      }
-    ]
   },
   {
     "id": "milak-rad-punishment",

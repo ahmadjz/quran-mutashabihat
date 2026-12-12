@@ -75,91 +75,42 @@
     ]
   },
   {
-    "id": "durra-zumar-evils-earned-done",
-    "kind": "pair",
+    "id": "durra-fussilat-arrival-emphasis",
+    "kind": "family",
     "status": "verified",
     "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1117-1118; Shamela 1340 page 1102-1103"
-      },
       {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 218-226, item 443, 478; Shamela 3580 page 156-164"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "39:48",
-        "ranges": [
-          [
-            1,
-            11
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ],
-        "diff": [
-          [
-            5,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 1117-1118 (Shamela 1340 pages 1102-1103): The author explicitly contrasts kasabu in Zumar with amilu in Jathiyah."
+        "locator": "p. 222, item 457; Shamela 3580 page 160"
       },
       {
-        "ayah": "45:33",
-        "ranges": [
-          [
-            1,
-            11
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ],
-        "diff": [
-          [
-            5,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 1117-1118 (Shamela 1340 pages 1102-1103): The author explicitly contrasts kasabu in Zumar with amilu in Jathiyah."
-      }
-    ]
-  },
-  {
-    "id": "durra-zumar-opened-gates",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1119-1124; Shamela 1340 page 1104-1109"
-      },
-      {
-        "id": "burhan",
+        "id": "burhan-e0d1cbf074c8",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 219, item 445; Shamela 3580 page 157"
       },
       {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1142-1144; Shamela 1340 page 1127-1129"
+      },
+      {
+        "id": "durra-de11f62a91fd",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1119-1124; Shamela 1340 page 1104-1109"
+      },
+      {
         "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 434, item 2; Shamela 1419 page 428"
+      },
+      {
+        "id": "milak-2ea324d10865",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
         "locator": "vol. 2, pp. 428-430, item 5; Shamela 1419 page 422-424"
@@ -175,9 +126,11 @@
           ]
         ],
         "source_ids": [
+          "burhan-e0d1cbf074c8",
           "durra",
-          "burhan",
-          "milak"
+          "durra-de11f62a91fd",
+          "milak",
+          "milak-2ea324d10865"
         ],
         "diff": [
           [
@@ -186,9 +139,9 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra-de11f62a91fd"
         ],
-        "diff_evidence": "Vol. 1, p. 1119 (Shamela 1340 page 1104): The author explicitly contrasts futihat with wa-futihat, naming the added waw for the gates of Paradise."
+        "diff_evidence": "[durra-de11f62a91fd] Vol. 1, p. 1119 (Shamela 1340 page 1104): The author explicitly contrasts futihat with wa-futihat, naming the added waw for the gates of Paradise."
       },
       {
         "ayah": "39:73",
@@ -199,9 +152,11 @@
           ]
         ],
         "source_ids": [
+          "burhan-e0d1cbf074c8",
           "durra",
-          "burhan",
-          "milak"
+          "durra-de11f62a91fd",
+          "milak",
+          "milak-2ea324d10865"
         ],
         "diff": [
           [
@@ -210,56 +165,9 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra-de11f62a91fd"
         ],
-        "diff_evidence": "Vol. 1, p. 1119 (Shamela 1340 page 1104): The author explicitly contrasts futihat with wa-futihat, naming the added waw for the gates of Paradise."
-      }
-    ]
-  },
-  {
-    "id": "durra-fussilat-arrival-emphasis",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1142-1144; Shamela 1340 page 1127-1129"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, p. 434, item 2; Shamela 1419 page 428"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "39:71",
-        "ranges": [
-          [
-            7,
-            9
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "39:73",
-        "ranges": [
-          [
-            8,
-            10
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ]
+        "diff_evidence": "[durra-de11f62a91fd] Vol. 1, p. 1119 (Shamela 1340 page 1104): The author explicitly contrasts futihat with wa-futihat, naming the added waw for the gates of Paradise."
       },
       {
         "ayah": "41:20",
@@ -270,6 +178,7 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ],
@@ -280,9 +189,10 @@
           ]
         ],
         "diff_source_ids": [
+          "burhan",
           "durra"
         ],
-        "diff_evidence": "Vol. 1, p. 1142 (Shamela 1340 page 1127): The author explicitly names the added ma after idha in Fussilat and its absence in the other three arrival clauses."
+        "diff_evidence": "[burhan] P. 222 (Shamela 3580 page 160), item 457: The author names the additional ma in Fussilat and quotes the Zukhruf form without it.\n\n[durra] Vol. 1, p. 1142 (Shamela 1340 page 1127): The author explicitly names the added ma after idha in Fussilat and its absence in the other three arrival clauses."
       },
       {
         "ayah": "43:38",
@@ -293,6 +203,7 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ]
@@ -430,65 +341,6 @@
           "burhan"
         ],
         "diff_evidence": "P. 218 (Shamela 3580 page 156), item 441: The author explicitly contrasts the definite al-din with the first-person possessive dini."
-      }
-    ]
-  },
-  {
-    "id": "milak-zumar-revealed-to-upon",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, p. 424, item 1; Shamela 1419 page 418"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "39:2",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 424 (Shamela 1419 page 418): The author explicitly contrasts ilayka with alayka."
-      },
-      {
-        "ayah": "39:41",
-        "ranges": [
-          [
-            1,
-            6
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 424 (Shamela 1419 page 418): The author explicitly contrasts ilayka with alayka."
       }
     ]
   }

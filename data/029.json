@@ -5,6 +5,18 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 197-198, item 374; Shamela 3580 page 135-136"
+      },
+      {
+        "id": "burhan-f1069c67b799",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 198, item 375; Shamela 3580 page 136"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
@@ -27,9 +39,26 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "burhan-f1069c67b799",
           "durra",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan",
+          "burhan-f1069c67b799"
+        ],
+        "diff_evidence": "[burhan-f1069c67b799] Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God.\n\n[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
       },
       {
         "ayah": "31:14",
@@ -40,9 +69,24 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            12,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
       },
       {
         "ayah": "31:15",
@@ -53,9 +97,20 @@
           ]
         ],
         "source_ids": [
+          "burhan-f1069c67b799",
           "durra",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            3,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan-f1069c67b799"
+        ],
+        "diff_evidence": "[burhan-f1069c67b799] Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God."
       },
       {
         "ayah": "46:15",
@@ -66,69 +121,27 @@
           ]
         ],
         "source_ids": [
-          "durra",
-          "milak"
-        ]
-      }
-    ],
-    "note": "Discussion 1 compares the three counsels concerning parents, one of which spans 31:14-15. The author explains their different scope and context without isolating individual lexical contrasts for highlights. The citation of 2:233 supports the explanation of nursing duration, not an additional counsel passage."
-  },
-  {
-    "id": "durra-ankabut-cannot-escape",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1005-1009; Shamela 1340 page 990-994"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 389-390, item 2; Shamela 1419 page 383-384"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "29:22",
-        "ranges": [
-          [
-            1,
-            17
-          ]
-        ],
-        "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ],
         "diff": [
           [
-            6,
+            4,
+            5
+          ],
+          [
+            8,
             8
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "burhan"
         ],
-        "diff_evidence": "Vol. 1, p. 1005 (Shamela 1340 page 990): the author names the added phrase extending the denial of escape to the sky."
-      },
-      {
-        "ayah": "42:31",
-        "ranges": [
-          [
-            1,
-            14
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ]
+        "diff_evidence": "[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
       }
-    ]
+    ],
+    "note": "Discussion 1 compares the three counsels concerning parents, one of which spans 31:14-15. The author explains their different scope and context without isolating individual lexical contrasts for highlights. The citation of 2:233 supports the explanation of nursing duration, not an additional counsel passage."
   },
   {
     "id": "durra-ankabut-signs-for-believers",
@@ -273,213 +286,6 @@
     ]
   },
   {
-    "id": "durra-ankabut-praise-understanding",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1026-1028; Shamela 1340 page 1011-1013"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "29:63",
-        "ranges": [
-          [
-            14,
-            22
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            22,
-            22
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 1026 (Shamela 1340 page 1011): the author explicitly contrasts yaqilun with yalamun in the concluding denials."
-      },
-      {
-        "ayah": "31:25",
-        "ranges": [
-          [
-            7,
-            15
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            15,
-            15
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 1026 (Shamela 1340 page 1011): the author explicitly contrasts yaqilun with yalamun in the concluding denials."
-      }
-    ]
-  },
-  {
-    "id": "burhan-ankabut-parents-counsel",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 197-198, item 374; Shamela 3580 page 135-136"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "29:8",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            4,
-            4
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
-      },
-      {
-        "ayah": "31:14",
-        "ranges": [
-          [
-            1,
-            15
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            4,
-            4
-          ],
-          [
-            12,
-            15
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
-      },
-      {
-        "ayah": "46:15",
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            4,
-            5
-          ],
-          [
-            8,
-            8
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut."
-      }
-    ]
-  },
-  {
-    "id": "burhan-ankabut-parents-pressure",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 198, item 375; Shamela 3580 page 136"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "29:8",
-        "ranges": [
-          [
-            5,
-            15
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            7,
-            7
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God."
-      },
-      {
-        "ayah": "31:15",
-        "ranges": [
-          [
-            1,
-            13
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            3,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God."
-      }
-    ]
-  },
-  {
     "id": "burhan-ankabut-cannot-escape",
     "kind": "family",
     "status": "verified",
@@ -489,6 +295,18 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 198-199, item 377; Shamela 3580 page 136-137"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1005-1009; Shamela 1340 page 990-994"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 389-390, item 2; Shamela 1419 page 383-384"
       }
     ],
     "members": [
@@ -497,11 +315,13 @@
         "ranges": [
           [
             1,
-            8
+            17
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -510,9 +330,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location."
+        "diff_evidence": "[burhan] Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location.\n\n[durra] Vol. 1, p. 1005 (Shamela 1340 page 990): the author names the added phrase extending the denial of escape to the sky."
       },
       {
         "ayah": "39:51",
@@ -531,11 +352,13 @@
         "ranges": [
           [
             1,
-            5
+            14
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -546,7 +369,7 @@
         "diff_source_ids": [
           "burhan"
         ],
-        "diff_evidence": "Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location."
+        "diff_evidence": "[burhan] Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location."
       }
     ]
   },
@@ -555,6 +378,12 @@
     "kind": "family",
     "status": "verified",
     "sources": [
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1026-1028; Shamela 1340 page 1011-1013"
+      },
       {
         "id": "milak",
         "type": "book",
@@ -594,6 +423,7 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
@@ -603,9 +433,10 @@
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 2, pp. 391-393 (Shamela 1419 pages 385-387): the author explicitly contrasts the conclusions about being turned away, not knowing and not reasoning, and the explicit confession of the Mighty, Knowing Creator."
+        "diff_evidence": "[durra] Vol. 1, p. 1026 (Shamela 1340 page 1011): the author explicitly contrasts yaqilun with yalamun in the concluding denials.\n\n[milak] Vol. 2, pp. 391-393 (Shamela 1419 pages 385-387): the author explicitly contrasts the conclusions about being turned away, not knowing and not reasoning, and the explicit confession of the Mighty, Knowing Creator."
       },
       {
         "ayah": "31:25",
@@ -616,6 +447,7 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
@@ -625,9 +457,10 @@
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 2, pp. 391-393 (Shamela 1419 pages 385-387): the author explicitly contrasts the conclusions about being turned away, not knowing and not reasoning, and the explicit confession of the Mighty, Knowing Creator."
+        "diff_evidence": "[durra] Vol. 1, p. 1026 (Shamela 1340 page 1011): the author explicitly contrasts yaqilun with yalamun in the concluding denials.\n\n[milak] Vol. 2, pp. 391-393 (Shamela 1419 pages 385-387): the author explicitly contrasts the conclusions about being turned away, not knowing and not reasoning, and the explicit confession of the Mighty, Knowing Creator."
       },
       {
         "ayah": "43:9",

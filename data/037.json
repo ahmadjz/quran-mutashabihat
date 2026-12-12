@@ -217,10 +217,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 215, item 433; Shamela 3580 page 153"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1096-1099; Shamela 1340 page 1081-1084"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 412-413, item 4; Shamela 1419 page 406-407"
       }
     ],
     "members": [
@@ -245,7 +257,9 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -254,9 +268,10 @@
           ]
         ],
         "diff_source_ids": [
+          "burhan",
           "durra"
         ],
-        "diff_evidence": "Vol. 1, pp. 1096-1097 (Shamela 1340 pages 1081-1082): The author explicitly contrasts absirhum with absir through the presence or omission of the object pronoun."
+        "diff_evidence": "[burhan] P. 215 (Shamela 3580 page 153), item 433: The author contrasts absirhum with absir by the presence or omission of the object pronoun.\n\n[durra] Vol. 1, pp. 1096-1097 (Shamela 1340 pages 1081-1082): The author explicitly contrasts absirhum with absir through the presence or omission of the object pronoun."
       },
       {
         "ayah": "37:178",
@@ -279,7 +294,9 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -288,9 +305,10 @@
           ]
         ],
         "diff_source_ids": [
+          "burhan",
           "durra"
         ],
-        "diff_evidence": "Vol. 1, pp. 1096-1097 (Shamela 1340 pages 1081-1082): The author explicitly contrasts absirhum with absir through the presence or omission of the object pronoun."
+        "diff_evidence": "[burhan] P. 215 (Shamela 3580 page 153), item 433: The author contrasts absirhum with absir by the presence or omission of the object pronoun.\n\n[durra] Vol. 1, pp. 1096-1097 (Shamela 1340 pages 1081-1082): The author explicitly contrasts absirhum with absir through the presence or omission of the object pronoun."
       }
     ]
   },
@@ -710,132 +728,6 @@
           "burhan"
         ],
         "diff_evidence": "P. 215 (Shamela 3580 page 153), item 433: The author contrasts fa-qala with qala before the same question."
-      }
-    ]
-  },
-  {
-    "id": "burhan-saffat-watch-pronoun",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 215, item 433; Shamela 3580 page 153"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 412-413, item 4; Shamela 1419 page 406-407"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "37:175",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 215 (Shamela 3580 page 153), item 433: The author contrasts absirhum with absir by the presence or omission of the object pronoun."
-      },
-      {
-        "ayah": "37:179",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 215 (Shamela 3580 page 153), item 433: The author contrasts absirhum with absir by the presence or omission of the object pronoun."
-      }
-    ]
-  },
-  {
-    "id": "milak-saffat-child-qualities",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 411-412, item 3; Shamela 1419 page 405-406"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "37:101",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, pp. 411-412 (Shamela 1419 pages 405-406): the author contrasts the descriptions halim and alim in the glad tidings of a son."
-      },
-      {
-        "ayah": "51:28",
-        "ranges": [
-          [
-            7,
-            9
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            9,
-            9
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, pp. 411-412 (Shamela 1419 pages 405-406): the author contrasts the descriptions halim and alim in the glad tidings of a son."
       }
     ]
   }

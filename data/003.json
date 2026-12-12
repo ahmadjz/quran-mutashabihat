@@ -76,75 +76,33 @@
     "note": "Discussion 24, question 1: the explicit comparison of 3:9 and 3:194 within the explanation of the change of grammatical person in 3:11."
   },
   {
-    "id": "durra-al-imran-pharaoh-divine-name",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 356-365; Shamela 1340 page 348-357"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "3:11",
-        "ranges": [
-          [
-            1,
-            11
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            7,
-            8
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 357, 363-365 (Shamela 1340 page 349, 355-357): the author contrasts denial of Our signs with disbelief in the signs of Allah and the change from first-person to explicit divine naming."
-      },
-      {
-        "ayah": "8:52",
-        "ranges": [
-          [
-            1,
-            12
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            7,
-            9
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 357, 363-365 (Shamela 1340 page 349, 355-357): the author contrasts denial of Our signs with disbelief in the signs of Allah and the change from first-person to explicit divine naming."
-      }
-    ],
-    "note": "Discussion 24, question 3, with the first question supplying the explanation of the first-person suffix. Question 4 expands the comparison to a third place in a separate family."
-  },
-  {
     "id": "durra-al-imran-pharaoh-signs",
     "kind": "family",
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 132, item 163; Shamela 3580 page 70"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 356-366; Shamela 1340 page 348-358"
+      },
+      {
+        "id": "durra-0185155f035d",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 356-371; Shamela 1340 page 348-363"
+      },
+      {
+        "id": "durra-aced67d5303c",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 356-365; Shamela 1340 page 348-357"
       },
       {
         "id": "milak",
@@ -159,72 +117,82 @@
         "ranges": [
           [
             1,
-            8
+            11
           ]
         ],
         "source_ids": [
           "durra",
+          "durra-aced67d5303c",
           "milak"
         ],
         "diff": [
           [
-            8,
+            7,
             8
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "durra-aced67d5303c"
         ],
-        "diff_evidence": "Vol. 1, pp. 357, 365-366 (Shamela 1340 page 349, 357-358): the author expressly contrasts Our signs, the signs of Allah, and the signs of their Lord."
+        "diff_evidence": "[durra-aced67d5303c] Vol. 1, pp. 357, 363-365 (Shamela 1340 page 349, 355-357): the author contrasts denial of Our signs with disbelief in the signs of Allah and the change from first-person to explicit divine naming.\n\n[durra] Vol. 1, pp. 357, 365-366 (Shamela 1340 page 349, 357-358): the author expressly contrasts Our signs, the signs of Allah, and the signs of their Lord."
       },
       {
         "ayah": "8:52",
         "ranges": [
           [
             1,
-            9
+            17
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-0185155f035d",
+          "durra-aced67d5303c",
           "milak"
         ],
         "diff": [
           [
-            8,
-            9
+            7,
+            12
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "durra-0185155f035d",
+          "durra-aced67d5303c"
         ],
-        "diff_evidence": "Vol. 1, pp. 357, 365-366 (Shamela 1340 page 349, 357-358): the author expressly contrasts Our signs, the signs of Allah, and the signs of their Lord."
+        "diff_evidence": "[durra-0185155f035d] Vol. 1, pp. 368-371 (Shamela 1340 page 360-363): the author contrasts disbelief in the signs of Allah and being seized for sins with denial of the signs of their Lord and destruction and drowning.\n\n[durra-aced67d5303c] Vol. 1, pp. 357, 363-365 (Shamela 1340 page 349, 355-357): the author contrasts denial of Our signs with disbelief in the signs of Allah and the change from first-person to explicit divine naming.\n\n[durra] Vol. 1, pp. 357, 365-366 (Shamela 1340 page 349, 357-358): the author expressly contrasts Our signs, the signs of Allah, and the signs of their Lord."
       },
       {
         "ayah": "8:54",
         "ranges": [
           [
             1,
-            9
+            17
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
+          "durra-0185155f035d",
           "milak"
         ],
         "diff": [
           [
-            8,
-            9
+            7,
+            14
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "durra-0185155f035d"
         ],
-        "diff_evidence": "Vol. 1, pp. 357, 365-366 (Shamela 1340 page 349, 357-358): the author expressly contrasts Our signs, the signs of Allah, and the signs of their Lord."
+        "diff_evidence": "[durra-0185155f035d] Vol. 1, pp. 368-371 (Shamela 1340 page 360-363): the author contrasts disbelief in the signs of Allah and being seized for sins with denial of the signs of their Lord and destruction and drowning.\n\n[durra] Vol. 1, pp. 357, 365-366 (Shamela 1340 page 349, 357-358): the author expressly contrasts Our signs, the signs of Allah, and the signs of their Lord."
       }
     ],
-    "note": "Discussion 24, question 4. Its three-place membership partly overlaps the two-place comparison in question 3."
+    "note": "Discussion 24, question 3, with the first question supplying the explanation of the first-person suffix. Question 4 expands the comparison to a third place in a separate family.\n\nDiscussion 24, question 4. Its three-place membership partly overlaps the two-place comparison in question 3.\n\nDiscussion 24, question 5: repetition of the two Anfal passages. Stored in data/008.json, their lowest member surah."
   },
   {
     "id": "durra-al-imran-clay-birds",
@@ -1129,6 +1097,18 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 105, item 94; Shamela 3580 page 43"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 490-492; Shamela 1340 page 479-481"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 143-146, item 3; Shamela 1419 page 137-140"
       }
     ],
     "members": [
@@ -1158,12 +1138,14 @@
         "ayah": "6:11",
         "ranges": [
           [
-            2,
-            6
+            1,
+            10
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -1172,9 +1154,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages."
+        "diff_evidence": "[burhan] p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages.\n\n[durra] Vol. 2, p. 490 (Shamela 1340 page 479): the author contrasts thumma before unzuru in 6:11 with prefixed fa in the other three commands."
       },
       {
         "ayah": "16:36",
@@ -1202,12 +1185,14 @@
         "ayah": "27:69",
         "ranges": [
           [
-            2,
-            5
+            1,
+            9
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -1216,20 +1201,23 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages."
+        "diff_evidence": "[burhan] p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages.\n\n[durra] Vol. 2, p. 490 (Shamela 1340 page 479): the author contrasts thumma before unzuru in 6:11 with prefixed fa in the other three commands."
       },
       {
         "ayah": "29:20",
         "ranges": [
           [
-            2,
-            5
+            1,
+            8
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -1238,20 +1226,23 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages."
+        "diff_evidence": "[burhan] p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages.\n\n[durra] Vol. 2, p. 490 (Shamela 1340 page 479): the author contrasts thumma before unzuru in 6:11 with prefixed fa in the other three commands."
       },
       {
         "ayah": "30:42",
         "ranges": [
           [
-            2,
-            5
+            1,
+            11
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -1260,12 +1251,13 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages."
+        "diff_evidence": "[burhan] p. 105, item 94; Shamela 3580 page 43: The author contrasts the sequential thumma in Anam with the prefixed fa in all the other imperative travel-and-look passages.\n\n[durra] Vol. 2, p. 490 (Shamela 1340 page 479): the author contrasts thumma before unzuru in 6:11 with prefixed fa in the other three commands."
       }
     ],
-    "note": "The author explicitly extends the contrast to all other surahs. All six imperative occurrences are included; interrogative passages about whether people travelled are outside that wording."
+    "note": "The author explicitly extends the contrast to all other surahs. All six imperative occurrences are included; interrogative passages about whether people travelled are outside that wording.\n\nThe quoted Naml passage is 27:69; the opening numerical reference is inconsistent with its wording."
   },
   {
     "id": "burhan-hajj-hands-sent-before",
@@ -1591,65 +1583,6 @@
     ]
   },
   {
-    "id": "milak-al-imran-messenger-from-them",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 1, p. 93, item 15; Shamela 1419 page 87"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "3:164",
-        "ranges": [
-          [
-            7,
-            11
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            10,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, p. 93 (Shamela 1419 page 87), item 15 explicitly contrasts from their own selves with from them."
-      },
-      {
-        "ayah": "62:2",
-        "ranges": [
-          [
-            3,
-            7
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            7,
-            7
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, p. 93 (Shamela 1419 page 87), item 15 explicitly contrasts from their own selves with from them."
-      }
-    ]
-  },
-  {
     "id": "milak-al-imran-mouths-tongues",
     "kind": "pair",
     "status": "verified",
@@ -1773,10 +1706,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 223-224, item 463; Shamela 3580 page 161-162"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1158-1160; Shamela 1340 page 1143-1145"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
         "locator": "vol. 1, pp. 95-96, item 18; Shamela 1419 page 89-90"
+      },
+      {
+        "id": "milak-dcd7735822ff",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 402-403, item 2; Shamela 1419 page 396-397"
       }
     ],
     "members": [
@@ -1801,8 +1752,21 @@
           ]
         ],
         "source_ids": [
-          "milak"
-        ]
+          "burhan",
+          "durra",
+          "milak",
+          "milak-dcd7735822ff"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "[durra] Vol. 1, p. 1158 (Shamela 1340 page 1143): The author explicitly contrasts emphatic la-min in Shura with min in Luqman."
       },
       {
         "ayah": "42:43",
@@ -1813,7 +1777,10 @@
           ]
         ],
         "source_ids": [
-          "milak"
+          "burhan",
+          "durra",
+          "milak",
+          "milak-dcd7735822ff"
         ],
         "diff": [
           [
@@ -1822,9 +1789,10 @@
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 95-96 (Shamela 1419 pages 89-90), item 18 explicitly identifies the added emphatic lam in Shura, absent from the other two places."
+        "diff_evidence": "[durra] Vol. 1, p. 1158 (Shamela 1340 page 1143): The author explicitly contrasts emphatic la-min in Shura with min in Luqman.\n\n[milak] Vol. 1, pp. 95-96 (Shamela 1419 pages 89-90), item 18 explicitly identifies the added emphatic lam in Shura, absent from the other two places."
       }
     ]
   }

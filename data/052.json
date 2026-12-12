@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1211-1221; Shamela 1340 page 1196-1206"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 454-456, item 2; Shamela 1419 page 448-450"
       }
     ],
     "members": [
@@ -33,7 +39,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ]
       },
       {
@@ -45,7 +52,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -54,9 +62,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "Vol. 1, p. 1211 (Shamela 1340 page 1196): the author explicitly contrasts the continuations am yuriduna kaydan and fasbir li-hukmi rabbika."
+        "diff_evidence": "[durra] Vol. 1, p. 1211 (Shamela 1340 page 1196): the author explicitly contrasts the continuations am yuriduna kaydan and fasbir li-hukmi rabbika.\n\n[milak] Vol. 2, p. 454 (Shamela 1419 page 448): The author explicitly asks why the repeated unseen-knowledge question is followed by am yuriduna kaydan in Tur and by fasbir li-hukmi rabbika in Qalam."
       },
       {
         "ayah": "68:46",
@@ -79,7 +88,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ]
       },
       {
@@ -91,7 +101,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -100,12 +111,13 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "Vol. 1, p. 1211 (Shamela 1340 page 1196): the author explicitly contrasts the continuations am yuriduna kaydan and fasbir li-hukmi rabbika."
+        "diff_evidence": "[durra] Vol. 1, p. 1211 (Shamela 1340 page 1196): the author explicitly contrasts the continuations am yuriduna kaydan and fasbir li-hukmi rabbika.\n\n[milak] Vol. 2, p. 454 (Shamela 1419 page 448): The author explicitly asks why the repeated unseen-knowledge question is followed by am yuriduna kaydan in Tur and by fasbir li-hukmi rabbika in Qalam."
       }
     ],
-    "note": "The repeated two-ayah challenges and the expressly contrasted following clauses form one discussion; other challenges enumerated in the explanation are contextual evidence."
+    "note": "The repeated question and its two expressly contrasted continuations are compared as connected passages.\n\nThe repeated two-ayah challenges and the expressly contrasted following clauses form one discussion; other challenges enumerated in the explanation are contextual evidence."
   },
   {
     "id": "burhan-tur-repeated-challenges",
@@ -357,149 +369,5 @@
       }
     ],
     "note": "The references to amdadnahum, aqbala and yutafu explain syntactic attachment; they are not extra members of the circulating-servants comparison."
-  },
-  {
-    "id": "burhan-tur-patience-command",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 230-239, items 494, 532; Shamela 3580 page 168-177"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "52:48",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 230 (Shamela 3580 page 168): The author explicitly names the waw in the al-Tur command."
-      },
-      {
-        "ayah": "68:48",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 239 (Shamela 3580 page 177): The author explicitly names the fa in al-Qalam."
-      }
-    ],
-    "note": "The brief references in items 494 and 532 identify the waw/fa pair in al-Tur and al-Qalam. The unmentioned parallel in 76:24 is not added."
-  },
-  {
-    "id": "milak-tur-unseen-continuations",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 454-456, item 2; Shamela 1419 page 448-450"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "52:41",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ]
-      },
-      {
-        "ayah": "52:42",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            1,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 454 (Shamela 1419 page 448): The author explicitly asks why the repeated unseen-knowledge question is followed by am yuriduna kaydan in Tur and by fasbir li-hukmi rabbika in Qalam."
-      },
-      {
-        "ayah": "68:47",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ]
-      },
-      {
-        "ayah": "68:48",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            1,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 454 (Shamela 1419 page 448): The author explicitly asks why the repeated unseen-knowledge question is followed by am yuriduna kaydan in Tur and by fasbir li-hukmi rabbika in Qalam."
-      }
-    ],
-    "note": "The repeated question and its two expressly contrasted continuations are compared as connected passages."
   }
 ]

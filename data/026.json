@@ -75,87 +75,6 @@
     ]
   },
   {
-    "id": "durra-shuara-divine-actions-emphasis",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 967-968; Shamela 1340 page 952-953"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, p. 377, item 3; Shamela 1419 page 371"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "26:79",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            2,
-            2
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 967 (Shamela 1340 page 952): the author names huwa in the feeding and healing clauses, contrasting its absence in the giving of death and life."
-      },
-      {
-        "ayah": "26:80",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 967 (Shamela 1340 page 952): the author names huwa in the feeding and healing clauses, contrasting its absence in the giving of death and life."
-      },
-      {
-        "ayah": "26:81",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ]
-      }
-    ],
-    "note": "The opening citation of 26:78 introduces the sequence; the question and answer specifically compare 26:79-81."
-  },
-  {
     "id": "durra-shuara-human-messenger",
     "kind": "pair",
     "status": "verified",
@@ -417,45 +336,6 @@
     ]
   },
   {
-    "id": "burhan-taha-fear-of-killing",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 176, item 301; Shamela 3580 page 114"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "26:14",
-        "ranges": [
-          [
-            1,
-            6
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "28:33",
-        "ranges": [
-          [
-            3,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      }
-    ]
-  },
-  {
     "id": "burhan-shuara-divine-actions-emphasis",
     "kind": "family",
     "status": "verified",
@@ -465,6 +345,18 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 190, item 353; Shamela 3580 page 128"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 967-968; Shamela 1340 page 952-953"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 377, item 3; Shamela 1419 page 371"
       }
     ],
     "members": [
@@ -489,7 +381,9 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -498,9 +392,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "Al-Karmani, p. 190, item 353: The author singles out the emphatic pronoun for feeding and healing, contrasting them with creation, death, and life."
+        "diff_evidence": "[burhan] Al-Karmani, p. 190, item 353: The author singles out the emphatic pronoun for feeding and healing, contrasting them with creation, death, and life.\n\n[durra] Vol. 1, p. 967 (Shamela 1340 page 952): the author names huwa in the feeding and healing clauses, contrasting its absence in the giving of death and life."
       },
       {
         "ayah": "26:80",
@@ -511,7 +406,9 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -520,9 +417,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "Al-Karmani, p. 190, item 353: The author singles out the emphatic pronoun for feeding and healing, contrasting them with creation, death, and life."
+        "diff_evidence": "[burhan] Al-Karmani, p. 190, item 353: The author singles out the emphatic pronoun for feeding and healing, contrasting them with creation, death, and life.\n\n[durra] Vol. 1, p. 967 (Shamela 1340 page 952): the author names huwa in the feeding and healing clauses, contrasting its absence in the giving of death and life."
       },
       {
         "ayah": "26:81",
@@ -533,10 +431,13 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ]
       }
-    ]
+    ],
+    "note": "The opening citation of 26:78 introduces the sequence; the question and answer specifically compare 26:79-81."
   },
   {
     "id": "burhan-shuara-messengers-refrain",

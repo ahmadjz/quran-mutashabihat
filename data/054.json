@@ -1,57 +1,21 @@
 [
   {
-    "id": "durra-qamar-ad-warning",
-    "kind": "pair",
+    "id": "milak-qamar-repeated-warning",
+    "kind": "family",
     "status": "verified",
     "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 230, item 498; Shamela 3580 page 168"
+      },
       {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1225-1228; Shamela 1340 page 1210-1213"
       },
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 230, item 498; Shamela 3580 page 168"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "54:18",
-        "ranges": [
-          [
-            3,
-            6
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "54:21",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ]
-      }
-    ],
-    "note": "The question is specifically about the two occurrences in the Ad narrative; 54:16 and the surrounding refrains are explanatory context."
-  },
-  {
-    "id": "milak-qamar-repeated-warning",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
       {
         "id": "milak",
         "type": "book",
@@ -81,6 +45,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -93,6 +59,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ]
       },
@@ -109,6 +77,6 @@
         ]
       }
     ],
-    "note": "The opening question compares the two occurrences in the Ad narrative with the single occurrences in the Noah and Thamud narratives."
+    "note": "The opening question compares the two occurrences in the Ad narrative with the single occurrences in the Noah and Thamud narratives.\n\nThe question is specifically about the two occurrences in the Ad narrative; 54:16 and the surrounding refrains are explanatory context."
   }
 ]

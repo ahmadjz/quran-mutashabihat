@@ -5,6 +5,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 204, item 395; Shamela 3580 page 142"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
@@ -27,6 +33,7 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ],
@@ -37,9 +44,10 @@
           ]
         ],
         "diff_source_ids": [
+          "burhan",
           "durra"
         ],
-        "diff_evidence": "Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions."
+        "diff_evidence": "[burhan] P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions."
       },
       {
         "ayah": "35:13",
@@ -73,6 +81,7 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ],
@@ -83,84 +92,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions."
-      }
-    ]
-  },
-  {
-    "id": "durra-shura-resolute-affairs",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1158-1160; Shamela 1340 page 1143-1145"
-      },
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 223-224, item 463; Shamela 3580 page 161-162"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 402-403, item 2; Shamela 1419 page 396-397"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "31:17",
-        "ranges": [
-          [
-            13,
-            17
-          ]
-        ],
-        "source_ids": [
-          "durra",
           "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            15,
-            15
-          ]
-        ],
-        "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "Vol. 1, p. 1158 (Shamela 1340 page 1143): The author explicitly contrasts emphatic la-min in Shura with min in Luqman."
-      },
-      {
-        "ayah": "42:43",
-        "ranges": [
-          [
-            4,
-            8
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            6,
-            6
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 1158 (Shamela 1340 page 1143): The author explicitly contrasts emphatic la-min in Shura with min in Luqman."
+        "diff_evidence": "[burhan] P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions."
       }
     ]
   },
@@ -240,65 +175,6 @@
           "durra"
         ],
         "diff_evidence": "Vol. 1, pp. 1184-1185 (Shamela 1340 pages 1169-1170): The author names the added deafness clause in Luqman and contrasts turning away there with persisting in Jathiyah."
-      }
-    ]
-  },
-  {
-    "id": "burhan-luqman-appointed-term",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 204, item 395; Shamela 3580 page 142"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "31:29",
-        "ranges": [
-          [
-            16,
-            20
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            18,
-            18
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin."
-      },
-      {
-        "ayah": "39:5",
-        "ranges": [
-          [
-            16,
-            19
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            18,
-            18
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin."
       }
     ]
   }

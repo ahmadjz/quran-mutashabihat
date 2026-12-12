@@ -199,55 +199,6 @@
     ]
   },
   {
-    "id": "burhan-fussilat-arrival-particle",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 222, item 457; Shamela 3580 page 160"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "41:20",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 222 (Shamela 3580 page 160), item 457: The author names the additional ma in Fussilat and quotes the Zukhruf form without it."
-      },
-      {
-        "ayah": "43:38",
-        "ranges": [
-          [
-            1,
-            3
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      }
-    ]
-  },
-  {
     "id": "burhan-fussilat-harm-response",
     "kind": "pair",
     "status": "verified",

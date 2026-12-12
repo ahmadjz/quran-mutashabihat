@@ -1,73 +1,5 @@
 [
   {
-    "id": "durra-fath-knowing-mighty",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1190-1194; Shamela 1340 page 1175-1179"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, p. 445, item 1; Shamela 1419 page 439"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "48:4",
-        "ranges": [
-          [
-            12,
-            19
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            18,
-            18
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 1191 (Shamela 1340 page 1176): the author contrasts the endings aliman hakiman and azizan hakiman."
-      },
-      {
-        "ayah": "48:7",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            7,
-            7
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, p. 1191 (Shamela 1340 page 1176): the author contrasts the endings aliman hakiman and azizan hakiman."
-      }
-    ],
-    "note": "The citation of 48:19 illustrates the explanation of might; the compared repeated clause is in 48:4 and 48:7."
-  },
-  {
     "id": "durra-fath-aware-seeing",
     "kind": "pair",
     "status": "verified",
@@ -144,6 +76,18 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 227, item 483; Shamela 3580 page 165"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1190-1194; Shamela 1340 page 1175-1179"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 445, item 1; Shamela 1419 page 439"
       }
     ],
     "members": [
@@ -151,12 +95,14 @@
         "ayah": "48:4",
         "ranges": [
           [
-            16,
+            12,
             19
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -165,20 +111,23 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences."
+        "diff_evidence": "[burhan] P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences.\n\n[durra] Vol. 1, p. 1191 (Shamela 1340 page 1176): the author contrasts the endings aliman hakiman and azizan hakiman."
       },
       {
         "ayah": "48:7",
         "ranges": [
           [
-            5,
+            1,
             8
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -187,9 +136,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences."
+        "diff_evidence": "[burhan] P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences.\n\n[durra] Vol. 1, p. 1191 (Shamela 1340 page 1176): the author contrasts the endings aliman hakiman and azizan hakiman."
       },
       {
         "ayah": "48:19",
@@ -214,7 +164,7 @@
         "diff_evidence": "P. 227 (Shamela 3580 page 165): The author contrasts knowing with mighty and expressly includes the second and third occurrences."
       }
     ],
-    "note": "Includes the third concluding formula at 48:19, explicitly discussed with the second."
+    "note": "Includes the third concluding formula at 48:19, explicitly discussed with the second.\n\nThe citation of 48:19 illustrates the explanation of might; the compared repeated clause is in 48:4 and 48:7."
   },
   {
     "id": "milak-fath-laggards-address",

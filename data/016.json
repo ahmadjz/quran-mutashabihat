@@ -338,108 +338,6 @@
     "note": "Discussion 2, final question. The collective reference to the places with waw resolves to the four awalam passages named in the preceding discussion."
   },
   {
-    "id": "durra-nahl-signs-reflection",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 821-827; Shamela 1340 page 806-812"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 294-295, item 1; Shamela 1419 page 288-289"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "16:11",
-        "ranges": [
-          [
-            11,
-            16
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            14,
-            14
-          ],
-          [
-            16,
-            16
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun."
-      },
-      {
-        "ayah": "16:12",
-        "ranges": [
-          [
-            10,
-            15
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            13,
-            13
-          ],
-          [
-            15,
-            15
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun."
-      },
-      {
-        "ayah": "16:13",
-        "ranges": [
-          [
-            8,
-            13
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            11,
-            11
-          ],
-          [
-            13,
-            13
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun."
-      }
-    ]
-  },
-  {
     "id": "durra-nahl-ships-order",
     "kind": "pair",
     "status": "verified",
@@ -712,179 +610,6 @@
     ]
   },
   {
-    "id": "durra-nahl-accountability",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 843-847; Shamela 1340 page 828-832"
-      },
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 160-161, item 267; Shamela 3580 page 98-99 / p. 210, item 419 (accountability reference); Shamela 3580 page 148"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, p. 300, item 7; Shamela 1419 page 294"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "16:61",
-        "ranges": [
-          [
-            1,
-            15
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            5,
-            5
-          ],
-          [
-            8,
-            8
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 1, pp. 843-847; Shamela 1340 page 828-832: The author contrasts bi-zulmihim with bi-ma kasabu and alayha with ala zahriha."
-      },
-      {
-        "ayah": "35:45",
-        "ranges": [
-          [
-            1,
-            17
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            5,
-            6
-          ],
-          [
-            9,
-            10
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 1, pp. 843-847; Shamela 1340 page 828-832: The author contrasts bi-zulmihim with bi-ma kasabu and alayha with ala zahriha."
-      }
-    ]
-  },
-  {
-    "id": "durra-nahl-hearing-understanding-reflection",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 848-852; Shamela 1340 page 833-837"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 301-302, item 8; Shamela 1419 page 295-296"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "16:65",
-        "ranges": [
-          [
-            11,
-            16
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            16,
-            16
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 1, pp. 848-852; Shamela 1340 page 833-837: The second question contrasts yasmaun, yaqilun and yatafakkarun; the first explains the shared singular ayah without a lexical contrast."
-      },
-      {
-        "ayah": "16:67",
-        "ranges": [
-          [
-            10,
-            15
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            15,
-            15
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 1, pp. 848-852; Shamela 1340 page 833-837: The second question contrasts yasmaun, yaqilun and yatafakkarun; the first explains the shared singular ayah without a lexical contrast."
-      },
-      {
-        "ayah": "16:69",
-        "ranges": [
-          [
-            19,
-            24
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            24,
-            24
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 1, pp. 848-852; Shamela 1340 page 833-837: The second question contrasts yasmaun, yaqilun and yatafakkarun; the first explains the shared singular ayah without a lexical contrast."
-      }
-    ]
-  },
-  {
     "id": "durra-nahl-cattle-pronoun",
     "kind": "pair",
     "status": "verified",
@@ -960,71 +685,6 @@
     ]
   },
   {
-    "id": "durra-nahl-old-age",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 854-856; Shamela 1340 page 839-841"
-      },
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 180, item 317; Shamela 3580 page 118"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 302-303, item 9; Shamela 1419 page 296-297"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "16:70",
-        "ranges": [
-          [
-            5,
-            16
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "22:5",
-        "ranges": [
-          [
-            44,
-            55
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            52,
-            52
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 1, pp. 854-856; Shamela 1340 page 839-841: The author explicitly names the added min before bada ilm in Hajj."
-      }
-    ]
-  },
-  {
     "id": "durra-nahl-denying-favor",
     "kind": "pair",
     "status": "verified",
@@ -1095,6 +755,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 218, item 442; Shamela 3580 page 156"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
@@ -1117,6 +783,7 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ],
@@ -1127,9 +794,10 @@
           ]
         ],
         "diff_source_ids": [
+          "burhan",
           "durra"
         ],
-        "diff_evidence": "Vol. 1, p. 1112 (Shamela 1340 page 1097): The author explicitly contrasts alladhi in Zumar with ma in both Nahl reward clauses."
+        "diff_evidence": "[burhan] P. 218 (Shamela 3580 page 156), item 442: The author contrasts the relative ma with alladhi; only the Nahl verse quoted in this item is included.\n\n[durra] Vol. 1, p. 1112 (Shamela 1340 page 1097): The author explicitly contrasts alladhi in Zumar with ma in both Nahl reward clauses."
       },
       {
         "ayah": "16:97",
@@ -1163,6 +831,7 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ],
@@ -1173,9 +842,10 @@
           ]
         ],
         "diff_source_ids": [
+          "burhan",
           "durra"
         ],
-        "diff_evidence": "Vol. 1, p. 1112 (Shamela 1340 page 1097): The author explicitly contrasts alladhi in Zumar with ma in both Nahl reward clauses."
+        "diff_evidence": "[burhan] P. 218 (Shamela 3580 page 156), item 442: The author contrasts the relative ma with alladhi; only the Nahl verse quoted in this item is included.\n\n[durra] Vol. 1, p. 1112 (Shamela 1340 page 1097): The author explicitly contrasts alladhi in Zumar with ma in both Nahl reward clauses."
       }
     ]
   },
@@ -1189,6 +859,30 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 157-158, item 258; Shamela 3580 page 95-96"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 848-852; Shamela 1340 page 833-837"
+      },
+      {
+        "id": "durra-a37bd7853e03",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 821-827; Shamela 1340 page 806-812"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 301-302, item 8; Shamela 1419 page 295-296"
+      },
+      {
+        "id": "milak-95dd4d4ff4e7",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 294-295, item 1; Shamela 1419 page 288-289"
       }
     ],
     "members": [
@@ -1201,7 +895,9 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra-a37bd7853e03",
+          "milak-95dd4d4ff4e7"
         ],
         "diff": [
           [
@@ -1214,9 +910,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra-a37bd7853e03"
         ],
-        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra-a37bd7853e03] vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun."
       },
       {
         "ayah": "16:12",
@@ -1227,18 +924,25 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra-a37bd7853e03",
+          "milak-95dd4d4ff4e7"
         ],
         "diff": [
           [
             13,
             13
+          ],
+          [
+            15,
+            15
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra-a37bd7853e03"
         ],
-        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra-a37bd7853e03] vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun."
       },
       {
         "ayah": "16:13",
@@ -1249,7 +953,9 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra-a37bd7853e03",
+          "milak-95dd4d4ff4e7"
         ],
         "diff": [
           [
@@ -1262,9 +968,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra-a37bd7853e03"
         ],
-        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra-a37bd7853e03] vol. 1, pp. 821-827; Shamela 1340 page 806-812: The two questions name singular ayah versus plural ayat and the endings yatafakkarun, yaqilun and yadhdhakkarun."
       },
       {
         "ayah": "16:65",
@@ -1275,18 +982,25 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
             14,
             14
+          ],
+          [
+            16,
+            16
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra] vol. 1, pp. 848-852; Shamela 1340 page 833-837: The second question contrasts yasmaun, yaqilun and yatafakkarun; the first explains the shared singular ayah without a lexical contrast."
       },
       {
         "ayah": "16:67",
@@ -1297,18 +1011,25 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
             13,
             13
+          ],
+          [
+            15,
+            15
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra] vol. 1, pp. 848-852; Shamela 1340 page 833-837: The second question contrasts yasmaun, yaqilun and yatafakkarun; the first explains the shared singular ayah without a lexical contrast."
       },
       {
         "ayah": "16:69",
@@ -1319,7 +1040,9 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -1332,9 +1055,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection."
+        "diff_evidence": "[burhan] pp. 157-158, item 258; Shamela 3580 page 95-96: The author contrasts the two plural ayat endings with the five singular ayah endings, and explicitly distinguishes remembrance and reflection.\n\n[durra] vol. 1, pp. 848-852; Shamela 1340 page 833-837: The second question contrasts yasmaun, yaqilun and yatafakkarun; the first explains the shared singular ayah without a lexical contrast."
       },
       {
         "ayah": "16:79",
@@ -1469,6 +1193,30 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 159, item 262; Shamela 3580 page 97"
+      },
+      {
+        "id": "burhan-6a3bb3e4b761",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 218-226, item 443, 478; Shamela 3580 page 156-164"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1117-1118; Shamela 1340 page 1102-1103"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 298, item 4; Shamela 1419 page 292"
+      },
+      {
+        "id": "milak-3684236de1b2",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 426-428, item 4; Shamela 1419 page 420-422"
       }
     ],
     "members": [
@@ -1481,7 +1229,9 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak",
+          "milak-3684236de1b2"
         ],
         "diff": [
           [
@@ -1490,20 +1240,25 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "milak",
+          "milak-3684236de1b2"
         ],
-        "diff_evidence": "p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses."
+        "diff_evidence": "[burhan] p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses.\n\n[milak-3684236de1b2] Vol. 2, p. 427 (Shamela 1419 page 421): The author contrasts kasabu with amilu and explicitly applies the latter wording to Nahl as well as Jathiyah.\n\n[milak] Shamela 1419 page 292 (vol. 2, p. 298): the author contrasts amilu with kasabu in the consequences of deeds."
       },
       {
         "ayah": "39:48",
         "ranges": [
           [
             1,
-            5
+            11
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-6a3bb3e4b761",
+          "durra",
+          "milak-3684236de1b2"
         ],
         "diff": [
           [
@@ -1512,9 +1267,11 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak-3684236de1b2"
         ],
-        "diff_evidence": "p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses."
+        "diff_evidence": "[burhan] p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses.\n\n[durra] Vol. 1, pp. 1117-1118 (Shamela 1340 pages 1102-1103): The author explicitly contrasts kasabu in Zumar with amilu in Jathiyah.\n\n[milak-3684236de1b2] Vol. 2, p. 427 (Shamela 1419 page 421): The author contrasts kasabu with amilu and explicitly applies the latter wording to Nahl as well as Jathiyah."
       },
       {
         "ayah": "39:51",
@@ -1529,7 +1286,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
@@ -1542,20 +1300,24 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
-        "diff_evidence": "p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses."
+        "diff_evidence": "[burhan] p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses.\n\n[milak] Shamela 1419 page 292 (vol. 2, p. 298): the author contrasts amilu with kasabu in the consequences of deeds."
       },
       {
         "ayah": "45:33",
         "ranges": [
           [
             1,
-            5
+            11
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-6a3bb3e4b761",
+          "durra",
+          "milak-3684236de1b2"
         ],
         "diff": [
           [
@@ -1564,9 +1326,11 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak-3684236de1b2"
         ],
-        "diff_evidence": "p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses."
+        "diff_evidence": "[burhan] p. 159, item 262; Shamela 3580 page 97: The author contrasts amilu with kasabu in the consequences-of-deeds clauses.\n\n[durra] Vol. 1, pp. 1117-1118 (Shamela 1340 pages 1102-1103): The author explicitly contrasts kasabu in Zumar with amilu in Jathiyah.\n\n[milak-3684236de1b2] Vol. 2, p. 427 (Shamela 1419 page 421): The author contrasts kasabu with amilu and explicitly applies the latter wording to Nahl as well as Jathiyah."
       }
     ],
     "note": "Both kasabu occurrences in 39:51 are included. The later ma amilat clauses and the atom-weight verses support the explanation rather than this comparison."
@@ -1581,6 +1345,24 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 161-162, item 267 m; Shamela 3580 page 99-100"
+      },
+      {
+        "id": "burhan-9d949b991732",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 180, item 317; Shamela 3580 page 118"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 854-856; Shamela 1340 page 839-841"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 302-303, item 9; Shamela 1419 page 296-297"
       }
     ],
     "members": [
@@ -1600,24 +1382,30 @@
         "ayah": "16:70",
         "ranges": [
           [
-            11,
+            5,
             16
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-9d949b991732",
+          "durra",
+          "milak"
         ]
       },
       {
         "ayah": "22:5",
         "ranges": [
           [
-            50,
+            44,
             55
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "burhan-9d949b991732",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -1626,9 +1414,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "pp. 161-162, item 267 m; Shamela 3580 page 99-100: The supplementary item explicitly contrasts the omission of min in al-Nahl with its inclusion in al-Ankabut and al-Hajj."
+        "diff_evidence": "[burhan] pp. 161-162, item 267 m; Shamela 3580 page 99-100: The supplementary item explicitly contrasts the omission of min in al-Nahl with its inclusion in al-Ankabut and al-Hajj.\n\n[durra] vol. 1, pp. 854-856; Shamela 1340 page 839-841: The author explicitly names the added min before bada ilm in Hajj."
       },
       {
         "ayah": "29:63",
@@ -1741,124 +1530,6 @@
         "source_ids": [
           "burhan"
         ]
-      }
-    ]
-  },
-  {
-    "id": "burhan-zumar-best-deeds",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 218, item 442; Shamela 3580 page 156"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "16:96",
-        "ranges": [
-          [
-            11,
-            15
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            13,
-            13
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 218 (Shamela 3580 page 156), item 442: The author contrasts the relative ma with alladhi; only the Nahl verse quoted in this item is included."
-      },
-      {
-        "ayah": "39:35",
-        "ranges": [
-          [
-            8,
-            12
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            10,
-            10
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 218 (Shamela 3580 page 156), item 442: The author contrasts the relative ma with alladhi; only the Nahl verse quoted in this item is included."
-      }
-    ]
-  },
-  {
-    "id": "milak-nahl-deeds-consequences",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, p. 298, item 4; Shamela 1419 page 292"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "16:34",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            4,
-            4
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 page 292 (vol. 2, p. 298): the author contrasts amilu with kasabu in the consequences of deeds."
-      },
-      {
-        "ayah": "39:51",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            4,
-            4
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 page 292 (vol. 2, p. 298): the author contrasts amilu with kasabu in the consequences of deeds."
       }
     ]
   },
@@ -2079,6 +1750,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 230-239, items 494, 532; Shamela 3580 page 168-177"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -2155,8 +1832,19 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "[burhan] P. 230 (Shamela 3580 page 168): The author explicitly names the waw in the al-Tur command."
       },
       {
         "ayah": "68:48",
@@ -2167,91 +1855,21 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "[burhan] P. 239 (Shamela 3580 page 177): The author explicitly names the fa in al-Qalam."
       }
     ],
-    "note": "The opening question compares three instructions referring to earlier prophets with four ordinary patience instructions. This contextual comparison does not single out a lexical substitution for highlighting."
-  },
-  {
-    "id": "milak-zumar-evils-earned-done",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 426-428, item 4; Shamela 1419 page 420-422"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "16:34",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            4,
-            4
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 427 (Shamela 1419 page 421): The author contrasts kasabu with amilu and explicitly applies the latter wording to Nahl as well as Jathiyah."
-      },
-      {
-        "ayah": "39:48",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            5,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 427 (Shamela 1419 page 421): The author contrasts kasabu with amilu and explicitly applies the latter wording to Nahl as well as Jathiyah."
-      },
-      {
-        "ayah": "45:33",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            5,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 427 (Shamela 1419 page 421): The author contrasts kasabu with amilu and explicitly applies the latter wording to Nahl as well as Jathiyah."
-      }
-    ]
+    "note": "The brief references in items 494 and 532 identify the waw/fa pair in al-Tur and al-Qalam. The unmentioned parallel in 76:24 is not added.\n\nThe opening question compares three instructions referring to earlier prophets with four ordinary patience instructions. This contextual comparison does not single out a lexical substitution for highlighting."
   }
 ]

@@ -1,203 +1,5 @@
 [
   {
-    "id": "durra-maidah-gardens-success",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 469-477; Shamela 1340 page 459-467"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "4:13",
-        "ranges": [
-          [
-            9,
-            18
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            11,
-            11
-          ],
-          [
-            16,
-            16
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
-      },
-      {
-        "ayah": "5:119",
-        "ranges": [
-          [
-            9,
-            24
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            11,
-            11
-          ],
-          [
-            16,
-            16
-          ],
-          [
-            22,
-            22
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
-      },
-      {
-        "ayah": "9:89",
-        "ranges": [
-          [
-            4,
-            13
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            6,
-            6
-          ],
-          [
-            11,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
-      },
-      {
-        "ayah": "9:100",
-        "ranges": [
-          [
-            16,
-            25
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            22,
-            22
-          ],
-          [
-            23,
-            23
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
-      },
-      {
-        "ayah": "57:12",
-        "ranges": [
-          [
-            12,
-            22
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            14,
-            14
-          ],
-          [
-            19,
-            20
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
-      },
-      {
-        "ayah": "58:22",
-        "ranges": [
-          [
-            31,
-            37
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            33,
-            33
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
-      },
-      {
-        "ayah": "65:11",
-        "ranges": [
-          [
-            22,
-            29
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            24,
-            24
-          ],
-          [
-            29,
-            29
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
-      }
-    ],
-    "note": "Discussion 42, three questions combined across the seven explicitly listed garden passages. Use Hafs wording in 9:100 and 57:12 despite inconsistent repeated quotations in the source. 9:88 and 4:14 supply context, not additional garden members."
-  },
-  {
     "id": "durra-nisa-shirk-conclusion",
     "kind": "pair",
     "status": "verified",
@@ -348,70 +150,6 @@
       }
     ],
     "note": "Discussion 32, both questions combined."
-  },
-  {
-    "id": "durra-nisa-heavens-earth",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 414-418; Shamela 1340 page 406-410"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "4:131",
-        "ranges": [
-          [
-            1,
-            7
-          ],
-          [
-            21,
-            32
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            29,
-            32
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 414, 417-418 (Shamela 1340 page 406, 409-410): the author names the contrasting endings about being free of need and praiseworthy, and sufficing as guardian."
-      },
-      {
-        "ayah": "4:132",
-        "ranges": [
-          [
-            1,
-            10
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            8,
-            10
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 414, 417-418 (Shamela 1340 page 406, 409-410): the author names the contrasting endings about being free of need and praiseworthy, and sufficing as guardian."
-      }
-    ],
-    "note": "Discussion 33, both questions combined. Three occurrences occupy two ayahs; the first two are represented by disjoint ranges in the single 4:131 member."
   },
   {
     "id": "durra-nisa-justice-witnesses",
@@ -579,16 +317,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 217-218, item 439; Shamela 3580 page 155-156"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1105-1109; Shamela 1340 page 1090-1094"
       },
       {
-        "id": "burhan",
+        "id": "milak",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 217-218, item 439; Shamela 3580 page 155-156"
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 424, item 1; Shamela 1419 page 418"
       }
     ],
     "members": [
@@ -624,8 +368,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
-          "burhan"
+          "milak"
         ],
         "diff": [
           [
@@ -634,9 +379,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 1105-1108 (Shamela 1340 pages 1090-1093): The author explicitly contrasts ilayka with alayka, including the Nisa formulation in his comparison."
+        "diff_evidence": "[durra] Vol. 1, pp. 1105-1108 (Shamela 1340 pages 1090-1093): The author explicitly contrasts ilayka with alayka, including the Nisa formulation in his comparison.\n\n[milak] Vol. 2, p. 424 (Shamela 1419 page 418): The author explicitly contrasts ilayka with alayka."
       },
       {
         "ayah": "39:41",
@@ -647,8 +393,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
-          "burhan"
+          "milak"
         ],
         "diff": [
           [
@@ -657,9 +404,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 1105-1108 (Shamela 1340 pages 1090-1093): The author explicitly contrasts ilayka with alayka, including the Nisa formulation in his comparison."
+        "diff_evidence": "[durra] Vol. 1, pp. 1105-1108 (Shamela 1340 pages 1090-1093): The author explicitly contrasts ilayka with alayka, including the Nisa formulation in his comparison.\n\n[milak] Vol. 2, p. 424 (Shamela 1419 page 418): The author explicitly contrasts ilayka with alayka."
       }
     ]
   },
@@ -764,66 +512,6 @@
     "note": "The apostasy verb examples illustrate permissible Arabic assimilation, rather than forming another principal comparison in this question."
   },
   {
-    "id": "burhan-nisa-great-success-conjunction",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 95, item 70; Shamela 3580 page 33"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "4:13",
-        "ranges": [
-          [
-            14,
-            18
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            16,
-            16
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "p. 95, item 70; Shamela 3580 page 33: The author explicitly contrasts the presence and absence of the conjunction before the success formula."
-      },
-      {
-        "ayah": "9:89",
-        "ranges": [
-          [
-            9,
-            13
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            11,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "p. 95, item 70; Shamela 3580 page 33: The author explicitly contrasts the presence and absence of the conjunction before the success formula."
-      }
-    ],
-    "note": "The author identifies the Tawbah counterpart through its opening prepared-Allah wording, which selects 9:89 rather than 9:100."
-  },
-  {
     "id": "burhan-nisa-chastity-companions",
     "kind": "family",
     "status": "verified",
@@ -833,6 +521,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 95-96, item 71; Shamela 3580 page 33-34"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 103, item 5; Shamela 1419 page 97"
       }
     ],
     "members": [
@@ -857,18 +551,24 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
-            32,
+            29,
+            29
+          ],
+          [
+            31,
             34
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
-        "diff_evidence": "pp. 95-96, item 71; Shamela 3580 page 33-34: The author explicitly contrasts the added prohibition of taking secret companions with its omission in the first passage."
+        "diff_evidence": "[burhan] pp. 95-96, item 71; Shamela 3580 page 33-34: The author explicitly contrasts the added prohibition of taking secret companions with its omission in the first passage.\n\n[milak] Vol. 1, p. 103 (Shamela 1419 page 97): the author contrasts the feminine chastity descriptions of the women with the masculine descriptions of the husbands."
       },
       {
         "ayah": "5:5",
@@ -879,18 +579,24 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
         "diff": [
           [
-            30,
+            27,
+            27
+          ],
+          [
+            29,
             32
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "milak"
         ],
-        "diff_evidence": "pp. 95-96, item 71; Shamela 3580 page 33-34: The author explicitly contrasts the added prohibition of taking secret companions with its omission in the first passage."
+        "diff_evidence": "[burhan] pp. 95-96, item 71; Shamela 3580 page 33-34: The author explicitly contrasts the added prohibition of taking secret companions with its omission in the first passage.\n\n[milak] Vol. 1, p. 103 (Shamela 1419 page 97): the author contrasts the feminine chastity descriptions of the women with the masculine descriptions of the husbands."
       }
     ]
   },
@@ -1021,6 +727,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 98-99, item 79; Shamela 3580 page 36-37"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 414-418; Shamela 1340 page 406-410"
       }
     ],
     "members": [
@@ -1050,16 +762,17 @@
         "ayah": "4:131",
         "ranges": [
           [
-            2,
+            1,
             7
           ],
           [
-            23,
-            28
+            21,
+            32
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
         "diff": [
           [
@@ -1069,34 +782,45 @@
           [
             26,
             27
+          ],
+          [
+            29,
+            32
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "pp. 98-99, item 79; Shamela 3580 page 36-37: The author contrasts omission of the repeated relative and preposition in 4:170 with their presence in the other occurrences in this surah."
+        "diff_evidence": "[burhan] pp. 98-99, item 79; Shamela 3580 page 36-37: The author contrasts omission of the repeated relative and preposition in 4:170 with their presence in the other occurrences in this surah.\n\n[durra] Vol. 1, pp. 414, 417-418 (Shamela 1340 page 406, 409-410): the author names the contrasting endings about being free of need and praiseworthy, and sufficing as guardian."
       },
       {
         "ayah": "4:132",
         "ranges": [
           [
-            2,
-            7
+            1,
+            10
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
         "diff": [
           [
             5,
             6
+          ],
+          [
+            8,
+            10
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "pp. 98-99, item 79; Shamela 3580 page 36-37: The author contrasts omission of the repeated relative and preposition in 4:170 with their presence in the other occurrences in this surah."
+        "diff_evidence": "[burhan] pp. 98-99, item 79; Shamela 3580 page 36-37: The author contrasts omission of the repeated relative and preposition in 4:170 with their presence in the other occurrences in this surah.\n\n[durra] Vol. 1, pp. 414, 417-418 (Shamela 1340 page 406, 409-410): the author names the contrasting endings about being free of need and praiseworthy, and sufficing as guardian."
       },
       {
         "ayah": "4:170",
@@ -1133,7 +857,7 @@
         "diff_evidence": "pp. 98-99, item 79; Shamela 3580 page 36-37: The author contrasts omission of the repeated relative and preposition in 4:170 with their presence in the other occurrences in this surah."
       }
     ],
-    "note": "The explicit all-other-occurrences-in-this-surah scope includes both occurrences in 4:131 in a single member."
+    "note": "Discussion 33, both questions combined. Three occurrences occupy two ayahs; the first two are represented by disjoint ranges in the single 4:131 member.\n\nThe explicit all-other-occurrences-in-this-surah scope includes both occurrences in 4:131 in a single member."
   },
   {
     "id": "burhan-nisa-asking-ruling",
@@ -1330,6 +1054,18 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 95, item 70; Shamela 3580 page 33"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 469-477; Shamela 1340 page 459-467"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -1346,8 +1082,25 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ],
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan",
+          "durra"
+        ],
+        "diff_evidence": "[burhan] p. 95, item 70; Shamela 3580 page 33: The author explicitly contrasts the presence and absence of the conjunction before the success formula.\n\n[durra] Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
       },
       {
         "ayah": "5:85",
@@ -1370,22 +1123,24 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
           [
-            16,
-            16
+            11,
+            11
           ],
           [
-            17,
-            21
+            16,
+            22
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
+        "diff_evidence": "[durra] Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas.\n\n[milak] Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
       },
       {
         "ayah": "9:89",
@@ -1396,8 +1151,25 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan",
+          "durra"
+        ],
+        "diff_evidence": "[burhan] p. 95, item 70; Shamela 3580 page 33: The author explicitly contrasts the presence and absence of the conjunction before the success formula.\n\n[durra] Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
       },
       {
         "ayah": "9:100",
@@ -1408,6 +1180,7 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
@@ -1417,13 +1190,14 @@
           ],
           [
             22,
-            22
+            23
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
+        "diff_evidence": "[durra] Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas.\n\n[milak] Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
       },
       {
         "ayah": "14:23",
@@ -1458,8 +1232,23 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "[durra] Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas."
       },
       {
         "ayah": "58:22",
@@ -1470,22 +1259,24 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
           [
-            38,
-            42
+            33,
+            33
           ],
           [
-            43,
+            38,
             45
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
+        "diff_evidence": "[durra] Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas.\n\n[milak] Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
       },
       {
         "ayah": "61:12",
@@ -1508,18 +1299,24 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
+          [
+            24,
+            24
+          ],
           [
             29,
             29
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
+        "diff_evidence": "[durra] Vol. 1, pp. 470-471, 474-477 (Shamela 1340 page 460-461, 464-467): the author names the presence or absence of min and abadan, and the waw on dhalika and emphatic huwa in the concluding success formulas.\n\n[milak] Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
       },
       {
         "ayah": "85:11",
@@ -1559,7 +1356,8 @@
         ],
         "diff_evidence": "Vol. 1, pp. 101-102 (Shamela 1419 page 95-96): the author distinguishes the presence of abadan, the declaration of divine approval, and the phrase ulaika hizbu Allah across the listed garden-reward passages."
       }
-    ]
+    ],
+    "note": "Discussion 42, three questions combined across the seven explicitly listed garden passages. Use Hafs wording in 9:100 and 57:12 despite inconsistent repeated quotations in the source. 9:88 and 4:14 supply context, not additional garden members.\n\nThe author identifies the Tawbah counterpart through its opening prepared-Allah wording, which selects 9:89 rather than 9:100."
   },
   {
     "id": "milak-nisa-indecency-loathing",
@@ -1607,81 +1405,6 @@
         "source_ids": [
           "milak"
         ]
-      }
-    ]
-  },
-  {
-    "id": "milak-nisa-chastity",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 1, p. 103, item 5; Shamela 1419 page 97"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "4:25",
-        "ranges": [
-          [
-            29,
-            34
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            29,
-            29
-          ],
-          [
-            31,
-            31
-          ],
-          [
-            33,
-            33
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, p. 103 (Shamela 1419 page 97): the author contrasts the feminine chastity descriptions of the women with the masculine descriptions of the husbands."
-      },
-      {
-        "ayah": "5:5",
-        "ranges": [
-          [
-            27,
-            32
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            27,
-            27
-          ],
-          [
-            29,
-            29
-          ],
-          [
-            31,
-            31
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, p. 103 (Shamela 1419 page 97): the author contrasts the feminine chastity descriptions of the women with the masculine descriptions of the husbands."
       }
     ]
   },
@@ -1849,6 +1572,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 414-418; Shamela 1340 page 406-410"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -1891,18 +1620,20 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
           [
-            31,
+            29,
             32
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 110-111 (Shamela 1419 page 104-105): the author contrasts the three conclusions: wasian hakiman, ghaniyyan hamidan, and wa-kafa billahi wakilan."
+        "diff_evidence": "[durra] Vol. 1, pp. 414, 417-418 (Shamela 1340 page 406, 409-410): the author names the contrasting endings about being free of need and praiseworthy, and sufficing as guardian.\n\n[milak] Vol. 1, pp. 110-111 (Shamela 1419 page 104-105): the author contrasts the three conclusions: wasian hakiman, ghaniyyan hamidan, and wa-kafa billahi wakilan."
       },
       {
         "ayah": "4:132",
@@ -1913,6 +1644,7 @@
           ]
         ],
         "source_ids": [
+          "durra",
           "milak"
         ],
         "diff": [
@@ -1922,11 +1654,13 @@
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 1, pp. 110-111 (Shamela 1419 page 104-105): the author contrasts the three conclusions: wasian hakiman, ghaniyyan hamidan, and wa-kafa billahi wakilan."
+        "diff_evidence": "[durra] Vol. 1, pp. 414, 417-418 (Shamela 1340 page 406, 409-410): the author names the contrasting endings about being free of need and praiseworthy, and sufficing as guardian.\n\n[milak] Vol. 1, pp. 110-111 (Shamela 1419 page 104-105): the author contrasts the three conclusions: wasian hakiman, ghaniyyan hamidan, and wa-kafa billahi wakilan."
       }
-    ]
+    ],
+    "note": "Discussion 33, both questions combined. Three occurrences occupy two ayahs; the first two are represented by disjoint ranges in the single 4:131 member."
   },
   {
     "id": "milak-nisa-guidance-way",

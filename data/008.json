@@ -140,86 +140,16 @@
     "note": "No differing words were named by the source; no highlight is asserted."
   },
   {
-    "id": "durra-al-imran-pharaoh-repetition",
-    "kind": "pair",
+    "id": "burhan-anfal-striving-progressive-omission",
+    "kind": "family",
     "status": "verified",
     "sources": [
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 356-371; Shamela 1340 page 348-363"
-      },
       {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 132, item 163; Shamela 3580 page 70"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "8:52",
-        "ranges": [
-          [
-            1,
-            17
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ],
-        "diff": [
-          [
-            7,
-            9
-          ],
-          [
-            10,
-            12
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 368-371 (Shamela 1340 page 360-363): the author contrasts disbelief in the signs of Allah and being seized for sins with denial of the signs of their Lord and destruction and drowning."
+        "locator": "pp. 132-133, item 164; Shamela 3580 page 70-71"
       },
-      {
-        "ayah": "8:54",
-        "ranges": [
-          [
-            1,
-            17
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "burhan"
-        ],
-        "diff": [
-          [
-            7,
-            9
-          ],
-          [
-            10,
-            14
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 368-371 (Shamela 1340 page 360-363): the author contrasts disbelief in the signs of Allah and being seized for sins with denial of the signs of their Lord and destruction and drowning."
-      }
-    ],
-    "note": "Discussion 24, question 5: repetition of the two Anfal passages. Stored in data/008.json, their lowest member surah."
-  },
-  {
-    "id": "durra-anfal-striving-order",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
       {
         "id": "durra",
         "type": "book",
@@ -243,91 +173,21 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
           "milak"
         ],
         "diff": [
           [
             6,
-            7
-          ],
-          [
-            8,
             10
           ]
         ],
         "diff_source_ids": [
+          "burhan",
           "durra"
         ],
-        "diff_evidence": "vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
-      },
-      {
-        "ayah": "9:20",
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            5,
-            7
-          ],
-          [
-            8,
-            9
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
-      }
-    ]
-  },
-  {
-    "id": "burhan-anfal-striving-progressive-omission",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 132-133, item 164; Shamela 3580 page 70-71"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "8:72",
-        "ranges": [
-          [
-            2,
-            10
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            6,
-            7
-          ],
-          [
-            8,
-            10
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses."
+        "diff_evidence": "[burhan] pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
       },
       {
         "ayah": "8:74",
@@ -372,22 +232,21 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
             5,
-            7
-          ],
-          [
-            8,
             9
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses."
+        "diff_evidence": "[burhan] pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
       }
     ]
   },
@@ -401,6 +260,18 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 134, item 169; Shamela 3580 page 72"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 696-698; Shamela 1340 page 681-683"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, p. 225, item 1; Shamela 1419 page 219"
       }
     ],
     "members": [
@@ -408,53 +279,51 @@
         "ayah": "8:72",
         "ranges": [
           [
-            5,
+            2,
             10
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
             6,
-            7
-          ],
-          [
-            8,
             10
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81."
+        "diff_evidence": "[burhan] p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
       },
       {
         "ayah": "9:20",
         "ranges": [
           [
-            4,
+            1,
             9
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
             5,
-            7
-          ],
-          [
-            8,
             9
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "durra"
         ],
-        "diff_evidence": "p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81."
+        "diff_evidence": "[burhan] p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah."
       },
       {
         "ayah": "9:41",

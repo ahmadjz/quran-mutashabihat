@@ -110,10 +110,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 150, item 230; Shamela 3580 page 88"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 799-802; Shamela 1340 page 784-787"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 268-269, item 3; Shamela 1419 page 262-263"
       }
     ],
     "members": [
@@ -126,7 +138,9 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "burhan",
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -135,9 +149,11 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "burhan",
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj."
+        "diff_evidence": "[burhan] p. 150, item 230; Shamela 3580 page 88: The author explicitly contrasts the presence and absence of min before qablaka.\n\n[durra] vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj.\n\n[milak] Shamela 1419 pages 262-263 (vol. 2, pp. 268-269): the author names the added min before qablika in Yusuf and Nahl and its absence in Anbiya and Furqan."
       },
       {
         "ayah": "16:43",
@@ -148,7 +164,8 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
         "diff": [
           [
@@ -157,9 +174,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj."
+        "diff_evidence": "[durra] vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj.\n\n[milak] Shamela 1419 pages 262-263 (vol. 2, pp. 268-269): the author names the added min before qablika in Yusuf and Nahl and its absence in Anbiya and Furqan."
       },
       {
         "ayah": "21:7",
@@ -170,7 +188,9 @@
           ]
         ],
         "source_ids": [
-          "durra"
+          "burhan",
+          "durra",
+          "milak"
         ]
       },
       {
@@ -200,11 +220,12 @@
         "ranges": [
           [
             1,
-            5
+            12
           ]
         ],
         "source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ]
       }
     ]
@@ -215,22 +236,46 @@
     "status": "verified",
     "sources": [
       {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 2, pp. 803-807; Shamela 1340 page 788-792"
-      },
-      {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 201-219, item 386, 419 (travel reference), 447; Shamela 3580 page 139-157"
       },
       {
+        "id": "burhan-86b1a68c5926",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 150; Shamela 3580 page 88"
+      },
+      {
+        "id": "burhan-8a8ee803942c",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 201-202, item 387; Shamela 3580 page 139-140"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 803-807; Shamela 1340 page 788-792"
+      },
+      {
+        "id": "durra-bf8a75c9be3a",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1034-1040; Shamela 1340 page 1019-1025"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
         "locator": "vol. 2, pp. 269-271, item 4; Shamela 1419 page 263-265"
+      },
+      {
+        "id": "milak-6014f75ead61",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 394-397, item 1; Shamela 1419 page 388-391"
       }
     ],
     "members": [
@@ -243,8 +288,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "burhan-86b1a68c5926",
+          "durra",
           "milak"
         ],
         "diff": [
@@ -254,9 +300,10 @@
           ]
         ],
         "diff_source_ids": [
+          "burhan-86b1a68c5926",
           "durra"
         ],
-        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
       },
       {
         "ayah": "22:46",
@@ -287,96 +334,136 @@
         "ranges": [
           [
             1,
-            11
+            15
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
-          "milak"
+          "burhan-86b1a68c5926",
+          "burhan-8a8ee803942c",
+          "durra",
+          "durra-bf8a75c9be3a",
+          "milak",
+          "milak-6014f75ead61"
         ],
         "diff": [
           [
             1,
             1
+          ],
+          [
+            12,
+            12
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "burhan-86b1a68c5926",
+          "durra",
+          "durra-bf8a75c9be3a"
         ],
-        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
       },
       {
         "ayah": "35:44",
         "ranges": [
           [
             1,
-            11
+            15
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
-          "milak"
+          "burhan-86b1a68c5926",
+          "burhan-8a8ee803942c",
+          "durra",
+          "durra-bf8a75c9be3a",
+          "milak",
+          "milak-6014f75ead61"
         ],
         "diff": [
           [
             1,
             1
+          ],
+          [
+            12,
+            12
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "burhan-86b1a68c5926",
+          "durra",
+          "durra-bf8a75c9be3a"
         ],
-        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
       },
       {
         "ayah": "40:21",
         "ranges": [
           [
             1,
-            12
+            17
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
-          "milak"
+          "burhan-8a8ee803942c",
+          "durra",
+          "durra-bf8a75c9be3a",
+          "milak",
+          "milak-6014f75ead61"
         ],
         "diff": [
           [
             1,
             1
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            13,
+            14
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "durra-bf8a75c9be3a"
         ],
-        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
       },
       {
         "ayah": "40:82",
         "ranges": [
           [
             1,
-            11
+            16
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
-          "milak"
+          "burhan-8a8ee803942c",
+          "durra",
+          "durra-bf8a75c9be3a",
+          "milak",
+          "milak-6014f75ead61"
         ],
         "diff": [
           [
             1,
             1
+          ],
+          [
+            12,
+            12
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "durra-bf8a75c9be3a"
         ],
-        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
       },
       {
         "ayah": "47:10",
@@ -402,7 +489,8 @@
         ],
         "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
       }
-    ]
+    ],
+    "note": "Unnumbered discussion between items 230 and 232; no item number is supplied in the source."
   },
   {
     "id": "burhan-yusuf-beautiful-patience",
@@ -702,137 +790,6 @@
     ]
   },
   {
-    "id": "burhan-yusuf-messengers-before",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 150, item 230; Shamela 3580 page 88"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "12:109",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "p. 150, item 230; Shamela 3580 page 88: The author explicitly contrasts the presence and absence of min before qablaka."
-      },
-      {
-        "ayah": "21:7",
-        "ranges": [
-          [
-            1,
-            7
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "burhan-yusuf-travel-conjunction",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 150; Shamela 3580 page 88"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "12:109",
-        "ranges": [
-          [
-            12,
-            15
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            12,
-            12
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir."
-      },
-      {
-        "ayah": "30:9",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir."
-      },
-      {
-        "ayah": "35:44",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir."
-      }
-    ],
-    "note": "Unnumbered discussion between items 230 and 232; no item number is supplied in the source."
-  },
-  {
     "id": "milak-yusuf-arabic-quran",
     "kind": "pair",
     "status": "verified",
@@ -888,89 +845,6 @@
           "milak"
         ],
         "diff_evidence": "Shamela 1419 pages 260-261 (vol. 2, pp. 266-267): the author explicitly contrasts anzalnahu with jaalnahu."
-      }
-    ]
-  },
-  {
-    "id": "milak-yusuf-messengers-before",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 268-269, item 3; Shamela 1419 page 262-263"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "12:109",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 pages 262-263 (vol. 2, pp. 268-269): the author names the added min before qablika in Yusuf and Nahl and its absence in Anbiya and Furqan."
-      },
-      {
-        "ayah": "16:43",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 pages 262-263 (vol. 2, pp. 268-269): the author names the added min before qablika in Yusuf and Nahl and its absence in Anbiya and Furqan."
-      },
-      {
-        "ayah": "21:7",
-        "ranges": [
-          [
-            1,
-            7
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ]
-      },
-      {
-        "ayah": "25:20",
-        "ranges": [
-          [
-            1,
-            12
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ]
       }
     ]
   }

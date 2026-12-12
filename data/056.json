@@ -382,6 +382,18 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 244, item 545; Shamela 3580 page 182"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1315-1318; Shamela 1340 page 1300-1303"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -432,6 +444,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ],
         "diff": [
@@ -441,9 +455,10 @@
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 2, p. 497 (Shamela 1419 page 491): The author contrasts the passive yutafu with active yatufu, then explicitly compares the separate vessel and servant descriptions with their joined description in Waqiah."
+        "diff_evidence": "[durra] Vol. 1, p. 1315 (Shamela 1340 page 1300): the author contrasts the passive yutafu with the active yatufu.\n\n[milak] Vol. 2, p. 497 (Shamela 1419 page 491): The author contrasts the passive yutafu with active yatufu, then explicitly compares the separate vessel and servant descriptions with their joined description in Waqiah."
       },
       {
         "ayah": "76:19",
@@ -454,6 +469,8 @@
           ]
         ],
         "source_ids": [
+          "burhan",
+          "durra",
           "milak"
         ],
         "diff": [
@@ -463,9 +480,10 @@
           ]
         ],
         "diff_source_ids": [
+          "durra",
           "milak"
         ],
-        "diff_evidence": "Vol. 2, p. 497 (Shamela 1419 page 491): The author contrasts the passive yutafu with active yatufu, then explicitly compares the separate vessel and servant descriptions with their joined description in Waqiah."
+        "diff_evidence": "[durra] Vol. 1, p. 1315 (Shamela 1340 page 1300): the author contrasts the passive yutafu with the active yatufu.\n\n[milak] Vol. 2, p. 497 (Shamela 1419 page 491): The author contrasts the passive yutafu with active yatufu, then explicitly compares the separate vessel and servant descriptions with their joined description in Waqiah."
       }
     ]
   }

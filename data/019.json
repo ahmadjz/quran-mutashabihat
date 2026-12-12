@@ -145,16 +145,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 188-189, item 343; Shamela 3580 page 126-127"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1086-1088; Shamela 1340 page 1071-1073"
       },
       {
-        "id": "burhan",
+        "id": "milak",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 188-189, item 343; Shamela 3580 page 126-127"
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 374, item 1; Shamela 1419 page 368"
       }
     ],
     "members": [
@@ -190,8 +196,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
-          "burhan"
+          "milak"
         ],
         "diff": [
           [
@@ -200,9 +207,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan."
+        "diff_evidence": "[durra] Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan.\n\n[milak] Vol. 2, p. 374 (Shamela 1419 page 368): the author contrasts the pronoun in dunihi with the explicit divine name in duni Allah."
       },
       {
         "ayah": "36:74",
@@ -213,8 +221,9 @@
           ]
         ],
         "source_ids": [
+          "burhan",
           "durra",
-          "burhan"
+          "milak"
         ],
         "diff": [
           [
@@ -223,9 +232,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "milak"
         ],
-        "diff_evidence": "Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan."
+        "diff_evidence": "[durra] Vol. 1, p. 1086 (Shamela 1340 page 1071): The author explicitly contrasts the divine name in Yasin and Maryam with the pronoun in Furqan.\n\n[milak] Vol. 2, p. 374 (Shamela 1419 page 368): the author contrasts the pronoun in dunihi with the explicit divine name in duni Allah."
       }
     ]
   },

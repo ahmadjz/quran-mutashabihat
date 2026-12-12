@@ -81,54 +81,5 @@
         "diff_evidence": "Vol. 1, pp. 1066-1067 (Shamela 1340 pages 1051-1052): The author contrasts the masculine relative and pronoun referring to punishment with the feminine forms referring to the fire."
       }
     ]
-  },
-  {
-    "id": "burhan-sajdah-day-measure",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 204-205, item 396; Shamela 3580 page 142-143"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "32:5",
-        "ranges": [
-          [
-            10,
-            15
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "70:4",
-        "ranges": [
-          [
-            5,
-            11
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            9,
-            9
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 204-205 (Shamela 3580 page 142-143), item 396: The author distinguishes one thousand years from fifty thousand years; only the additional khamsina cell differs."
-      }
-    ]
   }
 ]
