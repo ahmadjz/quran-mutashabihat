@@ -50,8 +50,8 @@ def check(base, artifacts, old_version=None, smoke_vps=False):
         origin = urllib.parse.urlsplit(base)
         assert origin.scheme == 'https' and origin.netloc == 'mushaf.ahmadjz.tech'
         status, _, _ = get('https://mushaf.ahmadjz.tech/assets/assets/mushaf/pages.json')
-        assert status == 401
-        print('R56 signed-out mushaf asset: 401', flush=True)
+        assert status == 200
+        print('R213 signed-out mushaf asset: 200', flush=True)
         for host in ['ahmadjz.tech', 'tariq.ahmadjz.tech', 'sohba.ahmadjz.tech', 'visa.ahmadjz.tech', 'office.ahmadjz.tech']:
             assert get('https://' + host + '/')[0] == 200
             print(f'Other site {host}: 200', flush=True)
