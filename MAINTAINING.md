@@ -180,8 +180,14 @@ assets to a temporary directory and compare their hashes with the committed file
 First provision `/srv/mushaf.ahmadjz.tech/web/mutashabihat` and deploy the explicit PocketBase JSON hooks from grey-mushaf. This uses the existing web bind mount; only `pocketbase-mushaf` is restarted. Dataset updates need no hook restart.
 
 VPS writes require the closing gate and explicit publication authorization.
+Build from the reviewed checkout. The pre-publish check independently builds
+committed HEAD in a temporary directory, using the release version in
+`CITATION.cff`, and compares both files against `dist/`. The after-gate command
+requires the same comparison before opening the remote transport.
 
 ```sh
+python3 tools/dataset.py build --version "$N"
+python3 tools/publish.py dist --check-head
 python3 tools/publish.py dist --local /absolute/existing/test-directory
 python3 tools/publish.py dist --after-gate
 python3 tools/check_live.py --base https://mushaf.ahmadjz.tech/datasets/mutashabihat/ --artifacts dist --old-version "$((N-1))" --smoke-vps

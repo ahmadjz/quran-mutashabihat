@@ -153,3 +153,36 @@ def test_live_check_command_against_local_release_and_retained_old(tmp_path):
         assert result.returncode == 0, result.stderr
         assert 'SHA256' in result.stdout and 'Old release 1: 200' in result.stdout
     finally: server.shutdown(); thread.join(); server.server_close()
+
+def test_after_gate_refuses_stale_dist_before_transport(tmp_path, monkeypatch):
+    root = Path(__file__).resolve().parents[1]
+    version = json.loads((root / 'export/mutashabihat.json').read_bytes())['version']
+    stale = artifact(tmp_path / 'dist', version)
+    calls = []
+    monkeypatch.setattr(publish, 'publish_remote', calls.append)
+    monkeypatch.chdir(root)
+    monkeypatch.setattr(sys, 'argv', ['publish.py', str(stale), '--after-gate'])
+    with pytest.raises(SystemExit) as exc:
+        publish.main()
+    assert exc.value.code == 1
+    assert calls == []
+
+
+def test_after_gate_publishes_bytes_from_the_fresh_head_build(tmp_path, monkeypatch):
+    root = Path(__file__).resolve().parents[1]
+    source = tmp_path / 'dist'
+    version = json.loads((root / 'export/mutashabihat.json').read_bytes())['version']
+    subprocess.run([sys.executable, str(root / 'tools/dataset.py'), 'build', '--version', str(version),
+                    '--output', str(source), '--export-output', str(tmp_path / 'export')],
+                   cwd=root, check=True)
+    sent = []
+
+    def remote(path):
+        assert path != source
+        sent.append(publish.inspect(path))
+
+    monkeypatch.setattr(publish, 'publish_remote', remote)
+    monkeypatch.chdir(root)
+    monkeypatch.setattr(sys, 'argv', ['publish.py', str(source), '--after-gate'])
+    publish.main()
+    assert sent == [publish.inspect(source)]

@@ -69,10 +69,11 @@ it does not mean that an independent scholar has endorsed the dataset. The datas
 | Memorizer seed entries | 7 | 7 |
 
 Totals count each entry once per cited book, including citations retained from equal or contained
-entries. Version 10 adds 2,815 independently checked explanations from the four books, with cited
+entries. Version 10 adds 2,817 independently checked explanations from the four books, with cited
 author excerpts and short Arabic summaries. All 591 entries, ayah ranges, and highlights carry
 forward from version 9. The [version 10 report](reports/merge-release-10.json) records the citation
-counts and exclusions by book.
+counts and exclusions by book. The [release notes](docs/release-10.md) record the
+provenance update and exact quotation corrections.
 
 Release 9 folds 290 IDs into final targets, including 10 IDs from release 8. The merge
 reports for [release 9](reports/merge-release-9.json) and [release 8](reports/merge-release-8.json)

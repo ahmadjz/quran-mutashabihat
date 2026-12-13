@@ -116,6 +116,37 @@ def publish_remote(source):
     subprocess.run(['ssh', 'vps', f'rm -rf -- {stage}'], check=True)
 
 
+def build_verified_head(source, work):
+    import sys
+    import tarfile
+
+    source = safe(source)
+    inspect(source)
+    repo = Path(__file__).resolve().parents[1]
+    head = subprocess.check_output(['git', '-C', str(repo), 'rev-parse', 'HEAD'], text=True).strip()
+    snapshot = work / 'source'
+    snapshot.mkdir()
+    archive = work / 'head.tar'
+    subprocess.run(['git', '-C', str(repo), 'archive', f'--output={archive}', head, 'tools', 'data',
+                    'third_party', 'schema.json', 'export/schema.json', 'CITATION.cff'], check=True)
+    with tarfile.open(archive) as bundle:
+        bundle.extractall(snapshot, filter='data')
+    citation = (snapshot / 'CITATION.cff').read_text(encoding='utf-8')
+    version = re.search(r'^version:\s*"([1-9]\d*)"[ \t]*$', citation, re.M)
+    if version is None:
+        raise ValueError('Missing release version in HEAD CITATION.cff')
+    fresh = work / 'dist'
+    subprocess.run([sys.executable, str(snapshot / 'tools/dataset.py'), 'build', '--version', version[1],
+                    '--output', str(fresh), '--export-output', str(work / 'export')], check=True)
+    for name in ('version.json', 'mutashabihat.json'):
+        if (source / name).read_bytes() != (fresh / name).read_bytes():
+            raise ValueError(f'{source / name} differs from a fresh build of HEAD {head}; rebuild before publishing')
+    if subprocess.check_output(['git', '-C', str(repo), 'rev-parse', 'HEAD'], text=True).strip() != head:
+        raise ValueError('HEAD changed during the pre-publish build; rerun the check')
+    print(f'Dist matches fresh build of HEAD {head}', flush=True)
+    return fresh
+
+
 def main():
     import sys
     if len(sys.argv) == 4 and sys.argv[1] == '_commit':
@@ -123,11 +154,18 @@ def main():
     parser = argparse.ArgumentParser(description='Publish immutable releases, then atomically advance a fresh version pointer.')
     parser.add_argument('source', type=Path)
     mode = parser.add_mutually_exclusive_group(required=True)
-    mode.add_argument('--local', type=Path); mode.add_argument('--after-gate', action='store_true')
+    mode.add_argument('--local', type=Path)
+    mode.add_argument('--check-head', action='store_true')
+    mode.add_argument('--after-gate', action='store_true')
     args = parser.parse_args()
     try:
-        if args.local: publish_local(args.source, args.local)
-        else: publish_remote(args.source)
+        if args.local:
+            publish_local(args.source, args.local)
+        else:
+            with tempfile.TemporaryDirectory(prefix='publish-head-') as directory:
+                fresh = build_verified_head(args.source, Path(directory))
+                if args.after_gate:
+                    publish_remote(fresh)
     except (ValueError, OSError, subprocess.CalledProcessError) as error:
         parser.exit(1, str(error) + '\n')
 
