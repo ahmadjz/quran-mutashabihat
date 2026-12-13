@@ -145,6 +145,21 @@
         "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
       }
     ],
-    "note": "The opening quotation in the supplied text is corrupt; the stated five believer addresses and sixth universal address uniquely identify these six verses."
+    "note": "The opening quotation in the supplied text is corrupt; the stated five believer addresses and sixth universal address uniquely identify these six verses.",
+    "explanations": [
+      {
+        "ayahs": [
+          "49:1",
+          "49:2",
+          "49:6",
+          "49:11",
+          "49:12",
+          "49:13"
+        ],
+        "quote": "خمس مَرَّات والمخاطبون الْمُؤْمِنُونَ والمخاطب بِهِ أَمر وَنهي وَذكر فِي السَّادِس {يَا أَيهَا النَّاس} فَعم الْمُؤمنِينَ والكافرين والمخاطب بِهِ قَوْله {إِنَّا خَلَقْنَاكُمْ من ذكر وَأُنْثَى} لِأَن النَّاس كلهم فِي ذَلِك شرع سَوَاء",
+        "source_id": "burhan",
+        "summary": "خُصّ المؤمنون في النداءات الخمسة بالأمر والنهي، وعمّ النداء السادس المؤمنين والكافرين لاشتراك جميع الناس في الخلق من ذكر وأنثى."
+      }
+    ]
   }
 ]

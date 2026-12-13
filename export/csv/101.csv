@@ -1,4 +1,4 @@
-﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
+﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source,explanations
 burhan-qariah-scales,pair,101,6,فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ,فأما من ثقلت موازينه,فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ,,"البرهان — p. 253, item 574; Shamela 3580 page 191",,1-4,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
 
 # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
@@ -58,5 +58,17 @@ burhan-qariah-scales,pair,101,6,فَأَمَّا مَن ثَقُلَتْ مَو�
 #  Please check updates at: http://tanzil.net/updates/
 #
 #====================================================================
-See LICENSE-TANZIL.txt."
-burhan-qariah-scales,pair,101,8,وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ,وأما من خفت موازينه,وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ,,"البرهان — p. 253, item 574; Shamela 3580 page 191",,1-4,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+See LICENSE-TANZIL.txt.","البرهان — p. 253, item 574; Shamela 3580 page 191 (101:6، 101:8)
+نص المؤلف: وَإِنَّمَا جمع لاخْتِلَاف الموزونات وتجدد الْوَزْن وَكَثْرَة الْمَوْزُون لَهُم
+ملخص بالذكاء الاصطناعي: جمع الميزان لاختلاف الموزونات وتجدد الوزن وكثرة من يوزن لهم.
+
+البرهان — p. 253, item 574; Shamela 3580 page 191 (101:6، 101:8)
+نص المؤلف: وَقيل هِيَ جمع مَوْزُون
+ملخص بالذكاء الاصطناعي: قيل إن «موازين» جمع موزون."
+burhan-qariah-scales,pair,101,8,وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ,وأما من خفت موازينه,وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ,,"البرهان — p. 253, item 574; Shamela 3580 page 191",,1-4,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt","البرهان — p. 253, item 574; Shamela 3580 page 191 (101:6، 101:8)
+نص المؤلف: وَإِنَّمَا جمع لاخْتِلَاف الموزونات وتجدد الْوَزْن وَكَثْرَة الْمَوْزُون لَهُم
+ملخص بالذكاء الاصطناعي: جمع الميزان لاختلاف الموزونات وتجدد الوزن وكثرة من يوزن لهم.
+
+البرهان — p. 253, item 574; Shamela 3580 page 191 (101:6، 101:8)
+نص المؤلف: وَقيل هِيَ جمع مَوْزُون
+ملخص بالذكاء الاصطناعي: قيل إن «موازين» جمع موزون."

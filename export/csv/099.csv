@@ -1,4 +1,4 @@
-﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
+﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source,explanations
 burhan-zalzalah-deed-weight,pair,99,7,فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ,فمن يعمل مثقال ذرة خيرا يره,فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ,خَيْرًا,"البرهان — p. 253, item 572; Shamela 3580 page 191",,1-6,5-5,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
 
 # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
@@ -58,5 +58,9 @@ burhan-zalzalah-deed-weight,pair,99,7,فَمَن يَعْمَلْ مِثْقَا
 #  Please check updates at: http://tanzil.net/updates/
 #
 #====================================================================
-See LICENSE-TANZIL.txt."
-burhan-zalzalah-deed-weight,pair,99,8,وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ,ومن يعمل مثقال ذرة شرا يره,وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ,شَرًّا,"البرهان — p. 253, item 572; Shamela 3580 page 191",,1-6,5-5,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+See LICENSE-TANZIL.txt.","البرهان — p. 253, item 572; Shamela 3580 page 191 (99:7، 99:8)
+نص المؤلف: لِأَن الأول مُتَّصِل بقوله {خيرا يره} وَالثَّانِي مُتَّصِل بقوله {شرا يره}
+ملخص بالذكاء الاصطناعي: أعيد لفظ الوزن لاختلاف ما يتصل به، فالأول فيمن يرى الخير والثاني فيمن يرى الشر."
+burhan-zalzalah-deed-weight,pair,99,8,وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ,ومن يعمل مثقال ذرة شرا يره,وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ,شَرًّا,"البرهان — p. 253, item 572; Shamela 3580 page 191",,1-6,5-5,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt","البرهان — p. 253, item 572; Shamela 3580 page 191 (99:7، 99:8)
+نص المؤلف: لِأَن الأول مُتَّصِل بقوله {خيرا يره} وَالثَّانِي مُتَّصِل بقوله {شرا يره}
+ملخص بالذكاء الاصطناعي: أعيد لفظ الوزن لاختلاف ما يتصل به، فالأول فيمن يرى الخير والثاني فيمن يرى الشر."

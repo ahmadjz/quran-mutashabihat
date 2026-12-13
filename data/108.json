@@ -37,6 +37,17 @@
         ]
       }
     ],
-    "note": "The author compares the emphatic introductions of these two statements, without naming a lexical difference."
+    "note": "The author compares the emphatic introductions of these two statements, without naming a lexical difference.",
+    "explanations": [
+      {
+        "ayahs": [
+          "108:1",
+          "108:3"
+        ],
+        "quote": "قيد الْخَبَرَيْنِ بِأَن تَأْكِيدًا وَالْخَبَر إِذا أكد بإن قَارب الْقسم",
+        "source_id": "burhan",
+        "summary": "أكّد الخبرين بإن فقاربا القسم."
+      }
+    ]
   }
 ]

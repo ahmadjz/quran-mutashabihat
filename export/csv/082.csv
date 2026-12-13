@@ -1,4 +1,4 @@
-﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
+﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source,explanations
 burhan-infitar-day-of-judgment,pair,82,17,وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ,وما أدراك ما يوم الدين,وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ,,"البرهان — p. 247, item 553; Shamela 3580 page 185",,1-5,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
 
 # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
@@ -58,5 +58,17 @@ burhan-infitar-day-of-judgment,pair,82,17,وَمَآ أَدْرَىٰكَ مَ
 #  Please check updates at: http://tanzil.net/updates/
 #
 #====================================================================
-See LICENSE-TANZIL.txt."
-burhan-infitar-day-of-judgment,pair,82,18,ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ,ثم ما أدراك ما يوم الدين,ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ,,"البرهان — p. 247, item 553; Shamela 3580 page 185",,1-6,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+See LICENSE-TANZIL.txt.","البرهان — p. 247, item 553; Shamela 3580 page 185 (82:17، 82:18)
+نص المؤلف: تكْرَار أَفَادَ التَّعْظِيم ليَوْم الدّين
+ملخص بالذكاء الاصطناعي: أفاد التكرار تعظيم يوم الدين.
+
+البرهان — p. 247, item 553; Shamela 3580 page 185 (82:17، 82:18)
+نص المؤلف: وَقيل أَحدهمَا لِلْمُؤمنِ وَالثَّانِي للْكَافِرِ
+ملخص بالذكاء الاصطناعي: قيل إن أحدهما للمؤمن والآخر للكافر."
+burhan-infitar-day-of-judgment,pair,82,18,ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ,ثم ما أدراك ما يوم الدين,ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ,,"البرهان — p. 247, item 553; Shamela 3580 page 185",,1-6,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt","البرهان — p. 247, item 553; Shamela 3580 page 185 (82:17، 82:18)
+نص المؤلف: تكْرَار أَفَادَ التَّعْظِيم ليَوْم الدّين
+ملخص بالذكاء الاصطناعي: أفاد التكرار تعظيم يوم الدين.
+
+البرهان — p. 247, item 553; Shamela 3580 page 185 (82:17، 82:18)
+نص المؤلف: وَقيل أَحدهمَا لِلْمُؤمنِ وَالثَّانِي للْكَافِرِ
+ملخص بالذكاء الاصطناعي: قيل إن أحدهما للمؤمن والآخر للكافر."

@@ -115,13 +115,21 @@ def test_per_surah_tables_cover_combined_exactly(release):
     combined = rows(path / 'export/mutashabihat.csv')
     owners = {e['id']: min(int(m['ayah'].split(':')[0]) for m in e['members']) for e in entries}
     files = sorted((path / 'export/csv').glob('*.csv'))
-    assert {p.stem for p in files} == {f'{owner:03}' for owner in owners.values()}
+    tables = {}
     parts = []
     for file in files:
+        owner = int(file.stem.split('-', 1)[0])
+        tables.setdefault(owner, set()).add(file.name)
         assert file.stat().st_size < 512_000, f'{file}: {file.stat().st_size} bytes'
         part = rows(file)
-        assert all(owners[row['entry_id']] == int(file.stem) for row in part)
+        assert part and all(owners[row['entry_id']] == owner for row in part)
         parts.extend(part)
+    assert set(tables) == set(owners.values())
+    for owner, names in tables.items():
+        if len(names) == 1:
+            assert names == {f'{owner:03}.csv'}
+        else:
+            assert names == {f'{owner:03}-{index:02}.csv' for index in range(1, len(names) + 1)}
     key = lambda r: (r['entry_id'], int(r['surah']), int(r['ayah']))
     def rows_without_file_specific_notices(part):
         return [{**row, 'text_source': row['text_source'].split('\n\n', 1)[0]}
@@ -131,11 +139,9 @@ def test_per_surah_tables_cover_combined_exactly(release):
 
 
 def test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release):
-    path, entries, corpus = release
+    path, _, corpus = release
     notices = '\n'.join(corpus.provenance[key]['notice'] for key in ('uthmani', 'plain'))
-    files = sorted((path / 'export').rglob('*.csv'))
-    assert len(files) == 1 + len({min(int(m['ayah'].split(':')[0]) for m in e['members'])
-                                 for e in entries})
+    files = [path / 'export/mutashabihat.csv', *sorted((path / 'export/csv').glob('*.csv'))]
     for file in files:
         parsed = rows(file)
         assert parsed[0]['text_source'] == ATTRIBUTION + '\n\n' + notices + 'See LICENSE-TANZIL.txt.', file
@@ -236,11 +242,11 @@ def test_rebuild_removes_obsolete_generated_tables(release, tmp_path):
     output = tmp_path / 'export'
     (output / 'csv').mkdir(parents=True)
     (output / 'csv/999.csv').write_text('obsolete')
-    (output / 'csv/002-02.csv').write_text('obsolete numbered part')
+    (output / 'csv/999-02.csv').write_text('obsolete numbered part')
     (output / 'csv/README.md').write_text('keep')
     dataset.build(entries, None, 8, tmp_path / 'dist', output)
     assert not (output / 'csv/999.csv').exists()
-    assert not (output / 'csv/002-02.csv').exists()
+    assert not (output / 'csv/999-02.csv').exists()
     assert (output / 'csv/README.md').read_text() == 'keep'
 
 
@@ -259,6 +265,7 @@ def test_future_imports_keep_current_export_coverage(tmp_path):
     dataset.build(current, None, 8, path / 'dist', path / 'export')
     release = (path, [e for e in current if e['status'] == 'verified'], tanzil.load())
     test_every_entry_and_member_in_both_outputs(release)
+    test_per_surah_tables_cover_combined_exactly(release)
     test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release)
 
 

@@ -1,4 +1,4 @@
-﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
+﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source,explanations
 burhan-fajr-trial,pair,89,15,فَأَمَّا ٱلْإِنسَـٰنُ إِذَا مَا ٱبْتَلَىٰهُ رَبُّهُۥ فَأَكْرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ رَبِّىٓ أَكْرَمَنِ,فأما الإنسان إذا ما ابتلاه ربه فأكرمه ونعمه فيقول ربي أكرمن,فَأَمَّا ٱلْإِنسَـٰنُ إِذَا مَا ٱبْتَلَىٰهُ رَبُّهُۥ,ٱلْإِنسَـٰنُ,"البرهان — p. 249, item 562; Shamela 3580 page 187",,1-6,2-2,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
 
 # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
@@ -58,7 +58,19 @@ burhan-fajr-trial,pair,89,15,فَأَمَّا ٱلْإِنسَـٰنُ إِذَ�
 #  Please check updates at: http://tanzil.net/updates/
 #
 #====================================================================
-See LICENSE-TANZIL.txt."
-burhan-fajr-trial,pair,89,16,وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ رَبِّىٓ أَهَـٰنَنِ,وأما إذا ما ابتلاه فقدر عليه رزقه فيقول ربي أهانن,وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ,,"البرهان — p. 249, item 562; Shamela 3580 page 187",,1-4,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
-burhan-fil-divine-action,pair,89,6,أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ,ألم تر كيف فعل ربك بعاد,أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ,,"البرهان — p. 255, item 581; Shamela 3580 page 193",The exact quoted alam tara kayfa faala formula occurs only at 89:6 and 105:1; no other alam tara constructions are added.,1-5,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
-burhan-fil-divine-action,pair,105,1,بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَـٰبِ ٱلْفِيلِ,بسم الله الرحمن الرحيم ألم تر كيف فعل ربك بأصحاب الفيل,أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ,,"البرهان — p. 255, item 581; Shamela 3580 page 193",The exact quoted alam tara kayfa faala formula occurs only at 89:6 and 105:1; no other alam tara constructions are added.,1-5,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+See LICENSE-TANZIL.txt.","البرهان — p. 249, item 562; Shamela 3580 page 187 (89:15، 89:16)
+نص المؤلف: لِأَن التَّقْدِير فِي الثَّانِي أَيْضا وَأما الْإِنْسَان فَاكْتفى بِذكرِهِ فِي الأول
+ملخص بالذكاء الاصطناعي: قُدّر الإنسان في الثاني اكتفاء بذكره في الأول.
+
+البرهان — p. 249, item 562; Shamela 3580 page 187 (89:15، 89:16)
+نص المؤلف: وَالْفَاء لَازم بعده لِأَن الْمَعْنى مهما يكن من شَيْء فالإنسان بِهَذِهِ الصّفة لَكِن الْفَاء أخرت ليَكُون على لفظ الشَّرْط وَالْجَزَاء
+ملخص بالذكاء الاصطناعي: لزمت الفاء في جواب «أما» لما فيها من معنى الشرط، وأخرت ليأتي الكلام على لفظ الشرط والجزاء."
+burhan-fajr-trial,pair,89,16,وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ رَبِّىٓ أَهَـٰنَنِ,وأما إذا ما ابتلاه فقدر عليه رزقه فيقول ربي أهانن,وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ,,"البرهان — p. 249, item 562; Shamela 3580 page 187",,1-4,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt","البرهان — p. 249, item 562; Shamela 3580 page 187 (89:15، 89:16)
+نص المؤلف: لِأَن التَّقْدِير فِي الثَّانِي أَيْضا وَأما الْإِنْسَان فَاكْتفى بِذكرِهِ فِي الأول
+ملخص بالذكاء الاصطناعي: قُدّر الإنسان في الثاني اكتفاء بذكره في الأول.
+
+البرهان — p. 249, item 562; Shamela 3580 page 187 (89:15، 89:16)
+نص المؤلف: وَالْفَاء لَازم بعده لِأَن الْمَعْنى مهما يكن من شَيْء فالإنسان بِهَذِهِ الصّفة لَكِن الْفَاء أخرت ليَكُون على لفظ الشَّرْط وَالْجَزَاء
+ملخص بالذكاء الاصطناعي: لزمت الفاء في جواب «أما» لما فيها من معنى الشرط، وأخرت ليأتي الكلام على لفظ الشرط والجزاء."
+burhan-fil-divine-action,pair,89,6,أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ,ألم تر كيف فعل ربك بعاد,أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ,,"البرهان — p. 255, item 581; Shamela 3580 page 193",The exact quoted alam tara kayfa faala formula occurs only at 89:6 and 105:1; no other alam tara constructions are added.,1-5,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt",
+burhan-fil-divine-action,pair,105,1,بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَـٰبِ ٱلْفِيلِ,بسم الله الرحمن الرحيم ألم تر كيف فعل ربك بأصحاب الفيل,أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ,,"البرهان — p. 255, item 581; Shamela 3580 page 193",The exact quoted alam tara kayfa faala formula occurs only at 89:6 and 105:1; no other alam tara constructions are added.,1-5,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt",

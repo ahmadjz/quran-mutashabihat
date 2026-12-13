@@ -189,6 +189,42 @@
         "diff_evidence": "[burhan] P. 247 (Shamela 3580 page 185): The author contrasts the records of the wicked and righteous, their locations, and the two expressly named conclusions.\n\n[durra] Vol. 1, p. 1341 (Shamela 1340 page 1326): the author explicitly contrasts the clauses following kitabun marqum: woe to the deniers and witness by those brought near."
       }
     ],
-    "note": "The item is printed as 544 between 553 and 555. The full two quoted sequences are retained, so this is larger than the existing Durra inscribed-book group."
+    "note": "The item is printed as 544 between 553 and 555. The full two quoted sequences are retained, so this is larger than the existing Durra inscribed-book group.",
+    "explanations": [
+      {
+        "ayahs": [
+          "83:7",
+          "83:8",
+          "83:9",
+          "83:10",
+          "83:18",
+          "83:19",
+          "83:20",
+          "83:21"
+        ],
+        "quote": "التَّقْدِير فيهمَا إِن كتاب الْفجار لكتاب مرقوم فِي سِجِّين وَإِن كتاب الْأَبْرَار لكتاب مرقوم فِي عليين ثمَّ ختم الأول بقوله {ويل يَوْمئِذٍ للمكذبين} لِأَنَّهُ فِي حق الْفجار وَختم الثَّانِي بقوله {يشهده المقربون} فختم كل وَاحِد بِمَا لَا يصلح سواهُ مَكَانَهُ",
+        "source_id": "burhan",
+        "summary": "الكتاب المرقوم للفجار في سجين وللأبرار في عليين، فناسب الأول الوعيد والثاني شهادة المقربين."
+      },
+      {
+        "ayahs": [
+          "83:10"
+        ],
+        "quote": "ثم قال: ويل لهم، لأنهم كذّبوا رسلَ الله",
+        "source_id": "durra",
+        "summary": "جاء الوعيد بالويل لأنهم كذّبوا رسل الله."
+      },
+      {
+        "ayahs": [
+          "83:9",
+          "83:10",
+          "83:20",
+          "83:21"
+        ],
+        "quote": "فكان رقم كتاب الفجار ممّا يوحب المصير إلى النار فانقطع إلى ما يوجب لهم الويل، ورقم كتاب الأبرار ممّا يوجبِ المصير إلى غرف الجنان، ورضى الرحمن فانقطع إلى ذكر مشاهدة المقرّبين، وتبشيره بدوام نعيم صاحبه",
+        "source_id": "durra",
+        "summary": "دلّ رقم كتاب الفجار على مصيرهم إلى النار فأتبعه بالويل، ودلّ رقم كتاب الأبرار على الجنان ورضوان الله فأتبعه بمشاهدة المقرّبين والبشارة بدوام النعيم."
+      }
+    ]
   }
 ]

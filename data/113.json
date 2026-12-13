@@ -100,6 +100,54 @@
         "diff_evidence": "[milak] Vol. 2, p. 517 (Shamela 1419 page 511): The author explicitly names the temporal qualifications idha waqaba and idha hasada, absent from the intervening sorcery clause."
       }
     ],
-    "note": "The explicit comparison is the four min sharr clauses. The preceding incomplete statement about five surah openings lacks the word being discussed and cannot securely add another group.\n\nيعلل إعادة من شر بتخصيص ثلاثة شرور بعد العموم لكثرة وقوعها."
+    "note": "The explicit comparison is the four min sharr clauses. The preceding incomplete statement about five surah openings lacks the word being discussed and cannot securely add another group.\n\nيعلل إعادة من شر بتخصيص ثلاثة شرور بعد العموم لكثرة وقوعها.",
+    "explanations": [
+      {
+        "ayahs": [
+          "113:2",
+          "113:3",
+          "113:4",
+          "113:5"
+        ],
+        "quote": "لِأَن شَرّ كل وَاحِد مِنْهَا غير الآخر",
+        "source_id": "burhan",
+        "summary": "تكررت عبارة «من شر» لاختلاف الشر في المواضع الأربعة."
+      },
+      {
+        "ayahs": [
+          "113:2",
+          "113:3",
+          "113:4",
+          "113:5"
+        ],
+        "quote": "هو تخصيص بعد تعميم، ليدل به على أن هذه الثلاثة من شر الشرور على الناس لكثرة وقوعها بين الناس.",
+        "source_id": "kashf-al-maani",
+        "summary": "خُصّت ثلاثة شرور بالذكر بعد عموم الشر، لأنها من أشد الشرور على الناس ولكثرة وقوعها بينهم."
+      },
+      {
+        "ayahs": [
+          "113:3"
+        ],
+        "quote": "أما الغاسق فإن الليل إذا أظلم، وليس الشر منه بما هو ليل مظلم إنما هو ستر لذوي الشر لاحتجابهم بظلمته عن أعين الناس فيوقعون فيه شرهم، فالشر فيه لا منه.",
+        "source_id": "milak",
+        "summary": "قُيّد الغاسق بالوقوب لأن ظلمة الليل تستر أهل الشر فيوقعون فيه شرهم."
+      },
+      {
+        "ayahs": [
+          "113:4"
+        ],
+        "quote": "(وَلَا يُفْلِحُ السَّاحِرُ حَيْثُ أَتَى) (طه: ٦٩)، إطلاق حاكم بتماديه وتمادي حكمه على تلك الصفة المذمومة، فلم يكن التقييد في آية الفلق لو قيل: إذا كذا ليطابق ما ورد في سورة طه من الإطلاق.",
+        "source_id": "milak",
+        "summary": "أُطلق التعوّذ من شر النفّاثات موافقةً لإطلاق الحكم على الساحر في طه الدالّ على تماديه على صفته."
+      },
+      {
+        "ayahs": [
+          "113:5"
+        ],
+        "quote": "وأما الحاسد فإن القائم بنفسه من هذه الصفة قبل أن يمضى يمكن أن ينفذها حسداً ويمكن أن ينفذها غبطة، فإذا لا يتبين كونه حسداً إلا بعد أن يمضى ويوقع",
+        "source_id": "milak",
+        "summary": "قُيّد الحاسد بوقوع الحسد لأن ما يقوم بالنفس أولاً يمكن أن يصير حسداً أو غبطةً."
+      }
+    ]
   }
 ]

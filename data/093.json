@@ -49,6 +49,18 @@
         ]
       }
     ],
-    "note": "The preceding three favors explain the commands; the repeated amma commands themselves form the compared group."
+    "note": "The preceding three favors explain the commands; the repeated amma commands themselves form the compared group.",
+    "explanations": [
+      {
+        "ayahs": [
+          "93:9",
+          "93:10",
+          "93:11"
+        ],
+        "quote": "كرر {أما} ثَلَاث مَرَّات لِأَنَّهَا وَقعت فِي مُقَابلَة ثَلَاث آيَات أَيْضا وَهِي {ألم يجدك يَتِيما فآوى ووجدك ضَالًّا فهدى} {ووجدك عائلا فأغنى} { فَأَما الْيَتِيم فَلَا تقهر} وَاذْكُر يتمك {وَأما السَّائِل فَلَا تنهر} وَاذْكُر فقرك {وَأما بِنِعْمَة رَبك فَحدث} وَاذْكُر ضلالك وَالْإِسْلَام",
+        "source_id": "burhan",
+        "summary": "قابل الأوامر الثلاثة بما تقدّم من النعم، فلا يقهر اليتيم ويذكر يتمه، ولا ينهر السائل ويذكر فقره، ويحدّث بنعمة ربه ويذكر حاله قبل الهداية والإسلام."
+      }
+    ]
   }
 ]

@@ -1,4 +1,4 @@
-﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
+﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source,explanations
 burhan-bayyinah-repeated-created-beings,pair,98,6,إِنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَـٰبِ وَٱلْمُشْرِكِينَ فِى نَارِ جَهَنَّمَ خَـٰلِدِينَ فِيهَآ ۚ أُو۟لَـٰٓئِكَ هُمْ شَرُّ ٱلْبَرِيَّةِ,إن الذين كفروا من أهل الكتاب والمشركين في نار جهنم خالدين فيها ۚ أولئك هم شر البرية,ٱلْبَرِيَّةِ,,"البرهان — p. 253, item 571; Shamela 3580 page 191",,16-16,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
 
 # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
@@ -58,7 +58,7 @@ burhan-bayyinah-repeated-created-beings,pair,98,6,إِنَّ ٱلَّذِينَ 
 #  Please check updates at: http://tanzil.net/updates/
 #
 #====================================================================
-See LICENSE-TANZIL.txt."
-burhan-bayyinah-repeated-created-beings,pair,98,7,إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ أُو۟لَـٰٓئِكَ هُمْ خَيْرُ ٱلْبَرِيَّةِ,إن الذين آمنوا وعملوا الصالحات أولئك هم خير البرية,ٱلْبَرِيَّةِ,,"البرهان — p. 253, item 571; Shamela 3580 page 191",,9-9,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
-burhan-bayyinah-repeated-proof,pair,98,1,بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ لَمْ يَكُنِ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَـٰبِ وَٱلْمُشْرِكِينَ مُنفَكِّينَ حَتَّىٰ تَأْتِيَهُمُ ٱلْبَيِّنَةُ,بسم الله الرحمن الرحيم لم يكن الذين كفروا من أهل الكتاب والمشركين منفكين حتى تأتيهم البينة,ٱلْبَيِّنَةُ,,"البرهان — p. 253, item 571; Shamela 3580 page 191",,12-12,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
-burhan-bayyinah-repeated-proof,pair,98,4,وَمَا تَفَرَّقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ إِلَّا مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَةُ,وما تفرق الذين أوتوا الكتاب إلا من بعد ما جاءتهم البينة,ٱلْبَيِّنَةُ,,"البرهان — p. 253, item 571; Shamela 3580 page 191",,11-11,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+See LICENSE-TANZIL.txt.",
+burhan-bayyinah-repeated-created-beings,pair,98,7,إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ أُو۟لَـٰٓئِكَ هُمْ خَيْرُ ٱلْبَرِيَّةِ,إن الذين آمنوا وعملوا الصالحات أولئك هم خير البرية,ٱلْبَرِيَّةِ,,"البرهان — p. 253, item 571; Shamela 3580 page 191",,9-9,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt",
+burhan-bayyinah-repeated-proof,pair,98,1,بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ لَمْ يَكُنِ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَـٰبِ وَٱلْمُشْرِكِينَ مُنفَكِّينَ حَتَّىٰ تَأْتِيَهُمُ ٱلْبَيِّنَةُ,بسم الله الرحمن الرحيم لم يكن الذين كفروا من أهل الكتاب والمشركين منفكين حتى تأتيهم البينة,ٱلْبَيِّنَةُ,,"البرهان — p. 253, item 571; Shamela 3580 page 191",,12-12,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt",
+burhan-bayyinah-repeated-proof,pair,98,4,وَمَا تَفَرَّقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ إِلَّا مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَةُ,وما تفرق الذين أوتوا الكتاب إلا من بعد ما جاءتهم البينة,ٱلْبَيِّنَةُ,,"البرهان — p. 253, item 571; Shamela 3580 page 191",,11-11,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt",

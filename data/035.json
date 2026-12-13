@@ -64,6 +64,17 @@
         ],
         "diff_evidence": "P. 210 (Shamela 3580 page 148), item 417: The author contrasts the two feminine alwanuha references with the masculine alwanuhu. Both feminine occurrences are retained as separate ranges."
       }
+    ],
+    "explanations": [
+      {
+        "ayahs": [
+          "35:27",
+          "35:28"
+        ],
+        "quote": "لِأَن الأول يعود إِلَى {ثَمَرَات} وَالثَّانِي يعود إِلَى {الْجبَال} وَقيل يعود إِلَى الْحمر وَالثَّالِث يعود إِلَى بعض الدَّال عَلَيْهِ {من} لِأَنَّهُ ذكر {من} وَلم يفسره كَمَا فسره فِي قَوْله {وَمن الْجبَال جدد بيض وحمر} فاختص الثَّالِث بالتذكير",
+        "source_id": "burhan",
+        "summary": "عاد الضمير الأول إلى الثمرات والثاني إلى الجبال وقيل إلى الحمر، وذُكّر الثالث لعوده إلى بعض دلّت عليه «من»."
+      }
     ]
   },
   {
@@ -130,6 +141,25 @@
           "burhan"
         ],
         "diff_evidence": "P. 210 (Shamela 3580 page 148), item 418: The author names the explicit divine name versus the pronoun and the additional emphatic lam on khabir."
+      }
+    ],
+    "explanations": [
+      {
+        "ayahs": [
+          "35:31"
+        ],
+        "quote": "وَدخل اللَّام فِي الْخَبَر وموافقة لقَوْله {إِن رَبنَا لغَفُور شكور}",
+        "source_id": "burhan",
+        "summary": "وافقت اللام قوله «إن ربنا لغفور شكور»."
+      },
+      {
+        "ayahs": [
+          "35:31",
+          "42:27"
+        ],
+        "quote": "لِأَن الْآيَة الْمُتَقَدّمَة فِي هَذِه السُّورَة لم يكن فِيهَا ذكر الله فَصرحَ باسمه سُبْحَانَهُ وَفِي الشورى مُتَّصِل بقوله {وَلَو بسط الله الرزق} فَخص بِالْكِنَايَةِ",
+        "source_id": "burhan",
+        "summary": "صُرّح بالاسم في فاطر لعدم ذكره في الآية السابقة وأضمر في الشورى لتقدّم ذكره."
       }
     ]
   }

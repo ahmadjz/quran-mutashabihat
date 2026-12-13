@@ -56,6 +56,17 @@
         ],
         "diff_evidence": "P. 253 (Shamela 3580 page 191): The author explicitly contrasts good with evil in the repeated formula."
       }
+    ],
+    "explanations": [
+      {
+        "ayahs": [
+          "99:7",
+          "99:8"
+        ],
+        "quote": "لِأَن الأول مُتَّصِل بقوله {خيرا يره} وَالثَّانِي مُتَّصِل بقوله {شرا يره}",
+        "source_id": "burhan",
+        "summary": "أعيد لفظ الوزن لاختلاف ما يتصل به، فالأول فيمن يرى الخير والثاني فيمن يرى الشر."
+      }
     ]
   }
 ]

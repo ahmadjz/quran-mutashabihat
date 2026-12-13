@@ -117,7 +117,54 @@
         "diff_evidence": "[durra] Vol. 1, p. 1211 (Shamela 1340 page 1196): the author explicitly contrasts the continuations am yuriduna kaydan and fasbir li-hukmi rabbika.\n\n[milak] Vol. 2, p. 454 (Shamela 1419 page 448): The author explicitly asks why the repeated unseen-knowledge question is followed by am yuriduna kaydan in Tur and by fasbir li-hukmi rabbika in Qalam."
       }
     ],
-    "note": "The repeated question and its two expressly contrasted continuations are compared as connected passages.\n\nThe repeated two-ayah challenges and the expressly contrasted following clauses form one discussion; other challenges enumerated in the explanation are contextual evidence."
+    "note": "The repeated question and its two expressly contrasted continuations are compared as connected passages.\n\nThe repeated two-ayah challenges and the expressly contrasted following clauses form one discussion; other challenges enumerated in the explanation are contextual evidence.",
+    "explanations": [
+      {
+        "ayahs": [
+          "52:41",
+          "52:42"
+        ],
+        "quote": "فانقطعت الآية الثالثة عشرة عن الاحتجاجات إلى المطالبات بالمماكَرات لاستيعاب أكثر ما في الباب",
+        "source_id": "durra",
+        "summary": "انتقل سياق الطور من الاحتجاج بالسؤال عن الغيب إلى مساءلتهم عن الكيد لاستيعاب أكثر وجوه الإلزام."
+      },
+      {
+        "ayahs": [
+          "68:47",
+          "68:48"
+        ],
+        "quote": "فلما بان من هذه الأوجه أن المحقّ ليس كالمبطل وأن المسلم ليس كالمجرم، دعا الله نبيه - صلى الله عليه وسلم - إلى لزوم الصبر وتوفع نزول النصر وترك العجلة في الأمر ومباينة صاحب الحوت في التضجر بالكفر",
+        "source_id": "durra",
+        "summary": "بعد استيفاء الحجج وظهور الفرق بين المحقّ والمبطل والمسلم والمجرم، انتقل السياق إلى أمر النبي بالصبر وانتظار النصر وترك العجلة ومباينة صاحب الحوت في التضجّر."
+      },
+      {
+        "ayahs": [
+          "52:41",
+          "52:42"
+        ],
+        "quote": "ولما بلغ المتقرر من رد متعلقاتهم الغاية في قطع كل متوهم من متوهماتهم المفروضة قال تعالى: (أَمْ عِنْدَهُمُ الْغَيْبُ) (الطور: ٤١)، وهذا آخر ما يتوهم متعلقاً لهم وإن لم يقولوه، فلم يبق لهم إلا أعمال المكيدة فأخبر تعالى أنهم: (هُمُ الْمَكِيدُونَ) (الطور: ٤٢) (سَيُهْزَمُ الْجَمْعُ وَيُوَلُّونَ الدُّبُرَ) (القمر: ٤٥)، فقد وضح وجه تعقيب آي سورة الطور بهذه الآية.",
+        "source_id": "milak",
+        "summary": "والله أعلم، جاء ذكر كيدهم في الطور بعد استنفاد متعلّقاتهم حتى احتمال ادعاء علم الغيب، وأُخبر أن الكيد عائد عليهم."
+      },
+      {
+        "ayahs": [
+          "52:41",
+          "52:42"
+        ],
+        "quote": "ولما كانت سورة الطور متقدمة في الترتيب المستقر، وورد بعدها في سورة القلم ما هو راجع إلى الوارد في الطور ومن تمامه أعقبت الآية هناك بقوله: (أَمْ يُرِيدُونَ كَيْدًا) (الطور: ٤٢)، وأعلم تعالى نبيه صلى الله عليه وسلم أن كيدهم راجع عليهم، وأن ما راموه حال بهم",
+        "source_id": "milak",
+        "summary": "والله أعلم، لتقدم الطور في الترتيب ومجيء تمام الرد في القلم، أعقب سؤال الغيب في الطور بإخبار النبي بأن كيدهم راجع عليهم."
+      },
+      {
+        "ayahs": [
+          "68:47",
+          "68:48"
+        ],
+        "quote": "وأعقب الآية من قوله: (أَمْ عِنْدَهُمُ الْغَيْبُ) (القلم: ٤٧) في سورة القلم بالأمر بالصبر لكمال ما قصد من قطعهم بكل جهة واستيضاح تمردهم من بعد ما تبين لهم الحق إلا الصبر عليهم حتى يحكم الله فيهم بما شاء، وقال له تحذيراً من أنن تدركه السآمة والضجر: (وَلَا تَكُنْ كَصَاحِبِ الْحُوتِ إِذْ نَادَى وَهُوَ مَكْظُومٌ) (القلم: ٤٨) وبان أيضاً وجه هذا التعقيب.",
+        "source_id": "milak",
+        "summary": "والله أعلم، أعقب سؤال الغيب في القلم بالأمر بالصبر بعد ظهور العناد، وبالنهي عن حال صاحب الحوت تحذيرًا من السآمة والضجر."
+      }
+    ]
   },
   {
     "id": "burhan-tur-repeated-challenges",
@@ -277,7 +324,28 @@
         ]
       }
     ],
-    "note": "All fifteen interrogative am cells occur in twelve verses within 52:30-43; 52:32, 52:35 and 52:37 each contain two. Each ayah is stored once."
+    "note": "All fifteen interrogative am cells occur in twelve verses within 52:30-43; 52:32, 52:35 and 52:37 each contain two. Each ayah is stored once.",
+    "explanations": [
+      {
+        "ayahs": [
+          "52:30",
+          "52:32",
+          "52:33",
+          "52:35",
+          "52:36",
+          "52:37",
+          "52:38",
+          "52:39",
+          "52:40",
+          "52:41",
+          "52:42",
+          "52:43"
+        ],
+        "quote": "وَكلهَا إلزامات لَيْسَ للمخاطبين بهَا جَوَاب",
+        "source_id": "burhan",
+        "summary": "كل استفهام إلزام لا جواب للمخاطبين عنه."
+      }
+    ]
   },
   {
     "id": "burhan-tur-circulating-servants",
@@ -368,6 +436,74 @@
         "diff_evidence": "P. 229-230 (Shamela 3580 page 167-168): The author contrasts the added waw in al-Tur and al-Insan with its absence in al-Waqiah."
       }
     ],
-    "note": "The references to amdadnahum, aqbala and yutafu explain syntactic attachment; they are not extra members of the circulating-servants comparison."
+    "note": "The references to amdadnahum, aqbala and yutafu explain syntactic attachment; they are not extra members of the circulating-servants comparison.",
+    "explanations": [
+      {
+        "ayahs": [
+          "52:24"
+        ],
+        "quote": "بِالْوَاو عطف على قَوْله { وأمددناهم}",
+        "source_id": "burhan",
+        "summary": "عُطف الطواف بالواو على الإمداد."
+      },
+      {
+        "ayahs": [
+          "56:17"
+        ],
+        "quote": "وَفِي الْوَاقِعَة {يطوف} بِغَيْر وَاو فَيحْتَمل أَن يكون حَالا أَو يكون خَبرا",
+        "source_id": "burhan",
+        "summary": "يحتمل أن يكون «يطوف» حالا أو خبرا."
+      },
+      {
+        "ayahs": [
+          "76:19"
+        ],
+        "quote": "وَفِي الْإِنْسَان {وَيَطوف} عطف على {وَيُطَاف}",
+        "source_id": "burhan",
+        "summary": "عُطف «ويطوف» على «ويطاف»."
+      },
+      {
+        "ayahs": [
+          "52:24"
+        ],
+        "quote": "فوجه ورود الغلمان في سورة الطور - والله أعلم - مناسبة اللفظ باتساع مواقعه في أحد القولين وهي استصحاب اسم الغلومية إلى المشيب، أو لاحتياج التوسع فيما يطوفون به ويستخدمون فيه بحسب أسنانهم لمن تقدم من صنفي المخدومين وهم الآباء والأبناء",
+        "source_id": "milak",
+        "summary": "والله أعلم، قد يناسب «غلمان» اتساع مدلول الغلام على أحد القولين، أو تنوّع الخدمة بحسب السن للآباء والأبناء."
+      },
+      {
+        "ayahs": [
+          "52:24"
+        ],
+        "quote": "وجواب ثان: وهو أنه لما ذكرت الذرية في سورة الطور بما كان يوهم ذكرهم من حيث دخولهم الجنة بغير عمل أنهم فيها خدام لمن اتبعوه بين قوله تعالى: (وَيَطُوفُ عَلَيْهِمْ غِلْمَانٌ لَهُمْ) (الطور: ٢٤) أن الكل من تابع ومتبوع مخدومون",
+        "source_id": "milak",
+        "summary": "ذكر الغلمان يبيّن أن الذرية ومن اتبعوهم جميعًا مخدومون، ويدفع توهّم أن الذرية خدم."
+      },
+      {
+        "ayahs": [
+          "52:24"
+        ],
+        "quote": "وقيل: (لهم) باللام المقتضية الملك مع كون الضمير في لهم للكل من متبوع وتابع إشعاراً لأنهم ملكهم غلمان لهم، يتصرفون في كل بما يؤمرون به وينهون عنه",
+        "source_id": "milak",
+        "summary": "وقيل إن اللام في «لهم» تفيد الملك، والضمير للتابعين والمتبوعين جميعًا."
+      },
+      {
+        "ayahs": [
+          "52:24",
+          "56:17"
+        ],
+        "quote": "فذُكر هنا الآباء الداخلون الجنة مجازاة على أعمالهم، والأبناء من الذرية ممن لم يبلغ سن التكليف فدخل الجنة بغير عمل، فناسب الاتساع. وأما آية الواقعة فلم يقع فيها ذكر الاتباع فناسب ذلك ذكر الولدان الذيم لا تحتمل أسنانهم خدمة الغلمان، فناسب الاقتصار الاقتصار والتوسع التوسع، ووضح أن العكس لا يناسب، والله أعلم.",
+        "source_id": "milak",
+        "summary": "والله أعلم، ناسب ذكر الآباء والذرية في الطور اتساع الخدمة، وناسب ترك ذكر اتباع الذرية في الواقعة الاقتصار على الولدان."
+      },
+      {
+        "ayahs": [
+          "56:17",
+          "76:19"
+        ],
+        "quote": "ذكر الأتباع من الذرية لم يرد فيهما إلا اسم الولدان، وهم في الخدمة بمقتضى أسنانهم دون الغلمان، وتناسب هذا، والله أعلم.",
+        "source_id": "milak",
+        "summary": "والله أعلم، اقتصر في الواقعة والإنسان على الولدان لعدم ذكر اتباع الذرية فيهما، وخدمتهم بحسب سنهم دون خدمة الغلمان."
+      }
+    ]
   }
 ]

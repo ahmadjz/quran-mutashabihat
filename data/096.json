@@ -37,7 +37,18 @@
         ]
       }
     ],
-    "note": "Item 569 separately compares the two reading commands; its creation comparison corroborates durra-alaq-created, and its teaching comparison is stored separately."
+    "note": "Item 569 separately compares the two reading commands; its creation comparison corroborates durra-alaq-created, and its teaching comparison is stored separately.",
+    "explanations": [
+      {
+        "ayahs": [
+          "96:1",
+          "96:3"
+        ],
+        "quote": "لِأَن قَوْله {اقْرَأ} مُطلق فقيده بِالثَّانِي",
+        "source_id": "burhan",
+        "summary": "قيد الأمر الثاني إطلاق الأول."
+      }
+    ]
   },
   {
     "id": "burhan-alaq-teaching",
@@ -77,6 +88,17 @@
         ]
       }
     ],
-    "note": "Item 569 separately compares the two teaching clauses; its reading comparison is stored separately and its creation comparison corroborates durra-alaq-created."
+    "note": "Item 569 separately compares the two teaching clauses; its reading comparison is stored separately and its creation comparison corroborates durra-alaq-created.",
+    "explanations": [
+      {
+        "ayahs": [
+          "96:4",
+          "96:5"
+        ],
+        "quote": "و {علم} مُبْهَم ففسره فَقَالَ {علم الْإِنْسَان مَا لم يعلم}",
+        "source_id": "burhan",
+        "summary": "بيّن الموضع الثاني ما أبهمه فعل التعليم في الأول بذكر الإنسان وما لم يعلم."
+      }
+    ]
   }
 ]

@@ -56,6 +56,26 @@
         ],
         "diff_evidence": "P. 250 (Shamela 3580 page 188): The author contrasts the easier and harder destinations."
       }
+    ],
+    "explanations": [
+      {
+        "ayahs": [
+          "92:7",
+          "92:10"
+        ],
+        "quote": "أَي نسهله للحالة الْيُسْرَى وَالْحَالة العسرى",
+        "source_id": "burhan",
+        "summary": "التيسير لكل من الحالين اليسرى والعسرى."
+      },
+      {
+        "ayahs": [
+          "92:7",
+          "92:10"
+        ],
+        "quote": "وَقيل الأولى الْجنَّة وَالثَّانيَِة النَّار",
+        "source_id": "burhan",
+        "summary": "قيل إن الأولى الجنة والثانية النار."
+      }
     ]
   }
 ]

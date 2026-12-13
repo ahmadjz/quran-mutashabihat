@@ -1,0 +1,823 @@
+{
+  "after": {
+    "entries": 591,
+    "identical_sets": 0,
+    "members": 1837,
+    "mergeable_pairs": 0,
+    "strict_subsets": 0
+  },
+  "backfill_evidence": {
+    "1340": {
+      "backfill_sha256": "4b9e75b26115653493d94030f30a9633d89c85d6c39aa957fdcca394f62b18bf",
+      "excluded": 1,
+      "explained": 289,
+      "explanations": 730,
+      "manifest_sha256": "b9c21333d30aa94b6df36588831788d678950398bfdff054f203fb1a667ffeb8",
+      "page_spans": 290,
+      "pinned": 290
+    },
+    "1403": {
+      "backfill_sha256": "7137932ba618ca3cb0c6f28193012ecc8c160eeda1e810ae8b491e8a3c5af794",
+      "excluded": 19,
+      "explained": 323,
+      "explanations": 449,
+      "manifest_sha256": "c3a7afce2489246ef04e522e57f7093fed40b40634f55544215c729022f69a88",
+      "page_spans": 409,
+      "pinned": 342
+    },
+    "1419": {
+      "backfill_sha256": "4398ec37e792ccd634c83a80e149bcf624162e9a151e044c0ae0f65b73834477",
+      "excluded": 3,
+      "explained": 387,
+      "explanations": 896,
+      "manifest_sha256": "a068c963b9b4d5232ae96f9694669c21ce38ee703658d3169b77235832512a5d",
+      "page_spans": 390,
+      "pinned": 390
+    },
+    "3580": {
+      "backfill_sha256": "62bb6c7ef9b0b2415b9f8ee58bbe6b859c8b6be9f27b6b94a22d897aa940a879",
+      "excluded": 14,
+      "explained": 447,
+      "explanations": 740,
+      "manifest_sha256": "59e39ef9507ab5ba169fd240e23670195e739b5c45d5e83d839c58a9fd553c5d",
+      "page_spans": 484,
+      "pinned": 461
+    }
+  },
+  "before": {
+    "entries": 591,
+    "identical_sets": 0,
+    "members": 1837,
+    "mergeable_pairs": 0,
+    "strict_subsets": 0
+  },
+  "input_sha256": "ef2af58048af10b5011e9bf844ae531a9cb1413d871601eb035cde60840ce871",
+  "merges": [],
+  "partial_overlaps_after": [
+    {
+      "left": "burhan-al-imran-messenger-from-yourselves",
+      "right": "kashf-al-maani-acf95d8b7c634a22b2d09cd8cf991126",
+      "shared_ayahs": [
+        "3:164",
+        "9:128"
+      ]
+    },
+    {
+      "left": "burhan-anbiya-messengers-before",
+      "right": "durra-yusuf-messengers-before",
+      "shared_ayahs": [
+        "21:7",
+        "25:20"
+      ]
+    },
+    {
+      "left": "burhan-anfal-striving-progressive-omission",
+      "right": "burhan-tawbah-striving-order",
+      "shared_ayahs": [
+        "8:72",
+        "9:20"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "burhan-baqarah-signs-understanding",
+      "shared_ayahs": [
+        "2:164",
+        "30:24"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "milak-jathiyah-signs-endings",
+      "shared_ayahs": [
+        "2:164",
+        "45:5"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-5ed4a54d98a434249864d34b8d45f9be",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-a762caa0c78a89c597b7115df7640475",
+      "shared_ayahs": [
+        "10:18",
+        "10:49",
+        "13:16",
+        "25:55"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "burhan-araf-messenger-speech",
+      "right": "milak-araf-noah-mission-warning",
+      "shared_ayahs": [
+        "7:59",
+        "11:25",
+        "23:23"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "durra-araf-shuayb-punishment",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:78",
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-killing-prophets",
+      "right": "durra-baqarah-killing-prophets",
+      "shared_ayahs": [
+        "2:61",
+        "3:21"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-questions-and-answers",
+      "right": "burhan-baqarah-reflection-object",
+      "shared_ayahs": [
+        "2:219",
+        "2:220"
+      ]
+    },
+    {
+      "left": "burhan-nisa-heavens-earth-relative",
+      "right": "milak-nisa-heavens-earth-endings",
+      "shared_ayahs": [
+        "4:131",
+        "4:132"
+      ]
+    },
+    {
+      "left": "burhan-rad-appointed-course",
+      "right": "durra-luqman-appointed-term",
+      "shared_ayahs": [
+        "31:29",
+        "35:13"
+      ]
+    },
+    {
+      "left": "burhan-shuara-denial-and-seeing",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "burhan-shuara-denial-and-seeing",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "burhan-takathur-three-rebukes",
+      "right": "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48",
+      "shared_ayahs": [
+        "102:3",
+        "102:4"
+      ]
+    },
+    {
+      "left": "burhan-tawbah-great-success",
+      "right": "milak-nisa-gardens-reward",
+      "shared_ayahs": [
+        "9:89",
+        "9:100",
+        "57:12"
+      ]
+    },
+    {
+      "left": "burhan-tur-circulating-servants",
+      "right": "milak-insan-circulation-and-vessels",
+      "shared_ayahs": [
+        "56:17",
+        "76:19"
+      ]
+    },
+    {
+      "left": "burhan-tur-repeated-challenges",
+      "right": "durra-tur-repeated-challenges",
+      "shared_ayahs": [
+        "52:40",
+        "52:41",
+        "52:42"
+      ]
+    },
+    {
+      "left": "burhan-waqiah-ordered-signs",
+      "right": "durra-waqiah-ordered-signs",
+      "shared_ayahs": [
+        "56:58",
+        "56:63",
+        "56:68",
+        "56:71"
+      ]
+    },
+    {
+      "left": "burhan-yunus-heavens-earth-repeated-preposition",
+      "right": "milak-yunus-earth-heaven-order",
+      "shared_ayahs": [
+        "34:3",
+        "34:22"
+      ]
+    },
+    {
+      "left": "burhan-yunus-pharaoh-chiefs-pronoun",
+      "right": "milak-hud-moses-authority",
+      "shared_ayahs": [
+        "7:103",
+        "10:75",
+        "43:46"
+      ]
+    },
+    {
+      "left": "durra-al-imran-first-person-forms",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "20:10",
+        "20:12",
+        "20:14"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "durra-anam-seeing-fa",
+      "shared_ayahs": [
+        "16:48",
+        "26:7",
+        "67:19"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-fa",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "26:7",
+        "34:9"
+      ]
+    },
+    {
+      "left": "durra-araf-iblis-oath",
+      "right": "milak-araf-iblis-temptation",
+      "shared_ayahs": [
+        "7:16",
+        "15:39"
+      ]
+    },
+    {
+      "left": "durra-araf-shuayb-punishment",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "durra-naml-moses-reassurance",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "27:10",
+        "28:31"
+      ]
+    },
+    {
+      "left": "durra-nur-clarifying-signs",
+      "right": "milak-nur-clarifying-signs",
+      "shared_ayahs": [
+        "24:58",
+        "24:59"
+      ]
+    },
+    {
+      "left": "durra-qalam-tales-of-ancients",
+      "right": "milak-qalam-tales-continuations",
+      "shared_ayahs": [
+        "68:15",
+        "68:16",
+        "83:13"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-5ed4a54d98a434249864d34b8d45f9be",
+      "right": "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-acf95d8b7c634a22b2d09cd8cf991126",
+      "right": "milak-baqarah-teaching-purification",
+      "shared_ayahs": [
+        "2:129",
+        "3:164"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-ec5914732101378889bf85c6f6e05e9b",
+      "right": "milak-insan-circulation-and-vessels",
+      "shared_ayahs": [
+        "76:15",
+        "76:19"
+      ]
+    },
+    {
+      "left": "milak-anam-guarding-prayers",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "23:9",
+        "70:34"
+      ]
+    },
+    {
+      "left": "milak-baqarah-opening-letters",
+      "right": "milak-yunus-book-openings",
+      "shared_ayahs": [
+        "10:1",
+        "12:1",
+        "31:1"
+      ]
+    },
+    {
+      "left": "milak-dhariyat-wealth-right",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "70:24",
+        "70:25"
+      ]
+    },
+    {
+      "left": "milak-fatihah-attribute-case",
+      "right": "milak-fatihah-king-and-owner",
+      "shared_ayahs": [
+        "1:2",
+        "1:4"
+      ]
+    },
+    {
+      "left": "milak-fatihah-praise-conclusions",
+      "right": "milak-fatihah-praise-order",
+      "shared_ayahs": [
+        "1:2",
+        "6:1",
+        "18:1",
+        "34:1",
+        "35:1"
+      ]
+    },
+    {
+      "left": "milak-sad-patience-instructions",
+      "right": "milak-taha-patience-praise",
+      "shared_ayahs": [
+        "38:17",
+        "50:39",
+        "52:48"
+      ]
+    }
+  ],
+  "partial_overlaps_before": [
+    {
+      "left": "burhan-al-imran-messenger-from-yourselves",
+      "right": "kashf-al-maani-acf95d8b7c634a22b2d09cd8cf991126",
+      "shared_ayahs": [
+        "3:164",
+        "9:128"
+      ]
+    },
+    {
+      "left": "burhan-anbiya-messengers-before",
+      "right": "durra-yusuf-messengers-before",
+      "shared_ayahs": [
+        "21:7",
+        "25:20"
+      ]
+    },
+    {
+      "left": "burhan-anfal-striving-progressive-omission",
+      "right": "burhan-tawbah-striving-order",
+      "shared_ayahs": [
+        "8:72",
+        "9:20"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "burhan-baqarah-signs-understanding",
+      "shared_ayahs": [
+        "2:164",
+        "30:24"
+      ]
+    },
+    {
+      "left": "burhan-ankabut-earth-after-death",
+      "right": "milak-jathiyah-signs-endings",
+      "shared_ayahs": [
+        "2:164",
+        "45:5"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-5ed4a54d98a434249864d34b8d45f9be",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-a762caa0c78a89c597b7115df7640475",
+      "shared_ayahs": [
+        "10:18",
+        "10:49",
+        "13:16",
+        "25:55"
+      ]
+    },
+    {
+      "left": "burhan-araf-benefit-harm-order",
+      "right": "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "burhan-araf-messenger-speech",
+      "right": "milak-araf-noah-mission-warning",
+      "shared_ayahs": [
+        "7:59",
+        "11:25",
+        "23:23"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "durra-araf-shuayb-punishment",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-araf-quake-cry-dwellings",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:78",
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-killing-prophets",
+      "right": "durra-baqarah-killing-prophets",
+      "shared_ayahs": [
+        "2:61",
+        "3:21"
+      ]
+    },
+    {
+      "left": "burhan-baqarah-questions-and-answers",
+      "right": "burhan-baqarah-reflection-object",
+      "shared_ayahs": [
+        "2:219",
+        "2:220"
+      ]
+    },
+    {
+      "left": "burhan-nisa-heavens-earth-relative",
+      "right": "milak-nisa-heavens-earth-endings",
+      "shared_ayahs": [
+        "4:131",
+        "4:132"
+      ]
+    },
+    {
+      "left": "burhan-rad-appointed-course",
+      "right": "durra-luqman-appointed-term",
+      "shared_ayahs": [
+        "31:29",
+        "35:13"
+      ]
+    },
+    {
+      "left": "burhan-shuara-denial-and-seeing",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "burhan-shuara-denial-and-seeing",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "burhan-takathur-three-rebukes",
+      "right": "kashf-al-maani-4ea88501d41aaa24e04a21206854cc48",
+      "shared_ayahs": [
+        "102:3",
+        "102:4"
+      ]
+    },
+    {
+      "left": "burhan-tawbah-great-success",
+      "right": "milak-nisa-gardens-reward",
+      "shared_ayahs": [
+        "9:89",
+        "9:100",
+        "57:12"
+      ]
+    },
+    {
+      "left": "burhan-tur-circulating-servants",
+      "right": "milak-insan-circulation-and-vessels",
+      "shared_ayahs": [
+        "56:17",
+        "76:19"
+      ]
+    },
+    {
+      "left": "burhan-tur-repeated-challenges",
+      "right": "durra-tur-repeated-challenges",
+      "shared_ayahs": [
+        "52:40",
+        "52:41",
+        "52:42"
+      ]
+    },
+    {
+      "left": "burhan-waqiah-ordered-signs",
+      "right": "durra-waqiah-ordered-signs",
+      "shared_ayahs": [
+        "56:58",
+        "56:63",
+        "56:68",
+        "56:71"
+      ]
+    },
+    {
+      "left": "burhan-yunus-heavens-earth-repeated-preposition",
+      "right": "milak-yunus-earth-heaven-order",
+      "shared_ayahs": [
+        "34:3",
+        "34:22"
+      ]
+    },
+    {
+      "left": "burhan-yunus-pharaoh-chiefs-pronoun",
+      "right": "milak-hud-moses-authority",
+      "shared_ayahs": [
+        "7:103",
+        "10:75",
+        "43:46"
+      ]
+    },
+    {
+      "left": "durra-al-imran-first-person-forms",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "20:10",
+        "20:12",
+        "20:14"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "durra-anam-seeing-conjunction",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-provision-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "durra-anam-seeing-fa",
+      "shared_ayahs": [
+        "16:48",
+        "26:7",
+        "67:19"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "6:6",
+        "26:7"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-conjunction",
+      "right": "milak-anam-earlier-generations",
+      "shared_ayahs": [
+        "6:6",
+        "36:31"
+      ]
+    },
+    {
+      "left": "durra-anam-seeing-fa",
+      "right": "kashf-al-maani-8c83c5a7c47c958d3bd82a8b62a103f1",
+      "shared_ayahs": [
+        "26:7",
+        "34:9"
+      ]
+    },
+    {
+      "left": "durra-araf-iblis-oath",
+      "right": "milak-araf-iblis-temptation",
+      "shared_ayahs": [
+        "7:16",
+        "15:39"
+      ]
+    },
+    {
+      "left": "durra-araf-shuayb-punishment",
+      "right": "milak-araf-dwelling-number",
+      "shared_ayahs": [
+        "7:91",
+        "11:94"
+      ]
+    },
+    {
+      "left": "durra-naml-moses-reassurance",
+      "right": "durra-taha-moses-fire-call",
+      "shared_ayahs": [
+        "27:10",
+        "28:31"
+      ]
+    },
+    {
+      "left": "durra-nur-clarifying-signs",
+      "right": "milak-nur-clarifying-signs",
+      "shared_ayahs": [
+        "24:58",
+        "24:59"
+      ]
+    },
+    {
+      "left": "durra-qalam-tales-of-ancients",
+      "right": "milak-qalam-tales-continuations",
+      "shared_ayahs": [
+        "68:15",
+        "68:16",
+        "83:13"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-5ed4a54d98a434249864d34b8d45f9be",
+      "right": "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d",
+      "shared_ayahs": [
+        "6:71",
+        "21:66"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-acf95d8b7c634a22b2d09cd8cf991126",
+      "right": "milak-baqarah-teaching-purification",
+      "shared_ayahs": [
+        "2:129",
+        "3:164"
+      ]
+    },
+    {
+      "left": "kashf-al-maani-ec5914732101378889bf85c6f6e05e9b",
+      "right": "milak-insan-circulation-and-vessels",
+      "shared_ayahs": [
+        "76:15",
+        "76:19"
+      ]
+    },
+    {
+      "left": "milak-anam-guarding-prayers",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "23:9",
+        "70:34"
+      ]
+    },
+    {
+      "left": "milak-baqarah-opening-letters",
+      "right": "milak-yunus-book-openings",
+      "shared_ayahs": [
+        "10:1",
+        "12:1",
+        "31:1"
+      ]
+    },
+    {
+      "left": "milak-dhariyat-wealth-right",
+      "right": "milak-muminun-believers-qualities",
+      "shared_ayahs": [
+        "70:24",
+        "70:25"
+      ]
+    },
+    {
+      "left": "milak-fatihah-attribute-case",
+      "right": "milak-fatihah-king-and-owner",
+      "shared_ayahs": [
+        "1:2",
+        "1:4"
+      ]
+    },
+    {
+      "left": "milak-fatihah-praise-conclusions",
+      "right": "milak-fatihah-praise-order",
+      "shared_ayahs": [
+        "1:2",
+        "6:1",
+        "18:1",
+        "34:1",
+        "35:1"
+      ]
+    },
+    {
+      "left": "milak-sad-patience-instructions",
+      "right": "milak-taha-patience-praise",
+      "shared_ayahs": [
+        "38:17",
+        "50:39",
+        "52:48"
+      ]
+    }
+  ],
+  "policy": {
+    "equal_sets": "lexical-minimum-id",
+    "kinds": "pair/family or continuation/continuation",
+    "status": "same-status-only"
+  },
+  "removed_to_final": {},
+  "schema": 1,
+  "skips": [],
+  "source_aliases": []
+}

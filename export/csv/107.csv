@@ -1,4 +1,4 @@
-﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
+﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source,explanations
 burhan-maun-repeated-relative,pair,107,5,ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ,الذين هم عن صلاتهم ساهون,ٱلَّذِينَ هُمْ,,"البرهان — p. 255, item 583; Shamela 3580 page 193",,1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
 
 # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
@@ -58,5 +58,9 @@ burhan-maun-repeated-relative,pair,107,5,ٱلَّذِينَ هُمْ عَن صَ
 #  Please check updates at: http://tanzil.net/updates/
 #
 #====================================================================
-See LICENSE-TANZIL.txt."
-burhan-maun-repeated-relative,pair,107,6,ٱلَّذِينَ هُمْ يُرَآءُونَ,الذين هم يراءون,ٱلَّذِينَ هُمْ,,"البرهان — p. 255, item 583; Shamela 3580 page 193",,1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+See LICENSE-TANZIL.txt.","البرهان — p. 255, item 583; Shamela 3580 page 193 (107:5، 107:6)
+نص المؤلف: كرر وَلم يقْتَصر على مرّة وَاحِدَة لِامْتِنَاع عطف الْفِعْل على الِاسْم وَلم يقل الَّذين هم يمْنَعُونَ لِأَنَّهُ فعل فَحسن عطف الْفِعْل على الْفِعْل
+ملخص بالذكاء الاصطناعي: أعيد الموصول لأن «يراؤون» فعل و«ساهون» اسم، وحسن عطف «يمنعون» على «يراؤون» لاشتراكهما في الفعلية."
+burhan-maun-repeated-relative,pair,107,6,ٱلَّذِينَ هُمْ يُرَآءُونَ,الذين هم يراءون,ٱلَّذِينَ هُمْ,,"البرهان — p. 255, item 583; Shamela 3580 page 193",,1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt","البرهان — p. 255, item 583; Shamela 3580 page 193 (107:5، 107:6)
+نص المؤلف: كرر وَلم يقْتَصر على مرّة وَاحِدَة لِامْتِنَاع عطف الْفِعْل على الِاسْم وَلم يقل الَّذين هم يمْنَعُونَ لِأَنَّهُ فعل فَحسن عطف الْفِعْل على الْفِعْل
+ملخص بالذكاء الاصطناعي: أعيد الموصول لأن «يراؤون» فعل و«ساهون» اسم، وحسن عطف «يمنعون» على «يراؤون» لاشتراكهما في الفعلية."

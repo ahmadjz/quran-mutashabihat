@@ -1,4 +1,4 @@
-﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
+﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source,explanations
 burhan-alaq-reading,pair,96,1,بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ,بسم الله الرحمن الرحيم اقرأ باسم ربك الذي خلق,ٱقْرَأْ بِٱسْمِ رَبِّكَ,,"البرهان — p. 252, item 569; Shamela 3580 page 190","Item 569 separately compares the two reading commands; its creation comparison corroborates durra-alaq-created, and its teaching comparison is stored separately.",1-3,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
 
 # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
@@ -58,7 +58,15 @@ burhan-alaq-reading,pair,96,1,بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰ
 #  Please check updates at: http://tanzil.net/updates/
 #
 #====================================================================
-See LICENSE-TANZIL.txt."
-burhan-alaq-reading,pair,96,3,ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ,اقرأ وربك الأكرم,ٱقْرَأْ وَرَبُّكَ,,"البرهان — p. 252, item 569; Shamela 3580 page 190","Item 569 separately compares the two reading commands; its creation comparison corroborates durra-alaq-created, and its teaching comparison is stored separately.",1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
-burhan-alaq-teaching,pair,96,4,ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ,الذي علم بالقلم,عَلَّمَ بِٱلْقَلَمِ,,"البرهان — p. 252, item 569; Shamela 3580 page 190",Item 569 separately compares the two teaching clauses; its reading comparison is stored separately and its creation comparison corroborates durra-alaq-created.,2-3,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
-burhan-alaq-teaching,pair,96,5,عَلَّمَ ٱلْإِنسَـٰنَ مَا لَمْ يَعْلَمْ,علم الإنسان ما لم يعلم,عَلَّمَ ٱلْإِنسَـٰنَ,,"البرهان — p. 252, item 569; Shamela 3580 page 190",Item 569 separately compares the two teaching clauses; its reading comparison is stored separately and its creation comparison corroborates durra-alaq-created.,1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+See LICENSE-TANZIL.txt.","البرهان — p. 252, item 569; Shamela 3580 page 190 (96:1، 96:3)
+نص المؤلف: لِأَن قَوْله {اقْرَأ} مُطلق فقيده بِالثَّانِي
+ملخص بالذكاء الاصطناعي: قيد الأمر الثاني إطلاق الأول."
+burhan-alaq-reading,pair,96,3,ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ,اقرأ وربك الأكرم,ٱقْرَأْ وَرَبُّكَ,,"البرهان — p. 252, item 569; Shamela 3580 page 190","Item 569 separately compares the two reading commands; its creation comparison corroborates durra-alaq-created, and its teaching comparison is stored separately.",1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt","البرهان — p. 252, item 569; Shamela 3580 page 190 (96:1، 96:3)
+نص المؤلف: لِأَن قَوْله {اقْرَأ} مُطلق فقيده بِالثَّانِي
+ملخص بالذكاء الاصطناعي: قيد الأمر الثاني إطلاق الأول."
+burhan-alaq-teaching,pair,96,4,ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ,الذي علم بالقلم,عَلَّمَ بِٱلْقَلَمِ,,"البرهان — p. 252, item 569; Shamela 3580 page 190",Item 569 separately compares the two teaching clauses; its reading comparison is stored separately and its creation comparison corroborates durra-alaq-created.,2-3,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt","البرهان — p. 252, item 569; Shamela 3580 page 190 (96:4، 96:5)
+نص المؤلف: و {علم} مُبْهَم ففسره فَقَالَ {علم الْإِنْسَان مَا لم يعلم}
+ملخص بالذكاء الاصطناعي: بيّن الموضع الثاني ما أبهمه فعل التعليم في الأول بذكر الإنسان وما لم يعلم."
+burhan-alaq-teaching,pair,96,5,عَلَّمَ ٱلْإِنسَـٰنَ مَا لَمْ يَعْلَمْ,علم الإنسان ما لم يعلم,عَلَّمَ ٱلْإِنسَـٰنَ,,"البرهان — p. 252, item 569; Shamela 3580 page 190",Item 569 separately compares the two teaching clauses; its reading comparison is stored separately and its creation comparison corroborates durra-alaq-created.,1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt","البرهان — p. 252, item 569; Shamela 3580 page 190 (96:4، 96:5)
+نص المؤلف: و {علم} مُبْهَم ففسره فَقَالَ {علم الْإِنْسَان مَا لم يعلم}
+ملخص بالذكاء الاصطناعي: بيّن الموضع الثاني ما أبهمه فعل التعليم في الأول بذكر الإنسان وما لم يعلم."

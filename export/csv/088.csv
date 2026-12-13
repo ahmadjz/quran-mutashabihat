@@ -1,4 +1,4 @@
-﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source
+﻿entry_id,kind,surah,ayah,ayah_text_uthmani,ayah_text_plain,similar_words,differing_words,sources,note,word_ranges,diff_ranges,text_source,explanations
 burhan-ghashiyah-faces,pair,88,2,وُجُوهٌ يَوْمَئِذٍ خَـٰشِعَةٌ,وجوه يومئذ خاشعة,وُجُوهٌ يَوْمَئِذٍ,,"البرهان — p. 249, item 560; Shamela 3580 page 187",,1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt
 
 # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
@@ -58,5 +58,17 @@ burhan-ghashiyah-faces,pair,88,2,وُجُوهٌ يَوْمَئِذٍ خَـٰش�
 #  Please check updates at: http://tanzil.net/updates/
 #
 #====================================================================
-See LICENSE-TANZIL.txt."
-burhan-ghashiyah-faces,pair,88,8,وُجُوهٌ يَوْمَئِذٍ نَّاعِمَةٌ,وجوه يومئذ ناعمة,وُجُوهٌ يَوْمَئِذٍ,,"البرهان — p. 249, item 560; Shamela 3580 page 187",,1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt"
+See LICENSE-TANZIL.txt.","البرهان — p. 249, item 560; Shamela 3580 page 187 (88:2، 88:8)
+نص المؤلف: لِأَن الأول هم الْكفَّار وَالثَّانِي الْمُؤْمِنُونَ
+ملخص بالذكاء الاصطناعي: الأول للكفار والثاني للمؤمنين.
+
+البرهان — p. 249, item 560; Shamela 3580 page 187 (88:2، 88:8)
+نص المؤلف: وَكَانَ الْقيَاس أَن يكون الثَّانِي بِالْوَاو للْعَطْف لكنه جَاءَ على وفَاق الْجمل قبلهَا وَبعدهَا وَلَيْسَ مَعَهُنَّ وَاو الْعَطف ألبته
+ملخص بالذكاء الاصطناعي: تركت واو العطف في الثاني موافقة للجمل قبله وبعده."
+burhan-ghashiyah-faces,pair,88,8,وُجُوهٌ يَوْمَئِذٍ نَّاعِمَةٌ,وجوه يومئذ ناعمة,وُجُوهٌ يَوْمَئِذٍ,,"البرهان — p. 249, item 560; Shamela 3580 page 187",,1-2,,"Quran text: Tanzil Uthmani 1.1 / Simple Clean 1.1, tanzil.net, CC BY 3.0, unchanged; see LICENSE-TANZIL.txt","البرهان — p. 249, item 560; Shamela 3580 page 187 (88:2، 88:8)
+نص المؤلف: لِأَن الأول هم الْكفَّار وَالثَّانِي الْمُؤْمِنُونَ
+ملخص بالذكاء الاصطناعي: الأول للكفار والثاني للمؤمنين.
+
+البرهان — p. 249, item 560; Shamela 3580 page 187 (88:2، 88:8)
+نص المؤلف: وَكَانَ الْقيَاس أَن يكون الثَّانِي بِالْوَاو للْعَطْف لكنه جَاءَ على وفَاق الْجمل قبلهَا وَبعدهَا وَلَيْسَ مَعَهُنَّ وَاو الْعَطف ألبته
+ملخص بالذكاء الاصطناعي: تركت واو العطف في الثاني موافقة للجمل قبله وبعده."

@@ -103,7 +103,28 @@
         "diff_evidence": "Vol. 1, pp. 1292-1293 (Shamela 1340 pages 1277-1278): the author contrasts the visible worldly punishment, sa-nasimuhu ala al-khurtum, with being veiled from the Lord and entering hell in the afterlife."
       }
     ],
-    "note": "The identical statement is followed by the worldly punishment in 68:16 and the expressly named afterlife punishments in 83:15-16; 83:14 supplies the intervening explanation rather than a contrasted consequence."
+    "note": "The identical statement is followed by the worldly punishment in 68:16 and the expressly named afterlife punishments in 83:15-16; 83:14 supplies the intervening explanation rather than a contrasted consequence.",
+    "explanations": [
+      {
+        "ayahs": [
+          "68:15",
+          "68:16"
+        ],
+        "quote": "وهي الحلف بالكذب الذي يورث الضعة والمهانة والوقيعة في الناس،. مما ليس فيهم، وهو يكسب العداوة، والنميمة، وهي نقل الكلام للتعريف الذي يجلب الضغينة والبخل الذي لا يدع خيره ينفع غيره، والاعتداءُ وهو تجاوز الحق في المعاملة، وجفاءُ الطبع والخليقة وغلِظهما، والدعوةُ التى تلصقه بقبيلة ليس منها فيكون كالزنَمَة المتدلِّية من الجدى. فلما وصفه بهذه الأشياء الظاهرة القبح جعل في مقابلتها نكالا ظاهرا يَبِينُا على الوجه فقال: (سنسمه على الخرطوم، أي: نشهره بعلامة تنبئ عن قبائحه وفضائحه",
+        "source_id": "durra",
+        "summary": "قابل خصاله الظاهرة القبح، ومنها الحلف كذبًا والنميمة والبخل والاعتداء، بعقوبة ظاهرة في الدنيا تشهّر به بعلامة تكشف قبائحه."
+      },
+      {
+        "ayahs": [
+          "83:13",
+          "83:15",
+          "83:16"
+        ],
+        "quote": "فلما لم ينعتهم إلا بالكفر أخبر عن جزائهم في اللآخرة وهو أن يحجبوا عما لا يحجب عنه المؤمنون من ثواب الله تعالى يوم القيامة، وأن يصلوا نار جهنم يَلزموها عقابا لهم على المعصية",
+        "source_id": "durra",
+        "summary": "لما اقتصر وصفهم على الكفر أخبر عن جزائهم في الآخرة، وهو الحجاب عن الثواب وصلي الجحيم."
+      }
+    ]
   },
   {
     "id": "milak-qalam-tales-continuations",
@@ -185,6 +206,37 @@
           "milak"
         ],
         "diff_evidence": "Vol. 2, p. 480 (Shamela 1419 page 474): The author explicitly contrasts the continuation about branding the nose with the continuation about rust covering their hearts."
+      }
+    ],
+    "explanations": [
+      {
+        "ayahs": [
+          "68:15",
+          "68:16",
+          "83:13",
+          "83:14"
+        ],
+        "quote": "فهذا وعيد لخاص معين أنزل به معجلة، ولعذاب الآخرة أكبر. وأما آية المطففين فليست في معينين بغير مرتكباتهم",
+        "source_id": "milak",
+        "summary": "والله أعلم، أعقب المقال في القلم بوعيد معجل لشخص بعينه، وتناول التعقيب في المطففين جماعة تُعرف بما ارتكبته."
+      },
+      {
+        "ayahs": [
+          "68:16",
+          "83:14"
+        ],
+        "quote": "وأعاد الضمير في قلوبهم على المعنى من حيث أن المراد هنا جميع من وقع عليهم: \" كل \" بخلاف أية القلم فإن \" كل \" فيها واقعة على مفرد، وعبر بكل ليعم المقصود بذلك المراد ومن كان على صفته إبلاغاً في ذمة، والضمير فى سنسمه لمفرد كما تقدم",
+        "source_id": "milak",
+        "summary": "والله أعلم، جمع الضمير في «قلوبهم» حملًا لـ«كل» على جميع الموصوفين في المطففين، وأفرد في «سنسمه» لوقوع «كل» على مفرد في القلم."
+      },
+      {
+        "ayahs": [
+          "83:13",
+          "83:14"
+        ],
+        "quote": "أي أن المانع لهم من فهم الوحي وأعلم بأنه منزل من عند الله ما غطى قلوبهم من الرين، وهو ما يغشى القلب ويمنعه من الوصول إلى ما ينفعه",
+        "source_id": "milak",
+        "summary": "والله أعلم، جاء ذكر الرين عقب زعمهم أن الآيات أساطير لأن الرين الذي غطّى قلوبهم منعهم من فهم الوحي ومعرفة أنه من عند الله."
       }
     ]
   }

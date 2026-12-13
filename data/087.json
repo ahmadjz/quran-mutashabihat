@@ -123,6 +123,53 @@
         "diff_evidence": "[burhan] P. 248 (Shamela 3580 page 186): The author names the added al-Ala and contrasts the following creation clauses."
       }
     ],
-    "note": "The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.\n\nThe quoted openings and their creation continuations span two ayahs in each surah.\n\nيفسر خلق الأولى بالعموم في كل مخلوق والثانية بالخصوص بالإنسان."
+    "note": "The question is specifically about the repeated creation verb in two separate ayahs; ranges are limited to that shared word.\n\nThe quoted openings and their creation continuations span two ayahs in each surah.\n\nيفسر خلق الأولى بالعموم في كل مخلوق والثانية بالخصوص بالإنسان.",
+    "explanations": [
+      {
+        "ayahs": [
+          "87:1",
+          "96:1"
+        ],
+        "quote": "زَاد فِي هَذِه السُّورَة {الْأَعْلَى} مُرَاعَاة للفواصل",
+        "source_id": "burhan",
+        "summary": "زيد «الأعلى» مراعاة للفواصل."
+      },
+      {
+        "ayahs": [
+          "96:1",
+          "96:2"
+        ],
+        "quote": "وَالَّذِي خلق عَام فخصه بِمَا بعده",
+        "source_id": "burhan-1ff19c2f782f",
+        "summary": "خصص خلق الإنسان عموم «الذي خلق»."
+      },
+      {
+        "ayahs": [
+          "96:1",
+          "96:2"
+        ],
+        "quote": "إنّ قوله (خلق بعد الذىِ عام في المخلوقات كلها، سمائها وأرضها، ثم استأنف التنبيه على خلق المخاطبين أنفسهم فقال: (خلق الإنسان من علق) أي: عرف انقلابه من حال الدم إلى ما يشاهد لِتعرف حاله الثانية التي ليست بأبعد فى نفسك من هذه الناشئة، وإذا كان كذلك سلم من التكرار. والله أعلم.",
+        "source_id": "durra",
+        "summary": "عمّ الخلق أولًا ثم خصّ خلق الإنسان لتنبيهه بنشأته الأولى على إمكان الثانية، والله أعلم."
+      },
+      {
+        "ayahs": [
+          "96:1",
+          "96:2"
+        ],
+        "quote": "أن خلق الأول: عام في كل مخلوق، والثاني: خاص بالإنسان، وخصه لبعد ما بين أول أحواله وآخرها.",
+        "source_id": "kashf-al-maani",
+        "summary": "الخلق الأول عام في كل مخلوق، والثاني خاص بالإنسان لبعد ما بين أول أحواله وآخرها."
+      },
+      {
+        "ayahs": [
+          "96:1",
+          "96:2"
+        ],
+        "quote": "والجواب عنه: أنهما قصدان، فالمراد أولاً خلق المخلوقات وشتى العوالم، والمراد ثانياً تخصيص خلق الإنسان وأنه خلقه من علق، ولا تكرير على هذا.",
+        "source_id": "milak",
+        "summary": "عُمّم الخلق أولاً، ثم خُصّ خلق الإنسان من علق."
+      }
+    ]
   }
 ]

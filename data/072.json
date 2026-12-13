@@ -157,6 +157,65 @@
         ]
       }
     ],
-    "note": "The twelve repeated anna/annahu clauses are the author’s stated span. Hafs cells are retained without highlighting differences between Quranic readings."
+    "note": "The twelve repeated anna/annahu clauses are the author’s stated span. Hafs cells are retained without highlighting differences between Quranic readings.",
+    "explanations": [
+      {
+        "ayahs": [
+          "72:3",
+          "72:4",
+          "72:5",
+          "72:6",
+          "72:7",
+          "72:8",
+          "72:9",
+          "72:10",
+          "72:11",
+          "72:12",
+          "72:13",
+          "72:14"
+        ],
+        "quote": "فَفَتحهَا بَعضهم عطفا على {أُوحِي إِلَيّ أَنه}",
+        "source_id": "burhan",
+        "summary": "فتح بعض القراء عطفا على «أوحي إلي أنه»."
+      },
+      {
+        "ayahs": [
+          "72:3",
+          "72:4",
+          "72:5",
+          "72:6",
+          "72:7",
+          "72:8",
+          "72:9",
+          "72:10",
+          "72:11",
+          "72:12",
+          "72:13",
+          "72:14"
+        ],
+        "quote": "وَبَعْضهمْ فتح أَنه عطفا على {أَنه} وَكسر إِنَّا عطفا على {إِنَّا} وَهُوَ شَاذ",
+        "source_id": "burhan",
+        "summary": "ومنهم من عطف «أنه» على مثلها بالفتح و«إنا» على مثلها بالكسر، وهو شاذ."
+      },
+      {
+        "ayahs": [
+          "72:3",
+          "72:4",
+          "72:5",
+          "72:6",
+          "72:7",
+          "72:8",
+          "72:9",
+          "72:10",
+          "72:11",
+          "72:12",
+          "72:13",
+          "72:14"
+        ],
+        "quote": "وَكسرهَا بَعضهم على قَوْله {إِنَّا سمعنَا}",
+        "source_id": "burhan",
+        "summary": "كسر بعضهم عطفا على «إنا سمعنا»."
+      }
+    ]
   }
 ]

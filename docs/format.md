@@ -46,7 +46,8 @@ oversized per-surah file and reports its size without truncating rows.
 
 The standalone [schema](../export/schema.json) describes the complete file. Its envelope contains:
 
-- `schema`: `mutashabihat-portable-v2`, independent of the app schema and authoring schema.
+- `schema`: `mutashabihat-portable-v2`, introduced in release 10 and versioned independently of the
+  app and authoring schemas.
 - `version`: the same positive integer release number as the app build.
 - `word_system`: `qul-v4-hafs`, identifying the compatible cell coordinates. No QUL DB is needed.
 - `tanzil`: `uthmani` and `plain` provenance objects, each with name, version, source URL,
