@@ -141,13 +141,25 @@ def test_per_surah_tables_cover_combined_exactly(release):
 def test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release):
     path, _, corpus = release
     notices = '\n'.join(corpus.provenance[key]['notice'] for key in ('uthmani', 'plain'))
-    files = [path / 'export/mutashabihat.csv', *sorted((path / 'export/csv').glob('*.csv'))]
+    files = sorted((path / 'export').rglob('*.csv'))
+    assert files
     for file in files:
         parsed = rows(file)
         assert parsed[0]['text_source'] == ATTRIBUTION + '\n\n' + notices + 'See LICENSE-TANZIL.txt.', file
         for key in ('uthmani', 'plain'):
             assert corpus.provenance[key]['notice'] in parsed[0]['text_source'], file
         assert all(row['text_source'] == ATTRIBUTION for row in parsed[1:]), file
+
+
+def test_build_rejects_app_payload_over_schema_one_limit(release, tmp_path):
+    _, entries, corpus = release
+    entry = copy.deepcopy(next(e for e in entries if e['id'] == 'burhan-baqarah-slaughter-conjunction'))
+    entry['explanations'] = [{'source_id': 'burhan', 'ayahs': ['2:49', '14:6'],
+                              'quote': 'a' * 10_000_001, 'summary': 'تفسير موجز.'}]
+    with pytest.raises(ValueError, match='App payload exceeds the schema-1 reader limit'):
+        dataset.build([entry], None, 10, tmp_path / 'dist', tmp_path / 'export', corpus=corpus)
+    assert not (tmp_path / 'dist').exists()
+    assert not (tmp_path / 'export').exists()
 
 
 def test_app_bytes_match_reviewed_release_8(tmp_path, release8_snapshot):

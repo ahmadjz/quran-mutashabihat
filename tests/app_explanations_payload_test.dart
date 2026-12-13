@@ -29,7 +29,7 @@ void main() {
       entries.any((e) => (e['explanations'] as List?)?.isNotEmpty ?? false),
       isTrue,
     );
-    expect(bytes.length, lessThan(10000000));
+    expect(bytes.length, lessThanOrEqualTo(10000000));
     expect(decoded['schema'], 1);
     expect(decoded['version'], 10);
 
