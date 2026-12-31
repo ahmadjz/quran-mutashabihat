@@ -17,6 +17,12 @@
         "locator": "vol. 1, pp. 1100-1101; Shamela 1340 page 1085-1086"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 485-486، المسألة 2، Shamela 9086 page 483-484"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 310، مسألة 364؛ Shamela 1403 page 229",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -41,6 +47,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -52,9 +59,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1100-1101 (Shamela 1340 pages 1085-1086): The author explicitly contrasts waw on qalu in Sad with fa in Qaf.\n\n[kashf-al-maani] يقابل وقال الكافرون بفقال الكافرون؛ يشرح الواو للعطف والفاء للتسبب. (ص 310، Shamela 1403 page 229)."
+        "diff_evidence": "[durra] Vol. 1, pp. 1100-1101 (Shamela 1340 pages 1085-1086): The author explicitly contrasts waw on qalu in Sad with fa in Qaf.\n\n[fath-al-rahman] فتح الرحمن، ص 485-486، المسألة 2، عطف قول الكافرين بالواو في ص وبالفاء في ق.\n\n[kashf-al-maani] يقابل وقال الكافرون بفقال الكافرون؛ يشرح الواو للعطف والفاء للتسبب. (ص 310، Shamela 1403 page 229)."
       },
       {
         "ayah": "50:2",
@@ -67,6 +75,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -78,9 +87,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1100-1101 (Shamela 1340 pages 1085-1086): The author explicitly contrasts waw on qalu in Sad with fa in Qaf.\n\n[kashf-al-maani] يقابل وقال الكافرون بفقال الكافرون؛ يشرح الواو للعطف والفاء للتسبب. (ص 310، Shamela 1403 page 229)."
+        "diff_evidence": "[durra] Vol. 1, pp. 1100-1101 (Shamela 1340 pages 1085-1086): The author explicitly contrasts waw on qalu in Sad with fa in Qaf.\n\n[fath-al-rahman] فتح الرحمن، ص 485-486، المسألة 2، عطف قول الكافرين بالواو في ص وبالفاء في ق.\n\n[kashf-al-maani] يقابل وقال الكافرون بفقال الكافرون؛ يشرح الواو للعطف والفاء للتسبب. (ص 310، Shamela 1403 page 229)."
       }
     ],
     "note": "يربط الفاء بالسببية والواو بالعطف.",
@@ -102,6 +112,15 @@
         "quote": "لأنه أخبر عنهم أنهم قالوا: (هذا ساحر كذاب) فلم يرجع إلى قوله: (وعجبوا) رجوع قولهم إليه: (هذا شىء عجيب) فيقع عقيبه ويقتضى الفاء اقتضاءه إذ لم يكن قولهم: (هذا ساحر كذّاب) من مقتضى (عجبوا) كما كان قولهم: (هذا شيء عجيب) منه.",
         "source_id": "durra",
         "summary": "في ق جاء قولهم «هذا شيء عجيب» عقب العجب واقتضى الفاء. وفي ص جاء قولهم «هذا ساحر كذّاب» معطوفًا بالواو لأن قولهم هذا لا يقتضيه العجب."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "38:4",
+          "50:2"
+        ],
+        "quote": "قاله هنا بالواو، وفي \" ق \" بالفاء، لأنَّ ما هناك أشدُّ اتصالًا منه هنا، لأنَّ ما هنا متَّصلٌ بما قبله اتصالَاَ معنوياً فقط، وهو أنهم عجبوا من مجيء المنذِر، وقالوا هذا ساحرٌ كذَّابٌ، وما في \" ق \" متصلٌ بما قبله اتصالًا لفظياً ومعنوياً، وهو أنهم عجبوا عقب الِإخبار عنهم بأنهم عجبوا، فقالوا هذا شىء عجيب، فناسب فيه ذكرُ الفاء دون ما هنا.",
+        "summary": "اتصل القول في ص بما قبله معنى، وفي ق لفظا ومعنى، فناسب الفاء في ق لشدة الاتصال."
       },
       {
         "ayahs": [
@@ -131,15 +150,32 @@
     ]
   },
   {
-    "id": "burhan-sad-reminder-sent",
     "kind": "pair",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 32, القسم الأول، 38:8، 54:25 (Shamela 10901 page 28)"
+      },
       {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 216, item 435; Shamela 3580 page 154"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 486-487، المسألة 3، Shamela 9086 page 484-485"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "ص 82، 83-84، Shamela 9831 page 19"
       }
     ],
     "members": [
@@ -152,18 +188,24 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
         ],
         "diff": [
           [
             1,
-            1
+            3
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
         ],
-        "diff_evidence": "P. 216 (Shamela 3580 page 154), item 435: The author contrasts the verbs for sending down and casting the reminder."
+        "diff_evidence": "[ayat-abbad] ص 32، موضع الاختلاف في المقارنة في 38:8 هو أأنزل عليه.\n\n[burhan] P. 216 (Shamela 3580 page 154), item 435: The author contrasts the verbs for sending down and casting the reminder.\n\n[fath-al-rahman] فتح الرحمن، ص 486-487، المسألة 3، قابل أأنزل بأألقي وتقديم عليه على الذكر بعكسه.\n\n[hidayat-al-murtab] ص 82، الأبيات 83-84، في القمر أألقي وتقديم الذكر على عليه وفي ص أأنزل وتقديم عليه"
       },
       {
         "ayah": "54:25",
@@ -174,20 +216,27 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
         ],
         "diff": [
           [
             1,
-            1
+            3
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
         ],
-        "diff_evidence": "P. 216 (Shamela 3580 page 154), item 435: The author contrasts the verbs for sending down and casting the reminder."
+        "diff_evidence": "[ayat-abbad] ص 32، موضع الاختلاف في المقارنة في 54:25 هو أألقي، عليه.\n\n[burhan] P. 216 (Shamela 3580 page 154), item 435: The author contrasts the verbs for sending down and casting the reminder.\n\n[fath-al-rahman] فتح الرحمن، ص 486-487، المسألة 3، قابل أأنزل بأألقي وتقديم عليه على الذكر بعكسه.\n\n[hidayat-al-murtab] ص 82، الأبيات 83-84، في القمر أألقي وتقديم الذكر على عليه وفي ص أأنزل وتقديم عليه"
       }
     ],
+    "id": "ayat-abbad-3ce1b0cf9a629435247018d1774cef38",
     "explanations": [
       {
         "ayahs": [
@@ -204,7 +253,65 @@
         "quote": "وَمَا فِي الْقَمَر حِكَايَة عَن قوم صَالح وَكَانَ يَأْتِي الْأَنْبِيَاء يَوْمئِذٍ صحف مَكْتُوبَة وألواح مسطورة كَمَا جَاءَ إِبْرَاهِيم ومُوسَى فَلهَذَا قَالُوا {أؤلقي الذّكر عَلَيْهِ} مَعَ أَن لفظ الْإِلْقَاء يسْتَعْمل لما يسْتَعْمل لَهُ الْإِنْزَال",
         "source_id": "burhan",
         "summary": "قال قوم صالح «أؤلقي» لما كان يأتي الأنبياء من صحف وألواح، والإلقاء يستعمل بمعنى الإنزال."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "38:8",
+          "54:25"
+        ],
+        "quote": "قاله هنا بلفظ \" أَأُنزِلَ \" وفي القمر بلفظ \" أَأُلقِيَ \"، لأن ما هنا حكايةٌ عن كفار قريش، فناسبَ التعبيرُ به، لوقوعه إنكاراً لمَّا قرأه عليهم النبي - صلى الله عليه وسلم -، من قوله تعالى \" وَأنْزَلنَا إليكَ الذِّكرَ لتُبيِّن للنَّاسِ مَا نُزِّلَ إليهِمْ \" وما في القمر حكايةٌ عن قوم صالح، وكانت الأنبياءُ تُلقي إليهم صحفٌ مكتوبة، فناسبَ التعبيرُ ب \" أُلقي \" وقدَّم الجار والمجرور على الذكر هنا، موافقةً لما قرأه النبي - صلى الله عليه وسلم - على المنكرين، وعَكَس في القمر جرياً على الأصل، من تقديم المفعول بلا واسطة على المفعول بواسطة.",
+        "summary": "وافق الإنزال وتقديم الجار ما قرئ على قريش، وناسب الإلقاء صحف الأنبياء في خبر قوم صالح، وقدم المفعول المباشر في القمر على الأصل."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "p. 105, نظم 161, Shamela 9831 page 42"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "38:9",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 105، نظم 161، زيادة رحمة بين خزائن وربك في ص"
+      },
+      {
+        "ayah": "52:37",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ]
+      }
+    ],
+    "id": "hidayat-al-murtab-ebb018fba97867f3d356cd7375d3ed6e"
   }
 ]

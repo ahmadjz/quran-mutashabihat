@@ -11,6 +11,12 @@
         "locator": "p. 208, item 409; Shamela 3580 page 146"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 465، المسألة 2، Shamela 9086 page 463"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -28,6 +34,7 @@
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -37,9 +44,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 208 (Shamela 3580 page 146), item 409: The author explicitly contrasts singular ayah with plural ayat."
+        "diff_evidence": "[burhan] P. 208 (Shamela 3580 page 146), item 409: The author explicitly contrasts singular ayah with plural ayat.\n\n[fath-al-rahman] فتح الرحمن ص 465، قابل إفراد الآية بجمعها."
       },
       {
         "ayah": "34:19",
@@ -51,6 +59,7 @@
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -60,9 +69,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 208 (Shamela 3580 page 146), item 409: The author explicitly contrasts singular ayah with plural ayat."
+        "diff_evidence": "[burhan] P. 208 (Shamela 3580 page 146), item 409: The author explicitly contrasts singular ayah with plural ayat.\n\n[fath-al-rahman] فتح الرحمن ص 465، قابل إفراد الآية بجمعها."
       }
     ],
     "explanations": [
@@ -82,6 +92,15 @@
         "quote": "لِأَن المُرَاد الأول لآيَة على إحْيَاء الْمَوْتَى فخصت بِالتَّوْحِيدِ وَفِي قصَّة سبأ جمع لأَنهم صَارُوا اعْتِبَارا يضْرب بهم الْمثل تفَرقُوا أيادي سبأ وَفرقُوا كل مفرق ومزقوا كل ممزق",
         "source_id": "burhan",
         "summary": "أُفردت آية إحياء الموتى وجُمعت آيات سبأ لتفرقهم حتى صاروا مثلًا للعبرة."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "34:9",
+          "34:19"
+        ],
+        "quote": "لأنَّ ما هنا إشارة الى إحياء الموتى، فناسب التوحيد. وما بعدُ إشارة إلى \" سبأ \" قبيلة تفرَّقت في البلاد، فصارت فِرَقاً فناسب الجمعُ.",
+        "summary": "ناسب الإفراد إحياء الموتى، والجمع تفرق سبأ فرقًا في البلاد."
       },
       {
         "ayahs": [
@@ -121,6 +140,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 209, item 411; Shamela 3580 page 147"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 466، المسألة 6، Shamela 9086 page 464"
       }
     ],
     "members": [
@@ -129,11 +154,12 @@
         "ranges": [
           [
             1,
-            6
+            10
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -141,11 +167,12 @@
         "ranges": [
           [
             2,
-            9
+            13
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -154,9 +181,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 209 (Shamela 3580 page 147), item 411: The author names min qablika as an addition to the earlier-warner formula."
+        "diff_evidence": "[burhan] P. 209 (Shamela 3580 page 147), item 411: The author names min qablika as an addition to the earlier-warner formula.\n\n[fath-al-rahman] فتح الرحمن ص 466، لم تذكر من قبلك في سبأ ووردت في نظيرها بالزخرف."
       }
     ],
     "explanations": [
@@ -168,70 +196,15 @@
         "quote": "لِأَنَّهُ فِي هَذِه السُّورَة إِخْبَار مُجَرّد وَفِي غَيرهَا إِخْبَار للنَّبِي صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وتسلية لَهُ فَقَالَ {قبلك} و {من قبلك}",
         "source_id": "burhan",
         "summary": "الخبر في سبأ مجرد، وفي غيرها خطاب للنبي وتسلية له فذُكر من قبله."
-      }
-    ]
-  },
-  {
-    "id": "burhan-saba-provision-servants",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 208-209, item 410; Shamela 3580 page 146-147"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "34:36",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
       },
       {
-        "ayah": "34:39",
-        "ranges": [
-          [
-            1,
-            11
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            8,
-            9
-          ],
-          [
-            11,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 208-209 (Shamela 3580 page 146-147), item 410: The author names the additions min ibadihi and lahu in the second passage."
-      }
-    ],
-    "explanations": [
-      {
+        "source_id": "fath-al-rahman",
         "ayahs": [
-          "34:36",
-          "34:39"
+          "34:34",
+          "43:23"
         ],
-        "quote": "وَلم يذكر مَعَ الأول {من عباده} لِأَن المُرَاد بهم الْكفَّار وَذكره مَعَ الثَّانِي لأَنهم الْمُؤْمِنُونَ",
-        "source_id": "burhan",
-        "summary": "حُذفت «من عباده» في الأول لإرادة الكفار وذُكرت في الثاني لإرادة المؤمنين."
+        "quote": "لم يقل فيه ((من قبلِكَ \" أو \" قبلَكَ \" كما في غيرها، لأن ما هنا إخبارٌ مجرَّدٌ، وفي غيره إخبارٌ للنبي - صلى الله عليه وسلم - وتسليةٌ له.",
+        "summary": "جاء الكلام في سبأ للإخبار المجرد، وفي غيره لإخبار النبي وتسليته."
       }
     ]
   }

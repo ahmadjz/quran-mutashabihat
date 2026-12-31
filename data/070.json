@@ -1,1 +1,129 @@
-[]
+[
+  {
+    "status": "verified",
+    "kind": "family",
+    "sources": [
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 24, ١-٣, Shamela 935 page 23"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "70:11",
+        "ranges": [
+          [
+            2,
+            9
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "ص 24، ١-٣، اختلاف ترتيب ببنيه"
+      },
+      {
+        "ayah": "70:12",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "ص 24، ١-٣، اختلاف ترتيب وصاحبته وأخيه"
+      },
+      {
+        "ayah": "70:13",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ]
+      },
+      {
+        "ayah": "80:34",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "ص 24، ١-٣، اختلاف ترتيب أخيه"
+      },
+      {
+        "ayah": "80:35",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ]
+      },
+      {
+        "ayah": "80:36",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "ص 24، ١-٣، اختلاف ترتيب وصاحبته وبنيه"
+      }
+    ],
+    "id": "tawjih-buhairi-9804f5933ad906003417f0a4e7cf2c84"
+  }
+]

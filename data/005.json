@@ -17,6 +17,12 @@
         "locator": "vol. 1, pp. 429-434; Shamela 1340 page 420-425"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 131-132، سورة المائدة، 7؛ Shamela 9086 page 129-130"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 145–146، مسألة 100; Shamela 1403 page 64–65",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -41,6 +47,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -52,9 +59,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 429-434 (Shamela 1340 page 420-425): the author contrasts lahum and minhum and explicitly asks about the nominative versus accusative forgiveness-and-reward phrase.\n\n[kashf-al-maani] ص 145–146، مسألة 100: يقابل لهم بمنهم. (Shamela 1403 page 64–65)"
+        "diff_evidence": "[durra] Vol. 1, pp. 429-434 (Shamela 1340 page 420-425): the author contrasts lahum and minhum and explicitly asks about the nominative versus accusative forgiveness-and-reward phrase.\n\n[fath-al-rahman] ص 131–132، نص على رفع أجر في المائدة ونصبه في الفتح.\n\n[kashf-al-maani] ص 145–146، مسألة 100: يقابل لهم بمنهم. (Shamela 1403 page 64–65)"
       },
       {
         "ayah": "48:29",
@@ -67,6 +75,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -78,9 +87,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 429-434 (Shamela 1340 page 420-425): the author contrasts lahum and minhum and explicitly asks about the nominative versus accusative forgiveness-and-reward phrase.\n\n[kashf-al-maani] ص 145–146، مسألة 100: يقابل لهم بمنهم. (Shamela 1403 page 64–65)"
+        "diff_evidence": "[durra] Vol. 1, pp. 429-434 (Shamela 1340 page 420-425): the author contrasts lahum and minhum and explicitly asks about the nominative versus accusative forgiveness-and-reward phrase.\n\n[fath-al-rahman] ص 131–132، نص على رفع أجر في المائدة ونصبه في الفتح.\n\n[kashf-al-maani] ص 145–146، مسألة 100: يقابل لهم بمنهم. (Shamela 1403 page 64–65)"
       }
     ],
     "note": "Discussion 36: the initial case question and the later nominal-clause versus single-object question concern the same pair. Case distinctions use whole app cells even where the simplified spelling is identical.\n\nالوعد عام في المائدة، ومخصوص بالمؤمنين من الصحابة في الفتح بحسب تعليل المؤلف.",
@@ -175,6 +185,15 @@
         "quote": "لأن الأولى خطاب لقوم حثهم على توخي العدل فيما يحكمون به، وهو أعم من حث الصحابة الذين ذكرهم في آخر سورة الفتح، وأثنى عليهم بالشدة على الكفار، والرحمة للمؤمنين وملازمة الركوع والسجود وابتغاء رضوان الله، وأن مثلهم (كزرع أخرج شطأه) إلى آخر الآية، فخص هؤلاء بصريح المغفرة وذكر أنه وعدهم ذلك",
         "source_id": "durra",
         "summary": "خطاب المائدة أعم، وخصّ الصحابة في الفتح بصريح الوعد بالمغفرة لما أثنى عليهم به."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:9",
+          "48:29"
+        ],
+        "summary": "رُفع «أجر» في المائدة ونُصب في الفتح لموافقة الفواصل.",
+        "quote": "رفع أجر هنا ونصبَه في الفتح في قوله (وعدَ اللَّهُ الذينَ آمنوا وعملُوا الصَّالحاتِ منهمْ مغفرةً وأجراً عظيماً) موافقة للفواصل."
       },
       {
         "ayahs": [
@@ -322,6 +341,12 @@
         "locator": "vol. 1, pp. 445-452; Shamela 1340 page 436-442"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 134-135، سورة المائدة، 13؛ Shamela 9086 page 132-133"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 147–148، مسألة 103; Shamela 1403 page 66–67",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -346,6 +371,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -356,9 +382,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 445, 448, 452 (Shamela 1340 page 436, 439, 442): the author explicitly contrasts the conclusion about creating at will and omnipotence with the conclusion about return to Allah."
+        "diff_evidence": "[durra] Vol. 1, pp. 445, 448, 452 (Shamela 1340 page 436, 439, 442): the author explicitly contrasts the conclusion about creating at will and omnipotence with the conclusion about return to Allah.\n\n[fath-al-rahman] ص 134–135، عيّن خاتمتي القدرة والمصير بعد ذكر الملك."
       },
       {
         "ayah": "5:18",
@@ -371,6 +398,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -381,9 +409,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 445, 448, 452 (Shamela 1340 page 436, 439, 442): the author explicitly contrasts the conclusion about creating at will and omnipotence with the conclusion about return to Allah."
+        "diff_evidence": "[durra] Vol. 1, pp. 445, 448, 452 (Shamela 1340 page 436, 439, 442): the author explicitly contrasts the conclusion about creating at will and omnipotence with the conclusion about return to Allah.\n\n[fath-al-rahman] ص 134–135، عيّن خاتمتي القدرة والمصير بعد ذكر الملك."
       }
     ],
     "note": "Discussion 39, first two questions combined: repetition of the dominion statement and its two conclusions.\n\nتكرار ملك السماوات والأرض للرد أولاً على تأليه المسيح وثانياً على دعوى البنوة والمحبة.",
@@ -435,6 +464,15 @@
         "quote": "فلما احتج على إبطال قولهم بما يعتقدون صحته من عذاب المذنب منهم وذلك من أحوال الآخرة ثم احتج بملكه السموات والأرض على ذلك قرن إليه قوله: (إليه المصير) أي: مآل الخلق إلى أن لا يملك أحد لهم نفعا ولا ضرا غيره تعالى",
         "source_id": "durra",
         "summary": "ناسب ذكر المصير احتجاجه عليهم بما يقرّون به من عذاب المذنب في الآخرة، فمآل الخلق إلى أن ينفرد الله بملك نفعهم وضرهم."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:17",
+          "5:18"
+        ],
+        "summary": "الأولى ردّ على من قال بألوهية المسيح ببيان قدرة الله على إهلاكه، والثانية ردّ على دعوى البنوة بأن الجميع مملوكون له وإليه مصيرهم.",
+        "quote": "قلتُ: لأنَّ الأولى نزلت في النَّصارى، حين قالوا \" إن اللَّهَ هو المسيحُ ابنُ مريم \" فردَّ الله عليهم بقوله \" وللَّهِ مُلْكُ السَّمواتِ والأرضِ \" تنبيهاً على أنه مالكٌ لعيسى وغيره، وأنه قادرٌ على إهلاكه وإهلاك غيره. والثانيةُ: في اليهود والنَّصارى، حين قالوا \" نحنُ أبناءُ اللَّهِ وأحبَّاؤُه \" فردَّ الله تعالى بقوله \" وللَّهِ مُلْكُ السَّمواتِ والأرضِ \" تنبيهاً على أن الجميع مملوكون له ومصيرهم إليه، يُعذِّب من يشاء ويغفر لمن يشاء، ولو كان \" عيسى \" ابنه لم يملكه ولم يعذبه، إذِ الأب لا يملك ابنه ولا يعذّبه."
       },
       {
         "ayahs": [
@@ -605,6 +643,12 @@
         "locator": "vol. 1, pp. 453-461; Shamela 1340 page 443-451"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 136-137، سورة المائدة، 16؛ Shamela 9086 page 134-135"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 148–149، مسألة 104; Shamela 1403 page 67–68",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -635,6 +679,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "kashf-al-maani-cff20ac4c839",
           "milak"
@@ -647,10 +692,11 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "kashf-al-maani-cff20ac4c839"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 453-457 (Shamela 1340 page 443-447): the author explicitly identifies the added vocative ya qawmi in Maidah.\n\n[kashf-al-maani-cff20ac4c839] ص 220 (Shamela 1403 page 139)؛ مسألة المائدة 104، ص 148–149 (Shamela 1403 page 67؛ Shamela 1403 page 68)، المسألة 218. أحال إلى مسألة المائدة 104، وفيها نصّ على ذكر يا قوم في المائدة وترك النداء في إبراهيم. اللفظ المعيّن في 5:20: «يَـٰقَوْمِ».\n\n[kashf-al-maani] ص 148–149، مسألة 104: ينص على زيادة يا قوم في المائدة. (Shamela 1403 page 67–68)"
+        "diff_evidence": "[durra] Vol. 1, pp. 453-457 (Shamela 1340 page 443-447): the author explicitly identifies the added vocative ya qawmi in Maidah.\n\n[fath-al-rahman] ص 136–137، صرّح بالنداء «يا قوم» في المائدة وحدها.\n\n[kashf-al-maani-cff20ac4c839] ص 220 (Shamela 1403 page 139)؛ مسألة المائدة 104، ص 148–149 (Shamela 1403 page 67؛ Shamela 1403 page 68)، المسألة 218. أحال إلى مسألة المائدة 104، وفيها نصّ على ذكر يا قوم في المائدة وترك النداء في إبراهيم. اللفظ المعيّن في 5:20: «يَـٰقَوْمِ».\n\n[kashf-al-maani] ص 148–149، مسألة 104: ينص على زيادة يا قوم في المائدة. (Shamela 1403 page 67–68)"
       },
       {
         "ayah": "14:6",
@@ -663,6 +709,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "kashf-al-maani-cff20ac4c839",
           "milak"
@@ -715,6 +762,15 @@
         "summary": "ناسب النداء في المائدة شرف النبوة والملك، فبولغ في تنبيههم إلى شكرهما، وفي إبراهيم ذُكّروا بدفع البلاء."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:20",
+          "14:6"
+        ],
+        "summary": "ذُكر النداء لموافقة النداء قبله وبعده، أو للتعظيم عند ذكر النعم الجسام.",
+        "quote": "لموافقة ما قبله وما بعده من النِّداء، أو لأن التصريح باسم المخاطب مع حرف الخطاب يدلُّ على تعظيم المخاطَبِ به، وقد ذُكِرَ هنا نِعَمٌ جِسامٌ، وهو قوله \" جَعَلَ فيكمْ أَنْبياءَ \" فناسب ذكر \" يا قومِ \" بخلاف ذلك في إبراهيم."
+      },
+      {
         "ayahs": [
           "5:20",
           "14:6"
@@ -744,233 +800,6 @@
     ]
   },
   {
-    "id": "durra-maidah-judgment-conclusions",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 103, item 89; Shamela 3580 page 41"
-      },
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 462-468; Shamela 1340 page 452-458"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]; Shamela 1403 page 69",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 1, pp. 127-135, item 12; Shamela 1419 page 121-129"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "5:44",
-        "ranges": [
-          [
-            33,
-            41
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            41,
-            41
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[durra] Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors.\n\n[kashf-al-maani] ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]: يقابل الكافرون والظالمون والفاسقون في خواتيم الشرط المتكرر. (Shamela 1403 page 69)"
-      },
-      {
-        "ayah": "5:45",
-        "ranges": [
-          [
-            23,
-            31
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            31,
-            31
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[durra] Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors.\n\n[kashf-al-maani] ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]: يقابل الكافرون والظالمون والفاسقون في خواتيم الشرط المتكرر. (Shamela 1403 page 69)"
-      },
-      {
-        "ayah": "5:47",
-        "ranges": [
-          [
-            8,
-            16
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            16,
-            16
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[durra] Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors.\n\n[kashf-al-maani] ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]: يقابل الكافرون والظالمون والفاسقون في خواتيم الشرط المتكرر. (Shamela 1403 page 69)"
-      }
-    ],
-    "note": "Discussion 41. The editorial discussion on Shamela page 457 is not evidence for membership or highlights.\n\nترقيم السؤال مشوه. يناقش اختلاف وصف تاركي الحكم بالكفر والظلم والفسق.",
-    "explanations": [
-      {
-        "ayahs": [
-          "5:44",
-          "5:45",
-          "5:47"
-        ],
-        "quote": "قيل لِأَن الأولى نزلت فِي حكام الْمُسلمين وَالثَّانيَِة فِي حكام الْيَهُود وَالثَّالِثَة فِي حكام النَّصَارَى",
-        "source_id": "burhan",
-        "summary": "قيل إن الأولى في حكام المسلمين والثانية في حكام اليهود والثالثة في حكام النصارى."
-      },
-      {
-        "ayahs": [
-          "5:44",
-          "5:45",
-          "5:47"
-        ],
-        "quote": "وَقيل الْكَافِر وَالْفَاسِق والظالم كلهَا بِمَعْنى وَاحِد وَهُوَ الْكفْر عبر عَنهُ بِأَلْفَاظ مُخْتَلفَة لزِيَادَة الْفَائِدَة وَاجْتنَاب سُورَة التّكْرَار",
-        "source_id": "burhan",
-        "summary": "قيل إن الأوصاف الثلاثة تدل على الكفر ونوّع اللفظ لزيادة الفائدة وتجنب التكرار."
-      },
-      {
-        "ayahs": [
-          "5:44",
-          "5:45",
-          "5:47"
-        ],
-        "quote": "وَقيل وَمن لم يحكم بِمَا أنزل الله إنكارا لَهُ فَهُوَ كَافِر وَمن لم يحكم بِالْحَقِّ مَعَ اعْتِقَاده حَقًا وَحكم بضده فَهُوَ ظَالِم وَمن لم يحكم بِالْحَقِّ جهلا وَحكم بضده فَهُوَ فَاسق",
-        "source_id": "burhan",
-        "summary": "قيل إن المنكر كافر والمخالف مع اعتقاد الحق ظالم والمخالف عن جهل فاسق."
-      },
-      {
-        "ayahs": [
-          "5:44",
-          "5:45",
-          "5:47"
-        ],
-        "quote": "وَقيل وَمن لم يحكم بِمَا أنزل الله فَهُوَ كَافِر بنعمه الله ظَالِم فِي حكمه فَاسق فِي فعله",
-        "source_id": "burhan",
-        "summary": "قيل إن الأوصاف تجتمع فيمن كفر بالنعمة وظلم في الحكم وفسق في الفعل."
-      },
-      {
-        "ayahs": [
-          "5:44"
-        ],
-        "quote": "المراد به اليهود الذين كانوا يبيعون حكم الله بما يشترونه من ثمن قليل يرتشونه فيبدلون حكم الله باليسير الذي يأخذون، فهم يكفرون بذلك. وأما أن يكون الحكم بخلاف ما أنزل الله كفرا فهو مذهب الخوارج، يذهبون بـ من هنا إلى الشياع الذي في المجازاة، وهذا مخصوص به اليهود الذين تقدم ذكرهم وتبديلهم حكم الله تعالى ليكذبوا رسول الله وذلك كفر",
-        "source_id": "durra",
-        "summary": "خصّ الإسكافي الخاتمة باليهود المذكورين الذين أخذوا الرشوة وبدّلوا حكم الله ليكذّبوا الرسول، وعدّ ذلك كفرًا."
-      },
-      {
-        "ayahs": [
-          "5:44",
-          "5:45"
-        ],
-        "quote": "فكأنه وصف في هذه الآية بصفة زائدة على صفة الكفر بالله، وهي ظلمه لعباد الله تعالى بخروجه في القصاص عن حكم الله",
-        "source_id": "durra",
-        "summary": "فكأنه أضاف إلى وصف الكفر ظلم العباد بمخالفة حكم الله في القصاص."
-      },
-      {
-        "ayahs": [
-          "5:47"
-        ],
-        "quote": "إنه لا يبلغ منزلة الكفر، وإنما يوصف بالفسق، فلذلك قال: فأولئك هم الفاسقون",
-        "source_id": "durra",
-        "summary": "يرى الإسكافي أن ترك الحكم في هذا الموضع يوصف بالفسق، ويشبّهه بمن لم يحكم بما أنزل الله من المسلمين فلا يبلغ منزلة الكفر."
-      },
-      {
-        "ayahs": [
-          "5:44",
-          "5:45",
-          "5:47"
-        ],
-        "quote": "أن المراد بالثلاثة: اليهود، وهم كافرون. وزادهم في الثانية: الظلم، لعدم إعطائهم القصاص لصاحبه، وفى الثالثة: الفسق، لتحديهم حكم الله تعالى.",
-        "source_id": "kashf-al-maani",
-        "summary": "حمل الآيات على اليهود، وأضاف إلى الكفر وصف الظلم لمنع القصاص، والفسق لتحدّي حكم الله."
-      },
-      {
-        "ayahs": [
-          "5:47"
-        ],
-        "quote": "وأن المراد بالثالثة: أن من ترك حكم الله تعالى عمدا مع اعتقاد الإيمان وأحكامه فهو فاسق.",
-        "source_id": "kashf-al-maani",
-        "summary": "وفي وجه آخر، الفاسق من ترك الحكم عمدًا مع اعتقاده الإيمان وأحكامه."
-      },
-      {
-        "ayahs": [
-          "5:44",
-          "5:45",
-          "5:47"
-        ],
-        "quote": "فإن المذكورين فى الآى الثلاث قد اجتمعوا فى الحكم بغير ما أنزل الله وقد شملهم ذلك فهم من حيث ذلك صنف واحد ومدار الآى الثلاث إنما هو على فعل يهود المنصوص على حكمهم بغير ما أنزل الله ومخالفتهم منصوص كتابهم فى الرجم وغيره، وما قبل هذه الآى وما بعدها لم يخرج عنهم، فهم أهل الأوصاف الثلاثة",
-        "source_id": "milak",
-        "summary": "تجتمع الأوصاف الثلاثة في اليهود المذكورين في السياق لاجتماعهم على الحكم بغير ما أنزل الله ومخالفة ما نص عليه كتابهم."
-      },
-      {
-        "ayahs": [
-          "5:44",
-          "5:45",
-          "5:47"
-        ],
-        "quote": "فقد وضح أبين الوضوح ان الظلم بالقرائن حسبما تقدم أشنع من الكفر مجردا وان الفسق أشد زأعظم إذا شهدت له القرائن فحصل بالانتقال فى آى المائدة من أخف إلى أثقل على المطرد فى آى الوعيد وفى المقابل من الترقى فى آى الوعد وان عكس الوارد على ما وضح لا يناسب والله أعلم.",
-        "source_id": "milak",
-        "summary": "بالقرائن يكون الظلم أشنع من الكفر المجرد ويكون الفسق أشد، فيجري ترتيب الخواتيم على الترقّي في الوعيد."
-      },
-      {
-        "ayahs": [
-          "5:44",
-          "5:45",
-          "5:47"
-        ],
-        "quote": "قلت: جعل الزمخشرى الاستهانة مسيرة ظلمهم ومادته فظلمهم المسبب عنها بعد حصول كفرهم أشد من الكفر، ثم إن التمرد المعبر عنه فى الآية بالفسق وإن تقدمته الاستهانة وكانت كالمادة فإنه أشد من الاستهانة لأن التمرد تفعل من مرد أى عتا، والتفعل ينبنى علي التعمد والتعمل فتأمل حصول الترقى فى كلامه من أخف إلى أثقل وانسحاب كلامه على الأوصاف الثلاثة من الكفر والظلم والفسق",
-        "source_id": "milak",
-        "summary": "في توجيهه لكلام الزمخشري، الظلم الناشئ عن الاستهانة بعد الكفر أشد منه، والفسق تمرد متعمَّد أشد من الاستهانة."
-      }
-    ]
-  },
-  {
     "id": "burhan-maidah-knowing-hearts-deeds",
     "kind": "pair",
     "status": "verified",
@@ -980,6 +809,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 100, item 82; Shamela 3580 page 38"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 131، سورة المائدة، 6؛ Shamela 9086 page 129"
       }
     ],
     "members": [
@@ -992,7 +827,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -1001,9 +837,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "p. 100, item 82; Shamela 3580 page 38: The author contrasts knowledge of inward intentions with awareness of outward deeds in the two endings."
+        "diff_evidence": "[burhan] p. 100, item 82; Shamela 3580 page 38: The author contrasts knowledge of inward intentions with awareness of outward deeds in the two endings.\n\n[fath-al-rahman] ص 131، غاير بين العلم بذات الصدور والخبرة بما يعملون."
       },
       {
         "ayah": "5:8",
@@ -1014,7 +851,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -1023,9 +861,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "p. 100, item 82; Shamela 3580 page 38: The author contrasts knowledge of inward intentions with awareness of outward deeds in the two endings."
+        "diff_evidence": "[burhan] p. 100, item 82; Shamela 3580 page 38: The author contrasts knowledge of inward intentions with awareness of outward deeds in the two endings.\n\n[fath-al-rahman] ص 131، غاير بين العلم بذات الصدور والخبرة بما يعملون."
       }
     ],
     "explanations": [
@@ -1046,6 +885,15 @@
         "quote": "وَعَن ابْن كثير أَن الأولى نزلت فِي الْيَهُود وَلَيْسَ بتكرار",
         "source_id": "burhan",
         "summary": "وعن ابن كثير أن الأولى نزلت في اليهود فلا تكرار."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:7",
+          "5:8"
+        ],
+        "summary": "الأولى في النية المأخوذة من آية التيمم والوضوء ومحلها الصدور، والثانية في العمل.",
+        "quote": "غايَر بينهما لأنَّ الأول وقع في النية، المأخوذة من آية التيمُّم والوضوء، والنيَّةُ محلُّها ذات الصُّدور، والثاني في العمل."
       }
     ]
   },
@@ -1106,10 +954,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 114, 5:17, 5:72; Shamela 10901 page 100"
+      },
+      {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 103-104, item 90; Shamela 3580 page 41-42"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 146-147، سورة المائدة، 34؛ Shamela 9086 page 144-145"
       }
     ],
     "members": [
@@ -1118,10 +978,11 @@
         "ranges": [
           [
             1,
-            10
+            28
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan"
         ]
       },
@@ -1130,12 +991,24 @@
         "ranges": [
           [
             1,
-            10
+            18
           ]
         ],
         "source_ids": [
-          "burhan"
-        ]
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            7,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] ص 146–147، قابل «هو المسيح ابن مريم» بـ«ثالث ثلاثة»."
       },
       {
         "ayah": "5:73",
@@ -1146,8 +1019,19 @@
           ]
         ],
         "source_ids": [
-          "burhan"
-        ]
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            7,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] ص 146–147، قابل «هو المسيح ابن مريم» بـ«ثالث ثلاثة»."
       }
     ],
     "note": "All three repetitions of the quoted declaration in this surah are retained. The author explains differing sectarian claims but does not single out Quran words as lexical variants.",
@@ -1161,6 +1045,15 @@
         "quote": "كرر لِأَن النَّصَارَى اخْتلفت أَقْوَالهم",
         "source_id": "burhan",
         "summary": "تكرر الحكم بالكفر لاختلاف مقالات النصارى."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:72",
+          "5:73"
+        ],
+        "summary": "ردّ التكرار إلى اختلاف مقالة اليعقوبية في المسيح ومقالة الملكانية في الثلاثة، مع الحكم على الفريقين بالكفر.",
+        "quote": "لأن \" اليعقوبيَّة \" من النَّصارى، زعموا أنَ اللَّه تجلَّى في زمن على شخص \" عيسى \"، فظهرت منه المعجزاتُ، فصار إلهاً. والملكانية منهم زعموا أن الله اسمٌ يجمع \" أمًّا، وابناً، وروح القُدُس \" فصار كل منهم إلهاً واحداً، أخذاً من قوله تعالى \" أأنتَ قلتَ للنَّاسِ اتَّخذوني وأمِّيَ إلهين من دون الله \" فكرَّر الآية لذلك، وأخبر تعالى عنهم أنهم كلَّهم كفَّارٌ."
       }
     ]
   },
@@ -1174,6 +1067,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 138-139, item 180; Shamela 3580 page 76-77"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 243, item 1, Shamela 9086 page 241"
       }
     ],
     "members": [
@@ -1212,7 +1111,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -1225,9 +1125,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "pp. 138-139, item 180; Shamela 3580 page 76-77: The author contrasts the pronoun with the divine name and explicitly relates all-together to the mixed audiences in Yunus and al-Maidah."
+        "diff_evidence": "[burhan] pp. 138-139, item 180; Shamela 3580 page 76-77: The author contrasts the pronoun with the divine name and explicitly relates all-together to the mixed audiences in Yunus and al-Maidah.\n\n[fath-al-rahman] ج 1 ص 243، المسألة 1، يقابل الضمير والتصريح باسم الله، ويعم الخطاب في يونس بجميعا."
       },
       {
         "ayah": "11:4",
@@ -1238,7 +1139,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -1247,9 +1149,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "pp. 138-139, item 180; Shamela 3580 page 76-77: The author contrasts the pronoun with the divine name and explicitly relates all-together to the mixed audiences in Yunus and al-Maidah."
+        "diff_evidence": "[burhan] pp. 138-139, item 180; Shamela 3580 page 76-77: The author contrasts the pronoun with the divine name and explicitly relates all-together to the mixed audiences in Yunus and al-Maidah.\n\n[fath-al-rahman] ج 1 ص 243، المسألة 1، يقابل الضمير والتصريح باسم الله، ويعم الخطاب في يونس بجميعا."
       }
     ],
     "explanations": [
@@ -1262,76 +1165,15 @@
         "quote": "لِأَن مَا فِي هَذِه السُّورَة خطاب للْمُؤْمِنين والكافرين جَمِيعًا يدل عَلَيْهِ قَوْله بعده {ليجزي الَّذين آمنُوا وَعمِلُوا الصَّالِحَات بِالْقِسْطِ وَالَّذين كفرُوا} الْآيَة وَكَذَلِكَ مَا فِي الْمَائِدَة {مرجعكم جَمِيعًا} لِأَنَّهُ خطاب للْمُؤْمِنين والكافرين بِدَلِيل قَوْله {فِيهِ مُخْتَلفُونَ} وَمَا فِي هود خطاب للْكفَّار يدل عَلَيْهِ {وَإِن توَلّوا فَإِنِّي أَخَاف عَلَيْكُم عَذَاب يَوْم كَبِير}",
         "source_id": "burhan",
         "summary": "شمل الخطاب المؤمنين والكافرين في يونس والمائدة واختص بالكفار في هود."
-      }
-    ]
-  },
-  {
-    "id": "burhan-rad-ransom",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 152-153, item 239; Shamela 3580 page 90-91"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "5:36",
-        "ranges": [
-          [
-            4,
-            14
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            13,
-            13
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "pp. 152-153, item 239; Shamela 3580 page 90-91: The author contrasts la-ftadaw as the conditional response with li-yaftadu as a purpose clause."
       },
       {
-        "ayah": "13:18",
-        "ranges": [
-          [
-            9,
-            19
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            18,
-            18
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "pp. 152-153, item 239; Shamela 3580 page 90-91: The author contrasts la-ftadaw as the conditional response with li-yaftadu as a purpose clause."
-      }
-    ],
-    "explanations": [
-      {
+        "source_id": "fath-al-rahman",
         "ayahs": [
-          "5:36",
-          "13:18"
+          "10:4",
+          "11:4"
         ],
-        "quote": "لِأَن لَو وجوابها يتصلان بالماضي فَقَالَ فِي هَذِه السُّورَة {لافتدوا بِهِ} وَجَوَابه فِي الْمَائِدَة {مَا تقبل مِنْهُم} وَهُوَ بِلَفْظ الْمَاضِي وَقَوله {ليفتدوا بِهِ} عِلّة وَلَيْسَ بِجَوَاب",
-        "source_id": "burhan",
-        "summary": "جواب «لو» ماض في الموضعين، وهو «لافتدوا» في الرعد و«ما تقبل» في المائدة، و«ليفتدوا» تعليل."
+        "quote": "لأن ما هنا خطابٌ للمؤمنين والكفار، بقرينة ذكرهما بعدُ، وما في \" هود \" خطابٌ للكفار فقط، بقرينةِ قوله قبله: \" وَإِنْ تَوَلَّوْا فَإِنِّي أخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ كَبِيرٍ \".",
+        "summary": "الخطاب في يونس للمؤمنين والكفار بدليل ما بعده، وفي هود للكفار بدليل الوعيد قبله."
       }
     ]
   },
@@ -1466,99 +1308,6 @@
         "quote": "والجواب عن ذلك والله أعلم: أن الآية الأولى ورد فيها الإفصاح بعلة البغضاء الحاملة على الانتصار والانتقام وهى صدهم عن البيت الحرام عام الحديبية وذلك قوله تعالى: \"أن صدوكم \" أى من أجل أن صدوكم أى منعوكم فـ \"أن \" هنا مصدرية فى موضع المفعول من أجله فلما وقع الافصاح بسبب الشنئان ناسب النظم الافصاح بالعقوبة عليه وهو الاعتداء بالانتقام والمجازاة السيئة بالسيئة لولا ما ندب سبحانه إليه من التخلف الايمانى المشروع للمؤمنين تقديمه واختياره فقيل: \"أن تعتدوا \" أى لا يحملنكم ذلك على أن تعتدوا أى على الاعتداء أولا يكسبنكم ذلك المرتكب الفارط منه الاعتداء ولما لم يرد فى الآية الثانية إفصاح بجريمة بل بنيت على أمر المؤمنين بالعدل فقا تعالى: \" يا أيها الذين آمنوا كونوا قوامين لله شهداء بالقسط \" فلما أمروا بالعدل ناسب ذلك وصيتهم وأمرهم ألا يحملهم شئ على ترك العدل الذى أمروا به فقيل \"على ألا تعدلوا \". فوضح جليل الالتئام والمناسبة وورود كل من المنهى عن ارتكابه فى الآيتين على ما يجب ويناسب ولا يمكن خلافه والله أعلم.",
         "source_id": "milak",
         "summary": "ناسب التصريحَ بصدّ المؤمنين عن المسجد الحرام في الآية الأولى النهيُ عن الاعتداء انتقامًا، وناسب الأمرَ بالعدل في الثانية النهيُ عن تركه إذ لم يصرّح فيها بجريمة بعينها. والله أعلم."
-      }
-    ]
-  },
-  {
-    "id": "milak-maidah-seeking-bounty",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 1, pp. 117-118, item 2; Shamela 1419 page 111-112"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "5:2",
-        "ranges": [
-          [
-            19,
-            23
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            22,
-            22
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, pp. 117-118 (Shamela 1419 page 111-112): the author contrasts min rabbihim with min Allah in the two other named surahs."
-      },
-      {
-        "ayah": "48:29",
-        "ranges": [
-          [
-            14,
-            18
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            17,
-            17
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, pp. 117-118 (Shamela 1419 page 111-112): the author contrasts min rabbihim with min Allah in the two other named surahs."
-      },
-      {
-        "ayah": "59:8",
-        "ranges": [
-          [
-            8,
-            12
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            11,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, pp. 117-118 (Shamela 1419 page 111-112): the author contrasts min rabbihim with min Allah in the two other named surahs."
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "5:2",
-          "48:29",
-          "59:8"
-        ],
-        "quote": "كما أن هذه الإضافة فى قوله \"من ربهم \" مشعرة إذا اقترن بها بعض القرائن بالتلطف والتقريب وتأنيس من عنى بها وتخويف من انتهك حرمة من جرت الكناية عنه بها تخصيصا وتأنيسا فلهذا خص هذا الموضوع بها وقدم أيضا تأنيس من خوطب بالنهى إذا هم امثلوا فأنسوا من شدة الخوف الحاصل من مجموع ما ذكرنا فلمجموع ما قصد فى هذه الآية من التأنيس والتخويف والاستلطاف خصت بما ورد فيها. فإن قلت قد ترد هذه الإضافة حيث لا يقصد التلطف ولا التأنيس كقوله تعالى: \"وللذين كفروا بربهم عذاب جهنم وبئس المصير \" إلى أمثال هذا مما يكثر قلت: أما آية الفتح فلم ينجر فيها تخويف مرتكب ولا بنيت على ذلك ولا داعية إلى ما يستدعى التأنيس كما فى آية المائدة وهذا مع أن المذكورين فى آية الفتح أعظم الأمة قدرا وأجلهم خطرا وهم أهل المزية والاختصاص فلم تين الآية الا على مدحهم وبيان مزيتهم التى لا يدركها غيرهم ولم ينجر فيها تخويف يدعو إلى تأنيس من خوطب بها كما فى آية المائدة بل وردت هذه مورد البشارة وتعريف حال الأنعام، وعلى ذلك وردت آية الحشر من الثناء والمدحة ولم يتخللها نهى ولا تخويف ولا ورود تفضيل بذكر مخالفى تلك الأحوال فقال تعالى: \"للفقراء المهاجرين \" إلى قوله \"يبتغون فضلا من الله ورضوانا وينصرون الله ورسوله أولئك هم الصادقون \" فقد وضح الوجه فى ورود كل من هه الآى على ما ورد وإن عكس الوارد فيها لا يناسب على ما تمهد والله سبحانه أعلم.",
-        "source_id": "milak",
-        "summary": "أفادت إضافة «ربهم» في المائدة تأنيس قاصدي البيت والتلطف بهم مع تخويف من ينتهك حرمتهم في سياق النهي، بينما جاء «من الله» في الفتح والحشر في سياق المدح والبشارة من غير تخويف يستدعي ذلك التأنيس. والله أعلم."
       }
     ]
   },
@@ -1700,70 +1449,6 @@
     ]
   },
   {
-    "id": "milak-maidah-obey-and-beware",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 1, pp. 136-137, item 14; Shamela 1419 page 130-131"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "5:92",
-        "ranges": [
-          [
-            1,
-            13
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            5,
-            5
-          ],
-          [
-            8,
-            8
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 1, pp. 136-137 (Shamela 1419 page 130-131): the author explicitly identifies the additional wahdharu and falamu."
-      },
-      {
-        "ayah": "64:12",
-        "ranges": [
-          [
-            1,
-            11
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ]
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "5:92",
-          "64:12"
-        ],
-        "quote": "فلما لم يرد هنا نهى عن محرم متأكد التحريم بما اتبع النهى من التهديد والتأكيد لم يرد هنا من الزيادة المحرزة لمعنى التأكيد ما ورد هناك فجاء كل على ما يجب ويناسب وليس عكس الوارد بمناسب والله أعلم.",
-        "source_id": "milak",
-        "summary": "ناسب التهديد بعد نهي المائدة أن يؤكد الخطاب بالتحذير و«فاعلموا»، ولم يتقدم في التغابن ما يستدعي تلك الزيادة."
-      }
-    ]
-  },
-  {
     "id": "milak-maidah-forgiveness-mighty-wise",
     "kind": "pair",
     "status": "verified",
@@ -1829,42 +1514,642 @@
     ]
   },
   {
-    "kind": "pair",
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 41, القسم الثاني، 5:2، 48:29، 59:8 (Shamela 10901 page 34)"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 117-118, item 2; Shamela 1419 page 111-112"
+      }
+    ],
     "members": [
       {
-        "ayah": "5:38",
-        "diff": [
-          [
-            1,
-            2
-          ]
-        ],
-        "diff_evidence": "ص 149–150، مسألة 106: يصرح بتقديم الرجال في السرقة والنساء في الزنا. (Shamela 1403 page 68–69)",
-        "diff_source_ids": [
-          "kashf-al-maani"
-        ],
+        "ayah": "5:2",
         "ranges": [
           [
-            1,
-            4
+            19,
+            23
           ]
         ],
         "source_ids": [
-          "kashf-al-maani"
-        ]
-      },
-      {
-        "ayah": "24:2",
+          "ayat-abbad",
+          "milak"
+        ],
         "diff": [
           [
-            1,
-            2
+            22,
+            22
           ]
         ],
-        "diff_evidence": "ص 149–150، مسألة 106: يصرح بتقديم الرجال في السرقة والنساء في الزنا. (Shamela 1403 page 68–69)",
         "diff_source_ids": [
+          "ayat-abbad",
+          "milak"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 41، موضع الاختلاف في المقارنة في 5:2 هو ربهم.\n\n[milak] Vol. 1, pp. 117-118 (Shamela 1419 page 111-112): the author contrasts min rabbihim with min Allah in the two other named surahs."
+      },
+      {
+        "ayah": "48:29",
+        "ranges": [
+          [
+            14,
+            18
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "milak"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "milak"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 41، موضع الاختلاف في المقارنة في 48:29 هو الله.\n\n[milak] Vol. 1, pp. 117-118 (Shamela 1419 page 111-112): the author contrasts min rabbihim with min Allah in the two other named surahs."
+      },
+      {
+        "ayah": "59:8",
+        "ranges": [
+          [
+            8,
+            12
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "milak"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "milak"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 41، موضع الاختلاف في المقارنة في 59:8 هو الله.\n\n[milak] Vol. 1, pp. 117-118 (Shamela 1419 page 111-112): the author contrasts min rabbihim with min Allah in the two other named surahs."
+      }
+    ],
+    "id": "ayat-abbad-0078d98519df5ecfd153dd0e73eee100",
+    "explanations": [
+      {
+        "ayahs": [
+          "5:2",
+          "48:29",
+          "59:8"
+        ],
+        "quote": "كما أن هذه الإضافة فى قوله \"من ربهم \" مشعرة إذا اقترن بها بعض القرائن بالتلطف والتقريب وتأنيس من عنى بها وتخويف من انتهك حرمة من جرت الكناية عنه بها تخصيصا وتأنيسا فلهذا خص هذا الموضوع بها وقدم أيضا تأنيس من خوطب بالنهى إذا هم امثلوا فأنسوا من شدة الخوف الحاصل من مجموع ما ذكرنا فلمجموع ما قصد فى هذه الآية من التأنيس والتخويف والاستلطاف خصت بما ورد فيها. فإن قلت قد ترد هذه الإضافة حيث لا يقصد التلطف ولا التأنيس كقوله تعالى: \"وللذين كفروا بربهم عذاب جهنم وبئس المصير \" إلى أمثال هذا مما يكثر قلت: أما آية الفتح فلم ينجر فيها تخويف مرتكب ولا بنيت على ذلك ولا داعية إلى ما يستدعى التأنيس كما فى آية المائدة وهذا مع أن المذكورين فى آية الفتح أعظم الأمة قدرا وأجلهم خطرا وهم أهل المزية والاختصاص فلم تين الآية الا على مدحهم وبيان مزيتهم التى لا يدركها غيرهم ولم ينجر فيها تخويف يدعو إلى تأنيس من خوطب بها كما فى آية المائدة بل وردت هذه مورد البشارة وتعريف حال الأنعام، وعلى ذلك وردت آية الحشر من الثناء والمدحة ولم يتخللها نهى ولا تخويف ولا ورود تفضيل بذكر مخالفى تلك الأحوال فقال تعالى: \"للفقراء المهاجرين \" إلى قوله \"يبتغون فضلا من الله ورضوانا وينصرون الله ورسوله أولئك هم الصادقون \" فقد وضح الوجه فى ورود كل من هه الآى على ما ورد وإن عكس الوارد فيها لا يناسب على ما تمهد والله سبحانه أعلم.",
+        "source_id": "milak",
+        "summary": "أفادت إضافة «ربهم» في المائدة تأنيس قاصدي البيت والتلطف بهم مع تخويف من ينتهك حرمتهم في سياق النهي، بينما جاء «من الله» في الفتح والحشر في سياق المدح والبشارة من غير تخويف يستدعي ذلك التأنيس. والله أعلم."
+      }
+    ]
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 41-42, القسم الثاني، 5:36، 10:54، 13:18، 39:47 (Shamela 10901 page 34-35)"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 152-153, item 239; Shamela 3580 page 90-91"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "p. 135, نظم 261, Shamela 9831 page 72"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 205، المسألة 194؛ Shamela 1403 page 124؛ تتمة ص 206 (Shamela 1403 page 125)؛ تتمة المسألة، ص 206",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:36",
+        "ranges": [
+          [
+            1,
+            24
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 41-42، موضع الاختلاف في المقارنة في 5:36 هو ليفتدوا.\n\n[burhan] pp. 152-153, item 239; Shamela 3580 page 90-91: The author contrasts la-ftadaw as the conditional response with li-yaftadu as a purpose clause.\n\n[hidayat-al-murtab] ص 135، نظم 261، ليفتدوا في المائدة ولافتدوا في غيرها"
+      },
+      {
+        "ayah": "10:54",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
           "kashf-al-maani"
         ],
+        "diff": [
+          [
+            3,
+            5
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 41-42، موضع الاختلاف في المقارنة في 10:54 هو لافتدت.\n\n[kashf-al-maani] ص 205–206 (Shamela 1403 page 124؛ Shamela 1403 page 125)، المسألة 194. قابل إفراد النفس بجمع الذين ظلموا، وربط الجمع بذكر مثله. انتهى تعيين الزيادة إلى مثله؛ معه من تتمة العبارة. اللفظ المعيّن في 10:54: «لِكُلِّ نَفْسٍ ظَلَمَتْ»."
+      },
+      {
+        "ayah": "13:18",
+        "ranges": [
+          [
+            1,
+            23
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 41-42، موضع الاختلاف في المقارنة في 13:18 هو لافتدوا.\n\n[burhan] pp. 152-153, item 239; Shamela 3580 page 90-91: The author contrasts la-ftadaw as the conditional response with li-yaftadu as a purpose clause.\n\n[hidayat-al-murtab] ص 135، نظم 261، ليفتدوا في المائدة ولافتدوا في غيرها"
+      },
+      {
+        "ayah": "39:47",
+        "ranges": [
+          [
+            1,
+            25
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab",
+          "kashf-al-maani"
+        ],
+        "diff": [
+          [
+            3,
+            4
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 41-42، موضع الاختلاف في المقارنة في 39:47 هو لافتدوا.\n\n[hidayat-al-murtab] ص 135، نظم 261، ليفتدوا في المائدة ولافتدوا في غيرها\n\n[kashf-al-maani] ص 205–206 (Shamela 1403 page 124؛ Shamela 1403 page 125)، المسألة 194. قابل إفراد النفس بجمع الذين ظلموا، وربط الجمع بذكر مثله. انتهى تعيين الزيادة إلى مثله؛ معه من تتمة العبارة. اللفظ المعيّن في 39:47: «لِلَّذِينَ ظَلَمُوا۟ وَمِثْلَهُۥ»."
+      }
+    ],
+    "id": "ayat-abbad-01ae287cc8631edcd57197b7d27d905e",
+    "explanations": [
+      {
+        "ayahs": [
+          "5:36",
+          "13:18"
+        ],
+        "quote": "لِأَن لَو وجوابها يتصلان بالماضي فَقَالَ فِي هَذِه السُّورَة {لافتدوا بِهِ} وَجَوَابه فِي الْمَائِدَة {مَا تقبل مِنْهُم} وَهُوَ بِلَفْظ الْمَاضِي وَقَوله {ليفتدوا بِهِ} عِلّة وَلَيْسَ بِجَوَاب",
+        "source_id": "burhan",
+        "summary": "جواب «لو» ماض في الموضعين، وهو «لافتدوا» في الرعد و«ما تقبل» في المائدة، و«ليفتدوا» تعليل."
+      },
+      {
+        "ayahs": [
+          "10:54",
+          "39:47"
+        ],
+        "quote": "لما أفرد \"النفس \" ناسب الاكتفاء ب (مَا فِي الْأَرْضِ) . ولما جمع (الَّذِينَ ظَلَمُوا) ى ناسب ذكر الفداء بما في الأرض و (مِثْله)",
+        "source_id": "kashf-al-maani",
+        "summary": "ناسب إفراد النفس الاقتصار على ما في الأرض، وناسب الجمع ذكر مثله معه."
+      }
+    ],
+    "note": "ناسب إفراد النفس الاكتفاء بما في الأرض، وجمع الظالمين زيادة مثله معه."
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 42, القسم الثاني، 5:62، 5:63 (Shamela 10901 page 35)"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:62",
+        "ranges": [
+          [
+            10,
+            13
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 42، موضع الاختلاف في المقارنة في 5:62 هو يعملون."
+      },
+      {
+        "ayah": "5:63",
+        "ranges": [
+          [
+            10,
+            13
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            13,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 42، موضع الاختلاف في المقارنة في 5:63 هو يصنعون."
+      }
+    ],
+    "id": "ayat-abbad-33176d2b18827bd60789aca1483df370"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 42, القسم الثاني، 5:44، 5:45، 5:47 (Shamela 10901 page 35)"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 103, item 89; Shamela 3580 page 41"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 462-468; Shamela 1340 page 452-458"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 141-142، سورة المائدة، 25؛ Shamela 9086 page 139-140"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]; Shamela 1403 page 69",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 1, pp. 127-135, item 12; Shamela 1419 page 121-129"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:44",
+        "ranges": [
+          [
+            33,
+            41
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            41,
+            41
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 42، موضع الاختلاف في المقارنة في 5:44 هو الكافرون.\n\n[durra] Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors.\n\n[fath-al-rahman] ص 141–142، ختم المواضع بالكافرين ثم الظالمين ثم الفاسقين.\n\n[kashf-al-maani] ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]: يقابل الكافرون والظالمون والفاسقون في خواتيم الشرط المتكرر. (Shamela 1403 page 69)"
+      },
+      {
+        "ayah": "5:45",
+        "ranges": [
+          [
+            23,
+            31
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            31,
+            31
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 42، موضع الاختلاف في المقارنة في 5:45 هو الظالمون.\n\n[durra] Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors.\n\n[fath-al-rahman] ص 141–142، ختم المواضع بالكافرين ثم الظالمين ثم الفاسقين.\n\n[kashf-al-maani] ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]: يقابل الكافرون والظالمون والفاسقون في خواتيم الشرط المتكرر. (Shamela 1403 page 69)"
+      },
+      {
+        "ayah": "5:47",
+        "ranges": [
+          [
+            8,
+            16
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 42، موضع الاختلاف في المقارنة في 5:47 هو الفاسقون.\n\n[durra] Vol. 1, pp. 462-466, 468 (Shamela 1340 page 452-456, 458): the author explicitly contrasts the three concluding descriptions: disbelievers, wrongdoers, and transgressors.\n\n[fath-al-rahman] ص 141–142، ختم المواضع بالكافرين ثم الظالمين ثم الفاسقين.\n\n[kashf-al-maani] ص 150، مسألة لا، ١ [هكذا في النص، بين ١٠٦ و١٠٨]: يقابل الكافرون والظالمون والفاسقون في خواتيم الشرط المتكرر. (Shamela 1403 page 69)"
+      }
+    ],
+    "id": "ayat-abbad-8f079deb531169b2089303b43a5dac8e",
+    "explanations": [
+      {
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "quote": "قيل لِأَن الأولى نزلت فِي حكام الْمُسلمين وَالثَّانيَِة فِي حكام الْيَهُود وَالثَّالِثَة فِي حكام النَّصَارَى",
+        "source_id": "burhan",
+        "summary": "قيل إن الأولى في حكام المسلمين والثانية في حكام اليهود والثالثة في حكام النصارى."
+      },
+      {
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "quote": "وَقيل الْكَافِر وَالْفَاسِق والظالم كلهَا بِمَعْنى وَاحِد وَهُوَ الْكفْر عبر عَنهُ بِأَلْفَاظ مُخْتَلفَة لزِيَادَة الْفَائِدَة وَاجْتنَاب سُورَة التّكْرَار",
+        "source_id": "burhan",
+        "summary": "قيل إن الأوصاف الثلاثة تدل على الكفر ونوّع اللفظ لزيادة الفائدة وتجنب التكرار."
+      },
+      {
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "quote": "وَقيل وَمن لم يحكم بِمَا أنزل الله إنكارا لَهُ فَهُوَ كَافِر وَمن لم يحكم بِالْحَقِّ مَعَ اعْتِقَاده حَقًا وَحكم بضده فَهُوَ ظَالِم وَمن لم يحكم بِالْحَقِّ جهلا وَحكم بضده فَهُوَ فَاسق",
+        "source_id": "burhan",
+        "summary": "قيل إن المنكر كافر والمخالف مع اعتقاد الحق ظالم والمخالف عن جهل فاسق."
+      },
+      {
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "quote": "وَقيل وَمن لم يحكم بِمَا أنزل الله فَهُوَ كَافِر بنعمه الله ظَالِم فِي حكمه فَاسق فِي فعله",
+        "source_id": "burhan",
+        "summary": "قيل إن الأوصاف تجتمع فيمن كفر بالنعمة وظلم في الحكم وفسق في الفعل."
+      },
+      {
+        "ayahs": [
+          "5:44"
+        ],
+        "quote": "المراد به اليهود الذين كانوا يبيعون حكم الله بما يشترونه من ثمن قليل يرتشونه فيبدلون حكم الله باليسير الذي يأخذون، فهم يكفرون بذلك. وأما أن يكون الحكم بخلاف ما أنزل الله كفرا فهو مذهب الخوارج، يذهبون بـ من هنا إلى الشياع الذي في المجازاة، وهذا مخصوص به اليهود الذين تقدم ذكرهم وتبديلهم حكم الله تعالى ليكذبوا رسول الله وذلك كفر",
+        "source_id": "durra",
+        "summary": "خصّ الإسكافي الخاتمة باليهود المذكورين الذين أخذوا الرشوة وبدّلوا حكم الله ليكذّبوا الرسول، وعدّ ذلك كفرًا."
+      },
+      {
+        "ayahs": [
+          "5:44",
+          "5:45"
+        ],
+        "quote": "فكأنه وصف في هذه الآية بصفة زائدة على صفة الكفر بالله، وهي ظلمه لعباد الله تعالى بخروجه في القصاص عن حكم الله",
+        "source_id": "durra",
+        "summary": "فكأنه أضاف إلى وصف الكفر ظلم العباد بمخالفة حكم الله في القصاص."
+      },
+      {
+        "ayahs": [
+          "5:47"
+        ],
+        "quote": "إنه لا يبلغ منزلة الكفر، وإنما يوصف بالفسق، فلذلك قال: فأولئك هم الفاسقون",
+        "source_id": "durra",
+        "summary": "يرى الإسكافي أن ترك الحكم في هذا الموضع يوصف بالفسق، ويشبّهه بمن لم يحكم بما أنزل الله من المسلمين فلا يبلغ منزلة الكفر."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "summary": "قيل إن الأولى في حكام المسلمين والثانية في حكام اليهود والثالثة في حكام النصارى.",
+        "quote": "قيل: لأنَّ الأولى في حُكَّام المسلمين، والثانية في حُكَام اليهود، والثالثة في حُكّام النَّصارى."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "summary": "وقيل إن المنكر كافر، ومن حكم بخلاف الحق مع اعتقاده فهو ظالم، ومن حكم بخلافه جهلًا فهو فاسق.",
+        "quote": "وقيل: \" ومن لم يحكم بما أنزل اللَّهُ \" إنكاراً له فهو كافرٌ، ومن لم يحكم بالحقِّ، مع اعتقاده للحقِّ، وحَكَم بضدِّه فهو ظالمٌ، ومن لم يحكم بالحقِّ جهلاً وحكم بضدِّه فهو فاسقٌ."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "summary": "وقيل تجتمع فيمن لم يحكم بما أنزل الله صفات الكفر بنعمته والظلم في الحكم والفسق في الفعل.",
+        "quote": "وقيل: ومن لم يحكم بما أنزلَ اللَّهُ فهو كافرٌ بنعمة الله، ظالمٌ في حكمه، فاسقٌ في فعله."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "summary": "وقيل إن المعنى واحد وهو الكفر، ونُوّعت الألفاظ لزيادة الفائدة واجتناب التكرار.",
+        "quote": "وقيلَ: كلُّها بمعنى واحد وهو \" الكفرُ \" عبَّر عنه بألفاظٍ مختلفة، لزيادة الفائدة، واجتناب التَّكرار."
+      },
+      {
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "quote": "أن المراد بالثلاثة: اليهود، وهم كافرون. وزادهم في الثانية: الظلم، لعدم إعطائهم القصاص لصاحبه، وفى الثالثة: الفسق، لتحديهم حكم الله تعالى.",
+        "source_id": "kashf-al-maani",
+        "summary": "حمل الآيات على اليهود، وأضاف إلى الكفر وصف الظلم لمنع القصاص، والفسق لتحدّي حكم الله."
+      },
+      {
+        "ayahs": [
+          "5:47"
+        ],
+        "quote": "وأن المراد بالثالثة: أن من ترك حكم الله تعالى عمدا مع اعتقاد الإيمان وأحكامه فهو فاسق.",
+        "source_id": "kashf-al-maani",
+        "summary": "وفي وجه آخر، الفاسق من ترك الحكم عمدًا مع اعتقاده الإيمان وأحكامه."
+      },
+      {
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "quote": "فإن المذكورين فى الآى الثلاث قد اجتمعوا فى الحكم بغير ما أنزل الله وقد شملهم ذلك فهم من حيث ذلك صنف واحد ومدار الآى الثلاث إنما هو على فعل يهود المنصوص على حكمهم بغير ما أنزل الله ومخالفتهم منصوص كتابهم فى الرجم وغيره، وما قبل هذه الآى وما بعدها لم يخرج عنهم، فهم أهل الأوصاف الثلاثة",
+        "source_id": "milak",
+        "summary": "تجتمع الأوصاف الثلاثة في اليهود المذكورين في السياق لاجتماعهم على الحكم بغير ما أنزل الله ومخالفة ما نص عليه كتابهم."
+      },
+      {
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "quote": "فقد وضح أبين الوضوح ان الظلم بالقرائن حسبما تقدم أشنع من الكفر مجردا وان الفسق أشد زأعظم إذا شهدت له القرائن فحصل بالانتقال فى آى المائدة من أخف إلى أثقل على المطرد فى آى الوعيد وفى المقابل من الترقى فى آى الوعد وان عكس الوارد على ما وضح لا يناسب والله أعلم.",
+        "source_id": "milak",
+        "summary": "بالقرائن يكون الظلم أشنع من الكفر المجرد ويكون الفسق أشد، فيجري ترتيب الخواتيم على الترقّي في الوعيد."
+      },
+      {
+        "ayahs": [
+          "5:44",
+          "5:45",
+          "5:47"
+        ],
+        "quote": "قلت: جعل الزمخشرى الاستهانة مسيرة ظلمهم ومادته فظلمهم المسبب عنها بعد حصول كفرهم أشد من الكفر، ثم إن التمرد المعبر عنه فى الآية بالفسق وإن تقدمته الاستهانة وكانت كالمادة فإنه أشد من الاستهانة لأن التمرد تفعل من مرد أى عتا، والتفعل ينبنى علي التعمد والتعمل فتأمل حصول الترقى فى كلامه من أخف إلى أثقل وانسحاب كلامه على الأوصاف الثلاثة من الكفر والظلم والفسق",
+        "source_id": "milak",
+        "summary": "في توجيهه لكلام الزمخشري، الظلم الناشئ عن الاستهانة بعد الكفر أشد منه، والفسق تمرد متعمَّد أشد من الاستهانة."
+      }
+    ],
+    "note": "Discussion 41. The editorial discussion on Shamela page 457 is not evidence for membership or highlights.\n\nترقيم السؤال مشوه. يناقش اختلاف وصف تاركي الحكم بالكفر والظلم والفسق."
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 173–174، سورة الأنعام، المسألة 36، Shamela 9086 page 171-172"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:48",
         "ranges": [
           [
             1,
@@ -1872,12 +2157,125 @@
           ]
         ],
         "source_ids": [
-          "kashf-al-maani"
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "ص 173، المسألة 36، سأل عن إليكم مع ورود إليك في وأنزلنا إليك الكتاب."
+      },
+      {
+        "ayah": "6:114",
+        "ranges": [
+          [
+            7,
+            9
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "ص 173، المسألة 36، سأل عن إليكم مع ورود إليك في وأنزلنا إليك الكتاب."
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:48",
+          "6:114"
+        ],
+        "quote": "لما كان إنزالُه لأجل تبليغهم، كان كأنه أنزل إِليهم.",
+        "summary": "جعل إنزال الكتاب لتبليغهم بمنزلة إنزاله إليهم."
+      }
+    ],
+    "id": "fath-al-rahman-27608f1d92b5b2bec17871bff0c7c742"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 149-150، سورة المائدة، 39؛ Shamela 9086 page 147-148"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "5:90",
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            7,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "ص 149–150، سأل عن تخصيص الخمر والميسر دون الأنصاب والأزلام في الثانية."
+      },
+      {
+        "ayah": "5:91",
+        "ranges": [
+          [
+            10,
+            11
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
         ]
       }
     ],
-    "note": "مقارنة ترتيب المذكر والمؤنث في حكمي السرقة والزنا وفق تعليل المؤلف.",
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:90",
+          "5:91"
+        ],
+        "summary": "خُصّا تعظيمًا لأمرهما ولكثرة ما يسبّبانه من العداوة والبغضاء، وقيل لأن المؤمنين المخاطبين إنما كانوا يتعاطونهما.",
+        "quote": "قلتُ: خصَّهما بالذكر تعظيماً لأمرهما، ولأنّ ما ذُكر من العداوة والبغضاء بين النَّاس، يقع كثيراً بسببهما دون الباقي. وقيل: إنما خصَّهما بالذّكر بياناً للواقع، لأن الخطاب للمؤمنين بدليل قوله \" يا أيها الَّذين آمنوا \" وهم إنما كانوا يتعاطون الخمر والميسر فقط."
+      }
+    ],
+    "id": "fath-al-rahman-7efc1193d8ed820a7f6988dcb11f4049"
+  },
+  {
+    "status": "verified",
+    "kind": "pair",
     "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 393، سورة النور، المسألة 1 (Shamela 9086 page 391)"
+      },
       {
         "id": "kashf-al-maani",
         "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 149–150، مسألة 106; Shamela 1403 page 68–69",
@@ -1885,9 +2283,66 @@
         "type": "book"
       }
     ],
-    "status": "verified",
-    "id": "kashf-al-maani-94b4ae1c62235c80a86fd0f11f1c84f9",
+    "members": [
+      {
+        "ayah": "5:38",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman",
+          "kashf-al-maani"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[fath-al-rahman] ص 393، قابل تقديم المرأة في حد الزنى بتقديم الرجل في حد السرقة.\n\n[kashf-al-maani] ص 149–150، مسألة 106: يصرح بتقديم الرجال في السرقة والنساء في الزنا. (Shamela 1403 page 68–69)"
+      },
+      {
+        "ayah": "24:2",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman",
+          "kashf-al-maani"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[fath-al-rahman] ص 393، قابل تقديم المرأة في حد الزنى بتقديم الرجل في حد السرقة.\n\n[kashf-al-maani] ص 149–150، مسألة 106: يصرح بتقديم الرجال في السرقة والنساء في الزنا. (Shamela 1403 page 68–69)"
+      }
+    ],
     "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "5:38",
+          "24:2"
+        ],
+        "quote": "لأن الزِّنى إنما يتولد من شهوةِ الوقاع، وهي في المرأة أقوى وأكثر، والسَّرقةُ إنما تتولَّد من الجسارة، والقوَّة، والجرأة، وهي من الرجل أقوى وأكثر.",
+        "summary": "علل المؤلف الترتيب بما رآه من غلبة الشهوة في المرأة والجرأة في الرجل."
+      },
       {
         "ayahs": [
           "5:38",
@@ -1897,112 +2352,8 @@
         "source_id": "kashf-al-maani",
         "summary": "يرى المؤلف أن قوة الرجال وجرأتهم على السرقة وجه تقديمهم فيها، وأن شهوة النساء وما نسبه إلى المرأة من التزين والتمكين وجه تقديمهن في سياق الزنا."
       }
-    ]
-  },
-  {
-    "kind": "family",
-    "members": [
-      {
-        "ayah": "5:76",
-        "diff": [
-          [
-            10,
-            10
-          ],
-          [
-            12,
-            12
-          ]
-        ],
-        "diff_evidence": "ص 151، مسألة 109: يقارن ترتيب الضر والنفع بين المائدة والأنعام والأنبياء. (Shamela 1403 page 70)",
-        "diff_source_ids": [
-          "kashf-al-maani"
-        ],
-        "ranges": [
-          [
-            6,
-            12
-          ]
-        ],
-        "source_ids": [
-          "kashf-al-maani"
-        ]
-      },
-      {
-        "ayah": "6:71",
-        "diff": [
-          [
-            8,
-            8
-          ],
-          [
-            10,
-            10
-          ]
-        ],
-        "diff_evidence": "ص 151، مسألة 109: يقارن ترتيب الضر والنفع بين المائدة والأنعام والأنبياء. (Shamela 1403 page 70)",
-        "diff_source_ids": [
-          "kashf-al-maani"
-        ],
-        "ranges": [
-          [
-            6,
-            10
-          ]
-        ],
-        "source_ids": [
-          "kashf-al-maani"
-        ]
-      },
-      {
-        "ayah": "21:66",
-        "diff": [
-          [
-            8,
-            8
-          ],
-          [
-            11,
-            11
-          ]
-        ],
-        "diff_evidence": "ص 151، مسألة 109: يقارن ترتيب الضر والنفع بين المائدة والأنعام والأنبياء. (Shamela 1403 page 70)",
-        "diff_source_ids": [
-          "kashf-al-maani"
-        ],
-        "ranges": [
-          [
-            6,
-            11
-          ]
-        ],
-        "source_ids": [
-          "kashf-al-maani"
-        ]
-      }
     ],
-    "note": "تقديم الضر في سياق الملك والقدرة، والنفع في سياق الدعاء والعبادة. آية الحج في الجواب شاهد لتعليل قصد الدعاء، لا عضو إضافي.",
-    "sources": [
-      {
-        "id": "kashf-al-maani",
-        "locator": "الجزء 1 (بحسب بيانات صدر الكتاب)، ص 151، مسألة 109; Shamela 1403 page 70",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      }
-    ],
-    "status": "verified",
-    "id": "kashf-al-maani-db0c27491d2edae6f5b3d3dde271915d",
-    "explanations": [
-      {
-        "ayahs": [
-          "5:76",
-          "6:71",
-          "21:66"
-        ],
-        "quote": "أن دفع الضر أهم من جلب النفع وإن كانا مقصودين ولأنه يتضمنه أيضا فإذا تقدم سياق الملك والقدرة كان ذكر دفع الضر أهم، وإذا كان السياق في الدعاء والعبادة والسؤال كان ذكر النفع أولى وأهم، لأنه المقصود غالبا بالسؤال",
-        "source_id": "kashf-al-maani",
-        "summary": "يُقدّم دفع الضر لأهميته في سياق الملك والقدرة، ويُقدّم النفع في الدعاء والعبادة لأنه غالبًا ما يُسأل."
-      }
-    ]
+    "id": "fath-al-rahman-e088821a0c9c559212c021c7561d4978",
+    "note": "مقارنة ترتيب المذكر والمؤنث في حكمي السرقة والزنا وفق تعليل المؤلف."
   }
 ]

@@ -17,6 +17,12 @@
         "locator": "vol. 1, pp. 1335-1337; Shamela 1340 page 1320-1322"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 599، التكوير ١؛ Shamela 9086 page 597"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 373–374، مسألة 465؛ Shamela 1403 page 292–293",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -41,6 +47,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -52,9 +59,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1335 (Shamela 1340 page 1320): the author contrasts sujjirat with fujjirat.\n\n[kashf-al-maani] ص 373–374 (Shamela 1403 page 292–293). قابل سُجرت في التكوير بفُجرت في الانفطار."
+        "diff_evidence": "[durra] Vol. 1, p. 1335 (Shamela 1340 page 1320): the author contrasts sujjirat with fujjirat.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 599، فرّق بين تسجير البحار وتفجيرها.\n\n[kashf-al-maani] ص 373–374 (Shamela 1403 page 292–293). قابل سُجرت في التكوير بفُجرت في الانفطار."
       },
       {
         "ayah": "82:3",
@@ -67,6 +75,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -78,9 +87,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1335 (Shamela 1340 page 1320): the author contrasts sujjirat with fujjirat.\n\n[kashf-al-maani] ص 373–374 (Shamela 1403 page 292–293). قابل سُجرت في التكوير بفُجرت في الانفطار."
+        "diff_evidence": "[durra] Vol. 1, p. 1335 (Shamela 1340 page 1320): the author contrasts sujjirat with fujjirat.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 599، فرّق بين تسجير البحار وتفجيرها.\n\n[kashf-al-maani] ص 373–374 (Shamela 1403 page 292–293). قابل سُجرت في التكوير بفُجرت في الانفطار."
       }
     ],
     "note": "يربط سجرت بتسعير الجحيم وفجرت بتغير أوصاف الأشياء.",
@@ -116,6 +126,15 @@
         "quote": "فبإزاء انتثار الكواكب انفجار البحار، فكان الإخبار عنها بهذا المعنى أولى بهذا المكان لتقدم ما يشبهها من التغيير، ومجيء ما هو تزييل عن مكانه من بعثرة القبور",
         "source_id": "durra",
         "summary": "ناسب تفجير البحار ما قبله من انتثار الكواكب وما بعده من بعثرة القبور، لاشتراكها في التغيير والإزاحة عن المكان."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "81:6",
+          "82:3"
+        ],
+        "quote": "أي أُوقدت فصارتْ ناراً. قال ذلك هنا، وقال في الانفطار \" إذَا البِحَارُ فُجِّرتْ \" أي سالت مياهُها على الأرض، فصارت بحراً واحداً، واختلط العذبُ بالملح، موافقةً في الأول لقوله بعده، \" سُعِّرتْ \" ليقع الوعيد بتسجير البحار وتسعير النار، وفي الثاني لقوله \" وإذَا الكواكبُ انتثرتْ \" أي تساقطت على الأرض، وصيرورةُ البحار ناراً مسجَّرة، يصيرُ أحدهما في وقت؟ ، والآخرُ في آخر، لطول يوم القيامة.",
+        "summary": "ناسب تسجير البحار تسعير النار، وناسب سيلان مياهها على الأرض تساقط الكواكب عليها، ويقع الأمران في وقتين لطول يوم القيامة."
       },
       {
         "ayahs": [
@@ -179,6 +198,12 @@
         "locator": "vol. 1, pp. 1338-1340; Shamela 1340 page 1323-1325"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 600، التكوير ٣؛ Shamela 9086 page 598"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 374–375، مسألة 466؛ Shamela 1403 page 293–294",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -203,6 +228,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -214,9 +240,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1338 (Shamela 1340 page 1323): the author contrasts ma ahdarat with ma qaddamat wa-akhkharat.\n\n[kashf-al-maani] ص 374–375 (Shamela 1403 page 293–294). فسر أحضرت بالإجمال وقدمت وأخرت بالتفصيل."
+        "diff_evidence": "[durra] Vol. 1, p. 1338 (Shamela 1340 page 1323): the author contrasts ma ahdarat with ma qaddamat wa-akhkharat.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 600، قابل أحضرت بقدمت وأخرت.\n\n[kashf-al-maani] ص 374–375 (Shamela 1403 page 293–294). فسر أحضرت بالإجمال وقدمت وأخرت بالتفصيل."
       },
       {
         "ayah": "82:5",
@@ -229,6 +256,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -240,9 +268,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1338 (Shamela 1340 page 1323): the author contrasts ma ahdarat with ma qaddamat wa-akhkharat.\n\n[kashf-al-maani] ص 374–375 (Shamela 1403 page 293–294). فسر أحضرت بالإجمال وقدمت وأخرت بالتفصيل."
+        "diff_evidence": "[durra] Vol. 1, p. 1338 (Shamela 1340 page 1323): the author contrasts ma ahdarat with ma qaddamat wa-akhkharat.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 600، قابل أحضرت بقدمت وأخرت.\n\n[kashf-al-maani] ص 374–375 (Shamela 1403 page 293–294). فسر أحضرت بالإجمال وقدمت وأخرت بالتفصيل."
       }
     ],
     "note": "الإحضار مطلق في الأعمال والصحائف والجزاء، والتقديم والتأخير تفصيل للأعمال. ويذكر تفسيرهما بأعمال الدنيا والآخرة.",
@@ -295,6 +324,15 @@
         "quote": "وقيل: معناه: ما قدّمت من عملها الذي انقطع بانقطاع حياتها، وما أخّرت من سنة سنّتها فعُمل بها بعده",
         "source_id": "durra",
         "summary": "وقيل إن المقدَّم ما انقطع من عملها بموتها، والمؤخَّر ما سنّته فعمل به من بعدها."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "81:14",
+          "82:5"
+        ],
+        "quote": "قلتُ: رعايةً للمناسبة، إذْ شروط الجواب هنا طالتْ بكثرتها، فحسُن اختصارهُ ليوقف عليه، وشروطُه ثَمَّ قصُرتْ بقلَّتها، فحَسُن بسطُه لتيسُّر الوقف عليه حينئذِ.",
+        "summary": "حسن اختصار الجواب في التكوير لطول الشروط، وبسطه في الانفطار لقصرها تيسيرًا للوقف."
       },
       {
         "ayahs": [

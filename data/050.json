@@ -1,9 +1,14 @@
 [
   {
-    "id": "durra-qaf-companion-said",
     "kind": "pair",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 80, القسم الثالث (50:23), Shamela 10901 page 71"
+      },
       {
         "id": "burhan",
         "type": "book",
@@ -15,6 +20,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1199-1201; Shamela 1340 page 1184-1186"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 532، ق 4؛ Shamela 9086 page 530"
       },
       {
         "id": "kashf-al-maani",
@@ -39,8 +50,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -51,10 +64,12 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1199 (Shamela 1340 page 1184): the author contrasts wa-qala qarinuhu with qala qarinuhu, explicitly identifying the conjunction.\n\n[kashf-al-maani] يقابل وقال قرينه بقال قرينه من غير واو (ص 342؛ Shamela 1403 page 261)."
+        "diff_evidence": "[ayat-abbad] ص 80، واو القول.\n\n[durra] Vol. 1, p. 1199 (Shamela 1340 page 1184): the author contrasts wa-qala qarinuhu with qala qarinuhu, explicitly identifying the conjunction.\n\n[fath-al-rahman] فتح الرحمن ص 532، أثبت الواو في «وقال قرينه» أولا وحذفها ثانيا.\n\n[kashf-al-maani] يقابل وقال قرينه بقال قرينه من غير واو (ص 342؛ Shamela 1403 page 261)."
       },
       {
         "ayah": "50:27",
@@ -65,8 +80,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -82,6 +99,7 @@
         "diff_evidence": "[durra] Vol. 1, p. 1199 (Shamela 1340 page 1184): the author contrasts wa-qala qarinuhu with qala qarinuhu, explicitly identifying the conjunction."
       }
     ],
+    "id": "ayat-abbad-0f36ebde61de70a390edd2b295179d99",
     "explanations": [
       {
         "ayahs": [
@@ -100,6 +118,15 @@
         "quote": "وعلى الوجهين هو خطاب للإنسان من قرينه. وأما الآية الثانية فإنها منفصلة، لأن القول هناك ليس للإنسان ولا ما بعده خطاب له، فلما لم يكن القائل ولا المقول له انقطع واستؤنف، ألا ترى أنه للقرين، وأنه يخاطب الله تعالى بقوله: (ربنا ما أطغيته)",
         "source_id": "durra",
         "summary": "القول الأول خطاب القرين للإنسان على كلا الوجهين في تعيين القرين. والقول الثاني خطاب القرين لله، فاستؤنف بغير واو."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "50:23",
+          "50:27"
+        ],
+        "quote": "قاله هنا بالواو، وقاله بعدُ بدونها، لأن الأول خطابٌ للِإنسانِ من قرينه ومتعلِّقٌ به، فناسب ذكرُ الواو، والثاني استئنافُ خطابِ من الله، غير متعلقٍ بما قبله، فناسب حذفُها.",
+        "summary": "أثبت الواو لتعلّق خطاب القرين بالإنسان، وحذفها لأن الثاني استئناف خطاب من الله لا يتعلّق بما قبله."
       },
       {
         "ayahs": [

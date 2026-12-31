@@ -17,6 +17,12 @@
         "locator": "vol. 1, pp. 1173-1174; Shamela 1340 page 1158-1159"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 512، المسألة 2، Shamela 9086 page 510"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1، ص 332، مسألة ٤٠١ الثانية؛ Shamela 1403 page 251؛ تتمة ص 333؛ Shamela 1403 page 252",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -41,6 +47,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -52,9 +59,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1173-1174 (Shamela 1340 pages 1158-1159): The author explicitly contrasts yakhrusun with yazunnun after the denial of knowledge.\n\n[kashf-al-maani] يقابل يخرصون بيظنون (ص 332؛ Shamela 1403 page 251)."
+        "diff_evidence": "[durra] Vol. 1, pp. 1173-1174 (Shamela 1340 pages 1158-1159): The author explicitly contrasts yakhrusun with yazunnun after the denial of knowledge.\n\n[fath-al-rahman] فتح الرحمن، ص 512، المسألة 2، قابل يخرصون في الزخرف بيظنون في الجاثية.\n\n[kashf-al-maani] يقابل يخرصون بيظنون (ص 332؛ Shamela 1403 page 251)."
       },
       {
         "ayah": "45:24",
@@ -67,6 +75,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -78,9 +87,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1173-1174 (Shamela 1340 pages 1158-1159): The author explicitly contrasts yakhrusun with yazunnun after the denial of knowledge.\n\n[kashf-al-maani] يقابل يخرصون بيظنون (ص 332؛ Shamela 1403 page 251)."
+        "diff_evidence": "[durra] Vol. 1, pp. 1173-1174 (Shamela 1340 pages 1158-1159): The author explicitly contrasts yakhrusun with yazunnun after the denial of knowledge.\n\n[fath-al-rahman] فتح الرحمن، ص 512، المسألة 2، قابل يخرصون في الزخرف بيظنون في الجاثية.\n\n[kashf-al-maani] يقابل يخرصون بيظنون (ص 332؛ Shamela 1403 page 251)."
       }
     ],
     "note": "الرقم ٤٠١ مكرر كما في النص.",
@@ -116,6 +126,15 @@
         "quote": "بأنهم قالوا: لا بعث لنا وإنما هو أن تموت الأسلاف وتحيى الأخلاف، فكلما هدم الدهر قوما فأفناهم أنشأ فيه آخرين وأحياهم، وهؤلاء لم يقولوا ما قالوا بمعرفة بل قالوه على سبيل الظن فكان، (إن هم إلا يظنون) لائقأ بهذا المكان",
         "source_id": "durra",
         "summary": "ناسب «يظنون» إنكارهم البعث وإسنادهم الموت والحياة إلى الدهر لأن قولهم مبنيّ على الظن."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "43:20",
+          "45:24"
+        ],
+        "quote": "قاله هنا بلفظ \" يَخْرصُونَ \" وفي الجاثية بلفظ \" يظنُّونَ \" لأنَّ ما هنا متَّصلٌ بقوله \" وجعلوا الملائكةَ الذينَ هم عبادُ الرحمنِ إناثاً \" أي قالوا: الملائكةُ بناتُ الله، وإنَّ الله قد شاء منَّا عبادتنا إيّاهن، وهذا كذبٌ، فناسبه \" يَخْرُصُونَ \" أي يكذبون. وما هناك متصلٌ بخلطهم الصِّدق بالكذب، فإنَّ قولهم \" نموتُ ونحيا \" صدْقٌ، وكَذَبوا في إنكارِهم البعثَ، وقولهم: \" وما يهلكنا إلَّا الدَّهرُ \" فناسبه \" يظنون \" أي يشكُّون فيما يقولون.",
+        "summary": "ناسب الخرص كذبهم في شأن الملائكة وعبادتها، وناسب الظن خلط الصدق بالكذب في مقالتهم عن الحياة والبعث."
       },
       {
         "ayahs": [
@@ -162,6 +181,12 @@
         "locator": "vol. 1, pp. 1175-1177; Shamela 1340 page 1160-1162"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 512-513، المسألة 3، Shamela 9086 page 510-511"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1، ص 333، مسألة ٤٠٣؛ Shamela 1403 page 252؛ تتمة ص 334؛ Shamela 1403 page 253",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -186,6 +211,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -197,9 +223,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1175 (Shamela 1340 page 1160): The author explicitly contrasts muhtadun with muqtadun in the two claims about following the fathers.\n\n[kashf-al-maani] يقابل مهتدون بمقتدون (ص 333؛ Shamela 1403 page 252)."
+        "diff_evidence": "[durra] Vol. 1, p. 1175 (Shamela 1340 page 1160): The author explicitly contrasts muhtadun with muqtadun in the two claims about following the fathers.\n\n[fath-al-rahman] فتح الرحمن، ص 512-513، المسألة 3، ختم مقالة الأولين بمهتدون والثانية بمقتدون.\n\n[kashf-al-maani] يقابل مهتدون بمقتدون (ص 333؛ Shamela 1403 page 252)."
       },
       {
         "ayah": "43:23",
@@ -212,6 +239,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -223,9 +251,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1175 (Shamela 1340 page 1160): The author explicitly contrasts muhtadun with muqtadun in the two claims about following the fathers.\n\n[kashf-al-maani] يقابل مهتدون بمقتدون (ص 333؛ Shamela 1403 page 252)."
+        "diff_evidence": "[durra] Vol. 1, p. 1175 (Shamela 1340 page 1160): The author explicitly contrasts muhtadun with muqtadun in the two claims about following the fathers.\n\n[fath-al-rahman] فتح الرحمن، ص 512-513، المسألة 3، ختم مقالة الأولين بمهتدون والثانية بمقتدون.\n\n[kashf-al-maani] يقابل مهتدون بمقتدون (ص 333؛ Shamela 1403 page 252)."
       }
     ],
     "note": "ميّز دعوى الهداية عند قريش من اتباع الأمم السالفة لآبائها.",
@@ -254,6 +283,15 @@
         "quote": "فكان أقصى ما احتجوا به أن قالوا: وجدنا أباءنا على أمة، أي ملة فاقتدينا بهم، ولم يؤكد الخبر عنهم بدعواهم الاهتداء كما أكده عمن كان في عصره ممن يدعيه لبطلان قول الجميع وزوال الماضين عن احتجاجهم وثبات هؤلاء في حِجاجهم",
         "source_id": "durra",
         "summary": "حكى عن الماضين الاقتداء لانقضاء احتجاجهم، وحكى عن معاصري النبي دعوى الاهتداء لثباتهم في حجاجهم، مع بطلان قول الفريقين."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "43:22",
+          "43:23"
+        ],
+        "quote": "الأول وقع في محاجَّتهم النبي - صلى الله عليه وسلم -، وادِّعائهم أن آباءهم كانوا مهتدين، وأنهم مهتدون كآبائهم، فناسبه \" مهتدون \" والثاني وقع حكايةً عن قومٍ ادَّعوا الِإقتداء بالآباء دون الِإهتداء، فناسبه \" مقتدون \".",
+        "summary": "ادعى الأولون الاهتداء كآبائهم، واقتصر الآخرون على دعوى الاقتداء بهم."
       },
       {
         "ayahs": [

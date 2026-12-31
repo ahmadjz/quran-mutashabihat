@@ -107,5 +107,75 @@
       }
     ],
     "note": "The exact quoted alam tara kayfa faala formula occurs only at 89:6 and 105:1; no other alam tara constructions are added."
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 622, الزلزلة ١, Shamela 9086 page 620"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "89:21",
+        "ranges": [
+          [
+            2,
+            6
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "ص 622، الشاملة 620، سأل عن إضافة زلزالها إلى الأرض في مقابل دكا دكا."
+      },
+      {
+        "ayah": "99:1",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "ص 622، الشاملة 620، سأل عن إضافة زلزالها إلى الأرض في مقابل دكا دكا."
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "89:21",
+          "99:1"
+        ],
+        "quote": "إن قلتَ: لم أضاف الزلزال إلى الأرض، ولم يقل: زلزالًا \" كما قال (إذَا دُكَّتِ الأَرْضُ دَكًّا دَكًا) ؟ قلتُ: ليدُلَّ على أنها زُلزلت الزلزال، الذي تستحقه في حكمته تعالى ومشيئته، في ذلك اليوم، وهو الزلزال الذي ليس بعده زلزالٌ.",
+        "summary": "تدل الإضافة على الزلزال الذي تستحقه الأرض بحكمته تعالى ومشيئته يومئذ، ولا زلزال بعده."
+      }
+    ],
+    "id": "fath-al-rahman-66c3da71351fad73deb22b147b7687a1"
   }
 ]

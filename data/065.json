@@ -5,16 +5,28 @@
     "status": "verified",
     "sources": [
       {
-        "id": "durra",
+        "id": "ayat-abbad",
         "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1283-1287; Shamela 1340 page 1268-1272"
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 128, 65:2, 65:4, 65:5; Shamela 10901 page 114"
       },
       {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 237-238, item 525; Shamela 3580 page 175-176"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1283-1287; Shamela 1340 page 1268-1272"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 569-570، الطلاق ٢؛ Shamela 9086 page 567-568"
       },
       {
         "id": "milak",
@@ -33,8 +45,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
+          "ayat-abbad",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -44,9 +58,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3."
+        "diff_evidence": "[durra] Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 570، عدّد المخرج والتيسير وتكفير السيئات وتعظيم الأجر في خواتيم الشرط."
       },
       {
         "ayah": "65:3",
@@ -57,8 +72,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -68,9 +84,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3."
+        "diff_evidence": "[durra] Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3.\n\n[fath-al-rahman] فتح الرحمن، ص 569-570، نصّ على الرزق ضمن النعم في جواب الشرط الأول، وتتمته من حيث لا يحتسب."
       },
       {
         "ayah": "65:4",
@@ -81,8 +98,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
+          "ayat-abbad",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -92,9 +111,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3."
+        "diff_evidence": "[durra] Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 570، عدّد المخرج والتيسير وتكفير السيئات وتعظيم الأجر في خواتيم الشرط."
       },
       {
         "ayah": "65:5",
@@ -105,8 +125,10 @@
           ]
         ],
         "source_ids": [
-          "durra",
+          "ayat-abbad",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -116,9 +138,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3."
+        "diff_evidence": "[durra] Vol. 1, p. 1283 (Shamela 1340 page 1268): the author explicitly distinguishes the three result clauses attached to wa-man yattaqi Allah, with the first continuing into 65:3.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 570، عدّد المخرج والتيسير وتكفير السيئات وتعظيم الأجر في خواتيم الشرط."
       }
     ],
     "explanations": [
@@ -159,6 +182,17 @@
         "summary": "عقّب حال الدنيا بتكفير السيئات وإعظام الأجر في الآخرة. وناسب هذا الجزاء ما يلي الشرط الأخير من أحوال تحتاج إلى غاية الترغيب والترهيب."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "65:2",
+          "65:3",
+          "65:4",
+          "65:5"
+        ],
+        "quote": "إشارةً إلى تَعْداد النِّعم المترتِّبة على التَّقوى، من أنَّ اللَّهَ يجعلُ لمن اتَّقاه في دنياه، مَخْرجاً من كُرَب الدنيا والآخرة، ويرزقه من حيث لا يخطُر بباله، ويجعل له في دنياه وآخرته من أمره يُسراً، ويكفِّر عنه فى آخرته سيّئاته، وُيعْظم له أجراً.",
+        "summary": "تعددت خواتيم الشرط لتعداد نعم التقوى من المخرج من كرب الدنيا والآخرة والرزق من حيث لا يُحتسب والتيسير في الدارين وتكفير السيئات وتعظيم الأجر في الآخرة."
+      },
+      {
         "ayahs": [
           "65:2",
           "65:3"
@@ -195,5 +229,75 @@
         "summary": "يحتمل، والله أعلم، أن يكون التكفير وتعظيم الأجر جزاء تقوى الله عند الإمساك أو الفراق والتزام المعروف ومقابلة الإساءة بالإحسان."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 571، الطلاق ٥؛ Shamela 9086 page 569"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "65:7",
+        "ranges": [
+          [
+            23,
+            25
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            23,
+            23
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن، ج 1، ص 571، حمل مع على معنى بعد."
+      },
+      {
+        "ayah": "94:6",
+        "ranges": [
+          [
+            2,
+            4
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن، ج 1، ص 571، حمل مع على معنى بعد."
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "65:7",
+          "94:6"
+        ],
+        "quote": "لا يُنافي قوله \" إِنَّ مَعَ العُسْرِ يُسْراً \" لأن \" مع \" بمعنى بعد، وإلَّا فيلزمُ اجتماعُ الضِّدين وهو محال.",
+        "summary": "مع بمعنى بعد لامتناع اجتماع الضدين."
+      }
+    ],
+    "id": "fath-al-rahman-f77c2268d620689ee70548a00f191ce9"
   }
 ]

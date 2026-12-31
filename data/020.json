@@ -5,6 +5,18 @@
     "status": "verified",
     "sources": [
       {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 4, p. 105, 27:10, 28:31; Shamela 10901 page 94"
+      },
+      {
+        "id": "ayat-abbad-28b0cb0228db",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 54, القسم الثاني (20:10), Shamela 10901 page 47"
+      },
+      {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
@@ -29,6 +41,48 @@
         "locator": "vol. 1, pp. 889-892; Shamela 1340 page 874-877"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 418، مسألة 2، Shamela 9086 page 416"
+      },
+      {
+        "id": "fath-al-rahman-0bb1b6fc0f72",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 359–360، المسألة 2 (Shamela 9086 page 357-358)"
+      },
+      {
+        "id": "fath-al-rahman-8db2696e0cd9",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 419، مسألة 5، Shamela 9086 page 417"
+      },
+      {
+        "id": "fath-al-rahman-bdb8c87df570",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 359، المسألة 1 (Shamela 9086 page 357)"
+      },
+      {
+        "id": "fath-al-rahman-ed6b5c9371b0",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 418-419، مسألة 4، Shamela 9086 page 416-417"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "p. 108, نظم 169, Shamela 9831 page 45"
+      },
+      {
+        "id": "hidayat-al-murtab-0df584a644a3",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "ص 86، 97، Shamela 9831 page 23"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -45,8 +99,13 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad-28b0cb0228db",
           "burhan-17b3e7f3657b",
           "durra",
+          "fath-al-rahman",
+          "fath-al-rahman-bdb8c87df570",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-0df584a644a3",
           "milak"
         ],
         "diff": [
@@ -59,14 +118,22 @@
             6
           ],
           [
+            10,
+            10
+          ],
+          [
             13,
             18
           ]
         ],
         "diff_source_ids": [
-          "burhan-17b3e7f3657b"
+          "ayat-abbad-28b0cb0228db",
+          "burhan-17b3e7f3657b",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-0df584a644a3"
         ],
-        "diff_evidence": "[burhan-17b3e7f3657b] Al-Karmani, pp. 173-174, item 295: The author names the omitted sighting and command to stay, the added journey after the term, the placement of news and guidance, the repeated hope, and the three expressions for the firebrand."
+        "diff_evidence": "[ayat-abbad-28b0cb0228db] ص 54، ما يأتي به موسى وفعل وصوله إلى النار.\n\n[burhan-17b3e7f3657b] Al-Karmani, pp. 173-174, item 295: The author names the omitted sighting and command to stay, the added journey after the term, the placement of news and guidance, the repeated hope, and the three expressions for the firebrand.\n\n[fath-al-rahman] ص 418، قابل سين سآتيكم بلعلي الدالة على الترجي.\n\n[hidayat-al-murtab-0df584a644a3] ص 86، الأبيات 97، بقبس في طه وبخبر في غيرها عند إيناس النار\n\n[hidayat-al-murtab] ص 108، نظم 169، سآتيكم في النمل ولعلي في النظيرين"
       },
       {
         "ayah": "20:11",
@@ -77,8 +144,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad-28b0cb0228db",
           "burhan-de965cf74ea2",
-          "durra"
+          "durra",
+          "fath-al-rahman-0bb1b6fc0f72"
         ],
         "diff": [
           [
@@ -87,9 +156,11 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan-de965cf74ea2"
+          "ayat-abbad-28b0cb0228db",
+          "burhan-de965cf74ea2",
+          "fath-al-rahman-0bb1b6fc0f72"
         ],
-        "diff_evidence": "[burhan-de965cf74ea2] Al-Karmani, p. 174, item 296: The arrival verb is contrasted between the three accounts. Al-Karmani, p. 191, item 355: The author contrasts the arrival verbs after the earlier promise to bring news."
+        "diff_evidence": "[ayat-abbad-28b0cb0228db] ص 54، ما يأتي به موسى وفعل وصوله إلى النار.\n\n[burhan-de965cf74ea2] Al-Karmani, p. 174, item 296: The arrival verb is contrasted between the three accounts. Al-Karmani, p. 191, item 355: The author contrasts the arrival verbs after the earlier promise to bring news.\n\n[fath-al-rahman-0bb1b6fc0f72] فتح الرحمن، ص 359–360، قابل أتاها في طه والقصص بجاءها في النمل."
       },
       {
         "ayah": "20:12",
@@ -100,6 +171,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad-28b0cb0228db",
           "durra"
         ]
       },
@@ -196,8 +268,13 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad-28b0cb0228db",
           "burhan-17b3e7f3657b",
           "durra",
+          "fath-al-rahman",
+          "fath-al-rahman-bdb8c87df570",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-0df584a644a3",
           "milak"
         ],
         "diff": [
@@ -215,9 +292,13 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan-17b3e7f3657b"
+          "ayat-abbad-28b0cb0228db",
+          "burhan-17b3e7f3657b",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-0df584a644a3"
         ],
-        "diff_evidence": "[burhan-17b3e7f3657b] Al-Karmani, pp. 173-174, item 295: The author names the omitted sighting and command to stay, the added journey after the term, the placement of news and guidance, the repeated hope, and the three expressions for the firebrand."
+        "diff_evidence": "[ayat-abbad-28b0cb0228db] ص 54، ما يأتي به موسى وفعل وصوله إلى النار.\n\n[burhan-17b3e7f3657b] Al-Karmani, pp. 173-174, item 295: The author names the omitted sighting and command to stay, the added journey after the term, the placement of news and guidance, the repeated hope, and the three expressions for the firebrand.\n\n[fath-al-rahman] ص 418، قابل سين سآتيكم بلعلي الدالة على الترجي.\n\n[hidayat-al-murtab-0df584a644a3] ص 86، الأبيات 97، بقبس في طه وبخبر في غيرها عند إيناس النار\n\n[hidayat-al-murtab] ص 108، نظم 169، سآتيكم في النمل ولعلي في النظيرين"
       },
       {
         "ayah": "27:8",
@@ -228,8 +309,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad-28b0cb0228db",
           "burhan-de965cf74ea2",
-          "durra"
+          "durra",
+          "fath-al-rahman-0bb1b6fc0f72"
         ],
         "diff": [
           [
@@ -238,9 +321,11 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan-de965cf74ea2"
+          "ayat-abbad-28b0cb0228db",
+          "burhan-de965cf74ea2",
+          "fath-al-rahman-0bb1b6fc0f72"
         ],
-        "diff_evidence": "[burhan-de965cf74ea2] Al-Karmani, p. 174, item 296: The arrival verb is contrasted between the three accounts. Al-Karmani, p. 191, item 355: The author contrasts the arrival verbs after the earlier promise to bring news."
+        "diff_evidence": "[ayat-abbad-28b0cb0228db] ص 54، ما يأتي به موسى وفعل وصوله إلى النار.\n\n[burhan-de965cf74ea2] Al-Karmani, p. 174, item 296: The arrival verb is contrasted between the three accounts. Al-Karmani, p. 191, item 355: The author contrasts the arrival verbs after the earlier promise to bring news.\n\n[fath-al-rahman-0bb1b6fc0f72] فتح الرحمن، ص 359–360، قابل أتاها في طه والقصص بجاءها في النمل."
       },
       {
         "ayah": "27:9",
@@ -259,16 +344,15 @@
         "ranges": [
           [
             1,
-            2
-          ],
-          [
-            12,
             19
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
-          "durra"
+          "durra",
+          "fath-al-rahman-8db2696e0cd9",
+          "fath-al-rahman-ed6b5c9371b0"
         ]
       },
       {
@@ -280,8 +364,12 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad-28b0cb0228db",
           "burhan-17b3e7f3657b",
           "durra",
+          "fath-al-rahman-bdb8c87df570",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-0df584a644a3",
           "milak"
         ],
         "diff": [
@@ -307,9 +395,12 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan-17b3e7f3657b"
+          "ayat-abbad-28b0cb0228db",
+          "burhan-17b3e7f3657b",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-0df584a644a3"
         ],
-        "diff_evidence": "[burhan-17b3e7f3657b] Al-Karmani, pp. 173-174, item 295: The author names the omitted sighting and command to stay, the added journey after the term, the placement of news and guidance, the repeated hope, and the three expressions for the firebrand."
+        "diff_evidence": "[ayat-abbad-28b0cb0228db] ص 54، ما يأتي به موسى وفعل وصوله إلى النار.\n\n[burhan-17b3e7f3657b] Al-Karmani, pp. 173-174, item 295: The author names the omitted sighting and command to stay, the added journey after the term, the placement of news and guidance, the repeated hope, and the three expressions for the firebrand.\n\n[hidayat-al-murtab-0df584a644a3] ص 86، الأبيات 97، بقبس في طه وبخبر في غيرها عند إيناس النار\n\n[hidayat-al-murtab] ص 108، نظم 169، سآتيكم في النمل ولعلي في النظيرين"
       },
       {
         "ayah": "28:30",
@@ -320,8 +411,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad-28b0cb0228db",
           "burhan-de965cf74ea2",
-          "durra"
+          "durra",
+          "fath-al-rahman-0bb1b6fc0f72"
         ],
         "diff": [
           [
@@ -330,25 +423,26 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan-de965cf74ea2"
+          "ayat-abbad-28b0cb0228db",
+          "burhan-de965cf74ea2",
+          "fath-al-rahman-0bb1b6fc0f72"
         ],
-        "diff_evidence": "[burhan-de965cf74ea2] Al-Karmani, p. 174, item 296: The arrival verb is contrasted between the three accounts. Al-Karmani, p. 191, item 355: The author contrasts the arrival verbs after the earlier promise to bring news."
+        "diff_evidence": "[ayat-abbad-28b0cb0228db] ص 54، ما يأتي به موسى وفعل وصوله إلى النار.\n\n[burhan-de965cf74ea2] Al-Karmani, p. 174, item 296: The arrival verb is contrasted between the three accounts. Al-Karmani, p. 191, item 355: The author contrasts the arrival verbs after the earlier promise to bring news.\n\n[fath-al-rahman-0bb1b6fc0f72] فتح الرحمن، ص 359–360، قابل أتاها في طه والقصص بجاءها في النمل."
       },
       {
         "ayah": "28:31",
         "ranges": [
           [
             1,
-            10
-          ],
-          [
-            13,
             19
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
-          "durra"
+          "durra",
+          "fath-al-rahman-8db2696e0cd9",
+          "fath-al-rahman-ed6b5c9371b0"
         ],
         "diff": [
           [
@@ -361,9 +455,11 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman-8db2696e0cd9",
+          "fath-al-rahman-ed6b5c9371b0"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 191, item 356: The author explicitly names the additional an before the command to throw the staff. Al-Karmani, pp. 191-192, item 357: The author singles out the additional command to approach before the reassurance."
+        "diff_evidence": "[burhan] Al-Karmani, p. 191, item 356: The author explicitly names the additional an before the command to throw the staff. Al-Karmani, pp. 191-192, item 357: The author singles out the additional command to approach before the reassurance.\n\n[fath-al-rahman-8db2696e0cd9] ص 419، نص على زيادة أقبل في القصص.\n\n[fath-al-rahman-ed6b5c9371b0] ص 418-419، ذكر أن قبل ألق في القصص دون النمل."
       }
     ],
     "note": "Discussion 1 compares the fire, divine call and staff narrative across three surahs. Quoted passages span several ayahs, including 20:17-21 expressly continued in the answer. The author explains differences in narrative selection and equivalent meaning without isolating individual words for highlights.",
@@ -470,6 +566,43 @@
         "quote": "وكذلك القول في العصا وسؤاله وتقريره على ما وصف من حالها، حيث يقول: (وَمَا تِلْكَ بِيَمِينِكَ يَا مُوسَى (١٧) قَالَ هِيَ عَصَايَ أَتَوَكَّأُ عَلَيْهَا وَأَهُشُّ بِهَا عَلَى غَنَمِي ... ) ، إلى قوله:، ( ... سَنُعِيدُهَا سِيرَتَهَا الْأُولَى، هو من ذلك.",
         "source_id": "durra",
         "summary": "سؤال موسى عن عصاه وتقريره بحالها وما يتلو ذلك إلى ردّها إلى سيرتها الأولى من تفصيل القصة في طه."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "20:10",
+          "27:7"
+        ],
+        "quote": "قد يقول الراجي إذا قويَ رجاؤه: سأفعلُ كذا، وسيكونُ كذا، مع تجويزه عدم الجزم.",
+        "summary": "قد يعبر الراجي بصيغة الجزم لقوة رجائه مع احتمال عدم الجزم."
+      },
+      {
+        "source_id": "fath-al-rahman-0bb1b6fc0f72",
+        "quote": "قاله هنا وفي القَصَص بلفظ \" أتى \" وفي النمل بلفظ \" جاء \" لأنهما وإن كانا بمعنى واحد، غاير بينهما لفظاً، توسعةً في التعبير عن الشيء بمتساويين. وخُصَّ \" أتى \" بهذه السورة لكثرة التعبير بالِإتيان فيها، و \" جاء \" بالنمل لكثرة التعبير بالمجيء فيها، وأُلحق ما في القصص بما في \" طه \" لفور ما بينهما، أي من حيثُ قوله هنا \" يا موسى إني أنا ربُّك \" وقوله في القصص \" يا موسى إني أنا اللَّهُ \" وإن اختلف محلهما، بخلاف ذلك في النمل..",
+        "summary": "نوّع بين لفظين متساويين، فناسب أتى كثرة الإتيان في طه وجاء كثرة المجيء في النمل، وأُلحق القصص بطه لتشابه نداء موسى وإن اختلف موضعه.",
+        "ayahs": [
+          "20:11",
+          "27:8",
+          "28:30"
+        ]
+      },
+      {
+        "source_id": "fath-al-rahman-8db2696e0cd9",
+        "ayahs": [
+          "27:10",
+          "28:31"
+        ],
+        "quote": "لأنَّ ما هنا بُني عليه كلامٌ يناسبه وهو \" إني لا يخافُ لديَّ المرسلونَ \" فناسبه الحذفُ، وما هناك لم يُبنَ عليه شيءٌ، فناسبه زيادة \" أقبِلْ \" جبراً له، وليكون في مقابلة \" مدبراً \" أي أقبلْ آمناً غير مدبرٍ، ولا تخفْ.",
+        "summary": "حُذف «أقبل» في النمل لمناسبة ما بُني على النهي، وزيد في القصص إذ لم يُبنَ عليه شيء، جبرًا لذلك ومقابلةً لـ«مدبرًا»."
+      },
+      {
+        "source_id": "fath-al-rahman-ed6b5c9371b0",
+        "ayahs": [
+          "27:10",
+          "28:31"
+        ],
+        "quote": "لأن ما هنا تقدَّمه فعل بعد \" أنْ \" وهو \" بورك \" فحسُنَ عطفُ الفعل عليه، وما هناكَ لم يتقدمه فعلٌ بعد \" أنْ \" فذكرتْ \" أنْ \" لتكون جملة \" أن ألقِ عصاكَ \" معطوفةً على جملة \" أن يا موسى إنني أنا اللهُ \".",
+        "summary": "في النمل عُطف الفعل على بورك بعد أن، وفي القصص ذُكرت أن لعطف الجملة على الجملة."
       },
       {
         "ayahs": [
@@ -598,6 +731,18 @@
         "locator": "vol. 1, pp. 893-896; Shamela 1340 page 878-881"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 363–364، سورة طه، المسألة 9 (Shamela 9086 page 361-362)"
+      },
+      {
+        "id": "fath-al-rahman-3870e3f2a9e1",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 363، سورة طه، المسألة 8 (Shamela 9086 page 361)"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -615,6 +760,7 @@
         ],
         "source_ids": [
           "durra",
+          "fath-al-rahman-3870e3f2a9e1",
           "milak"
         ]
       },
@@ -655,6 +801,7 @@
         "source_ids": [
           "burhan-6af49f5c65f4",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -664,9 +811,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan-6af49f5c65f4"
+          "burhan-6af49f5c65f4",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "[burhan-6af49f5c65f4] Al-Karmani, p. 175, item 300: The author contrasts the explicit knot with the expressions about the tongue not speaking freely and Aaron being more eloquent."
+        "diff_evidence": "[burhan-6af49f5c65f4] Al-Karmani, p. 175, item 300: The author contrasts the explicit knot with the expressions about the tongue not speaking freely and Aaron being more eloquent.\n\n[fath-al-rahman] ص 363–364، قابل التصريح بالعقدة بنفي الانطلاق وبالتفضيل في الفصاحة."
       },
       {
         "ayah": "20:28",
@@ -768,6 +916,7 @@
         ],
         "source_ids": [
           "durra",
+          "fath-al-rahman-3870e3f2a9e1",
           "milak"
         ]
       },
@@ -781,8 +930,19 @@
         ],
         "source_ids": [
           "durra",
+          "fath-al-rahman-3870e3f2a9e1",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman-3870e3f2a9e1"
+        ],
+        "diff_evidence": "[fath-al-rahman-3870e3f2a9e1] ص 363، أفرد فرعون في طه وذكر قوم فرعون بالإضافة في الشعراء وجمع فرعون وملأه في القصص."
       },
       {
         "ayah": "26:12",
@@ -809,6 +969,7 @@
           "burhan",
           "burhan-6af49f5c65f4",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -819,9 +980,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "burhan-6af49f5c65f4"
+          "burhan-6af49f5c65f4",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "[burhan-6af49f5c65f4] Al-Karmani, p. 175, item 300: The author contrasts the explicit knot with the expressions about the tongue not speaking freely and Aaron being more eloquent.\n\n[burhan] Al-Karmani, p. 176, item 302: The author contrasts the explicit minister with the request to send Aaron and the description of him as a support."
+        "diff_evidence": "[burhan-6af49f5c65f4] Al-Karmani, p. 175, item 300: The author contrasts the explicit knot with the expressions about the tongue not speaking freely and Aaron being more eloquent.\n\n[burhan] Al-Karmani, p. 176, item 302: The author contrasts the explicit minister with the request to send Aaron and the description of him as a support.\n\n[fath-al-rahman] ص 363–364، قابل التصريح بالعقدة بنفي الانطلاق وبالتفضيل في الفصاحة."
       },
       {
         "ayah": "26:14",
@@ -841,14 +1003,25 @@
         "ayah": "28:32",
         "ranges": [
           [
-            19,
+            15,
             25
           ]
         ],
         "source_ids": [
           "durra",
+          "fath-al-rahman-3870e3f2a9e1",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman-3870e3f2a9e1"
+        ],
+        "diff_evidence": "[fath-al-rahman-3870e3f2a9e1] ص 363، أفرد فرعون في طه وذكر قوم فرعون بالإضافة في الشعراء وجمع فرعون وملأه في القصص."
       },
       {
         "ayah": "28:33",
@@ -876,6 +1049,7 @@
           "burhan",
           "burhan-6af49f5c65f4",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -890,9 +1064,10 @@
         ],
         "diff_source_ids": [
           "burhan",
-          "burhan-6af49f5c65f4"
+          "burhan-6af49f5c65f4",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "[burhan-6af49f5c65f4] Al-Karmani, p. 175, item 300: The author contrasts the explicit knot with the expressions about the tongue not speaking freely and Aaron being more eloquent.\n\n[burhan] Al-Karmani, p. 176, item 302: The author contrasts the explicit minister with the request to send Aaron and the description of him as a support."
+        "diff_evidence": "[burhan-6af49f5c65f4] Al-Karmani, p. 175, item 300: The author contrasts the explicit knot with the expressions about the tongue not speaking freely and Aaron being more eloquent.\n\n[burhan] Al-Karmani, p. 176, item 302: The author contrasts the explicit minister with the request to send Aaron and the description of him as a support.\n\n[fath-al-rahman] ص 363–364، قابل التصريح بالعقدة بنفي الانطلاق وبالتفضيل في الفصاحة."
       },
       {
         "ayah": "28:35",
@@ -982,6 +1157,27 @@
         "summary": "طلب موسى حلّ عقدة من لسانه والتأييد بهارون فأُجيب إلى الطلبين. واستدل المؤلف بقول فرعون إن موسى لا يكاد يبين على أنه لم يطلب حلّ كل عقد لسانه."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "20:27",
+          "26:13",
+          "28:34"
+        ],
+        "quote": "صرَّح: بعقدة اللسان في \" طه \" لسَبْقها، وَكنَّى عنها في الشعراء بما يقربُ من الصَّريح، وفي القصص بكنايةٍ مبهمة، لدلالة تلك الكناية عليها.",
+        "summary": "صرّح بالعقدة لسبق طه، ثم كنى عنها في الشعراء بما يقارب التصريح، وفي القصص بكناية مبهمة لدلالة الكناية السابقة عليها."
+      },
+      {
+        "source_id": "fath-al-rahman-3870e3f2a9e1",
+        "ayahs": [
+          "20:24",
+          "26:10",
+          "26:11",
+          "28:32"
+        ],
+        "quote": "اقتصر في \" طه \" على فرعون، لأنَّه الأصلُ بالنسبة إلى قومه، مع سبقِ طه. واكتفى في \" الشعراء \" بذكره في الإِضافة، عن ذكره مفرداً. وجمع بينهما: في \" القصص \" ليوافق قولَه: \" فَذَانِكَ بُرْهَانَانِ \" في التَّعدد.",
+        "summary": "أفرد فرعون في طه لأنه الأصل مع سبق السورة، واكتفى في الشعراء بذكره مضافًا إليه بعد قوم، وناسب الجمع في القصص تعدد البرهانين."
+      },
+      {
         "ayahs": [
           "20:25",
           "20:26",
@@ -1064,346 +1260,6 @@
         "quote": "وأما سورة الشعراء وسورة القصص فإنما بناؤها على قصص موسى عليه السلام، أما الشعراء فمبينة على ابتداء الرسالة ودعائه فرعون ومراجعة إياه إلى نجاة بني إسرائيل وإغراق فرعون، وأما سورة القصص فمبينة على ابتداء امتحان بني إسارئيل بذبح الأبناء واستحياء النساء للخدمة والمهنة، وتخليص موسى، عليه السلام، من ذلك، وتكفل الله سبحانه من ابتداء ونشأة، إلى توجهه إلى مدين ورجوعه من عند شعيب، عليهما السلام، إلى ما تخلل ذلك وما أعقبت به، إلى أخذ فرعون وهلاكه",
         "source_id": "milak",
         "summary": "بدأ خبر موسى في الشعراء بالرسالة ومحاورة فرعون، واتسع في القصص فشمل ابتداء محنته ورجوعه من مدين."
-      }
-    ]
-  },
-  {
-    "id": "burhan-taha-returned-to-mother",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 174, item 297; Shamela 3580 page 112"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "20:40",
-        "ranges": [
-          [
-            10,
-            17
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            10,
-            10
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 174, item 297: The author contrasts the two verbs for returning Moses to his mother."
-      },
-      {
-        "ayah": "28:13",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 174, item 297: The author contrasts the two verbs for returning Moses to his mother."
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "20:40",
-          "28:13"
-        ],
-        "quote": "لِأَن الرجع إِلَى الشَّيْء وَالرَّدّ إِلَيْهِ بِمَعْنى وَالرَّدّ على الشَّيْء يَقْتَضِي كَرَاهَة الْمَرْدُود وَلَفظ الرجع ألطف فَخص بطه وَخص الْقَصَص بقوله {فرددناه} تَصْدِيقًا لقَوْله {إِنَّا رادوه إِلَيْك}",
-        "source_id": "burhan",
-        "summary": "لفظ الرجع ألطف فخص بطه، وجاء الرد في القصص تصديقا للوعد برده إلى أمه."
-      }
-    ]
-  },
-  {
-    "id": "burhan-taha-paths",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 175, item 298; Shamela 3580 page 113"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 340-341, item 5; Shamela 1419 page 334-335"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "20:53",
-        "ranges": [
-          [
-            6,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            6,
-            6
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 175, item 298: The author contrasts the verbs for providing paths."
-      },
-      {
-        "ayah": "43:10",
-        "ranges": [
-          [
-            6,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            6,
-            6
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 175, item 298: The author contrasts the verbs for providing paths."
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "20:53",
-          "43:10"
-        ],
-        "quote": "لِأَن لفظ السلوك مَعَ السَّبِيل أَكثر اسْتِعْمَالا بِهِ فَخص بِهِ طه وَخص الزخرف بِجعْل ازدواجا للْكَلَام وموافقة لما قبلهَا وَمَا بعْدهَا",
-        "source_id": "burhan",
-        "summary": "كثر استعمال السلوك مع السبيل فخص بطه، وجاء الجعل في الزخرف لموافقة السياق وازدواج الكلام."
-      },
-      {
-        "ayahs": [
-          "20:53",
-          "43:10"
-        ],
-        "quote": "ولا إشكال في أن هذا من التلطف والرفق في الدعاء - ناسب ذلك العبارة بسلك عما أنهج تعالى من السبل ولاطرق لمرافق العباد ومصالحهم، وهي منبئة عما تعطيه جعل في الآية الأخرى مع زيادة الوضوح وكمال التهيئة، فهي أنسب لما قصد في هذه السورة، تقول: منهج سالك أي واضح، ولو قلت مجعول لم يعط هذا المعنى من الوضوح.",
-        "source_id": "milak",
-        "summary": "زاد «سلك» معنى وضوح السبيل وكمال تهيئته فناسب الرفق في الدعاء في طه."
-      },
-      {
-        "ayahs": [
-          "43:10"
-        ],
-        "quote": "فتدبر ذلك يلح لك الفرق، فناسب هذا ما ينبئ عن الخلق والاختراع من غير زيادة، فعبر هنا بجعل.",
-        "source_id": "milak",
-        "summary": "ناسب مقام التوبيخ في الزخرف الاقتصار على معنى الخلق."
-      },
-      {
-        "ayahs": [
-          "43:10"
-        ],
-        "quote": "فناسب هذا ذكر الجعل، ولم يناسب هنا هذه المناسبة لفظ سلك، فجاء كل على ما يجب ويناسب، والله أعلم.",
-        "source_id": "milak",
-        "summary": "وافق لفظ «جعل» في الزخرف ما قبله وما بعده من ذكر الجعل، والله أعلم."
-      }
-    ]
-  },
-  {
-    "id": "milak-taha-two-messengers",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 176, item 303; Shamela 3580 page 114"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 338-340, item 4; Shamela 1419 page 332-334"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "20:47",
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ],
-          [
-            4,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "milak"
-        ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 176, item 303: The author explicitly contrasts the dual and singular forms of messenger.\n\n[milak] Shamela 1419 pages 332-334 (vol. 2, pp. 338-340): the author contrasts the pronominal fatiyahu with fatiya Firawn, the dual rasula with singular rasul, and rabbika with rabb al-alamin."
-      },
-      {
-        "ayah": "26:16",
-        "ranges": [
-          [
-            1,
-            7
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "milak"
-        ],
-        "diff": [
-          [
-            1,
-            2
-          ],
-          [
-            5,
-            7
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "milak"
-        ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 176, item 303: The author explicitly contrasts the dual and singular forms of messenger.\n\n[milak] Shamela 1419 pages 332-334 (vol. 2, pp. 338-340): the author contrasts the pronominal fatiyahu with fatiya Firawn, the dual rasula with singular rasul, and rabbika with rabb al-alamin."
-      },
-      {
-        "ayah": "26:17",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ]
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "20:47",
-          "26:16"
-        ],
-        "quote": "لِأَن الرَّسُول مصدر يُسمى بِهِ فَحَيْثُ وَحده حمله على الْمصدر وَحَيْثُ ثنى حمل على الِاسْم",
-        "source_id": "burhan",
-        "summary": "حمل المفرد على المصدر والمثنى على الاسم."
-      },
-      {
-        "ayahs": [
-          "20:47",
-          "26:16"
-        ],
-        "quote": "وَيجوز أَن يُقَال حَيْثُ وحد حمل على الرسَالَة لِأَنَّهُمَا رسلًا لشَيْء وَاحِد وَحَيْثُ ثنى حمل على الشخصين",
-        "source_id": "burhan",
-        "summary": "يجوز أن يكون الإفراد لوحدة الرسالة والتثنية لتعدد المرسلين."
-      },
-      {
-        "ayahs": [
-          "20:47"
-        ],
-        "quote": "فإن ورود اسم فرعون مضمراً في قوله: (فأتياه) إنما ذلك لتقدم ذكره في قوله: (اذْهَبَا إِلَى فِرْعَوْنَ إِنَّهُ طَغَى فَقُولَا لَهُ قَوْلًا لَيِّنًا لَعَلَّهُ يَتَذَكَّرُ)",
-        "source_id": "milak",
-        "summary": "أُضمر فرعون في طه لقرب ذكره."
-      },
-      {
-        "ayahs": [
-          "20:47"
-        ],
-        "quote": "فوارد على اللغة الشهيرة",
-        "source_id": "milak",
-        "summary": "جاء تثنية «رسولا» في طه على اللغة المشهورة."
-      },
-      {
-        "ayahs": [
-          "20:47",
-          "26:16"
-        ],
-        "quote": "(إِنَّا رَسُولَا رَبِّكَ)، فأشعرت هذه الإضافة بالتلطف الرباني، ولما لم تكن سورة الشعراء مبنية على ما ذكر، وإنما تضمنت تعنيف فرعون وملئه وإغراقهم وأخذ المكذبين للرسل بتكذيبهم، وهذا في طرف من التلطف، ورد فيها: (فَقُولَا إِنَّا رَسُولُ رَبِّ الْعَالَمِينَ)",
-        "source_id": "milak",
-        "summary": "أشعرت إضافة الرب إلى ضمير المخاطب بالتلطف في طه، وسياق الشعراء تعنيف فرعون وملئه."
-      },
-      {
-        "ayahs": [
-          "20:47",
-          "26:16"
-        ],
-        "quote": "والجواب عن الأول: ما تقدم من أن الإخبار عن ذلك كله في كتابنا معتمد فيه المعنى",
-        "source_id": "milak",
-        "summary": "اختلف اللفظ لأن الحكاية بالمعنى."
-      },
-      {
-        "ayahs": [
-          "26:16"
-        ],
-        "quote": "أما آية الشعراء فقد اجتمع فيها أمران: أحداهما الفصل بين مضمر الاسم وظاهره، مع إتيان الظاهر مضافاً إليه فضلة إلى ما ذكر إليه من الفصل ببضع وعشرين كلمة، والثاني أن أمر موسى، عليه السلام، أولاً إنما ورد بإتيان قوم فرعون",
-        "source_id": "milak",
-        "summary": "بَعُد ذكر فرعون في الشعراء، وكان الأمر الأول بإتيان قومه، فاقتضى قصدُ متبوعهم التصريحَ باسمه."
-      },
-      {
-        "ayahs": [
-          "26:16"
-        ],
-        "quote": "فعلى لغة من يقول رسول للواحد والاثنين والجمع والمذكر والمؤنث",
-        "source_id": "milak",
-        "summary": "جاء الإفراد في الشعراء على لغة تستعمل «رسول» للواحد والاثنين والجمع والمذكر والمؤنث."
-      },
-      {
-        "ayahs": [
-          "26:16"
-        ],
-        "quote": "ليحصل منه أنه مالك الكل وأنهم تحت قهره تعالى وفي قبضته، وعدل عن الإضافة إلى ضمير الخطاب إذ لم يقصد هنا ما تقدم من التلطف",
-        "source_id": "milak",
-        "summary": "أفادت إضافة الرب إلى العالمين عموم ملكه وقهره."
       }
     ]
   },
@@ -1507,6 +1363,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 121, 20:130, 50:39; Shamela 10901 page 107"
+      },
+      {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
@@ -1523,6 +1385,12 @@
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
         "locator": "vol. 2, pp. 343-344, item 8; Shamela 1419 page 337-338"
+      },
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 28, ١٠-ب, Shamela 935 page 27"
       }
     ],
     "members": [
@@ -1535,9 +1403,11 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
-          "milak"
+          "milak",
+          "tawjih-buhairi"
         ],
         "diff": [
           [
@@ -1551,9 +1421,10 @@
         ],
         "diff_source_ids": [
           "durra",
-          "milak"
+          "milak",
+          "tawjih-buhairi"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1202 (Shamela 1340 page 1187): the author contrasts ghurubiha with al-ghurub.\n\n[milak] Shamela 1419 pages 337-338 (vol. 2, pp. 343-344): the author contrasts ghurubiha with al-ghurub, then explicitly contrasts the command to glorify God with the command to remember David following the command to be patient."
+        "diff_evidence": "[durra] Vol. 1, p. 1202 (Shamela 1340 page 1187): the author contrasts ghurubiha with al-ghurub.\n\n[milak] Shamela 1419 pages 337-338 (vol. 2, pp. 343-344): the author contrasts ghurubiha with al-ghurub, then explicitly contrasts the command to glorify God with the command to remember David following the command to be patient.\n\n[tawjih-buhairi] ص 28، ١٠-ب، موضع الفرق غروبها"
       },
       {
         "ayah": "38:17",
@@ -1586,9 +1457,11 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
-          "milak"
+          "milak",
+          "tawjih-buhairi"
         ],
         "diff": [
           [
@@ -1602,9 +1475,10 @@
         ],
         "diff_source_ids": [
           "durra",
-          "milak"
+          "milak",
+          "tawjih-buhairi"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1202 (Shamela 1340 page 1187): the author contrasts ghurubiha with al-ghurub.\n\n[milak] Shamela 1419 pages 337-338 (vol. 2, pp. 343-344): the author contrasts ghurubiha with al-ghurub, then explicitly contrasts the command to glorify God with the command to remember David following the command to be patient."
+        "diff_evidence": "[durra] Vol. 1, p. 1202 (Shamela 1340 page 1187): the author contrasts ghurubiha with al-ghurub.\n\n[milak] Shamela 1419 pages 337-338 (vol. 2, pp. 343-344): the author contrasts ghurubiha with al-ghurub, then explicitly contrasts the command to glorify God with the command to remember David following the command to be patient.\n\n[tawjih-buhairi] ص 28، ١٠-ب، موضع الفرق الغروب"
       },
       {
         "ayah": "52:48",
@@ -1676,6 +1550,984 @@
         "quote": "وعن الصلاة عبر بالتسبيح في قول أكثر المفسرين، وإن أريد بالتسبيح معنى التنزيه بالذكر المعروف فذلك أيضاً بين والمعنى متعارف، ويكون مأموراً بالصبر والذكر والتنزيه، فالالتحام بين",
         "source_id": "milak",
         "summary": "أكثر المفسرين على أن التسبيح صلاة يستعان بها مع الصبر، وإن أريد التنزيه اجتمع الأمر بالصبر والذكر."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 121, 20:53, 43:10; Shamela 10901 page 107"
+      },
+      {
+        "id": "ayat-abbad-ff71156c8c9a",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 55, القسم الثاني (20:53), Shamela 10901 page 48"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 175, item 298; Shamela 3580 page 113"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 365، سورة طه، المسألة 12 (Shamela 9086 page 363)"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 340-341, item 5; Shamela 1419 page 334-335"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:53",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-ff71156c8c9a",
+          "burhan",
+          "fath-al-rahman",
+          "milak"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad-ff71156c8c9a",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[ayat-abbad-ff71156c8c9a] ص 55، السلوك والجعل.\n\n[burhan] Al-Karmani, p. 175, item 298: The author contrasts the verbs for providing paths.\n\n[fath-al-rahman] ص 365، سلك في طه وجعل في الزخرف."
+      },
+      {
+        "ayah": "43:10",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-ff71156c8c9a",
+          "burhan",
+          "fath-al-rahman",
+          "milak"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad-ff71156c8c9a",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[ayat-abbad-ff71156c8c9a] ص 55، السلوك والجعل.\n\n[burhan] Al-Karmani, p. 175, item 298: The author contrasts the verbs for providing paths.\n\n[fath-al-rahman] ص 365، سلك في طه وجعل في الزخرف."
+      }
+    ],
+    "id": "ayat-abbad-147436fca6c853f75b6c2010a61338e6",
+    "explanations": [
+      {
+        "ayahs": [
+          "20:53",
+          "43:10"
+        ],
+        "quote": "لِأَن لفظ السلوك مَعَ السَّبِيل أَكثر اسْتِعْمَالا بِهِ فَخص بِهِ طه وَخص الزخرف بِجعْل ازدواجا للْكَلَام وموافقة لما قبلهَا وَمَا بعْدهَا",
+        "source_id": "burhan",
+        "summary": "كثر استعمال السلوك مع السبيل فخص بطه، وجاء الجعل في الزخرف لموافقة السياق وازدواج الكلام."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "20:53",
+          "43:10"
+        ],
+        "quote": "لأن لفظ السُّلوك مع السُّبُل أكثرُ استعمالًا من \" جَعَل \" فخص به \" طه \" لتقدمها، وب \" جَعَل \" الزخرف، ليوافق التعبيرُ به قبله مرَّة، وبعده مراراً.",
+        "summary": "كثر استعمال السلوك مع السبل فخصت به طه لتقدمها، ووافق جعل في الزخرف ما قبله وما بعده."
+      },
+      {
+        "ayahs": [
+          "20:53",
+          "43:10"
+        ],
+        "quote": "ولا إشكال في أن هذا من التلطف والرفق في الدعاء - ناسب ذلك العبارة بسلك عما أنهج تعالى من السبل ولاطرق لمرافق العباد ومصالحهم، وهي منبئة عما تعطيه جعل في الآية الأخرى مع زيادة الوضوح وكمال التهيئة، فهي أنسب لما قصد في هذه السورة، تقول: منهج سالك أي واضح، ولو قلت مجعول لم يعط هذا المعنى من الوضوح.",
+        "source_id": "milak",
+        "summary": "زاد «سلك» معنى وضوح السبيل وكمال تهيئته فناسب الرفق في الدعاء في طه."
+      },
+      {
+        "ayahs": [
+          "43:10"
+        ],
+        "quote": "فتدبر ذلك يلح لك الفرق، فناسب هذا ما ينبئ عن الخلق والاختراع من غير زيادة، فعبر هنا بجعل.",
+        "source_id": "milak",
+        "summary": "ناسب مقام التوبيخ في الزخرف الاقتصار على معنى الخلق."
+      },
+      {
+        "ayahs": [
+          "43:10"
+        ],
+        "quote": "فناسب هذا ذكر الجعل، ولم يناسب هنا هذه المناسبة لفظ سلك، فجاء كل على ما يجب ويناسب، والله أعلم.",
+        "source_id": "milak",
+        "summary": "وافق لفظ «جعل» في الزخرف ما قبله وما بعده من ذكر الجعل، والله أعلم."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 55, القسم الثاني (20:40), Shamela 10901 page 48"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:40",
+        "ranges": [
+          [
+            5,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            8,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 55، من وأهل البيت وصيغة الكفالة."
+      },
+      {
+        "ayah": "28:12",
+        "ranges": [
+          [
+            7,
+            12
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            10,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 55، من وأهل البيت وصيغة الكفالة."
+      }
+    ],
+    "id": "ayat-abbad-30e0e337142f0be58a350580340aa2ec"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 75, القسم الثالث (20:47), Shamela 10901 page 66"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 176, item 303; Shamela 3580 page 114"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 407-408، مسألة 2، Shamela 9086 page 405-406"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 338-340, item 4; Shamela 1419 page 332-334"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:47",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "milak"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 75، عدد الرسول وصيغة الأمر بالإرسال.\n\n[burhan] Al-Karmani, p. 176, item 303: The author explicitly contrasts the dual and singular forms of messenger.\n\n[fath-al-rahman] ص 407-408، قابل إفراد رسول في الشعراء بتثنيته في طه.\n\n[milak] Shamela 1419 pages 332-334 (vol. 2, pp. 338-340): the author contrasts the pronominal fatiyahu with fatiya Firawn, the dual rasula with singular rasul, and rabbika with rabb al-alamin."
+      },
+      {
+        "ayah": "26:16",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "milak"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 75، عدد الرسول وصيغة الأمر بالإرسال.\n\n[burhan] Al-Karmani, p. 176, item 303: The author explicitly contrasts the dual and singular forms of messenger.\n\n[fath-al-rahman] ص 407-408، قابل إفراد رسول في الشعراء بتثنيته في طه.\n\n[milak] Shamela 1419 pages 332-334 (vol. 2, pp. 338-340): the author contrasts the pronominal fatiyahu with fatiya Firawn, the dual rasula with singular rasul, and rabbika with rabb al-alamin."
+      },
+      {
+        "ayah": "26:17",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 75، عدد الرسول وصيغة الأمر بالإرسال."
+      }
+    ],
+    "id": "ayat-abbad-a5d7cb69ac748eb40445c7ff706fbd4c",
+    "explanations": [
+      {
+        "ayahs": [
+          "20:47",
+          "26:16"
+        ],
+        "quote": "لِأَن الرَّسُول مصدر يُسمى بِهِ فَحَيْثُ وَحده حمله على الْمصدر وَحَيْثُ ثنى حمل على الِاسْم",
+        "source_id": "burhan",
+        "summary": "حمل المفرد على المصدر والمثنى على الاسم."
+      },
+      {
+        "ayahs": [
+          "20:47",
+          "26:16"
+        ],
+        "quote": "وَيجوز أَن يُقَال حَيْثُ وحد حمل على الرسَالَة لِأَنَّهُمَا رسلًا لشَيْء وَاحِد وَحَيْثُ ثنى حمل على الشخصين",
+        "source_id": "burhan",
+        "summary": "يجوز أن يكون الإفراد لوحدة الرسالة والتثنية لتعدد المرسلين."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "20:47",
+          "26:16"
+        ],
+        "quote": "الرسول بمعنى الرسالة، وهي مصدر يُطلق على المتعدد وغيره. أو تقديره: كلُّ واحدٍ منَّا رسولُ ربِّ العالمين. أو أفرده نظراً إلى موسى لأنه الأصلُ، وهارونُ تَبَعٌ له.",
+        "summary": "قد يراد بالرسول الرسالة، وهي مصدر يصدق على الواحد والمتعدد، أو كل واحد منهما رسول، أو روعي أن موسى هو الأصل وهارون تابع له."
+      },
+      {
+        "ayahs": [
+          "20:47"
+        ],
+        "quote": "فإن ورود اسم فرعون مضمراً في قوله: (فأتياه) إنما ذلك لتقدم ذكره في قوله: (اذْهَبَا إِلَى فِرْعَوْنَ إِنَّهُ طَغَى فَقُولَا لَهُ قَوْلًا لَيِّنًا لَعَلَّهُ يَتَذَكَّرُ)",
+        "source_id": "milak",
+        "summary": "أُضمر فرعون في طه لقرب ذكره."
+      },
+      {
+        "ayahs": [
+          "20:47"
+        ],
+        "quote": "فوارد على اللغة الشهيرة",
+        "source_id": "milak",
+        "summary": "جاء تثنية «رسولا» في طه على اللغة المشهورة."
+      },
+      {
+        "ayahs": [
+          "20:47",
+          "26:16"
+        ],
+        "quote": "(إِنَّا رَسُولَا رَبِّكَ)، فأشعرت هذه الإضافة بالتلطف الرباني، ولما لم تكن سورة الشعراء مبنية على ما ذكر، وإنما تضمنت تعنيف فرعون وملئه وإغراقهم وأخذ المكذبين للرسل بتكذيبهم، وهذا في طرف من التلطف، ورد فيها: (فَقُولَا إِنَّا رَسُولُ رَبِّ الْعَالَمِينَ)",
+        "source_id": "milak",
+        "summary": "أشعرت إضافة الرب إلى ضمير المخاطب بالتلطف في طه، وسياق الشعراء تعنيف فرعون وملئه."
+      },
+      {
+        "ayahs": [
+          "20:47",
+          "26:16"
+        ],
+        "quote": "والجواب عن الأول: ما تقدم من أن الإخبار عن ذلك كله في كتابنا معتمد فيه المعنى",
+        "source_id": "milak",
+        "summary": "اختلف اللفظ لأن الحكاية بالمعنى."
+      },
+      {
+        "ayahs": [
+          "26:16"
+        ],
+        "quote": "أما آية الشعراء فقد اجتمع فيها أمران: أحداهما الفصل بين مضمر الاسم وظاهره، مع إتيان الظاهر مضافاً إليه فضلة إلى ما ذكر إليه من الفصل ببضع وعشرين كلمة، والثاني أن أمر موسى، عليه السلام، أولاً إنما ورد بإتيان قوم فرعون",
+        "source_id": "milak",
+        "summary": "بَعُد ذكر فرعون في الشعراء، وكان الأمر الأول بإتيان قومه، فاقتضى قصدُ متبوعهم التصريحَ باسمه."
+      },
+      {
+        "ayahs": [
+          "26:16"
+        ],
+        "quote": "فعلى لغة من يقول رسول للواحد والاثنين والجمع والمذكر والمؤنث",
+        "source_id": "milak",
+        "summary": "جاء الإفراد في الشعراء على لغة تستعمل «رسول» للواحد والاثنين والجمع والمذكر والمؤنث."
+      },
+      {
+        "ayahs": [
+          "26:16"
+        ],
+        "quote": "ليحصل منه أنه مالك الكل وأنهم تحت قهره تعالى وفي قبضته، وعدل عن الإضافة إلى ضمير الخطاب إذ لم يقصد هنا ما تقدم من التلطف",
+        "source_id": "milak",
+        "summary": "أفادت إضافة الرب إلى العالمين عموم ملكه وقهره."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 28, القسم الأول، 20:40، 28:13 (Shamela 10901 page 24)"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 174, item 297; Shamela 3580 page 112"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 364–365، سورة طه، المسألة 11 (Shamela 9086 page 362-363)"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "p. 104, نظم 158-159, Shamela 9831 page 41"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:40",
+        "ranges": [
+          [
+            10,
+            17
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 28، موضع الاختلاف في المقارنة في 20:40 هو فرجعناك.\n\n[burhan] Al-Karmani, p. 174, item 297: The author contrasts the two verbs for returning Moses to his mother.\n\n[fath-al-rahman] ص 364–365، قابل الرجع بالرد.\n\n[hidayat-al-murtab] ص 104، نظم 158-159، الرد في القصص والرجع في طه"
+      },
+      {
+        "ayah": "28:13",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 28، موضع الاختلاف في المقارنة في 28:13 هو فرددناه.\n\n[burhan] Al-Karmani, p. 174, item 297: The author contrasts the two verbs for returning Moses to his mother.\n\n[fath-al-rahman] ص 364–365، قابل الرجع بالرد.\n\n[hidayat-al-murtab] ص 104، نظم 158-159، الرد في القصص والرجع في طه"
+      }
+    ],
+    "id": "ayat-abbad-a5e27430296dc9f5f706d62ca2db5136",
+    "explanations": [
+      {
+        "ayahs": [
+          "20:40",
+          "28:13"
+        ],
+        "quote": "لِأَن الرجع إِلَى الشَّيْء وَالرَّدّ إِلَيْهِ بِمَعْنى وَالرَّدّ على الشَّيْء يَقْتَضِي كَرَاهَة الْمَرْدُود وَلَفظ الرجع ألطف فَخص بطه وَخص الْقَصَص بقوله {فرددناه} تَصْدِيقًا لقَوْله {إِنَّا رادوه إِلَيْك}",
+        "source_id": "burhan",
+        "summary": "لفظ الرجع ألطف فخص بطه، وجاء الرد في القصص تصديقا للوعد برده إلى أمه."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "20:40",
+          "28:13"
+        ],
+        "quote": "لأنهما وإن اتَّحدا معنى، لكنْ خُصَّ الرجعُ بما هنا، ليقاوم ثِقَل الرجع، خفَّةَ فتح الكاف، والردُّ بالقصص لتقاومَ خِفَّةُ الردِّ ثِقَلَ ضَمَّةِ الهاء، وليَوافقَ قوله \" إنَّا رَادُّوهُ إِلَيْكِ \".",
+        "summary": "مع اتحاد المعنى وازن ثقل الرجع بفتحة الكاف وخفة الرد بضمة الهاء، ووافق الرد في القصص «إنا رادوه إليك»."
+      }
+    ]
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 54, القسم الثاني (20:22), Shamela 10901 page 47"
+      },
+      {
+        "id": "ayat-abbad-59301a88d423",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 30, القسم الأول، 27:12، 28:32 (Shamela 10901 page 26)"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 192, items 358, 359; Shamela 3580 page 130"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 420، مسألة 7، Shamela 9086 page 418"
+      },
+      {
+        "id": "fath-al-rahman-2671e5f87d3c",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 362–363، المسألة 7 (Shamela 9086 page 360-361)"
+      },
+      {
+        "id": "fath-al-rahman-926a8f0fd576",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 420-421، مسألة 8، Shamela 9086 page 418-419"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:22",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman-2671e5f87d3c"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman-2671e5f87d3c"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 54، الجناح والجيب.\n\n[fath-al-rahman-2671e5f87d3c] فتح الرحمن، ص 362–363، جعل الجناح مضموما إليه في طه ومضموما في القصص."
+      },
+      {
+        "ayah": "27:12",
+        "ranges": [
+          [
+            1,
+            19
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-59301a88d423",
+          "burhan",
+          "fath-al-rahman",
+          "fath-al-rahman-926a8f0fd576"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-59301a88d423",
+          "burhan",
+          "fath-al-rahman",
+          "fath-al-rahman-926a8f0fd576"
+        ],
+        "diff_evidence": "[ayat-abbad-59301a88d423] ص 30، موضع الاختلاف في المقارنة في 27:12 هو وقومه.\n\n[ayat-abbad] ص 54، الجناح والجيب.\n\n[burhan] Al-Karmani, p. 192, item 358: The author contrasts the verbs commanding Moses to put his hand into his garment. Al-Karmani, p. 192, item 359: The author contrasts Pharaoh and his people with Pharaoh and his chiefs.\n\n[fath-al-rahman-926a8f0fd576] ص 420-421، قابل قومه في النمل بملئه في القصص.\n\n[fath-al-rahman] ص 420، قابل فعل الإدخال في النمل بالسلوك في القصص."
+      },
+      {
+        "ayah": "28:32",
+        "ranges": [
+          [
+            1,
+            12
+          ],
+          [
+            15,
+            25
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-59301a88d423",
+          "burhan",
+          "fath-al-rahman",
+          "fath-al-rahman-2671e5f87d3c",
+          "fath-al-rahman-926a8f0fd576"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-59301a88d423",
+          "burhan",
+          "fath-al-rahman",
+          "fath-al-rahman-2671e5f87d3c",
+          "fath-al-rahman-926a8f0fd576"
+        ],
+        "diff_evidence": "[ayat-abbad-59301a88d423] ص 30، موضع الاختلاف في المقارنة في 28:32 هو وملئه.\n\n[ayat-abbad] ص 54، الجناح والجيب.\n\n[burhan] Al-Karmani, p. 192, item 358: The author contrasts the verbs commanding Moses to put his hand into his garment. Al-Karmani, p. 192, item 359: The author contrasts Pharaoh and his people with Pharaoh and his chiefs.\n\n[fath-al-rahman-2671e5f87d3c] فتح الرحمن، ص 362–363، جعل الجناح مضموما إليه في طه ومضموما في القصص.\n\n[fath-al-rahman-926a8f0fd576] ص 420-421، قابل قومه في النمل بملئه في القصص.\n\n[fath-al-rahman] ص 420، قابل فعل الإدخال في النمل بالسلوك في القصص."
+      }
+    ],
+    "id": "ayat-abbad-b994bdaf1698eed2e403aa85664bd00c",
+    "explanations": [
+      {
+        "ayahs": [
+          "27:12",
+          "28:32"
+        ],
+        "quote": "خصت هَذِه السُّورَة بأدخل لِأَنَّهُ أبلغ من قَوْله {اسلك} لِأَن {اسلك} يَأْتِي لَازِما ومتعديا {وَأدْخل} مُتَعَدٍّ لَا غير وَلِأَن فِي هَذِه السُّورَة {فِي تسع آيَات} أَي مَعَ تسع آيَات مُرْسلا إِلَى فِرْعَوْن وخصت الْقَصَص بقوله {اسلك} مُوَافقَة لقَوْله {اضمم} ثمَّ قَالَ {فذانك برهانان من رَبك} فَكَانَ دون الأول فَخص بالأدنى وَالْأَقْرَب من اللَّفْظَيْنِ",
+        "source_id": "burhan",
+        "summary": "«أدخل» أبلغ للزومه التعدي وناسب الآيات التسع، ووافق «اسلك» لفظ «اضمم» وذكر البرهانين."
+      },
+      {
+        "ayahs": [
+          "27:12",
+          "28:32"
+        ],
+        "quote": "لِأَن الْمَلأ أَشْرَاف الْقَوْم وَكَانُوا فِي هَذِه السُّورَة موصوفين بِمَا وَصفهم الله بِهِ من قَوْله {فَلَمَّا جَاءَتْهُم آيَاتنَا مبصرة قَالُوا هَذَا سحر مُبين} {وجحدوا بهَا} الْآيَة فَلم يسمهم مَلأ بل سماهم قوما وَفِي الْقَصَص لم يَكُونُوا موصوفين بِتِلْكَ الصِّفَات فسماهم مَلأ",
+        "source_id": "burhan",
+        "summary": "الملأ أشراف القوم، فعدل عن تسميتهم بذلك في النمل لوصفهم بالجحود، وسماهم ملأ في القصص."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "27:12",
+          "28:32"
+        ],
+        "quote": "لأن الِإدخال أبلغُ من السلوك، لأن ماضيه أكثر حروفاً من ماضي السلوك، فناسبَ \" أَدْخِل \" كثرة الآيات، في قوله \" تخرجْ بيضاءَ من غيرِ سوءٍ في تسعِ آياتٍ \" أي معها مرسلاً إلى فرعون، وناسب أسلك قلَّتها، وهي سلوك اليد، وضمُّ الجناح، المعبَّر عنهما بقوله (فَذَانِكِ بُرْهَانَانِ مِنْ رَبِّكَ إِلى فِرْعَوْنَ ومَلئِهِ) .",
+        "summary": "الإدخال أبلغ لكثرة حروف ماضيه فناسب كثرة الآيات، وناسب السلوك قلة البرهانين."
+      },
+      {
+        "source_id": "fath-al-rahman-2671e5f87d3c",
+        "quote": "جعل هنا الجناح مضموماً إليه، وفي القصص مضموماً في قوله: (واضمُمْ إليك جناحَك) لأن المراد به هنا، ما بين العضد إلى الِإبط من اليد اليُسرى، وبه ثَمَّ ذلك من اليد اليمنى، فلا تنافي.",
+        "summary": "الجناح في طه ما بين العضد والإبط من اليد اليسرى، وفي القصص من اليمنى، فلا تنافي.",
+        "ayahs": [
+          "20:22",
+          "28:32"
+        ]
+      },
+      {
+        "source_id": "fath-al-rahman-926a8f0fd576",
+        "ayahs": [
+          "27:12",
+          "28:32"
+        ],
+        "quote": "لأن الملأَ أشرافُ القوم، ولم يوصفوا ثَمَّ بما وُصِف به القومُ هنا من قوله \" فلما جاءتْهُمْ آياتُنَا مُبْصِرَةً قَالُوا هَذَا سِحْرٌ مُبِينٌ وَجَحَدُوا بها. . \" الآية فناسبَ ذكرُ القوم هنا، وذكر الملأَ ثَمَّ.",
+        "summary": "الملأ أشراف القوم، ولم يوصفوا في القصص بما وُصف به القوم في النمل من الجحود."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 597، النازعات ٢؛ Shamela 9086 page 595"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:56",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن، ج 1، ص 597، سأل عن الآية الكبرى في مقابل الآيات كلها."
+      },
+      {
+        "ayah": "79:20",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن، ج 1، ص 597، سأل عن الآية الكبرى في مقابل الآيات كلها."
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "20:56",
+          "79:20"
+        ],
+        "quote": "قلتُ: الِإخبارُ هنا عمَّا أراه له أوَّلَ ملاقاته إيَّاه، وهو العصى، واليد، وأطلق عليهما \" الآية الكبرى \" لاتحاد معناهما، أو أراد بالكبرى: العصى وحدها، لأنها كانت مقدَّمة على الأخرى.",
+        "summary": "المقصود ما أراه في أول لقاء، فجمع العصا واليد لاتحاد معناهما، أو أراد العصا وحدها لتقدمها."
+      }
+    ],
+    "id": "fath-al-rahman-1eed3344915ad4296d931c15954f97ad"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 4, p. 102, 20:15, 40:59; Shamela 10901 page 91"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 360–361، المسألة 3 (Shamela 9086 page 358-359)"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:15",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "22:7",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "40:59",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن، ص 360–361، خص غافر بلام التأكيد في لآتية."
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "quote": "لأنها إنما تُزاد لتأكيد الخبر، وتأكيدُه إنما يُحتاجُ إليه، إذا كان المخبَرُ بهِ شاكّاً في الخبر، والمخاطبون في \" غافر \" هم الكفَّار، فأكَّد فيها باللّاَم بخلاف تَيْنكَ.",
+        "summary": "أُكّد الخبر باللام في غافر لأن المخاطبين كفار، والتأكيد لمن يشك في الخبر.",
+        "ayahs": [
+          "20:15",
+          "22:7",
+          "40:59"
+        ]
+      }
+    ],
+    "id": "fath-al-rahman-b3bb2dfa998c40c9831e7be98af9c27c"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 407-408، مسألة 2، Shamela 9086 page 405-406"
+      },
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 168-169, نوع 7 (اختلاف إضافة الرب) — Shamela 935 page 167-168"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "20:47",
+        "ranges": [
+          [
+            1,
+            5
+          ],
+          [
+            12,
+            16
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman",
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ],
+          [
+            16,
+            16
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman",
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "[fath-al-rahman] ص 407-408، قابل إفراد رسول في الشعراء بتثنيته في طه.\n\n[tawjih-buhairi] Shamela 935 page 167 — اختلاف إضافة الرب"
+      },
+      {
+        "ayah": "20:49",
+        "ranges": [
+          [
+            2,
+            4
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "Shamela 935 page 167 — اختلاف إضافة الرب"
+      },
+      {
+        "ayah": "26:16",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman",
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            5,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman",
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "[fath-al-rahman] ص 407-408، قابل إفراد رسول في الشعراء بتثنيته في طه.\n\n[tawjih-buhairi] Shamela 935 page 168 — إضافة الرب إلى العالمين"
+      }
+    ],
+    "id": "tawjih-buhairi-d2caa64efeb7c4099c224d70c5669561",
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "20:47",
+          "26:16"
+        ],
+        "quote": "الرسول بمعنى الرسالة، وهي مصدر يُطلق على المتعدد وغيره. أو تقديره: كلُّ واحدٍ منَّا رسولُ ربِّ العالمين. أو أفرده نظراً إلى موسى لأنه الأصلُ، وهارونُ تَبَعٌ له.",
+        "summary": "قد يراد بالرسول الرسالة، وهي مصدر يصدق على الواحد والمتعدد، أو كل واحد منهما رسول، أو روعي أن موسى هو الأصل وهارون تابع له."
       }
     ]
   }

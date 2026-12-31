@@ -11,6 +11,12 @@
         "locator": "vol. 1, pp. 1247-1248; Shamela 1340 page 1232-1233"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 549، الواقعة 4؛ Shamela 9086 page 547"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1، ص 348، مسألة ٤٢٥، المقارنة بين مطالع الاستفهامات؛ Shamela 1403 page 267؛ تتمة ص 349؛ Shamela 1403 page 268",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -34,9 +40,20 @@
         ],
         "source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن ص 549، رتّب أسئلة أفرأيتم بحسب خلق الإنسان والحرث والماء والنار."
       },
       {
         "ayah": "56:59",
@@ -61,9 +78,20 @@
         ],
         "source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن ص 549، رتّب أسئلة أفرأيتم بحسب خلق الإنسان والحرث والماء والنار."
       },
       {
         "ayah": "56:64",
@@ -88,9 +116,20 @@
         ],
         "source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن ص 549، رتّب أسئلة أفرأيتم بحسب خلق الإنسان والحرث والماء والنار."
       },
       {
         "ayah": "56:69",
@@ -115,9 +154,20 @@
         ],
         "source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن ص 549، رتّب أسئلة أفرأيتم بحسب خلق الإنسان والحرث والماء والنار."
       },
       {
         "ayah": "56:72",
@@ -149,6 +199,17 @@
         "quote": "الأول هو خلقُ الإنسان من نطفة؟ والنعمةُ في ذلك قبل النعمة في الثلائة الأخر التي بعده فوجب تقديمه، ثم بعده ما به قوام الإنسان من فائدة الحرث، وهى الطعام الذي لا يستغني عنه جسد الحىّ، وهو ذلك الحبّ الذي يختبز فيحتاج بعد حصوله إلا حصول ما يعجن به، وهو الماء، ثم إلى النار التي تعدّه خبزا فالترتيب على حسب الحاجة",
         "source_id": "durra",
         "summary": "تقدّم خلق الإنسان، ثم الحرث لقوامه بالطعام، ثم الماء لعجن الحبّ، ثم النار لخبزه، على ترتيب الحاجة."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "56:58",
+          "56:63",
+          "56:68",
+          "56:71"
+        ],
+        "quote": "بدأ بذكر خلق الِإنسانِ، ثم بما لا غنى له عنه، وهو الحبُّ الذي منه قوته، ثم بالماء الذي به سوغُه وعجنُه، ثم بالنَّارِ الذي بها نضجُه وصلاحُه",
+        "summary": "بدأ بخلق الإنسان ثم رتّب حاجاته من الحب إلى ماء العجن والإساغة ثم نار الإنضاج."
       },
       {
         "ayahs": [
@@ -294,6 +355,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 231-232, item 501; Shamela 3580 page 169-170"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 547-548، الواقعة 1؛ Shamela 9086 page 545-546"
       }
     ],
     "members": [
@@ -306,7 +373,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -317,7 +385,7 @@
         "diff_source_ids": [
           "burhan"
         ],
-        "diff_evidence": "P. 231-232 (Shamela 3580 page 169-170): The author explicitly identifies the omitted interrogative ma in the third description; only its present occurrences receive cells."
+        "diff_evidence": "[burhan] P. 231-232 (Shamela 3580 page 169-170): The author explicitly identifies the omitted interrogative ma in the third description; only its present occurrences receive cells."
       },
       {
         "ayah": "56:9",
@@ -328,7 +396,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -339,7 +408,7 @@
         "diff_source_ids": [
           "burhan"
         ],
-        "diff_evidence": "P. 231-232 (Shamela 3580 page 169-170): The author explicitly identifies the omitted interrogative ma in the third description; only its present occurrences receive cells."
+        "diff_evidence": "[burhan] P. 231-232 (Shamela 3580 page 169-170): The author explicitly identifies the omitted interrogative ma in the third description; only its present occurrences receive cells."
       },
       {
         "ayah": "56:10",
@@ -350,7 +419,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       }
     ],
@@ -375,6 +445,16 @@
         "quote": "وَقيل تَقْدِيره أَزْوَاجًا أَزْوَاجًا ثَلَاثَة فأصحاب الميمنة وَأَصْحَاب المشئمة وَالسَّابِقُونَ ثمَّ ذكر عقيب كل وَاحِد مِنْهُم تَعْظِيمًا وتهويلا فَقَالَ {مَا أَصْحَاب الميمنة} {مَا أَصْحَاب المشأمة} {وَالسَّابِقُونَ} أَي هم السَّابِقُونَ",
         "source_id": "burhan",
         "summary": "قيل إن التقدير تسمية الأصناف الثلاثة أولا ثم تعقيب كل صنف بما يعظمه ويهوّل شأنه، و«السابقون» الثانية بمعنى «هم السابقون»."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "56:8",
+          "56:9",
+          "56:10"
+        ],
+        "quote": "فائدة التكرار فيه التأكيدُ، في مقابلة التأكيد في (وأصْحَابُ المَيْمَنَةِ مَا أَصْحَابُ المَيْمَنَةِ وَأَصْحَابُ المَشْأمَةِ مَا أصْحَابُ المَشْأمَةِ) كأنه قال: هم المعروفُ حالُهم، المشهورُ وصفهم. أو المعنى: والسابقون إلى طاعة الله، هم السابقون إلى رحمته وكرامته. .",
+        "summary": "تكرار السابقين للتأكيد كما في أصحاب الميمنة والمشأمة، أو لأن السابقين إلى الطاعة يسبقون إلى الرحمة والكرامة."
       }
     ]
   },
@@ -384,10 +464,28 @@
     "status": "verified",
     "sources": [
       {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 80, القسم الثالث (56:65), Shamela 10901 page 71"
+      },
+      {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 232, item 502; Shamela 3580 page 170"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 549، الواقعة 5؛ Shamela 9086 page 547"
+      },
+      {
+        "id": "fath-al-rahman-9bd5462e0643",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 549، الواقعة 4؛ Shamela 9086 page 547"
       },
       {
         "id": "kashf-al-maani",
@@ -413,8 +511,19 @@
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman-9bd5462e0643",
           "kashf-al-maani-af2848ac6a21"
-        ]
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman-9bd5462e0643"
+        ],
+        "diff_evidence": "[fath-al-rahman-9bd5462e0643] فتح الرحمن ص 549، رتّب أسئلة أفرأيتم بحسب خلق الإنسان والحرث والماء والنار."
       },
       {
         "ayah": "56:60",
@@ -438,8 +547,19 @@
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman-9bd5462e0643",
           "kashf-al-maani-af2848ac6a21"
-        ]
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman-9bd5462e0643"
+        ],
+        "diff_evidence": "[fath-al-rahman-9bd5462e0643] فتح الرحمن ص 549، رتّب أسئلة أفرأيتم بحسب خلق الإنسان والحرث والماء والنار."
       },
       {
         "ayah": "56:65",
@@ -450,19 +570,23 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
         "diff": [
           [
-            4,
+            3,
             4
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[kashf-al-maani] يقابل حطاما للزرع بأجاجا للماء (ص 349؛ Shamela 1403 page 268)."
+        "diff_evidence": "[ayat-abbad] ص 80، لام الجواب.\n\n[fath-al-rahman] فتح الرحمن ص 549، أثبت لام جواب لو في «لجعلناه» وحذفها في الماء.\n\n[kashf-al-maani] يقابل حطاما للزرع بأجاجا للماء (ص 349؛ Shamela 1403 page 268)."
       },
       {
         "ayah": "56:68",
@@ -474,8 +598,19 @@
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman-9bd5462e0643",
           "kashf-al-maani-af2848ac6a21"
-        ]
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman-9bd5462e0643"
+        ],
+        "diff_evidence": "[fath-al-rahman-9bd5462e0643] فتح الرحمن ص 549، رتّب أسئلة أفرأيتم بحسب خلق الإنسان والحرث والماء والنار."
       },
       {
         "ayah": "56:70",
@@ -486,7 +621,9 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
         "diff": [
@@ -510,8 +647,19 @@
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman-9bd5462e0643",
           "kashf-al-maani-af2848ac6a21"
-        ]
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman-9bd5462e0643"
+        ],
+        "diff_evidence": "[fath-al-rahman-9bd5462e0643] فتح الرحمن ص 549، رتّب أسئلة أفرأيتم بحسب خلق الإنسان والحرث والماء والنار."
       },
       {
         "ayah": "56:73",
@@ -554,6 +702,26 @@
         "summary": "ذُكر الحب لقوام الإنسان به، ثم الماء لسوغه وعجنه، ثم النار لإنضاجه."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "56:65",
+          "56:70"
+        ],
+        "quote": "ذَكَرَ في جواب \" لو \" في الزرع اللّاَم عملَاَ بالأصل، وحذفها منه في الماء اختصاراً لدلالة الأول عليه، أوأن أصل هذه اللام للتأكيد، وهو أنسبُ بالمطعوم، لأنه مقدَّمٌ وجوداً ورُتبةً على المشروب.",
+        "summary": "أثبت اللام في الزرع على الأصل وحذفها في الماء اختصارًا لدلالة الأول، أو لأن التأكيد أنسب بالمطعوم لتقدّمه وجودًا ورتبةً على المشروب."
+      },
+      {
+        "source_id": "fath-al-rahman-9bd5462e0643",
+        "ayahs": [
+          "56:58",
+          "56:63",
+          "56:68",
+          "56:71"
+        ],
+        "quote": "بدأ بذكر خلق الِإنسانِ، ثم بما لا غنى له عنه، وهو الحبُّ الذي منه قوته، ثم بالماء الذي به سوغُه وعجنُه، ثم بالنَّارِ الذي بها نضجُه وصلاحُه",
+        "summary": "بدأ بخلق الإنسان ثم رتّب حاجاته من الحب إلى ماء العجن والإساغة ثم نار الإنضاج."
+      },
+      {
         "ayahs": [
           "56:65",
           "56:70"
@@ -591,6 +759,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1315-1318; Shamela 1340 page 1300-1303"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 591، الإنسان ٢٢؛ Shamela 9086 page 589"
       },
       {
         "id": "milak",
@@ -645,6 +819,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -655,9 +830,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1315 (Shamela 1340 page 1300): the author contrasts the passive yutafu with the active yatufu.\n\n[milak] Vol. 2, p. 497 (Shamela 1419 page 491): The author contrasts the passive yutafu with active yatufu, then explicitly compares the separate vessel and servant descriptions with their joined description in Waqiah."
+        "diff_evidence": "[durra] Vol. 1, p. 1315 (Shamela 1340 page 1300): the author contrasts the passive yutafu with the active yatufu.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 591، قابل البناء للمفعول بالبناء للفاعل.\n\n[milak] Vol. 2, p. 497 (Shamela 1419 page 491): The author contrasts the passive yutafu with active yatufu, then explicitly compares the separate vessel and servant descriptions with their joined description in Waqiah."
       },
       {
         "ayah": "76:19",
@@ -670,6 +846,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -680,9 +857,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1315 (Shamela 1340 page 1300): the author contrasts the passive yutafu with the active yatufu.\n\n[milak] Vol. 2, p. 497 (Shamela 1419 page 491): The author contrasts the passive yutafu with active yatufu, then explicitly compares the separate vessel and servant descriptions with their joined description in Waqiah."
+        "diff_evidence": "[durra] Vol. 1, p. 1315 (Shamela 1340 page 1300): the author contrasts the passive yutafu with the active yatufu.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 591، قابل البناء للمفعول بالبناء للفاعل.\n\n[milak] Vol. 2, p. 497 (Shamela 1419 page 491): The author contrasts the passive yutafu with active yatufu, then explicitly compares the separate vessel and servant descriptions with their joined description in Waqiah."
       }
     ],
     "explanations": [
@@ -720,6 +898,15 @@
         "summary": "سُمّي الولدان لأن المقصود وصف الطائفين بالآنية، فكان لا بد من ذكرهم لتتعلق الصفة بهم."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "76:15",
+          "76:19"
+        ],
+        "quote": "ذكرَه بالبناءِ للمفعول، وقال بعدُ \" وَيطُوفُ عليهمْ وِلْدانٌ \" بالبناء للفاعل، لأن المقصودَ في الأول: ما يطاف به لا الطائفون، بقرينة قوله \" بآنيةٍ من فضَّةٍ \" والمقصودُ في الثاني: الطائفون، فذكَر في كلٍّ منهما ما يناسُبه.",
+        "summary": "المقصود في الأول ما يطاف به فبني للمفعول، وفي الثاني الطائفون فبني للفاعل."
+      },
+      {
         "ayahs": [
           "56:17",
           "56:18",
@@ -740,5 +927,224 @@
         "summary": "اقتضى تفصيل نعيم أهل الجنة واستيفاؤه ذكر ما يُطاف به أولاً، ثم ذكر الطائفين."
       }
     ]
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 57, القسم الثاني (56:13), Shamela 10901 page 50"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "56:13",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "56:14",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 57، القلة والثلة في الآخرين."
+      },
+      {
+        "ayah": "56:39",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "56:40",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 57، القلة والثلة في الآخرين."
+      }
+    ],
+    "id": "ayat-abbad-0253070cd42a385ab8a0ba1125a300bb"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 192, مسألة 17 (الميمنة واليمين) — Shamela 935 page 191"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "56:8",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "Shamela 935 page 191 — الميمنة واليمين"
+      },
+      {
+        "ayah": "56:27",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "Shamela 935 page 191 — الميمنة واليمين"
+      }
+    ],
+    "id": "tawjih-buhairi-027a7ee1aa63ca12de6cd697d10797c4"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "ص 53، الواقعة، الموضع الثاني (Shamela 935 page 52)"
+      },
+      {
+        "id": "tawjih-buhairi-3e9a663ec38b",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "ص 52، الواقعة، الموضع الأول (Shamela 935 page 51)"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "56:51",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi",
+          "tawjih-buhairi-3e9a663ec38b"
+        ],
+        "diff": [
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi",
+          "tawjih-buhairi-3e9a663ec38b"
+        ],
+        "diff_evidence": "[tawjih-buhairi-3e9a663ec38b] ص 52، عكس ترتيب الضلال والتكذيب.\n\n[tawjih-buhairi] ص 53، تقديم المكذبين في آخر السورة."
+      },
+      {
+        "ayah": "56:92",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi",
+          "tawjih-buhairi-3e9a663ec38b"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi",
+          "tawjih-buhairi-3e9a663ec38b"
+        ],
+        "diff_evidence": "[tawjih-buhairi-3e9a663ec38b] ص 52، عكس ترتيب الضلال والتكذيب.\n\n[tawjih-buhairi] ص 53، تقديم المكذبين في آخر السورة."
+      }
+    ],
+    "id": "tawjih-buhairi-414c20c817552b9d841f89e87bbc6625"
   }
 ]

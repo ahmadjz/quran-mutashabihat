@@ -17,6 +17,12 @@
         "locator": "vol. 1, pp. 1275-1277; Shamela 1340 page 1260-1262"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 566، المنافقون ٤؛ Shamela 9086 page 564"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1، ص 357، مسألة رقمها المشوه «٣٩،»؛ Shamela 1403 page 276؛ تتمة ص 358؛ Shamela 1403 page 277",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -41,6 +47,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -52,9 +59,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1275 (Shamela 1340 page 1260): the author contrasts la yafqahun with la yalamun.\n\n[kashf-al-maani] يقابل لا يفقهون بلا يعلمون (ص 357؛ Shamela 1403 page 276)."
+        "diff_evidence": "[durra] Vol. 1, p. 1275 (Shamela 1340 page 1260): the author contrasts la yafqahun with la yalamun.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 566، يفرّق بين نفي الفقه ونفي العلم.\n\n[kashf-al-maani] يقابل لا يفقهون بلا يعلمون (ص 357؛ Shamela 1403 page 276)."
       },
       {
         "ayah": "63:8",
@@ -67,6 +75,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -78,9 +87,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1275 (Shamela 1340 page 1260): the author contrasts la yafqahun with la yalamun.\n\n[kashf-al-maani] يقابل لا يفقهون بلا يعلمون (ص 357؛ Shamela 1403 page 276)."
+        "diff_evidence": "[durra] Vol. 1, p. 1275 (Shamela 1340 page 1260): the author contrasts la yafqahun with la yalamun.\n\n[fath-al-rahman] فتح الرحمن، ج 1، ص 566، يفرّق بين نفي الفقه ونفي العلم.\n\n[kashf-al-maani] يقابل لا يفقهون بلا يعلمون (ص 357؛ Shamela 1403 page 276)."
       }
     ],
     "explanations": [
@@ -108,6 +118,15 @@
         "quote": "ولا يعلمون أن هذ القدرة التي يفضل بها الإنسان غيره، إنما هي من الله تعالى فهي لله تعالى ولمن يخصه بها من عباده، والمنافقون لا يعلمون أن الذلة لمن يقدرون فيه العزة وأن الله معزّ أولياءه بطاعتهم له، ومذلّ أعداءَه لمخالفتهم أمره",
         "source_id": "durra",
         "summary": "جهلوا أن القوة التي تكون بها العزة من الله يخص بها من يشاء، وأن الذلة لمن ظنوا فيه العزة. وهو يعز أولياءه بطاعتهم ويذل أعداءه بمخالفتهم."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "63:7",
+          "63:8"
+        ],
+        "quote": "ختمه هنا بـ \" لَا يَفْقَهُونَ \" وبعده \" لا يعلمون \"، لأن الأول متصل بقول \" وَلِلَّهِ خَزَائِنُ السَّمَاوَاتِ وَالْأَرْضِ \" وفي معرفتها غموض يحتاج إلى فطنة وفقه فناسب نفي الفقه عنهم، والثاني متصل بقوله \" وَلِلَّهِ الْعِزَّةُ وَلِرَسُولِهِ وَلِلْمُؤْمِنِينَ \" وفي معرفتها غموض زائد يحتاج إلى علم، فناسب نفى العلم عنهم، فالمعنى لا يعلمون أن الله معز أولياءه ومذل أعداءه.",
+        "summary": "معرفة خزائن السماوات والأرض تحتاج إلى فقه، ومعرفة العزة أشد غموضًا فتحتاج إلى علم."
       },
       {
         "ayahs": [

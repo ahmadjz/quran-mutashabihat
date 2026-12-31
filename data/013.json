@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 151, item 234; Shamela 3580 page 89"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 2, pp. 812-813; Shamela 1340 page 797-798"
       },
       {
-        "id": "burhan",
+        "id": "fath-al-rahman",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 151, item 234; Shamela 3580 page 89"
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 286، سورة الرعد، المسألة 1، Shamela 9086 page 284"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -44,9 +51,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "vol. 2, pp. 812-813; Shamela 1340 page 797-798: The author explicitly contrasts yatafakkarun with yaqilun."
+        "diff_evidence": "[durra] vol. 2, pp. 812-813; Shamela 1340 page 797-798: The author explicitly contrasts yatafakkarun with yaqilun.\n\n[fath-al-rahman] فتح الرحمن ص 286، قابل خاتمة يتفكرون بخاتمة يعقلون."
       },
       {
         "ayah": "13:4",
@@ -57,8 +65,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -68,9 +77,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "vol. 2, pp. 812-813; Shamela 1340 page 797-798: The author explicitly contrasts yatafakkarun with yaqilun."
+        "diff_evidence": "[durra] vol. 2, pp. 812-813; Shamela 1340 page 797-798: The author explicitly contrasts yatafakkarun with yaqilun.\n\n[fath-al-rahman] فتح الرحمن ص 286، قابل خاتمة يتفكرون بخاتمة يعقلون."
       }
     ],
     "explanations": [
@@ -93,6 +103,15 @@
         "summary": "قُدّم التفكر والتدبر لأنهما طريق الإدراك، وجاء التعقل بعدهما لأن النفس تستقر به على معرفة ما تدل عليه الآيات."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "13:3",
+          "13:4"
+        ],
+        "quote": "ختم الآية هنا بـ \" يَتَفَكَّرُونَ \" وختمها بعد بـ \" يَعْقِلُونَ \"، لأن التفكُّر في الشيء سببٌ لتعقُّله، والسبب مقدَّم على المسبَّب، فناسَب تقدم التفكر على التعقُّل.",
+        "summary": "قُدّم التفكر لأنه سبب التعقل والسبب يسبق المسبّب."
+      },
+      {
         "ayahs": [
           "13:3",
           "13:4"
@@ -100,263 +119,6 @@
         "quote": "فلما كان العقل أشرف وأعلى ناسبه ان يتبع به ما هو أغمض وأخفى، وناسب الفكر ما هو أظهر وأجلى، فقيل في عقب الآية الأولى: (لِقَوْمٍ يَتَفَكَّرُونَ) وفي عقد الآية الثانية: (لِقَوْمٍ يَعْقِلُونَ) ولو ورد العكس لم يكن ليناسب",
         "source_id": "milak",
         "summary": "ناسب التفكر ما هو أوضح في الآية الأولى، وناسب العقل ما هو أغمض في الثانية لعلو مرتبته."
-      }
-    ]
-  },
-  {
-    "id": "durra-ankabut-provision-expanded",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 200, item 383; Shamela 3580 page 138"
-      },
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1018-1023; Shamela 1340 page 1003-1008"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 291–292، مسألة 335؛ Shamela 1403 page 210–211",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 280-281, item 5; Shamela 1419 page 274-275"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "13:26",
-        "ranges": [
-          [
-            1,
-            6
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "28:82",
-        "ranges": [
-          [
-            8,
-            15
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            13,
-            14
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "durra"
-        ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision.\n\n[durra] Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage."
-      },
-      {
-        "ayah": "29:62",
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            6,
-            7
-          ],
-          [
-            9,
-            9
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision.\n\n[durra] Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage.\n\n[kashf-al-maani] يسمي زيادة له في العنكبوت ويفسرها بتعاقب البسط والقبض للشخص نفسه؛ ونص القصص يخلو منها. (ص 291–292، Shamela 1403 page 210–211)."
-      },
-      {
-        "ayah": "34:39",
-        "ranges": [
-          [
-            4,
-            11
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            8,
-            9
-          ],
-          [
-            11,
-            11
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage."
-      },
-      {
-        "ayah": "42:12",
-        "ranges": [
-          [
-            5,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "milak"
-        ]
-      }
-    ],
-    "note": "The opening lists four places; the answer at Shamela 1005 explicitly includes 34:39 as the same expanded formulation, making five members.\n\nأثبت الموضعين المسميين فقط؛ يفسر له في العنكبوت بتعاقب البسط والقبض للشخص نفسه.",
-    "explanations": [
-      {
-        "ayahs": [
-          "13:26",
-          "42:12"
-        ],
-        "quote": "وَفِي السورتين يحْتَمل الْوَجْهَيْنِ فَأطلق",
-        "source_id": "burhan",
-        "summary": "أُطلق الكلام في الرعد والشورى لاحتمال الوجهين."
-      },
-      {
-        "ayahs": [
-          "28:82"
-        ],
-        "quote": "وَفِي الْقَصَص تَقْدِيره يبسط الرزق لمن يَشَاء وَيقدر لمن يَشَاء وكل وَاحِد مِنْهُمَا غير الآخر بِخِلَاف الأولى",
-        "source_id": "burhan",
-        "summary": "في القصص يختلف من يُبسط له عمن يُضيّق عليه."
-      },
-      {
-        "ayahs": [
-          "29:62"
-        ],
-        "quote": "لِأَن مَا فِي هَذِه السُّورَة اتَّصل بقوله {وكأين من دَابَّة لَا تحمل رزقها} الْآيَة وفيهَا عُمُوم فَصَارَ تَقْدِير الْآيَة يبسط الرزق لمن يَشَاء من عباده أَحْيَانًا وَيقدر لَهُ أَحْيَانًا لِأَن الضَّمِير يعود إِلَى من",
-        "source_id": "burhan",
-        "summary": "لعموم الآية السابقة عاد الضمير إلى الشخص نفسه فيُبسط له تارة ويُضيّق عليه تارة."
-      },
-      {
-        "ayahs": [
-          "29:62"
-        ],
-        "quote": "وَقيل يقدر لَهُ الْبسط من التَّقْدِير",
-        "source_id": "burhan",
-        "summary": "وقيل إن المراد تقدير البسط له."
-      },
-      {
-        "ayahs": [
-          "13:26"
-        ],
-        "quote": "ولما قال: (وَلَهُمْ سُوءُ الدَّارِ (٢٥) علم أن حظّهم في الدنيا ليس لكرامتهم وأنّ مَن ضيّق عليه فيها ليس ذلك لهوانه، فاقتضى المكان هذا لأجل المعنى ووقع اختصار في اللفظ في الفعل الثانى لأن ما تعدّى إليه مثل ما تعدى إليه الفعل الأول من المذكور بعده",
-        "source_id": "durra",
-        "summary": "دلّ سوء عاقبتهم على أن السعة ليست لكرامة ولا الضيق لهوان، واختُصر متعلّق الفعل الثاني لدلالة المذكور مع الأول عليه."
-      },
-      {
-        "ayahs": [
-          "28:82"
-        ],
-        "quote": "فالمعنى: انتبهوا لأن الله يوسع الرزق لمن يشاء، لا لكرامته كما وسّع على قارون، ويضيقه على من يشاء، لا لهوانه كما ضيّق على كثير ممّن آمن به، ثم قال تعالى حكاية عنهم: (لَوْلَا أَنْ مَنَّ اللَّهُ عَلَيْنَا لَخَسَفَ بِنَا) : أي: لولا أن الله منّ علينا بأن صرف عنا الغنى الذى يقع الكفر معه لكفرنا نحن مثل كفره، ولخسف بنا كما خسف به، فقوله: (لِمَنْ يَشَاءُ مِنْ عِبَادِهِ وَيَقْدِرُ ... ) أي: يبسط الرزق لمن يشاء بسْطه له، ويقدره لمن يشاء قدره عليه، فأضمر للفعل الثاني مثل ما تعدى إليه الفعل الأول، وهو: (من يشاء) لعلم المخاطب به، وأنه في المعنى غير الأول وإن كان في اللفظ مثله",
-        "source_id": "durra",
-        "summary": "بيّن سياق قارون أن السعة ليست لكرامة ولا الضيق لهوان، وأُضمر متعلّق «يقدر» لدلالة الأول عليه مع اختلاف المراد بهما."
-      },
-      {
-        "ayahs": [
-          "29:62",
-          "34:39"
-        ],
-        "quote": "فالهاء في (له) ترجع إلى (مَنْ يَشَاءُ مِنْ عِبَادِهِ) و (لِمَنْ يَشَاءُ) مفعول (يَبْسُطُ) فكان من يقدر له هو من يبسط له في وقتين مختلفين، فاقتضى هذا المكان اللفظ الذي جاء فيه بالمعنى الذى هو غير الأول من جمعالبسط والقبض لواحد في الحالين، وكذلك قوله (قُلْ إِنَّ رَبِّي يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ مِنْ عِبَادِهِ وَيَقْدِرُ لَهُ وَمَا أَنْفَقْتُمْ مِنْ شَيْءٍ فَهُوَ يُخْلِفُهُ وَهُوَ خَيْرُ الرَّازِقِينَ (٣٩)",
-        "source_id": "durra",
-        "summary": "تعود الهاء في «له» إلى من بُسط له الرزق، فيجتمع البسط والتضييق لشخص واحد في وقتين مختلفين في العنكبوت وسبأ."
-      },
-      {
-        "ayahs": [
-          "42:12"
-        ],
-        "quote": "أجمل القول في التوسعة والتضييق لمّا أخبر أنه خلق لنا من أنفسنا أزواجا أى من أجناسنا أشكالا ذكورا وإناثا، ومن الأنعام مثلها، وأنه ينشئنا في هذا الخلق فلا يزال الآخِر مخلوقا فِى الأول في ظهور الآباء وبطون الأمهات إلى الوقت المعلوم، وهو يملك أرزاق هذا الجمع من السماء بالمطر، ومن الأرض بالنبات",
-        "source_id": "durra",
-        "summary": "جاء البسط والتضييق مجملين في الشورى عقب ذكر خلق الناس والأنعام وتناسلهم، والله يملك أرزاق هذا الجمع من السماء والأرض."
-      },
-      {
-        "ayahs": [
-          "28:82",
-          "29:62"
-        ],
-        "quote": "الأول: من يبسط رزقه تارة ويضيق عليه أخرى، وهو يفهم من آية العنكبوت بقوله تعالى: \"له \". والثاني: يوسع على قوم مطلقا ويضيق على قوم مطلقا، ويفهم من سورة القصص.",
-        "source_id": "kashf-al-maani",
-        "summary": "يدل «له» في العنكبوت على تعاقب السعة والضيق على الشخص نفسه، وفي القصص تتسع أرزاق قوم وتضيق أرزاق آخرين."
-      },
-      {
-        "ayahs": [
-          "28:82",
-          "29:62"
-        ],
-        "quote": "وخصت العنكبوت بالحال الأول لتقدم قوله تعالى: (وَكَأَيِّنْ مِنْ دَابَّةٍ لَا تَحْمِلُ رِزْقَهَا اللَّهُ يَرْزُقُهَا وَإِيَّاكُمْ) ، ثم فصل حالهم في بسطه تارة وقبضه تارة. وأما آية القصص فتقدمها قصة قارون، فناسب . الحال الثاني أنه يبسط الرزق لمن يشاء مطلقا لا لكرامته كقارون، ويقبضه عمن يشاء لا لهوانه كالأنبياء الفقراء منهم.",
-        "source_id": "kashf-al-maani",
-        "summary": "ناسب ذكر رزق الدواب تفصيل تعاقب السعة والضيق في العنكبوت. وناسب تقدم قصة قارون بيان أن السعة لا تدل على الكرامة ولا الضيق على الهوان في القصص."
-      },
-      {
-        "ayahs": [
-          "13:26"
-        ],
-        "quote": "ولما لم يتقدم في السور الأخرى مثل ما تقدم هنا بل فيها ما يفهم منه أن المؤمنين لم يقصد تخصيصهم بذلك الخطاب بوجه",
-        "source_id": "milak",
-        "summary": "يدل الفرح بالدنيا في الرعد عنده على أن الخطاب لا يخص المؤمنين، لأن فرح المؤمن بربه وما يرجوه في الآخرة."
-      },
-      {
-        "ayahs": [
-          "29:62"
-        ],
-        "quote": "تشريفاً للمؤمنين ليستأنسوا بما يجري لهم من الضربين ويذكروه في حال القبض والبسط بالإضافة إضافة تشريف",
-        "source_id": "milak",
-        "summary": "في العنكبوت تخصيص للمؤمنين بالإضافة تشريفًا وتأنيسًا، ليذكروا الله في حال القبض والبسط."
-      },
-      {
-        "ayahs": [
-          "29:62",
-          "42:12"
-        ],
-        "quote": "فمن أين يُرزق المؤمن والكافر؟ ليس إلا من عنده، فلم يقصد في هذه الآية تخصيص المؤمن وتشريفه كما قصد في تلك، فلما اختلف القصد اختلف الوارد، فجاءت كل آية على ما يجب، ولا يمكن خلافه، والله أعلم.",
-        "source_id": "milak",
-        "summary": "عمّ الرزق في الشورى المؤمن والكافر فلم يُقصد تخصيص المؤمن بالتشريف كما في العنكبوت، والله أعلم."
       }
     ]
   },
@@ -370,6 +132,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 151, item 233; Shamela 3580 page 89"
+      },
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 24, ٢-١, Shamela 935 page 23"
       }
     ],
     "members": [
@@ -382,7 +150,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "tawjih-buhairi"
         ],
         "diff": [
           [
@@ -391,9 +160,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "tawjih-buhairi"
         ],
-        "diff_evidence": "p. 151, item 233; Shamela 3580 page 89: The author contrasts the temporal lam with ila and explicitly compares the lam in li-mustaqarr."
+        "diff_evidence": "[burhan] p. 151, item 233; Shamela 3580 page 89: The author contrasts the temporal lam with ila and explicitly compares the lam in li-mustaqarr.\n\n[tawjih-buhairi] ص 24، ٢-١، موضع الفرق لأجل"
       },
       {
         "ayah": "31:29",
@@ -404,7 +174,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "tawjih-buhairi"
         ],
         "diff": [
           [
@@ -413,9 +184,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "tawjih-buhairi"
         ],
-        "diff_evidence": "p. 151, item 233; Shamela 3580 page 89: The author contrasts the temporal lam with ila and explicitly compares the lam in li-mustaqarr."
+        "diff_evidence": "[burhan] p. 151, item 233; Shamela 3580 page 89: The author contrasts the temporal lam with ila and explicitly compares the lam in li-mustaqarr.\n\n[tawjih-buhairi] ص 24، ٢-١، موضع الفرق إلى"
       },
       {
         "ayah": "35:13",
@@ -485,60 +257,16 @@
     ]
   },
   {
-    "id": "burhan-rad-requested-sign",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 151, item 235; Shamela 3580 page 89"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "13:7",
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "13:27",
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "13:7",
-          "13:27"
-        ],
-        "quote": "لِأَن المُرَاد بِالْأولِ آيَة مِمَّا اقترحوا نَحْو مَا فِي قَوْله {لن نؤمن لَك حَتَّى تفجر لنا من الأَرْض ينبوعا} وَالْمرَاد بِالثَّانِي آيَة مَا لأَنهم لم يهتدوا إِلَى أَن الْقُرْآن آيَة فَوق كل آيَة وأنكروا سَائِر آيَاته صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
-        "source_id": "burhan",
-        "summary": "طلبوا أولا آية بعينها مما اقترحوا ثم طلبوا مطلق آية لإنكارهم الآيات وغفلتهم عن دلالة القرآن."
-      }
-    ]
-  },
-  {
     "id": "burhan-rad-prostration-relatives",
     "kind": "family",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 50, القسم الثاني (13:15), Shamela 10901 page 43"
+      },
       {
         "id": "burhan",
         "type": "book",
@@ -550,6 +278,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 181, item 320; Shamela 3580 page 119"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 286–287، سورة الرعد، المسألة 2، Shamela 9086 page 284-285"
       },
       {
         "id": "kashf-al-maani",
@@ -574,8 +308,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "burhan-795bfdf4f5ef",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -586,11 +322,13 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "burhan",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[kashf-al-maani] ص 217–218 (Shamela 1403 page 136؛ Shamela 1403 page 137)، المسألة 294. قابل من في الرعد بما في النحل وفسر عموم ما. سجدة الحج شاهد على العموم والعطف. الرقم الرقمي للمسألة ٢٩٤. اللفظ المعيّن في 13:15: «مَن».\n\n[milak] Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
+        "diff_evidence": "[ayat-abbad] ص 50، من وما وتكرار ما في.\n\n[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[fath-al-rahman] فتح الرحمن ص 286–287، فرّق بين إفراد مَن في الرعد وتكريرها في الحج وتكرير ما في النحل.\n\n[kashf-al-maani] ص 217–218 (Shamela 1403 page 136؛ Shamela 1403 page 137)، المسألة 294. قابل من في الرعد بما في النحل وفسر عموم ما. سجدة الحج شاهد على العموم والعطف. الرقم الرقمي للمسألة ٢٩٤. اللفظ المعيّن في 13:15: «مَن».\n\n[milak] Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
       },
       {
         "ayah": "16:49",
@@ -601,7 +339,9 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -612,7 +352,7 @@
           ],
           [
             6,
-            6
+            7
           ],
           [
             11,
@@ -620,11 +360,13 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "burhan",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
-        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[kashf-al-maani] ص 217–218 (Shamela 1403 page 136؛ Shamela 1403 page 137)، المسألة 294. قابل من في الرعد بما في النحل وفسر عموم ما. سجدة الحج شاهد على العموم والعطف. الرقم الرقمي للمسألة ٢٩٤. اللفظ المعيّن في 16:49: «مَا».\n\n[milak] Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
+        "diff_evidence": "[ayat-abbad] ص 50، من وما وتكرار ما في.\n\n[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[fath-al-rahman] فتح الرحمن ص 286–287، فرّق بين إفراد مَن في الرعد وتكريرها في الحج وتكرير ما في النحل.\n\n[kashf-al-maani] ص 217–218 (Shamela 1403 page 136؛ Shamela 1403 page 137)، المسألة 294. قابل من في الرعد بما في النحل وفسر عموم ما. سجدة الحج شاهد على العموم والعطف. الرقم الرقمي للمسألة ٢٩٤. اللفظ المعيّن في 16:49: «مَا».\n\n[milak] Shamela 1419 pages 272-273 (vol. 2, pp. 278-279): the author contrasts man with ma and explicitly asks about the added mention of the angels in Nahl."
       },
       {
         "ayah": "22:18",
@@ -636,7 +378,8 @@
         ],
         "source_ids": [
           "burhan",
-          "burhan-795bfdf4f5ef"
+          "burhan-795bfdf4f5ef",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -649,9 +392,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth."
+        "diff_evidence": "[burhan] pp. 152-160, items 236, 264, 265; Shamela 3580 page 90-98: The author contrasts man with ma and whether the relative is repeated before the earth.\n\n[fath-al-rahman] فتح الرحمن ص 286–287، فرّق بين إفراد مَن في الرعد وتكريرها في الحج وتكرير ما في النحل."
       }
     ],
     "note": "الرقم المنقول ٢٩٤: من لمن يعقل في الرعد وما للعموم في النحل؛ ذكر سجدة الحج في الجواب تمثيل تعليلي.",
@@ -679,6 +423,16 @@
         "quote": "وَأما مَا فِي الْحَج فقد تقدم ذكر الْمُؤمنِينَ وَسَائِر الْأَدْيَان فَقدم ذكر من فِي السَّمَوَات تَعْظِيمًا لَهُم وَلها وَذكر من فِي الأَرْض لأَنهم هم الَّذين تقدم ذكرهم",
         "source_id": "burhan",
         "summary": "قدم أهل السماوات تعظيما وذكر أهل الأرض لسبق ذكر المؤمنين وسائر الأديان."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "13:15",
+          "16:49",
+          "22:18"
+        ],
+        "quote": "قلتُ: لأنه هنا ذكر العلوَّيات، من الرَّعد، والبرق، والسَّحاب، ثم الملائكة بتسبيحهم، ثم الأصنام والكفار، فبدأ بذكر \" مَنْ في السَّموات \" ليقدّم ذكرهم، وأتبعهم من في الأرض، ولم يذكر \" مَنْ \" استخفافاً بالأصنام والكفار. وفي الحج تقدَّم ذكر المؤمنين وسائر الأديان، فقد ذكر \" مَنْ في السَّمواتِ \" لشرفهم، ثم قال \" وَمَنْ في الأرْضِ \" ليقدّم ذكر المؤمنين. وفي النَّحل: تقدَّم ذكرُ ما خلقه الله عامًّا، ولم يكن فيه ذكرُ الملائكةِ والرعد، ولا الِإنس بالتصريح، فاقتضت الآية ُ \" ما في السَّمواتِ وما في الأرضِ \" فقال في كلِّ آيةٍ ما يناسبها.",
+        "summary": "في الرعد قُدّم أهل السماء بعد ذكر العلويات وحُذفت «من» الثانية استخفافًا بالأصنام والكفار. وفي الحج قُدّم أهل السماء لشرفهم وتكررت «من» لتقديم المؤمنين، وفي النحل ناسبت «ما» عموم الخلق دون تصريح بالملائكة أو الإنس."
       },
       {
         "ayahs": [
@@ -861,138 +615,6 @@
     ]
   },
   {
-    "id": "burhan-isra-witness-order",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 167, item 280; Shamela 3580 page 105"
-      },
-      {
-        "id": "burhan-9de805d61126",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 167-200, items 280, 382; Shamela 3580 page 105-138"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 235، المسألة 244؛ Shamela 1403 page 154؛ تتمة ص 236 (Shamela 1403 page 155)؛ تتمة المسألة، ص 236",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "13:43",
-        "ranges": [
-          [
-            6,
-            11
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            9,
-            9
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum."
-      },
-      {
-        "ayah": "17:96",
-        "ranges": [
-          [
-            1,
-            6
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "burhan-9de805d61126",
-          "kashf-al-maani"
-        ],
-        "diff": [
-          [
-            4,
-            6
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "burhan-9de805d61126",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[burhan-9de805d61126] Al-Karmani, pp. 167, 200, items 280, 382: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[kashf-al-maani] ص 235–236 (Shamela 1403 page 154؛ Shamela 1403 page 155)، المسألة 244. عيّن تقديم شهيدا وتأخيره لتليها صفتها يعلم في العنكبوت. بيني وبينكم باقية في نطاق المقابلة. اللفظ المعيّن في 17:96: «شَهِيدًۢا»."
-      },
-      {
-        "ayah": "29:52",
-        "ranges": [
-          [
-            1,
-            6
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "burhan-9de805d61126",
-          "kashf-al-maani"
-        ],
-        "diff": [
-          [
-            4,
-            6
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "burhan-9de805d61126",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[burhan-9de805d61126] Al-Karmani, pp. 167, 200, items 280, 382: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[kashf-al-maani] ص 235–236 (Shamela 1403 page 154؛ Shamela 1403 page 155)، المسألة 244. عيّن تقديم شهيدا وتأخيره لتليها صفتها يعلم في العنكبوت. بيني وبينكم باقية في نطاق المقابلة. اللفظ المعيّن في 29:52: «شَهِيدًا»."
-      }
-    ],
-    "note": "48:28 and the nasiran/hasiban examples illustrate the basic predicate construction; they do not contain the intervening phrase being compared.\n\nتأخير شهيدا في العنكبوت لتليه صفته يعلم، وتقديمه في الإسراء لعدم هذه الصفة.",
-    "explanations": [
-      {
-        "ayahs": [
-          "13:43",
-          "17:96",
-          "29:52"
-        ],
-        "quote": "فجَاء فِي الرَّعْد وَسُبْحَان على الأَصْل وَفِي العنكبوت أخر {شَهِيدا} لِأَنَّهُ لما وَصفه بقوله {يعلم مَا فِي السَّمَاوَات وَالْأَرْض} طَال فَلم يجز الْفَصْل بِهِ",
-        "source_id": "burhan",
-        "summary": "جرى الرعد والإسراء على الأصل وأخر «شهيدا» في العنكبوت لطول وصفه لئلا يفصل به."
-      },
-      {
-        "ayahs": [
-          "17:96",
-          "29:52"
-        ],
-        "quote": "وَفِي العنكبوت أخر {شَهِيدا} لِأَنَّهُ لما وَصفه بقوله {يعلم مَا فِي السَّمَاوَات وَالْأَرْض} طَال فَلم يجز الْفَصْل بِهِ",
-        "source_id": "burhan-9de805d61126",
-        "summary": "أخّر «شهيدًا» في العنكبوت لطول وصفه بجملة «يعلم ما في السماوات والأرض» حتى لا يفصل به."
-      },
-      {
-        "ayahs": [
-          "17:96",
-          "29:52"
-        ],
-        "quote": "أنه لما وصف (شَهِيدًا) بقوله تعالى: (يعلم) ناسب تأخيره لتتبع الصفة موصوفه ولا يحول بينهما حائل. وليس هنا ولا في أمثالها صفة لشهيد",
-        "source_id": "kashf-al-maani",
-        "summary": "أُخّر «شهيدًا» في العنكبوت لتليه صفته «يعلم» بلا فاصل، وفي الإسراء لا صفة له."
-      }
-    ]
-  },
-  {
     "id": "milak-rad-punishment",
     "kind": "pair",
     "status": "verified",
@@ -1079,10 +701,82 @@
     ]
   },
   {
-    "id": "milak-rad-arabic-revelation",
     "kind": "pair",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 50, القسم الثاني (13:30), Shamela 10901 page 43"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:30",
+        "ranges": [
+          [
+            25,
+            28
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            25,
+            26
+          ],
+          [
+            28,
+            28
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 50، التوكل والدعاء والمتاب والمآب."
+      },
+      {
+        "ayah": "13:36",
+        "ranges": [
+          [
+            22,
+            25
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            22,
+            23
+          ],
+          [
+            25,
+            25
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 50، التوكل والدعاء والمتاب والمآب."
+      }
+    ],
+    "id": "ayat-abbad-29cc83cd4ecec94e2f51ad0291034cfe"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 26, القسم الأول، 13:37، 20:113 (Shamela 10901 page 22)"
+      },
       {
         "id": "milak",
         "type": "book",
@@ -1100,6 +794,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "milak"
         ],
         "diff": [
@@ -1109,9 +804,10 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "milak"
         ],
-        "diff_evidence": "Shamela 1419 pages 276-277 (vol. 2, pp. 282-283): the author contrasts the designation hukman with quranan for the revelation."
+        "diff_evidence": "[ayat-abbad] ص 26، موضع الاختلاف في المقارنة في 13:37 هو حكما.\n\n[milak] Shamela 1419 pages 276-277 (vol. 2, pp. 282-283): the author contrasts the designation hukman with quranan for the revelation."
       },
       {
         "ayah": "20:113",
@@ -1122,6 +818,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "milak"
         ],
         "diff": [
@@ -1131,11 +828,13 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "milak"
         ],
-        "diff_evidence": "Shamela 1419 pages 276-277 (vol. 2, pp. 282-283): the author contrasts the designation hukman with quranan for the revelation."
+        "diff_evidence": "[ayat-abbad] ص 26، موضع الاختلاف في المقارنة في 20:113 هو قرآنا.\n\n[milak] Shamela 1419 pages 276-277 (vol. 2, pp. 282-283): the author contrasts the designation hukman with quranan for the revelation."
       }
     ],
+    "id": "ayat-abbad-60346bb9e1eddd943c5f3b2a26f2c275",
     "explanations": [
       {
         "ayahs": [
@@ -1156,10 +855,708 @@
     ]
   },
   {
-    "id": "milak-rad-messengers-order",
     "kind": "pair",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 119, 13:41, 21:44; Shamela 10901 page 105"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:41",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 119، اختلاف الاستفهام وصيغة الرؤية قبل ذكر إتيان الأرض."
+      },
+      {
+        "ayah": "21:44",
+        "ranges": [
+          [
+            9,
+            18
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            9,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 119، اختلاف الاستفهام وصيغة الرؤية قبل ذكر إتيان الأرض."
+      }
+    ],
+    "id": "ayat-abbad-631a91c74798c3aa4fa132897c3ec766"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 4, p. 99, 13:26, 17:30, 28:82, 29:62, 30:37, 34:36, 34:39, 39:52, 42:12; Shamela 10901 page 88"
+      },
+      {
+        "id": "ayat-abbad-f33c13d44730",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 31, القسم الأول، 30:37، 39:52 (Shamela 10901 page 27)"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 208-209, item 410; Shamela 3580 page 146-147"
+      },
+      {
+        "id": "burhan-a8ba4205e074",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 200, item 383; Shamela 3580 page 138"
+      },
+      {
+        "id": "burhan-b4175d9c69ee",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 203, item 392; Shamela 3580 page 141"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1018-1023; Shamela 1340 page 1003-1008"
+      },
+      {
+        "id": "durra-36e6ea93b6f7",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1048-1053; Shamela 1340 page 1033-1038"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 287–289، سورة الرعد، المسألة 3، Shamela 9086 page 285-287"
+      },
+      {
+        "id": "fath-al-rahman-9eaf3de8f464",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 443–444، المسألة 5، Shamela 9086 page 441-442"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 291–292، مسألة 335؛ Shamela 1403 page 210–211",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-0fb8a626bbcd",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 294–295، مسألة 339؛ Shamela 1403 page 213–214",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 280-281, item 5; Shamela 1419 page 274-275"
+      },
+      {
+        "id": "milak-59ae4ece854e",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 399-400, item 3; Shamela 1419 page 393-394"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:26",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan-a8ba4205e074",
+          "durra",
+          "fath-al-rahman",
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن ص 287–289، ميّز لفظ الله والرب والإضمار، ونص على زيادة من عباده في القصص والعنكبوت وله في العنكبوت وثاني سبأ."
+      },
+      {
+        "ayah": "17:30",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن ص 287–289، ميّز لفظ الله والرب والإضمار، ونص على زيادة من عباده في القصص والعنكبوت وله في العنكبوت وثاني سبأ."
+      },
+      {
+        "ayah": "28:82",
+        "ranges": [
+          [
+            6,
+            15
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan-a8ba4205e074",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            13,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan-a8ba4205e074",
+          "durra",
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 99، زيادة من عباده في القصص والعنكبوت وسبأ الثانية وزيادة له في الأخيرتين.\n\n[burhan-a8ba4205e074] Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision.\n\n[durra] Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage.\n\n[fath-al-rahman] فتح الرحمن ص 287–289، ميّز لفظ الله والرب والإضمار، ونص على زيادة من عباده في القصص والعنكبوت وله في العنكبوت وثاني سبأ."
+      },
+      {
+        "ayah": "29:62",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan-a8ba4205e074",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan-a8ba4205e074",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 99، زيادة من عباده في القصص والعنكبوت وسبأ الثانية وزيادة له في الأخيرتين.\n\n[burhan-a8ba4205e074] Al-Karmani, p. 200, item 383: The author contrasts the presence of the servants phrase and the final pronoun after restricting provision.\n\n[durra] Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage.\n\n[fath-al-rahman] فتح الرحمن ص 287–289، ميّز لفظ الله والرب والإضمار، ونص على زيادة من عباده في القصص والعنكبوت وله في العنكبوت وثاني سبأ.\n\n[kashf-al-maani] يسمي زيادة له في العنكبوت ويفسرها بتعاقب البسط والقبض للشخص نفسه؛ ونص القصص يخلو منها. (ص 291–292، Shamela 1403 page 210–211)."
+      },
+      {
+        "ayah": "30:37",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-f33c13d44730",
+          "burhan-b4175d9c69ee",
+          "durra-36e6ea93b6f7",
+          "fath-al-rahman",
+          "fath-al-rahman-9eaf3de8f464",
+          "kashf-al-maani-0fb8a626bbcd",
+          "milak-59ae4ece854e"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad-f33c13d44730",
+          "durra-36e6ea93b6f7",
+          "fath-al-rahman",
+          "fath-al-rahman-9eaf3de8f464",
+          "kashf-al-maani-0fb8a626bbcd"
+        ],
+        "diff_evidence": "[ayat-abbad-f33c13d44730] ص 31، موضع الاختلاف في المقارنة في 30:37 هو يروا.\n\n[durra-36e6ea93b6f7] Vol. 1, p. 1048 (Shamela 1340 page 1033): The author explicitly contrasts yaraw with yalamu in the opening question.\n\n[fath-al-rahman-9eaf3de8f464] فتح الرحمن ص 443–444، قابل يروا بيعلموا.\n\n[fath-al-rahman] فتح الرحمن ص 287–289، ميّز لفظ الله والرب والإضمار، ونص على زيادة من عباده في القصص والعنكبوت وله في العنكبوت وثاني سبأ.\n\n[kashf-al-maani-0fb8a626bbcd] يقابل يروا بيعلموا ويربط يعلموا بذكر العلم في سياق الزمر. (ص 294–295، Shamela 1403 page 213–214)."
+      },
+      {
+        "ayah": "34:36",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن ص 287–289، ميّز لفظ الله والرب والإضمار، ونص على زيادة من عباده في القصص والعنكبوت وله في العنكبوت وثاني سبأ."
+      },
+      {
+        "ayah": "34:39",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 99، زيادة من عباده في القصص والعنكبوت وسبأ الثانية وزيادة له في الأخيرتين.\n\n[burhan] P. 208-209 (Shamela 3580 page 146-147), item 410: The author names the additions min ibadihi and lahu in the second passage.\n\n[durra] Vol. 1, pp. 1018-1020 (Shamela 1340 pages 1003-1005): the author contrasts the presence or absence of min ibadihi and lahu, and explicitly adds the matching Saba passage.\n\n[fath-al-rahman] فتح الرحمن ص 287–289، ميّز لفظ الله والرب والإضمار، ونص على زيادة من عباده في القصص والعنكبوت وله في العنكبوت وثاني سبأ."
+      },
+      {
+        "ayah": "39:52",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-f33c13d44730",
+          "burhan-b4175d9c69ee",
+          "durra-36e6ea93b6f7",
+          "fath-al-rahman-9eaf3de8f464",
+          "kashf-al-maani-0fb8a626bbcd",
+          "milak-59ae4ece854e"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad-f33c13d44730",
+          "durra-36e6ea93b6f7",
+          "fath-al-rahman-9eaf3de8f464",
+          "kashf-al-maani-0fb8a626bbcd"
+        ],
+        "diff_evidence": "[ayat-abbad-f33c13d44730] ص 31، موضع الاختلاف في المقارنة في 39:52 هو يعلموا.\n\n[durra-36e6ea93b6f7] Vol. 1, p. 1048 (Shamela 1340 page 1033): The author explicitly contrasts yaraw with yalamu in the opening question.\n\n[fath-al-rahman-9eaf3de8f464] فتح الرحمن ص 443–444، قابل يروا بيعلموا.\n\n[kashf-al-maani-0fb8a626bbcd] يقابل يروا بيعلموا ويربط يعلموا بذكر العلم في سياق الزمر. (ص 294–295، Shamela 1403 page 213–214)."
+      },
+      {
+        "ayah": "42:12",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan-a8ba4205e074",
+          "durra",
+          "fath-al-rahman",
+          "milak"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-cc77c2478cd3e56dd0692e3444fd989d",
+    "explanations": [
+      {
+        "ayahs": [
+          "34:36",
+          "34:39"
+        ],
+        "quote": "وَلم يذكر مَعَ الأول {من عباده} لِأَن المُرَاد بهم الْكفَّار وَذكره مَعَ الثَّانِي لأَنهم الْمُؤْمِنُونَ",
+        "source_id": "burhan",
+        "summary": "حُذفت «من عباده» في الأول لإرادة الكفار وذُكرت في الثاني لإرادة المؤمنين."
+      },
+      {
+        "ayahs": [
+          "13:26",
+          "42:12"
+        ],
+        "quote": "وَفِي السورتين يحْتَمل الْوَجْهَيْنِ فَأطلق",
+        "source_id": "burhan-a8ba4205e074",
+        "summary": "أُطلق الكلام في الرعد والشورى لاحتمال الوجهين."
+      },
+      {
+        "ayahs": [
+          "28:82"
+        ],
+        "quote": "وَفِي الْقَصَص تَقْدِيره يبسط الرزق لمن يَشَاء وَيقدر لمن يَشَاء وكل وَاحِد مِنْهُمَا غير الآخر بِخِلَاف الأولى",
+        "source_id": "burhan-a8ba4205e074",
+        "summary": "في القصص يختلف من يُبسط له عمن يُضيّق عليه."
+      },
+      {
+        "ayahs": [
+          "29:62"
+        ],
+        "quote": "لِأَن مَا فِي هَذِه السُّورَة اتَّصل بقوله {وكأين من دَابَّة لَا تحمل رزقها} الْآيَة وفيهَا عُمُوم فَصَارَ تَقْدِير الْآيَة يبسط الرزق لمن يَشَاء من عباده أَحْيَانًا وَيقدر لَهُ أَحْيَانًا لِأَن الضَّمِير يعود إِلَى من",
+        "source_id": "burhan-a8ba4205e074",
+        "summary": "لعموم الآية السابقة عاد الضمير إلى الشخص نفسه فيُبسط له تارة ويُضيّق عليه تارة."
+      },
+      {
+        "ayahs": [
+          "29:62"
+        ],
+        "quote": "وَقيل يقدر لَهُ الْبسط من التَّقْدِير",
+        "source_id": "burhan-a8ba4205e074",
+        "summary": "وقيل إن المراد تقدير البسط له."
+      },
+      {
+        "ayahs": [
+          "30:37",
+          "39:52"
+        ],
+        "quote": "لِأَن بسط الرزق مِمَّا يُشَاهد وَيرى فجَاء فِي هَذِه السُّورَة على مَا يَقْتَضِيهِ اللَّفْظ وَالْمعْنَى وَفِي الزمر اتَّصل بقوله {أُوتِيتهُ على علم} وَبعده {وَلَكِن أَكْثَرهم لَا يعلمُونَ} فَحسن {أولم يعلمُوا}",
+        "source_id": "burhan-b4175d9c69ee",
+        "summary": "بسط الرزق مشاهد فناسب الرؤية، وناسب العلم في الزمر تكرر لفظه قبل الآية وبعدها."
+      },
+      {
+        "ayahs": [
+          "13:26"
+        ],
+        "quote": "ولما قال: (وَلَهُمْ سُوءُ الدَّارِ (٢٥) علم أن حظّهم في الدنيا ليس لكرامتهم وأنّ مَن ضيّق عليه فيها ليس ذلك لهوانه، فاقتضى المكان هذا لأجل المعنى ووقع اختصار في اللفظ في الفعل الثانى لأن ما تعدّى إليه مثل ما تعدى إليه الفعل الأول من المذكور بعده",
+        "source_id": "durra",
+        "summary": "دلّ سوء عاقبتهم على أن السعة ليست لكرامة ولا الضيق لهوان، واختُصر متعلّق الفعل الثاني لدلالة المذكور مع الأول عليه."
+      },
+      {
+        "ayahs": [
+          "28:82"
+        ],
+        "quote": "فالمعنى: انتبهوا لأن الله يوسع الرزق لمن يشاء، لا لكرامته كما وسّع على قارون، ويضيقه على من يشاء، لا لهوانه كما ضيّق على كثير ممّن آمن به، ثم قال تعالى حكاية عنهم: (لَوْلَا أَنْ مَنَّ اللَّهُ عَلَيْنَا لَخَسَفَ بِنَا) : أي: لولا أن الله منّ علينا بأن صرف عنا الغنى الذى يقع الكفر معه لكفرنا نحن مثل كفره، ولخسف بنا كما خسف به، فقوله: (لِمَنْ يَشَاءُ مِنْ عِبَادِهِ وَيَقْدِرُ ... ) أي: يبسط الرزق لمن يشاء بسْطه له، ويقدره لمن يشاء قدره عليه، فأضمر للفعل الثاني مثل ما تعدى إليه الفعل الأول، وهو: (من يشاء) لعلم المخاطب به، وأنه في المعنى غير الأول وإن كان في اللفظ مثله",
+        "source_id": "durra",
+        "summary": "بيّن سياق قارون أن السعة ليست لكرامة ولا الضيق لهوان، وأُضمر متعلّق «يقدر» لدلالة الأول عليه مع اختلاف المراد بهما."
+      },
+      {
+        "ayahs": [
+          "29:62",
+          "34:39"
+        ],
+        "quote": "فالهاء في (له) ترجع إلى (مَنْ يَشَاءُ مِنْ عِبَادِهِ) و (لِمَنْ يَشَاءُ) مفعول (يَبْسُطُ) فكان من يقدر له هو من يبسط له في وقتين مختلفين، فاقتضى هذا المكان اللفظ الذي جاء فيه بالمعنى الذى هو غير الأول من جمعالبسط والقبض لواحد في الحالين، وكذلك قوله (قُلْ إِنَّ رَبِّي يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ مِنْ عِبَادِهِ وَيَقْدِرُ لَهُ وَمَا أَنْفَقْتُمْ مِنْ شَيْءٍ فَهُوَ يُخْلِفُهُ وَهُوَ خَيْرُ الرَّازِقِينَ (٣٩)",
+        "source_id": "durra",
+        "summary": "تعود الهاء في «له» إلى من بُسط له الرزق، فيجتمع البسط والتضييق لشخص واحد في وقتين مختلفين في العنكبوت وسبأ."
+      },
+      {
+        "ayahs": [
+          "42:12"
+        ],
+        "quote": "أجمل القول في التوسعة والتضييق لمّا أخبر أنه خلق لنا من أنفسنا أزواجا أى من أجناسنا أشكالا ذكورا وإناثا، ومن الأنعام مثلها، وأنه ينشئنا في هذا الخلق فلا يزال الآخِر مخلوقا فِى الأول في ظهور الآباء وبطون الأمهات إلى الوقت المعلوم، وهو يملك أرزاق هذا الجمع من السماء بالمطر، ومن الأرض بالنبات",
+        "source_id": "durra",
+        "summary": "جاء البسط والتضييق مجملين في الشورى عقب ذكر خلق الناس والأنعام وتناسلهم، والله يملك أرزاق هذا الجمع من السماء والأرض."
+      },
+      {
+        "ayahs": [
+          "30:37"
+        ],
+        "quote": "وكلتا الحالتين مرئيتان عندهم مشاهدتان لديهم، فإنّ من بُسط له الرزق رُئي ماله، ولم يَخْف على المشاهد حاله، ومن انقلب أمره وانقطع خيره أدركت العين منه خلاف ما كان قبل، فلما جاءت هذه الآية بعد ذكر النعمة إذا وُهبت، وحالِ الإنسان فيها إذا سُلبت، والنعمة مرئية لاق بهذا المكان (أو لم يروا)",
+        "source_id": "durra-36e6ea93b6f7",
+        "summary": "ناسب «أولم يروا» أن بسط الرزق وزواله مشاهدان، وقد جاءت الآية عقب ذكر حال الإنسان عند حصول النعمة وسلبها."
+      },
+      {
+        "ayahs": [
+          "39:52"
+        ],
+        "quote": "فقابل ما ادّعوه من العلم كما قال كافرهم: (إنما أوتيته على علم) بأن قال: هلاّ علمتم ما هو أوضح من أحوالكم، فتعلموا أن الخصب والجدب ليْسا بأيديكم، وكذلك المرض والشفاء ليْسا إليكم، وإنما ذلك ما تعلمونه عن بسط الله الرزق إذا أرسل السماء عليكم مدراراً، وما تتألمون منه إذا ضَنّ السحاب بقطره، وابتلي أحدكم بفقره، فكان (أولم يعلموا) أولى بهذا المكان من قوله: (أولم يروا) كما كانت (أو لم يروا) في سورة الروم أولى. والله أعلم.",
+        "source_id": "durra-36e6ea93b6f7",
+        "summary": "ناسب «أولم يعلموا» أن يقابل دعواهم أنهم أوتوا النعمة على علم بما يعلمونه من أن الخصب والجدب والمرض والشفاء ليست بأيديهم، والله أعلم."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "13:26",
+          "17:30",
+          "28:82",
+          "29:62",
+          "30:37",
+          "34:36",
+          "34:39",
+          "42:12"
+        ],
+        "quote": "قاله هنا، وفي القَصَص، والعنكبوتِ، والرُّومِ، بلفظ \" اللَّهُ \" وفي الِإسراء، وفي سبأ في موضعين بلفظ الرب، وفي الشورى بإضمار لفظ \" الله \" وبزيادة \" له \" في العنكبوت، وفي ثاني موضعيْ سبأ، موافقةً لتقدم تكرر لفظ \" الله \" في السور الأربع، ولتقدّم تكرر لفظ الربّ في المواضع الثلاثة، ولتقدم تكرّر الِإضمار في الشورى.",
+        "summary": "وافق ذكر الله أو الرب أو الإضمار ما تكرر قبل كل موضع."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "28:82",
+          "29:62"
+        ],
+        "quote": "وزاد في العنكبوت \" من عباده \" و \" له \" موافقةً لبسْطِ الكلام على الرزق المذكور فيها صريحاً. وزاد في القَصَص \" مِنْ عِبَادِهِ \" موافقةً لذلك، وإن كان لفظ الرزق فيه تضمناً.",
+        "summary": "ناسب بسط الحديث عن الرزق زيادة «من عباده» و«له» في العنكبوت وزيادة «من عباده» في القصص، والرزق مذكور صراحة في الأولى وضمنًا في الثانية."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "34:36",
+          "34:39"
+        ],
+        "quote": "وزَادَ \" له \" في ثاني موضعَيْ سبأ، لأنه نزل في المؤمنين، وما قبله في الكافرين.",
+        "summary": "زاد «له» في ثاني سبأ لأنه في المؤمنين والأول في الكافرين."
+      },
+      {
+        "source_id": "fath-al-rahman-9eaf3de8f464",
+        "ayahs": [
+          "30:37",
+          "39:52"
+        ],
+        "quote": "قاله هنا بلفظ \" أَوَلم يَرَوْا \" وفي الزمر بلفظ \" أولمْ يعلَمُوا \" لأنَّ بسط الرزق ممَّا يُرى، فناسب ذكرُ الرؤية، وما في الزمر تقدَّمه \" أوتيتُهُ على علمٍ \" فناسب ذكر العلم.",
+        "summary": "ناسبت الرؤية بسط الرزق المشاهد، وناسب العلم ما سبق في الزمر من ذكر العلم."
+      },
+      {
+        "ayahs": [
+          "28:82",
+          "29:62"
+        ],
+        "quote": "الأول: من يبسط رزقه تارة ويضيق عليه أخرى، وهو يفهم من آية العنكبوت بقوله تعالى: \"له \". والثاني: يوسع على قوم مطلقا ويضيق على قوم مطلقا، ويفهم من سورة القصص.",
+        "source_id": "kashf-al-maani",
+        "summary": "يدل «له» في العنكبوت على تعاقب السعة والضيق على الشخص نفسه، وفي القصص تتسع أرزاق قوم وتضيق أرزاق آخرين."
+      },
+      {
+        "ayahs": [
+          "28:82",
+          "29:62"
+        ],
+        "quote": "وخصت العنكبوت بالحال الأول لتقدم قوله تعالى: (وَكَأَيِّنْ مِنْ دَابَّةٍ لَا تَحْمِلُ رِزْقَهَا اللَّهُ يَرْزُقُهَا وَإِيَّاكُمْ) ، ثم فصل حالهم في بسطه تارة وقبضه تارة. وأما آية القصص فتقدمها قصة قارون، فناسب . الحال الثاني أنه يبسط الرزق لمن يشاء مطلقا لا لكرامته كقارون، ويقبضه عمن يشاء لا لهوانه كالأنبياء الفقراء منهم.",
+        "source_id": "kashf-al-maani",
+        "summary": "ناسب ذكر رزق الدواب تفصيل تعاقب السعة والضيق في العنكبوت. وناسب تقدم قصة قارون بيان أن السعة لا تدل على الكرامة ولا الضيق على الهوان في القصص."
+      },
+      {
+        "ayahs": [
+          "30:37",
+          "39:52"
+        ],
+        "quote": "أن بسط الرزق وقبضه مما يرى ويشاهد، فجاء هنا عليه. وأية الزمر جاءت بعد قوله تعالى: (قَالَ إِنَّمَا أُوتِيتُهُ عَلَى عِلْمٍ) فناسب (أَوَلَمْ يَعْلَمُوا) مع فصاحة التفنن.",
+        "source_id": "kashf-al-maani-0fb8a626bbcd",
+        "summary": "ناسب «يروا» في الروم أن بسط الرزق وقبضه أمر مشاهد، وناسب «يعلموا» في الزمر سبق قول «على علم»، وفيه تنويع في العبارة."
+      },
+      {
+        "ayahs": [
+          "13:26"
+        ],
+        "quote": "ولما لم يتقدم في السور الأخرى مثل ما تقدم هنا بل فيها ما يفهم منه أن المؤمنين لم يقصد تخصيصهم بذلك الخطاب بوجه",
+        "source_id": "milak",
+        "summary": "يدل الفرح بالدنيا في الرعد عنده على أن الخطاب لا يخص المؤمنين، لأن فرح المؤمن بربه وما يرجوه في الآخرة."
+      },
+      {
+        "ayahs": [
+          "29:62"
+        ],
+        "quote": "تشريفاً للمؤمنين ليستأنسوا بما يجري لهم من الضربين ويذكروه في حال القبض والبسط بالإضافة إضافة تشريف",
+        "source_id": "milak",
+        "summary": "في العنكبوت تخصيص للمؤمنين بالإضافة تشريفًا وتأنيسًا، ليذكروا الله في حال القبض والبسط."
+      },
+      {
+        "ayahs": [
+          "29:62",
+          "42:12"
+        ],
+        "quote": "فمن أين يُرزق المؤمن والكافر؟ ليس إلا من عنده، فلم يقصد في هذه الآية تخصيص المؤمن وتشريفه كما قصد في تلك، فلما اختلف القصد اختلف الوارد، فجاءت كل آية على ما يجب، ولا يمكن خلافه، والله أعلم.",
+        "source_id": "milak",
+        "summary": "عمّ الرزق في الشورى المؤمن والكافر فلم يُقصد تخصيص المؤمن بالتشريف كما في العنكبوت، والله أعلم."
+      },
+      {
+        "ayahs": [
+          "30:37"
+        ],
+        "quote": "ولفظ رأى يصلح في الحالين، ويقع بالاشتراك على المعنيين وعلى الإبصار، فناسب لتردد لفظه بين هذه المعاني، وإن كان في سورة الروم يراد به العلم، ما تقدم في السورتين قوله: (أَوَلَمْ يَتَفَكَّرُوا) وقوله: (أَوَلَمْ يَسِيرُوا فِي الْأَرْضِ) لجامع التردد حاصل في المتواطئ بلحظ التشخص، فوضح التناسب.",
+        "source_id": "milak-59ae4ece854e",
+        "summary": "والله أعلم، ناسب اشتراك لفظ الرؤية بين النظر المؤدي إلى الظن أو العلم وبين الإبصار ما سبق من التفكر والسير، مع إرادة العلم هنا."
+      },
+      {
+        "ayahs": [
+          "39:52"
+        ],
+        "quote": "فجيء بقوله: (أَوَلَمْ يَعْلَمُوا)، فطوبق باللفظ المعنى من حيث لا تردد فيهما ولا اشتراك",
+        "source_id": "milak-59ae4ece854e",
+        "summary": "والله أعلم، اختير لفظ العلم الصريح في الزمر إذ لم يسبق فيها ما يستدعي مناسبة الرؤية لما قبلها كما في الروم."
+      },
+      {
+        "ayahs": [
+          "39:52"
+        ],
+        "quote": "والإخلاص مسبب عن العلم، وهو ثمرته، أعني ثمرة العلم، فناسب هذا قوله: (أَوَلَمْ يَعْلَمُوا أَنَّ اللَّهَ يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ وَيَقْدِرُ) (الزمر: ٥٢)، فإنهم تسبب عن علمهم الإخلاص إن سبقت سابقة سعادة، فناسب هذا أتم مناسبة، فهذا وجه ثان من الجواب",
+        "source_id": "milak-59ae4ece854e",
+        "summary": "في الوجه الثاني ناسب ذكرُ العلم الإخلاصَ المتقدم في الزمر لأنه ثمرة العلم لمن سبقت له السعادة."
+      }
+    ],
+    "note": "The opening lists four places; the answer at Shamela 1005 explicitly includes 34:39 as the same expanded formulation, making five members.\n\nأثبت الموضعين المسميين فقط؛ يفسر له في العنكبوت بتعاقب البسط والقبض للشخص نفسه.\n\nيربط يعلموا بذكر العلم في سياق الزمر."
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 50, القسم الثاني (13:2), Shamela 10901 page 43"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:2",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 50، فعل رفع السماوات وخلقها."
+      },
+      {
+        "ayah": "31:10",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 50، فعل رفع السماوات وخلقها."
+      }
+    ],
+    "id": "ayat-abbad-f3be21e69c224b335ae9c537d70da138"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 26, القسم الأول، 13:38، 30:47 (Shamela 10901 page 22)"
+      },
       {
         "id": "milak",
         "type": "book",
@@ -1177,6 +1574,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "milak"
         ],
         "diff": [
@@ -1186,19 +1584,21 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "milak"
         ],
-        "diff_evidence": "Shamela 1419 pages 277-278 (vol. 2, pp. 283-284): the author explicitly contrasts the order of rusulan and min qablika."
+        "diff_evidence": "[ayat-abbad] ص 26، موضع التقديم والتأخير في 13:38 هو رسلا.\n\n[milak] Shamela 1419 pages 277-278 (vol. 2, pp. 283-284): the author explicitly contrasts the order of rusulan and min qablika."
       },
       {
         "ayah": "30:47",
         "ranges": [
           [
             1,
-            5
+            7
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "milak"
         ],
         "diff": [
@@ -1208,11 +1608,13 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "milak"
         ],
-        "diff_evidence": "Shamela 1419 pages 277-278 (vol. 2, pp. 283-284): the author explicitly contrasts the order of rusulan and min qablika."
+        "diff_evidence": "[ayat-abbad] ص 26، موضع التقديم والتأخير في 30:47 هو رسلا.\n\n[milak] Shamela 1419 pages 277-278 (vol. 2, pp. 283-284): the author explicitly contrasts the order of rusulan and min qablika."
       }
     ],
+    "id": "ayat-abbad-f3d0122159b1d51a10ed8e11cfbb9c80",
     "explanations": [
       {
         "ayahs": [
@@ -1239,5 +1641,718 @@
         "summary": "قُدّم «من قبلك» في الروم لاشتماله على ضمير النبي صلى الله عليه وسلم."
       }
     ]
+  },
+  {
+    "status": "verified",
+    "kind": "family",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 53, القسم الثاني (17:96), Shamela 10901 page 46"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 167, item 280; Shamela 3580 page 105"
+      },
+      {
+        "id": "burhan-9de805d61126",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 167-200, items 280, 382; Shamela 3580 page 105-138"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 334، المسألة 27 (Shamela 9086 page 332)"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "ص 86، 98، Shamela 9831 page 23"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 235، المسألة 244؛ Shamela 1403 page 154؛ تتمة ص 236 (Shamela 1403 page 155)؛ تتمة المسألة، ص 236",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:43",
+        "ranges": [
+          [
+            6,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            9,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[hidayat-al-murtab] ص 86، الأبيات 98، انفراد العنكبوت بتقديم بيني وبينكم على شهيدا"
+      },
+      {
+        "ayah": "17:96",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "burhan-9de805d61126",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani"
+        ],
+        "diff": [
+          [
+            4,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "burhan-9de805d61126",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 53، موضع شهيدا.\n\n[burhan-9de805d61126] Al-Karmani, pp. 167, 200, items 280, 382: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[fath-al-rahman] فتح الرحمن، ص 334، عكس ترتيب شهيدًا وبيني وبينكم.\n\n[hidayat-al-murtab] ص 86، الأبيات 98، انفراد العنكبوت بتقديم بيني وبينكم على شهيدا\n\n[kashf-al-maani] ص 235–236 (Shamela 1403 page 154؛ Shamela 1403 page 155)، المسألة 244. عيّن تقديم شهيدا وتأخيره لتليها صفتها يعلم في العنكبوت. بيني وبينكم باقية في نطاق المقابلة. اللفظ المعيّن في 17:96: «شَهِيدًۢا»."
+      },
+      {
+        "ayah": "29:52",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "burhan-9de805d61126",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani"
+        ],
+        "diff": [
+          [
+            4,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "burhan-9de805d61126",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 53، موضع شهيدا.\n\n[burhan-9de805d61126] Al-Karmani, pp. 167, 200, items 280, 382: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[burhan] p. 167, item 280; Shamela 3580 page 105: The author explicitly contrasts the placement of shahidan before or after bayni wa-baynakum.\n\n[fath-al-rahman] فتح الرحمن، ص 334، عكس ترتيب شهيدًا وبيني وبينكم.\n\n[hidayat-al-murtab] ص 86، الأبيات 98، انفراد العنكبوت بتقديم بيني وبينكم على شهيدا\n\n[kashf-al-maani] ص 235–236 (Shamela 1403 page 154؛ Shamela 1403 page 155)، المسألة 244. عيّن تقديم شهيدا وتأخيره لتليها صفتها يعلم في العنكبوت. بيني وبينكم باقية في نطاق المقابلة. اللفظ المعيّن في 29:52: «شَهِيدًا»."
+      },
+      {
+        "ayah": "46:8",
+        "ranges": [
+          [
+            18,
+            22
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            21,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 86، الأبيات 98، انفراد العنكبوت بتقديم بيني وبينكم على شهيدا"
+      }
+    ],
+    "id": "hidayat-al-murtab-31649504e0c131f70df4bd68edbce21d",
+    "explanations": [
+      {
+        "ayahs": [
+          "13:43",
+          "17:96",
+          "29:52"
+        ],
+        "quote": "فجَاء فِي الرَّعْد وَسُبْحَان على الأَصْل وَفِي العنكبوت أخر {شَهِيدا} لِأَنَّهُ لما وَصفه بقوله {يعلم مَا فِي السَّمَاوَات وَالْأَرْض} طَال فَلم يجز الْفَصْل بِهِ",
+        "source_id": "burhan",
+        "summary": "جرى الرعد والإسراء على الأصل وأخر «شهيدا» في العنكبوت لطول وصفه لئلا يفصل به."
+      },
+      {
+        "ayahs": [
+          "17:96",
+          "29:52"
+        ],
+        "quote": "وَفِي العنكبوت أخر {شَهِيدا} لِأَنَّهُ لما وَصفه بقوله {يعلم مَا فِي السَّمَاوَات وَالْأَرْض} طَال فَلم يجز الْفَصْل بِهِ",
+        "source_id": "burhan-9de805d61126",
+        "summary": "أخّر «شهيدًا» في العنكبوت لطول وصفه بجملة «يعلم ما في السماوات والأرض» حتى لا يفصل به."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "quote": "لأن ما هنا جاء على الأصل من تقديم المفعول، وما في العنكبوت جاء على خلاف الأصل، ليتَّصل وصف الشهيد به",
+        "summary": "جاء التقديم في الإسراء على الأصل، وأُخّر شهيدًا في العنكبوت ليتصل به وصفه.",
+        "ayahs": [
+          "17:96",
+          "29:52"
+        ]
+      },
+      {
+        "ayahs": [
+          "17:96",
+          "29:52"
+        ],
+        "quote": "أنه لما وصف (شَهِيدًا) بقوله تعالى: (يعلم) ناسب تأخيره لتتبع الصفة موصوفه ولا يحول بينهما حائل. وليس هنا ولا في أمثالها صفة لشهيد",
+        "source_id": "kashf-al-maani",
+        "summary": "أُخّر «شهيدًا» في العنكبوت لتليه صفته «يعلم» بلا فاصل، وفي الإسراء لا صفة له."
+      }
+    ],
+    "note": "48:28 and the nasiran/hasiban examples illustrate the basic predicate construction; they do not contain the intervening phrase being compared.\n\nتأخير شهيدا في العنكبوت لتليه صفته يعلم، وتقديمه في الإسراء لعدم هذه الصفة."
+  },
+  {
+    "status": "verified",
+    "kind": "family",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 125, 37:16, 37:53; Shamela 10901 page 111"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 212, item 426; Shamela 3580 page 150"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1089-1091; Shamela 1340 page 1074-1076"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 478–479، المسألة 4، Shamela 9086 page 476-477"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "ص 92، 122-123، Shamela 9831 page 29"
+      },
+      {
+        "id": "hidayat-al-murtab-958574f3a1e9",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "ص 150، الأبيات 326، Shamela 9831 page 87"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 307، مسألة 358؛ Shamela 1403 page 226",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 410, item 1; Shamela 1419 page 404"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:5",
+        "ranges": [
+          [
+            5,
+            7
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ]
+      },
+      {
+        "ayah": "23:82",
+        "ranges": [
+          [
+            2,
+            8
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-958574f3a1e9"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-958574f3a1e9"
+        ],
+        "diff_evidence": "[hidayat-al-murtab-958574f3a1e9] ص 150، الأبيات 326، قابل لمبعوثون في المؤمنين بلمخرجون في النمل.\n\n[hidayat-al-murtab] ص 92، الأبيات 122-123، حذف عظاما بعد كنا ترابا في الرعد والنمل وق دون نظائرها المثبتة"
+      },
+      {
+        "ayah": "27:67",
+        "ranges": [
+          [
+            4,
+            9
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-958574f3a1e9"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab-958574f3a1e9"
+        ],
+        "diff_evidence": "[hidayat-al-murtab-958574f3a1e9] ص 150، الأبيات 326، قابل لمبعوثون في المؤمنين بلمخرجون في النمل."
+      },
+      {
+        "ayah": "37:16",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[durra] Vol. 1, p. 1089 (Shamela 1340 page 1074): The author explicitly contrasts lamabuthun with lamadinun: resurrection and recompense.\n\n[fath-al-rahman] فتح الرحمن ص 478–479، قابل لمبعوثون بلمدينون.\n\n[hidayat-al-murtab] ص 92، الأبيات 122-123، حذف عظاما بعد كنا ترابا في الرعد والنمل وق دون نظائرها المثبتة\n\n[kashf-al-maani] يقابل لمبعوثون بلمدينون في عبارتين متماثلتين إلى آخر خلية؛ يربط السؤالين بالبعث والحساب. (ص 307، Shamela 1403 page 226)."
+      },
+      {
+        "ayah": "37:53",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[durra] Vol. 1, p. 1089 (Shamela 1340 page 1074): The author explicitly contrasts lamabuthun with lamadinun: resurrection and recompense.\n\n[fath-al-rahman] فتح الرحمن ص 478–479، قابل لمبعوثون بلمدينون.\n\n[hidayat-al-murtab] ص 92، الأبيات 122-123، حذف عظاما بعد كنا ترابا في الرعد والنمل وق دون نظائرها المثبتة\n\n[kashf-al-maani] يقابل لمبعوثون بلمدينون في عبارتين متماثلتين إلى آخر خلية؛ يربط السؤالين بالبعث والحساب. (ص 307، Shamela 1403 page 226)."
+      },
+      {
+        "ayah": "50:3",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ]
+      },
+      {
+        "ayah": "56:47",
+        "ranges": [
+          [
+            3,
+            7
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 92، الأبيات 122-123، حذف عظاما بعد كنا ترابا في الرعد والنمل وق دون نظائرها المثبتة"
+      }
+    ],
+    "id": "hidayat-al-murtab-3e666862d15850aecb4dfbe1577d4de9",
+    "explanations": [
+      {
+        "ayahs": [
+          "37:16",
+          "37:53"
+        ],
+        "quote": "لِأَن الأول حِكَايَة كَلَام الْكَافرين وهم منكرون للبعث وَالثَّانِي قَول أحد الْفَرِيقَيْنِ لصَاحبه عِنْد وُقُوع الْحساب وَالْجَزَاء وحصوله فِيهِ كَانَ لي قرين يُنكر الْجَزَاء وَمَا نَحن فِيهِ",
+        "source_id": "burhan",
+        "summary": "الأول إنكار الكافرين للبعث، والثاني تذكّر إنكار القرين للجزاء عند وقوع الحساب."
+      },
+      {
+        "ayahs": [
+          "37:16",
+          "37:53"
+        ],
+        "quote": "إن الأول حكاية ما قاله الكفار من إنكار البعث، والمبعوثُ هو الذي يبعَث من قبره ويحيا بعد موته، والمدين هو المجازى بما كان من كسبه، والبعث قبل الجزاء، وهو يفعَل من أجله. وحكاية الآخر الذي قال: (أئنا لَمدينون) إنما هى عند حصوله فى النار، وهو الجزاء الذي أنكره",
+        "source_id": "durra",
+        "summary": "حكى الأول إنكار الكفار البعث، وهو يسبق الجزاء ويقع لأجله. وحُكي إنكار القرين للجزاء عند وقوعه في النار، وهي الجزاء الذي أنكره."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "37:16",
+          "37:53"
+        ],
+        "quote": "أي لمجزيُّون ومحاسبون، لأن الأول في حقّ المنكرين للبعث، والثانية في حقّ المنكرينَ للجزاء، وإن كان كلٌّ منهما مستلزماً للآخر.",
+        "summary": "الأولى في منكري البعث والثانية في منكري الجزاء، وإن استلزم كل منهما الآخر."
+      },
+      {
+        "ayahs": [
+          "37:16",
+          "37:53"
+        ],
+        "quote": "أن القائل الأول: منكر للبعث في الدنيا. والقائل الثاني: في الجنة مقرر لثبوت ما كان يدعيه في الدنيا من البعث والحساب وموبخ لمن كان ينكر ذلك في الدنيا.",
+        "source_id": "kashf-al-maani",
+        "summary": "الأول ينكر البعث في الدنيا، والثاني يقرر في الجنة ثبوت البعث والحساب ويوبخ من أنكرهما."
+      },
+      {
+        "ayahs": [
+          "37:16",
+          "37:53"
+        ],
+        "quote": "وفي طي قولهم: (أَإِنَّا لَمَدِينُونَ) إنكار للبعث لإنكارهم ما ينبني عليه ويترتب بعده من الجزاء، وقد تقدم ذكر الجزاء فناسبه ذكر تعجبهم منكرين وقوعه، ولم يكن ليحسن وقوع (لَمَدِينُونَ) في الآية الأولى إذا كان يكون هناك غير مفصح بإنكارهم البعث ولا ورد قبلهع ما يستدعيه، فجاء كل على ما يجب ويناسبه، والله أعلم.",
+        "source_id": "milak",
+        "summary": "ناسب «لمدينون» تقدّم ذكر الجزاء، وإنكاره يتضمن إنكار البعث. وناسب «لمبعوثون» التصريح بإنكار البعث حيث لم يسبق ذكر الجزاء، والله أعلم."
+      }
+    ],
+    "note": "المقارنة بين لفظي لمبعوثون ولمدينون واضحة، مع اضطراب وصف القائل الثاني في الجواب؛ لم يحول ذلك الوصف إلى دعوى إضافية."
+  },
+  {
+    "status": "verified",
+    "kind": "family",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 50, القسم الثاني (13:2), Shamela 10901 page 43"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 204, item 395; Shamela 3580 page 142"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1056-1059; Shamela 1340 page 1041-1044"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 448–449، المسألة 4، Shamela 9086 page 446-447"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "ص 81، 80-81، Shamela 9831 page 18"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 296–297، مسألة 344؛ Shamela 1403 page 215–216",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 403, item 3; Shamela 1419 page 397"
+      },
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 24, ٢-١, Shamela 935 page 23"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "13:2",
+        "ranges": [
+          [
+            12,
+            18
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab",
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab",
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 50، اللام وإلى قبل الأجل.\n\n[hidayat-al-murtab] ص 81، الأبيات 80-81، إلى أجل بعد يجري في لقمان وحدها وفي الشورى من غير يجري، وفي نظائر يجري الأخرى اللام متصلة بأجل.\n\n[tawjih-buhairi] ص 24، ٢-١، موضع الفرق لأجل"
+      },
+      {
+        "ayah": "31:29",
+        "ranges": [
+          [
+            13,
+            20
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani",
+          "milak",
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            17,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani",
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 50، اللام وإلى قبل الأجل.\n\n[burhan] P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions.\n\n[fath-al-rahman] فتح الرحمن ص 448–449، قابل إلى في لقمان بلام لأجل في فاطر والزمر.\n\n[hidayat-al-murtab] ص 81، الأبيات 80-81، إلى أجل بعد يجري في لقمان وحدها وفي الشورى من غير يجري، وفي نظائر يجري الأخرى اللام متصلة بأجل.\n\n[kashf-al-maani] يقابل حرف الغاية إلى باللام المتصلة في لأجل؛ أجل نفسها مشتركة، وموضعها مستقل في لقمان. (ص 296–297، Shamela 1403 page 215–216).\n\n[tawjih-buhairi] ص 24، ٢-١، موضع الفرق إلى"
+      },
+      {
+        "ayah": "35:13",
+        "ranges": [
+          [
+            9,
+            15
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 50، اللام وإلى قبل الأجل.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions.\n\n[fath-al-rahman] فتح الرحمن ص 448–449، قابل إلى في لقمان بلام لأجل في فاطر والزمر.\n\n[hidayat-al-murtab] ص 81، الأبيات 80-81، إلى أجل بعد يجري في لقمان وحدها وفي الشورى من غير يجري، وفي نظائر يجري الأخرى اللام متصلة بأجل.\n\n[kashf-al-maani] يقابل حرف الغاية إلى باللام المتصلة في لأجل؛ أجل نفسها مشتركة، وموضعها مستقل في لقمان. (ص 296–297، Shamela 1403 page 215–216)."
+      },
+      {
+        "ayah": "39:5",
+        "ranges": [
+          [
+            13,
+            19
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            18,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 50، اللام وإلى قبل الأجل.\n\n[burhan] P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions.\n\n[fath-al-rahman] فتح الرحمن ص 448–449، قابل إلى في لقمان بلام لأجل في فاطر والزمر.\n\n[hidayat-al-murtab] ص 81، الأبيات 80-81، إلى أجل بعد يجري في لقمان وحدها وفي الشورى من غير يجري، وفي نظائر يجري الأخرى اللام متصلة بأجل.\n\n[kashf-al-maani] يقابل حرف الغاية إلى باللام المتصلة في لأجل؛ أجل نفسها مشتركة، وموضعها مستقل في لقمان. (ص 296–297، Shamela 1403 page 215–216)."
+      },
+      {
+        "ayah": "42:14",
+        "ranges": [
+          [
+            16,
+            18
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ]
+      }
+    ],
+    "id": "hidayat-al-murtab-42a4cd2d17fca12ffd0d4e9e37239f09",
+    "explanations": [
+      {
+        "ayahs": [
+          "31:29",
+          "39:5"
+        ],
+        "quote": "أَن {إِلَى} مُتَّصِل بآخر الْكَلَام ودال على الِانْتِهَاء وَاللَّام مُتَّصِل بِأول الْكَلَام ودال على الصِّلَة",
+        "source_id": "burhan",
+        "summary": "دلّت «إلى» على الانتهاء لتعلقها بآخر الكلام، ودلّت اللام على الصلة لتعلقها بأوله."
+      },
+      {
+        "ayahs": [
+          "31:29",
+          "35:13",
+          "39:5"
+        ],
+        "quote": "فاختص ما عند ذكر النهاية بحرفها، واختص ما عند الابتداء بالحرف الدال على العلة التي يقع الفعل من أجلها",
+        "source_id": "durra",
+        "summary": "ناسب حرف الانتهاء «إلى» سياق البعث والنهاية في لقمان، وناسبت لام التعليل سياق الابتداء في فاطر والزمر، فالجري لبلوغ الأجل."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "31:29",
+          "35:13",
+          "39:5"
+        ],
+        "quote": "قاله هنا بلفظ \" إلى \" وفي فاطر، والزمر بلفظ اللام، لأن ما هنا وقع بين اثنتيْنِ دالَّتيْنِ على غاية ما ينتهي إليه الخلقُ، وهما قوله تعالى: \" ما خَلْقُكُمْ ولا بعثُكُمْ إِلّاَ كنفْسٍ واحدةٍ \" وقوله: \" يا أيها الناسُ اتقوا ربكم واخشَوْا يوماً \" الآية، فناسب ذكر \" إلى \" الدالة على الانتهاء، والمعنى لا يزال كلٌّ من الشمس والقمر جارياً، حتى ينتهي إلى آخر وقت جريه المسمى له، وما في فاطر والزمر خالٍ عن ذلك، إذْ ما في فاطر لم يُذكر مع ابتداء خلقٍ ولا انتهاءٍ به، وما في الزمر ذُكر مع ابتداء به فناسب ذكر اللام المعدّية، والمعنى: يجري كل مما ذُكر لبلوغ أجلٍ.",
+        "summary": "ناسبت «إلى» وقوع آية لقمان بين ما يدل على الغاية، وأفادت اللام بلوغ الأجل في فاطر حيث لم يذكر ابتداء الخلق ولا انتهاؤه، وفي الزمر حيث ذُكر الابتداء."
+      },
+      {
+        "ayahs": [
+          "31:29",
+          "35:13",
+          "39:5"
+        ],
+        "quote": "لما تقدم هنا ذكر البعث والنشور بقوله تعالى: (مَا خَلْقُكُمْ وَلَا بَعْثُكُمْ) الآية وبعدها: (وَاخْشَوْا يَوْمًا) ناسب مجىء (إلى) الدالة على انتهاء الغاية، لأن القيامة غاية جريان ذلك. وفاطر والزمر تقدمها ذكر نعم الله تعالى بما خلق لمصالح الخلق، فناسب المجىء \" باللام \" بمعنى: لأجل، والله أعلم.",
+        "source_id": "kashf-al-maani",
+        "summary": "دلّت «إلى» على انتهاء الجريان بالقيامة في سياق البعث، وجاءت اللام للتعليل في سياق النعم ومصالح الخلق في فاطر والزمر، والله أعلم."
+      },
+      {
+        "ayahs": [
+          "31:29",
+          "35:13",
+          "39:5"
+        ],
+        "quote": "فدخل هذا مع ما قبله تحت حكم التنبيه بقوله: (أَلَمْ تَرَ)، وحكم التنبيه بالاعتبار منسحب على المجموع للاشتراك في اللفظ والمعنى، فطال الكلام بحسب ما اتقضاه مقصوده، فناسب طوله الجر بما يناسبه مما لا يخرج عن معنى اللام الجارة وهو إلى، فانجر الأجل بها. ولما بنيت الآيتان بعد على إيجاز ليس في آية لقمان ناسبه الجر باللام اكتفاء بما يحرز المعنى المقصود ويناسب التركيب، وورد كل على ما يناسب أتم مناسبة، والله أعلم.",
+        "source_id": "milak",
+        "summary": "لما شمل التنبيه في لقمان إيلاج الليل والنهار وتسخير الشمس والقمر طال اللفظ فناسب الجر بإلى، وناسب إيجاز فاطر والزمر الجر باللام المؤدية للمعنى، والله أعلم."
+      }
+    ],
+    "note": "يقارن إلى أجل في لقمان ولأجل في فاطر والزمر."
   }
 ]

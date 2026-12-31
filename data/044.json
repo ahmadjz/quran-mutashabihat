@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 225-226, item 473; Shamela 3580 page 163-164"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 516، المسألة 1، Shamela 9086 page 514"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -30,9 +37,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 225-226 (Shamela 3580 page 163-164), item 473: The author explicitly names ala ilmin in Dukhan and its absence from the corresponding favoring statement in Jathiyah."
+        "diff_evidence": "[burhan] P. 225-226 (Shamela 3580 page 163-164), item 473: The author explicitly names ala ilmin in Dukhan and its absence from the corresponding favoring statement in Jathiyah.\n\n[fath-al-rahman] فتح الرحمن، ص 516، المسألة 1، أثبت على علم في الدخان وحذفها في الجاثية."
       },
       {
         "ayah": "45:16",
@@ -43,7 +51,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       }
     ],
@@ -56,7 +65,66 @@
         "quote": "وَلم يقل فِي الجاثية وفضلناهم على علم بل قَالَ { وفضلناهم على الْعَالمين} لِأَنَّهُ مُكَرر فِي {وأضله الله على علم}",
         "source_id": "burhan",
         "summary": "ترك «على علم» مع التفضيل في الجاثية لورودها مع الإضلال فيها."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "44:32",
+          "45:16"
+        ],
+        "quote": "جرياً هنا على الأصل في ذكرِ ما لا يُغني عنه غيرُه، واكتفاءً ثمَّ بقوله بعدُ \" وأضلَّه اللَّهُ على عِلْمٍ \".",
+        "summary": "ذكر في الدخان ما لا يغني عنه غيره، وأغنى في الجاثية ورود على علم بعد ذلك."
       }
     ]
+  },
+  {
+    "status": "verified",
+    "kind": "pair",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 517، الدخان، المسألة 3، Shamela 9086 page 515"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "44:7",
+        "ranges": [
+          [
+            2,
+            5
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "44:38",
+        "ranges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "44:7",
+          "44:38"
+        ],
+        "quote": "قاله بالجمع موافقةً لقوله أول السورة \" ربُّ السَّمواتِ والأَرْض \".",
+        "summary": "جاء الجمع موافقةً لقوله في أول السورة «رب السماوات والأرض»."
+      }
+    ],
+    "id": "fath-al-rahman-4dba8e947adc9060b6de174f92e8421a"
   }
 ]

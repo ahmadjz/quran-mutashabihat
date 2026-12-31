@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 228, item 486; Shamela 3580 page 166"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 527، الحجرات 1؛ Shamela 9086 page 525"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -30,9 +37,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+        "diff_evidence": "[burhan] P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people.\n\n[fath-al-rahman] فتح الرحمن ص 527، قابل نداء الذين آمنوا بنداء الناس."
       },
       {
         "ayah": "49:2",
@@ -43,7 +51,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -52,9 +61,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+        "diff_evidence": "[burhan] P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people.\n\n[fath-al-rahman] فتح الرحمن ص 527، قابل نداء الذين آمنوا بنداء الناس."
       },
       {
         "ayah": "49:6",
@@ -65,7 +75,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -74,9 +85,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+        "diff_evidence": "[burhan] P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people.\n\n[fath-al-rahman] فتح الرحمن ص 527، قابل نداء الذين آمنوا بنداء الناس."
       },
       {
         "ayah": "49:11",
@@ -87,7 +99,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -96,9 +109,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+        "diff_evidence": "[burhan] P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people.\n\n[fath-al-rahman] فتح الرحمن ص 527، قابل نداء الذين آمنوا بنداء الناس."
       },
       {
         "ayah": "49:12",
@@ -109,7 +123,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -118,9 +133,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+        "diff_evidence": "[burhan] P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people.\n\n[fath-al-rahman] فتح الرحمن ص 527، قابل نداء الذين آمنوا بنداء الناس."
       },
       {
         "ayah": "49:13",
@@ -131,7 +147,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -140,9 +157,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people."
+        "diff_evidence": "[burhan] P. 228 (Shamela 3580 page 166): The author contrasts five addresses to believers with the sixth address to all people.\n\n[fath-al-rahman] فتح الرحمن ص 527، قابل نداء الذين آمنوا بنداء الناس."
       }
     ],
     "note": "The opening quotation in the supplied text is corrupt; the stated five believer addresses and sixth universal address uniquely identify these six verses.",
@@ -159,6 +177,19 @@
         "quote": "خمس مَرَّات والمخاطبون الْمُؤْمِنُونَ والمخاطب بِهِ أَمر وَنهي وَذكر فِي السَّادِس {يَا أَيهَا النَّاس} فَعم الْمُؤمنِينَ والكافرين والمخاطب بِهِ قَوْله {إِنَّا خَلَقْنَاكُمْ من ذكر وَأُنْثَى} لِأَن النَّاس كلهم فِي ذَلِك شرع سَوَاء",
         "source_id": "burhan",
         "summary": "خُصّ المؤمنون في النداءات الخمسة بالأمر والنهي، وعمّ النداء السادس المؤمنين والكافرين لاشتراك جميع الناس في الخلق من ذكر وأنثى."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "49:1",
+          "49:2",
+          "49:6",
+          "49:11",
+          "49:12",
+          "49:13"
+        ],
+        "quote": "\" يا أيها الذينَ آمنوا \" ذُكِر في السورة خمس مرات، والمخاطبون فيها المؤمنون، والمخاطَبُ به أمرٌ، أو نهيٌ، وذُكر فيها \" يا أيُّها النَّاسُ \" مرَّة، والمخاطبون فيها يعمُّ المؤمنين والكافرين، كما أن المخاطَبَ به وهو قوله \" إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرِ وَأُنْثَى \" يعمُّهما، فناسبَ فيها ذكرَ النَّاسِ",
+        "summary": "خُصّ المؤمنون بخمسة نداءات للأمر أو النهي، وعمّ نداء الناس لأن خبر الخلق يشمل المؤمن والكافر."
       }
     ]
   }

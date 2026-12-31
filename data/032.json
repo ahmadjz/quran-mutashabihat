@@ -5,22 +5,40 @@
     "status": "verified",
     "sources": [
       {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1066-1067; Shamela 1340 page 1051-1052"
-      },
-      {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "pp. 205-209, item 398, 413; Shamela 3580 page 143-147"
       },
       {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1066-1067; Shamela 1340 page 1051-1052"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 455، المسألة 8، Shamela 9086 page 453"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
         "locator": "vol. 2, p. 404, item 1; Shamela 1419 page 398"
+      },
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 168, نوع 5 (تذكير الموصول وضميره وتأنيثهما) — Shamela 935 page 167"
+      },
+      {
+        "id": "tawjih-buhairi-22fb9d85cd1a",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "unlabelled, p. 154, درة التنزيل، الثالثة (Shamela 935 page 153)"
       }
     ],
     "members": [
@@ -33,9 +51,12 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
-          "milak"
+          "durra",
+          "fath-al-rahman",
+          "milak",
+          "tawjih-buhairi",
+          "tawjih-buhairi-22fb9d85cd1a"
         ],
         "diff": [
           [
@@ -48,9 +69,12 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman",
+          "tawjih-buhairi",
+          "tawjih-buhairi-22fb9d85cd1a"
         ],
-        "diff_evidence": "Vol. 1, pp. 1066-1067 (Shamela 1340 pages 1051-1052): The author contrasts the masculine relative and pronoun referring to punishment with the feminine forms referring to the fire."
+        "diff_evidence": "[durra] Vol. 1, pp. 1066-1067 (Shamela 1340 pages 1051-1052): The author contrasts the masculine relative and pronoun referring to punishment with the feminine forms referring to the fire.\n\n[fath-al-rahman] فتح الرحمن ص 455، قابل الذي وبه بالتي وبها.\n\n[tawjih-buhairi-22fb9d85cd1a] ص 154، تذكير الموصول والضمير وتأنيثهما\n\n[tawjih-buhairi] Shamela 935 page 167 — تذكير الموصول وضميره وتأنيثهما"
       },
       {
         "ayah": "34:42",
@@ -61,9 +85,12 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
-          "milak"
+          "durra",
+          "fath-al-rahman",
+          "milak",
+          "tawjih-buhairi",
+          "tawjih-buhairi-22fb9d85cd1a"
         ],
         "diff": [
           [
@@ -76,9 +103,12 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman",
+          "tawjih-buhairi",
+          "tawjih-buhairi-22fb9d85cd1a"
         ],
-        "diff_evidence": "Vol. 1, pp. 1066-1067 (Shamela 1340 pages 1051-1052): The author contrasts the masculine relative and pronoun referring to punishment with the feminine forms referring to the fire."
+        "diff_evidence": "[durra] Vol. 1, pp. 1066-1067 (Shamela 1340 pages 1051-1052): The author contrasts the masculine relative and pronoun referring to punishment with the feminine forms referring to the fire.\n\n[fath-al-rahman] فتح الرحمن ص 455، قابل الذي وبه بالتي وبها.\n\n[tawjih-buhairi-22fb9d85cd1a] ص 154، تذكير الموصول والضمير وتأنيثهما\n\n[tawjih-buhairi] Shamela 935 page 167 — تذكير الموصول وضميره وتأنيثهما"
       }
     ],
     "explanations": [
@@ -106,6 +136,15 @@
         "quote": "فلما كان المضمر لا يوصف بعُد عن الوصف ما حلّ محلّه، لأنه سدّ مسدّه، فوصف ما أضيف إليه وهو العذاب، فجاء: (عذابَ النار الذي كنتم به تكذبون) ولماّ لم يتقدم ما في سورة سبأ ما منزلته منزلة المضمر صرّح الوصف له فأجري عليه وجاء: (عذابَ النار التي كنتم بها تكذبون)",
         "source_id": "durra",
         "summary": "حلّ اسم النار في السجدة محل ضميرها، فاستبعد المؤلف وصفه وعاد الموصول إلى العذاب. وفي سبأ جاء اسم النار ظاهرًا في موضعه فعاد الموصول إليها."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "32:20",
+          "34:42"
+        ],
+        "quote": "ذكَّر الوصف والضميرَ هنا، نظراً للمضاف وهو العذابُ، وأنّثهما ثمَّ نظراً للمضافِ إليه وهو النَّارُ، وخُصَّ ما هنا بالتذكير، لأن النَّار وقعتْ موقع ضميرها لتقدّم ذكره، والضميرُ لا يُوصف فناسبَ التذكيرُ، وفي سبأ لم يتقدَّمْ ذكرُ النَّارِ ولا ضميرُها، فناسب التأنيثُ.",
+        "summary": "ذُكّر الوصف والضمير للعذاب لأن النار سبقت فوقعت موقع ضمير لا يوصف، وأُنّثا للنار في سبأ إذ لم يسبق ذكرها ولا ضميرها."
       },
       {
         "ayahs": [

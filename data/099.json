@@ -9,6 +9,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 253, item 572; Shamela 3580 page 191"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 622-623, الزلزلة ٢, Shamela 9086 page 620-621"
       }
     ],
     "members": [
@@ -21,7 +27,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -30,9 +37,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 253 (Shamela 3580 page 191): The author explicitly contrasts good with evil in the repeated formula."
+        "diff_evidence": "[burhan] P. 253 (Shamela 3580 page 191): The author explicitly contrasts good with evil in the repeated formula.\n\n[fath-al-rahman] ص 622، الشاملة 620، قابل خيرا بشرا عند نفي التكرار في ص 623، الشاملة 621."
       },
       {
         "ayah": "99:8",
@@ -43,7 +51,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -52,9 +61,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 253 (Shamela 3580 page 191): The author explicitly contrasts good with evil in the repeated formula."
+        "diff_evidence": "[burhan] P. 253 (Shamela 3580 page 191): The author explicitly contrasts good with evil in the repeated formula.\n\n[fath-al-rahman] ص 622، الشاملة 620، قابل خيرا بشرا عند نفي التكرار في ص 623، الشاملة 621."
       }
     ],
     "explanations": [
@@ -66,6 +76,24 @@
         "quote": "لِأَن الأول مُتَّصِل بقوله {خيرا يره} وَالثَّانِي مُتَّصِل بقوله {شرا يره}",
         "source_id": "burhan",
         "summary": "أعيد لفظ الوزن لاختلاف ما يتصل به، فالأول فيمن يرى الخير والثاني فيمن يرى الشر."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "99:7",
+          "99:8"
+        ],
+        "quote": "قلتُ: معناه فمن يعمل مثقال ذرَّةٍ من فريق السعداء خيرا يره، ومن يعمل مثقال ذرةٍ من فريق الأشقياء شراً يره.",
+        "summary": "حمل رؤية الخير على فريق السعداء ورؤية الشر على فريق الأشقياء."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "99:7",
+          "99:8"
+        ],
+        "quote": "ليس بتكرارٍ لأن الأول متَّصلٌ بقوله تعالى \" خيْراً يَرَهُ \" والثاني متصِلُّ بقوله تعالى \" شَرّاً يَرَهُ \".",
+        "summary": "تعلق الأول بالخير والثاني بالشر."
       }
     ]
   }

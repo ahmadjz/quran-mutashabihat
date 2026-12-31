@@ -1,134 +1,5 @@
 [
   {
-    "id": "durra-hadid-sovereignty",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 233, item 505; Shamela 3580 page 171"
-      },
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1253-1254; Shamela 1340 page 1238-1239"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1، ص 351، مسألة ٤٢٩؛ Shamela 1403 page 270",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 467-468, item 2; Shamela 1419 page 461-462"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "57:2",
-        "ranges": [
-          [
-            1,
-            6
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            5,
-            6
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "[durra] Vol. 1, p. 1253 (Shamela 1340 page 1238): the author explicitly contrasts yuhyi wa-yumit with wa-ila Allahi turjau al-umur after the repeated sovereignty clause."
-      },
-      {
-        "ayah": "57:5",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            5,
-            8
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "[durra] Vol. 1, p. 1253 (Shamela 1340 page 1238): the author explicitly contrasts yuhyi wa-yumit with wa-ila Allahi turjau al-umur after the repeated sovereignty clause."
-      }
-    ],
-    "note": "المقارنة بين تكراري له ملك السماوات والأرض؛ التعقيبان يبينان اختلاف الغرض ولا يضافان كعضوين مستقلين.",
-    "explanations": [
-      {
-        "ayahs": [
-          "57:5"
-        ],
-        "quote": "وَالثَّانِي فِي العقبى لقَوْله {وَإِلَى الله ترجع الْأُمُور}",
-        "source_id": "burhan",
-        "summary": "حمل تكرار الملك في الآية الثانية على الآخرة لذكر رجوع الأمور إلى الله."
-      },
-      {
-        "ayahs": [
-          "57:2",
-          "57:5"
-        ],
-        "quote": "فقرن بالأول: (يُحْيِي وَيُمِيتُ) لأنهما من أمارات الملك وقرن بالآخر ما يكون في الآخرة من مرجع الخلق وجزائهم بالثواب والعقاب إليه، فجاء في كل مكان ما اقتضاه، وما شاكل معناه.",
-        "source_id": "durra",
-        "summary": "ناسب الإحياء والإماتة ذكر الملك في الأولى لأنهما من أماراته، وناسب الثانية رجوع الخلق إلى الله وجزاؤهم في الآخرة."
-      },
-      {
-        "ayahs": [
-          "57:2",
-          "57:5"
-        ],
-        "quote": "أن الأول: للدلالة له على قدرته بخلقها على البعث، ولذلك قال تعالى: (يُحْيِي وَيُمِيتُ) ، وختمه بقوله تعالى: (وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. والثاني: للدلالة على أن مصير الأمور كلها إليه، وأنه المجازى عليها على ما أحاط علمه من أحوال السموات والأرض، وأعمال الخلق، ولذلك قال بعد ذلك: (وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ) وختمه بقوله تعالى: (وَإِلَى اللَّهِ تُرْجَعُ الْأُمُورُ) .",
-        "source_id": "kashf-al-maani",
-        "summary": "جاء ذكر الملك أولًا للدلالة على القدرة على البعث، وثانيًا للدلالة على رجوع الأمور كلها إلى الله وجزائه على الأعمال."
-      },
-      {
-        "ayahs": [
-          "57:2"
-        ],
-        "quote": "فلما تقدم متصلاً به قوله \" يحي ويميت\" فالمراد وهو على كل شئ قدير من الإماتة والإحياء وغير ذلك مما يدخل تحت حكم القدرة، فهذا التعقيب أنسب شئ وأوضحه، والله اعلم.",
-        "source_id": "milak",
-        "summary": "والله أعلم، ناسب ذكر الإحياء والإماتة ختم الآية بعموم القدرة ليشملهما ويشمل غيرهما."
-      },
-      {
-        "ayahs": [
-          "57:2",
-          "57:5"
-        ],
-        "quote": "أن إعادة قوله: \" له ملك السموات والأرض \" إنما أعيد ليبني عليه قوله: \" وإلى الله ترجع الأمور\".",
-        "source_id": "milak",
-        "summary": "أعيد ذكر ملك السماوات والأرض ليبنى عليه الإخبار برجوع الأمور إلى الله في الآية الثانية."
-      }
-    ]
-  },
-  {
     "id": "burhan-hadid-messengers",
     "kind": "pair",
     "status": "verified",
@@ -199,10 +70,74 @@
     ]
   },
   {
-    "id": "burhan-hadid-calamity",
     "kind": "pair",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 80, القسم الثالث (57:12), Shamela 10901 page 71"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "57:12",
+        "ranges": [
+          [
+            17,
+            22
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            20,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 80، الضمير وأبدا."
+      },
+      {
+        "ayah": "64:9",
+        "ranges": [
+          [
+            22,
+            27
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            24,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 80، الضمير وأبدا."
+      }
+    ],
+    "id": "ayat-abbad-1848a7d1163efa15cc3e03321b68f357"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 127, 57:22, 64:11; Shamela 10901 page 113"
+      },
       {
         "id": "burhan",
         "type": "book",
@@ -210,10 +145,22 @@
         "locator": "pp. 233-234, item 509; Shamela 3580 page 171-172"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 552، الحديد 5؛ Shamela 9086 page 550"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
         "locator": "vol. 2, pp. 468-469, item 4; Shamela 1419 page 462-463"
+      },
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "unlabelled, p. 141, الغرناطي، الذكر والحذف (Shamela 935 page 140)"
       }
     ],
     "members": [
@@ -222,12 +169,15 @@
         "ranges": [
           [
             1,
-            9
+            16
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
-          "milak"
+          "fath-al-rahman",
+          "milak",
+          "tawjih-buhairi"
         ],
         "diff": [
           [
@@ -236,9 +186,11 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman",
+          "tawjih-buhairi"
         ],
-        "diff_evidence": "P. 233-234 (Shamela 3580 page 171-172): The author contrasts the expanded specification of calamity with the concise by-permission clause in al-Taghabun."
+        "diff_evidence": "[burhan] P. 233-234 (Shamela 3580 page 171-172): The author contrasts the expanded specification of calamity with the concise by-permission clause in al-Taghabun.\n\n[fath-al-rahman] فتح الرحمن ص 552، خصّ الحديد بتفصيل موضع المصيبة في الأرض والأنفس.\n\n[tawjih-buhairi] ص 141، انفراد الحديد بقيد في الأرض ولا في أنفسكم"
       },
       {
         "ayah": "64:11",
@@ -249,8 +201,11 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
-          "milak"
+          "fath-al-rahman",
+          "milak",
+          "tawjih-buhairi"
         ],
         "diff": [
           [
@@ -261,9 +216,10 @@
         "diff_source_ids": [
           "burhan"
         ],
-        "diff_evidence": "P. 233-234 (Shamela 3580 page 171-172): The author contrasts the expanded specification of calamity with the concise by-permission clause in al-Taghabun."
+        "diff_evidence": "[burhan] P. 233-234 (Shamela 3580 page 171-172): The author contrasts the expanded specification of calamity with the concise by-permission clause in al-Taghabun."
       }
     ],
+    "id": "ayat-abbad-445177f054b52af5296da08a7e6ca556",
     "explanations": [
       {
         "ayahs": [
@@ -273,6 +229,15 @@
         "quote": "فصل فِي هَذِه السُّورَة وأجمل هُنَاكَ مُوَافقَة لما قبلهَا فِي هَذِه السُّورَة فَإِنَّهُ فصل أَحْوَال الدُّنْيَا وَالْآخِرَة فِيهَا",
         "source_id": "burhan",
         "summary": "فُصّل موضع المصيبة في الحديد موافقة لتفصيل أحوال الدنيا والآخرة قبلها، وأُجمل في التغابن."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "57:22",
+          "64:11"
+        ],
+        "quote": "قاله هنا، وقال في التغابن \" ما أصابَ من مصيبةٍ إلاَّ بإذنِ اللَّهِ \" فصَّل هنا، وأجمل ثَمَّ، موافقةً لما قبلهما، لأنه فصَّل هنا بقوله \" اعلمُوا أنَّما الحياةُ الدنيا \" الآية، بخلافه ثَمَّ.",
+        "summary": "فصّل في الحديد وأجمل في التغابن لمناسبة ما سبق في كل منهما."
       },
       {
         "ayahs": [
@@ -286,10 +251,169 @@
     ]
   },
   {
-    "id": "milak-hadid-light-order",
     "kind": "pair",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 127, 57:2, 57:5; Shamela 10901 page 113"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 233, item 505; Shamela 3580 page 171"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1253-1254; Shamela 1340 page 1238-1239"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 552، الحديد 2؛ Shamela 9086 page 550"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1، ص 351، مسألة ٤٢٩؛ Shamela 1403 page 270",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 467-468, item 2; Shamela 1419 page 461-462"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "57:2",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "[durra] Vol. 1, p. 1253 (Shamela 1340 page 1238): the author explicitly contrasts yuhyi wa-yumit with wa-ila Allahi turjau al-umur after the repeated sovereignty clause."
+      },
+      {
+        "ayah": "57:5",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            5,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "durra"
+        ],
+        "diff_evidence": "[durra] Vol. 1, p. 1253 (Shamela 1340 page 1238): the author explicitly contrasts yuhyi wa-yumit with wa-ila Allahi turjau al-umur after the repeated sovereignty clause."
+      }
+    ],
+    "id": "ayat-abbad-67ba2a6f40851982c25502df01ead6e9",
+    "explanations": [
+      {
+        "ayahs": [
+          "57:5"
+        ],
+        "quote": "وَالثَّانِي فِي العقبى لقَوْله {وَإِلَى الله ترجع الْأُمُور}",
+        "source_id": "burhan",
+        "summary": "حمل تكرار الملك في الآية الثانية على الآخرة لذكر رجوع الأمور إلى الله."
+      },
+      {
+        "ayahs": [
+          "57:2",
+          "57:5"
+        ],
+        "quote": "فقرن بالأول: (يُحْيِي وَيُمِيتُ) لأنهما من أمارات الملك وقرن بالآخر ما يكون في الآخرة من مرجع الخلق وجزائهم بالثواب والعقاب إليه، فجاء في كل مكان ما اقتضاه، وما شاكل معناه.",
+        "source_id": "durra",
+        "summary": "ناسب الإحياء والإماتة ذكر الملك في الأولى لأنهما من أماراته، وناسب الثانية رجوع الخلق إلى الله وجزاؤهم في الآخرة."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "57:2",
+          "57:5"
+        ],
+        "quote": "ذكره مرتين وليس بتكرارٍ، لأن الأول في الدنيا لقوله عَقِبه \" يُحْيِ وُيميت \" والثاني في العُقبى لقوله عَقِبَه \" وَإِلَى اللَّهِ تُرْجَعُ الأُمُورُ \".",
+        "summary": "الأول في الدنيا لذكر الإحياء والإماتة، والثاني في العقبى لذكر رجوع الأمور إلى الله."
+      },
+      {
+        "ayahs": [
+          "57:2",
+          "57:5"
+        ],
+        "quote": "أن الأول: للدلالة له على قدرته بخلقها على البعث، ولذلك قال تعالى: (يُحْيِي وَيُمِيتُ) ، وختمه بقوله تعالى: (وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. والثاني: للدلالة على أن مصير الأمور كلها إليه، وأنه المجازى عليها على ما أحاط علمه من أحوال السموات والأرض، وأعمال الخلق، ولذلك قال بعد ذلك: (وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ) وختمه بقوله تعالى: (وَإِلَى اللَّهِ تُرْجَعُ الْأُمُورُ) .",
+        "source_id": "kashf-al-maani",
+        "summary": "جاء ذكر الملك أولًا للدلالة على القدرة على البعث، وثانيًا للدلالة على رجوع الأمور كلها إلى الله وجزائه على الأعمال."
+      },
+      {
+        "ayahs": [
+          "57:2"
+        ],
+        "quote": "فلما تقدم متصلاً به قوله \" يحي ويميت\" فالمراد وهو على كل شئ قدير من الإماتة والإحياء وغير ذلك مما يدخل تحت حكم القدرة، فهذا التعقيب أنسب شئ وأوضحه، والله اعلم.",
+        "source_id": "milak",
+        "summary": "والله أعلم، ناسب ذكر الإحياء والإماتة ختم الآية بعموم القدرة ليشملهما ويشمل غيرهما."
+      },
+      {
+        "ayahs": [
+          "57:2",
+          "57:5"
+        ],
+        "quote": "أن إعادة قوله: \" له ملك السموات والأرض \" إنما أعيد ليبني عليه قوله: \" وإلى الله ترجع الأمور\".",
+        "source_id": "milak",
+        "summary": "أعيد ذكر ملك السماوات والأرض ليبنى عليه الإخبار برجوع الأمور إلى الله في الآية الثانية."
+      }
+    ],
+    "note": "المقارنة بين تكراري له ملك السماوات والأرض؛ التعقيبان يبينان اختلاف الغرض ولا يضافان كعضوين مستقلين."
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 57, القسم الثاني (57:12), Shamela 10901 page 50"
+      },
       {
         "id": "milak",
         "type": "book",
@@ -307,6 +431,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "milak"
         ],
         "diff": [
@@ -316,9 +441,10 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "milak"
         ],
-        "diff_evidence": "Vol. 2, p. 468 (Shamela 1419 page 462): The author explicitly contrasts placing the verb before nuruhum with placing it after nuruhum."
+        "diff_evidence": "[ayat-abbad] ص 57، تقديم النور وتأخيره عن الفعل.\n\n[milak] Vol. 2, p. 468 (Shamela 1419 page 462): The author explicitly contrasts placing the verb before nuruhum with placing it after nuruhum."
       },
       {
         "ayah": "66:8",
@@ -329,6 +455,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "milak"
         ],
         "diff": [
@@ -338,11 +465,13 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "milak"
         ],
-        "diff_evidence": "Vol. 2, p. 468 (Shamela 1419 page 462): The author explicitly contrasts placing the verb before nuruhum with placing it after nuruhum."
+        "diff_evidence": "[ayat-abbad] ص 57، تقديم النور وتأخيره عن الفعل.\n\n[milak] Vol. 2, p. 468 (Shamela 1419 page 462): The author explicitly contrasts placing the verb before nuruhum with placing it after nuruhum."
       }
     ],
+    "id": "ayat-abbad-ac91c68f7a15b9ede7c5917551efaef1",
     "explanations": [
       {
         "ayahs": [

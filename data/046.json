@@ -1,0 +1,65 @@
+[
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 192, مسألة 16 (النظر والرؤية) — Shamela 935 page 191"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "46:4",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "Shamela 935 page 191 — النظر والرؤية"
+      },
+      {
+        "ayah": "50:6",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "Shamela 935 page 191 — النظر والرؤية"
+      }
+    ],
+    "id": "tawjih-buhairi-ce63227dbc6c16c3eb4d039595843f02"
+  }
+]

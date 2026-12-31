@@ -11,6 +11,12 @@
         "locator": "p. 257, item 589; Shamela 3580 page 195"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 633-634, الفلق ١, Shamela 9086 page 631-632"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 381، مسألة ٣٨٢ كما في النص؛ Shamela 1403 page 300",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -34,6 +40,7 @@
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman",
           "kashf-al-maani"
         ]
       },
@@ -47,19 +54,21 @@
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
         "diff": [
           [
-            4,
+            3,
             5
           ]
         ],
         "diff_source_ids": [
+          "fath-al-rahman",
           "milak"
         ],
-        "diff_evidence": "[milak] Vol. 2, p. 517 (Shamela 1419 page 511): The author explicitly names the temporal qualifications idha waqaba and idha hasada, absent from the intervening sorcery clause."
+        "diff_evidence": "[fath-al-rahman] ص 633، الشاملة 631، قابل تعريف النفاثات بتنكير غاسق وحاسد.\n\n[milak] Vol. 2, p. 517 (Shamela 1419 page 511): The author explicitly names the temporal qualifications idha waqaba and idha hasada, absent from the intervening sorcery clause."
       },
       {
         "ayah": "113:4",
@@ -71,9 +80,20 @@
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
-        ]
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] ص 633، الشاملة 631، قابل تعريف النفاثات بتنكير غاسق وحاسد."
       },
       {
         "ayah": "113:5",
@@ -85,19 +105,21 @@
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
         "diff": [
           [
-            4,
+            3,
             5
           ]
         ],
         "diff_source_ids": [
+          "fath-al-rahman",
           "milak"
         ],
-        "diff_evidence": "[milak] Vol. 2, p. 517 (Shamela 1419 page 511): The author explicitly names the temporal qualifications idha waqaba and idha hasada, absent from the intervening sorcery clause."
+        "diff_evidence": "[fath-al-rahman] ص 633، الشاملة 631، قابل تعريف النفاثات بتنكير غاسق وحاسد.\n\n[milak] Vol. 2, p. 517 (Shamela 1419 page 511): The author explicitly names the temporal qualifications idha waqaba and idha hasada, absent from the intervening sorcery clause."
       }
     ],
     "note": "The explicit comparison is the four min sharr clauses. The preceding incomplete statement about five surah openings lacks the word being discussed and cannot securely add another group.\n\nيعلل إعادة من شر بتخصيص ثلاثة شرور بعد العموم لكثرة وقوعها.",
@@ -112,6 +134,38 @@
         "quote": "لِأَن شَرّ كل وَاحِد مِنْهَا غير الآخر",
         "source_id": "burhan",
         "summary": "تكررت عبارة «من شر» لاختلاف الشر في المواضع الأربعة."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "113:2",
+          "113:3",
+          "113:4",
+          "113:5"
+        ],
+        "quote": "\" مِنْ شرِّ \" كرَّره أربع مراتٍ، لأن شرَّ كلٍ منهما غير شرِّ البقيةِ عنها.",
+        "summary": "تكرر من شر لاختلاف الشر في كل موضع."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "113:2",
+          "113:3",
+          "113:4",
+          "113:5"
+        ],
+        "quote": "فإن قلتَ: أَوَّلُها يشمل البقيَّة، فما فائدةُ إعادتها؟ قلتُ: فائدتُها تعظيم شرِّها، ودفعُ توهم أنه لا شرَّ لها لخفائه فيها.",
+        "summary": "أعيدت الاستعاذة مع شمول الأول للبقية لتعظيم شرها ودفع توهم انتفائه لخفائه."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "113:3",
+          "113:4",
+          "113:5"
+        ],
+        "quote": "فإن قلتَ: كيف عرَّف \" النفَّاثات \" ونكَّر ما قبلها وما بعدها؟ قلتُ: لأن كل نفَّاثةٍ لها شرٌّ، وليس كلُّ غاسقٍ وحاسدٍ له شرٌّ، والغاسقُ: الليلُ.",
+        "summary": "عرف النفاثات لأن لكل نفاثة شرا، بخلاف الغاسق والحاسد."
       },
       {
         "ayahs": [

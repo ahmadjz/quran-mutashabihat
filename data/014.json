@@ -17,6 +17,12 @@
         "locator": "vol. 2, pp. 814-815; Shamela 1340 page 799-800"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 293، سورة إبراهيم، المسألة 5، Shamela 9086 page 291"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 221، المسألة 221؛ Shamela 1403 page 140؛ تتمة ص 222 (Shamela 1403 page 141)؛ تتمة المسألة، ص 222",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -41,6 +47,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -66,6 +73,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -77,9 +85,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] vol. 2, pp. 814-815; Shamela 1340 page 799-800: The author contrasts lakum after anzala with its later placement after rizqan in Ibrahim.\n\n[kashf-al-maani] ص 221–222 (Shamela 1403 page 140؛ Shamela 1403 page 141)، المسألة 221. قرن لكم بالإنزال في النمل وبالرزق في إبراهيم، فموضع الفرق داخل عبارة الإنزال هو لكم في النمل. اللفظ المعيّن في 27:60: «لَكُم»."
+        "diff_evidence": "[durra] vol. 2, pp. 814-815; Shamela 1340 page 799-800: The author contrasts lakum after anzala with its later placement after rizqan in Ibrahim.\n\n[fath-al-rahman] فتح الرحمن ص 293، نص على ذكر لكم بعد أنزل في النمل وحدها.\n\n[kashf-al-maani] ص 221–222 (Shamela 1403 page 140؛ Shamela 1403 page 141)، المسألة 221. قرن لكم بالإنزال في النمل وبالرزق في إبراهيم، فموضع الفرق داخل عبارة الإنزال هو لكم في النمل. اللفظ المعيّن في 27:60: «لَكُم»."
       }
     ],
     "note": "ذكر لكم مع أنزل في النمل، وأغنى رزقا لكم المتأخر في إبراهيم عن ذكرها معه.",
@@ -101,6 +110,15 @@
         "quote": "إن لكم في آخر الآية الأولى مذكورة، لأنه قال: (فأخرج به من الثمرات رزقا لكم) فأغنى ذكرها هناك عن ذكرها أولا، والآية الثانية لما لم يكن في آخرها ذكر أنه فعل لهم ذكر في أولها لكم لأن بعدها: (فأنبتنا به حدائق ذات بهجة) وليست لكم في قوله: (ما كان لكم أن تنبتوا شجرها) تكفي من ذكرها في أولها، لأنها في معنى غير معنى: خلق لكم أصناف النعم",
         "source_id": "durra",
         "summary": "أغنى «رزقا لكم» في إبراهيم عن ذكر «لكم» عند الإنزال. وذُكرت عند الإنزال في النمل لأن سياق الإنبات لم يذكر أنه لهم، و«لكم» في نفي استطاعتهم إنبات الشجر تؤدي معنى آخر."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "14:32",
+          "27:60"
+        ],
+        "quote": "قاله هنا بدون \" لكم \" وقاله في النمل بذكر \" لكم \" اكتفاءً هنا بذكره بعد، لا سيما وقد ذُكر مكرَّراً.",
+        "summary": "اكتُفي في إبراهيم بتكرر «لكم» فيما بعد."
       },
       {
         "ayahs": [
@@ -146,6 +164,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 154, item 245; Shamela 3580 page 92"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 293، سورة إبراهيم، المسألة 3، Shamela 9086 page 291"
       }
     ],
     "members": [
@@ -158,7 +182,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -167,9 +192,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "p. 154, item 245; Shamela 3580 page 92: The author contrasts al-muminun with al-mutawakkilun."
+        "diff_evidence": "[burhan] p. 154, item 245; Shamela 3580 page 92: The author contrasts al-muminun with al-mutawakkilun.\n\n[fath-al-rahman] فتح الرحمن ص 293، قابل المؤمنون بالمتوكلون."
       },
       {
         "ayah": "14:12",
@@ -180,7 +206,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -189,9 +216,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "p. 154, item 245; Shamela 3580 page 92: The author contrasts al-muminun with al-mutawakkilun."
+        "diff_evidence": "[burhan] p. 154, item 245; Shamela 3580 page 92: The author contrasts al-muminun with al-mutawakkilun.\n\n[fath-al-rahman] فتح الرحمن ص 293، قابل المؤمنون بالمتوكلون."
       }
     ],
     "explanations": [
@@ -203,6 +231,15 @@
         "quote": "لِأَن الْإِيمَان سَابق على التَّوَكُّل",
         "source_id": "burhan",
         "summary": "قدم المؤمنين لأن الإيمان يسبق التوكل."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "14:11",
+          "14:12"
+        ],
+        "quote": "لأن الِإيمان سابق على التوكل.",
+        "summary": "سبق ذكر المؤمنين لأن الإيمان سابق على التوكل."
       }
     ]
   },
@@ -302,83 +339,6 @@
         "quote": "إخبار منه سبحانه بما شاءه لهؤلاء من فوزهم وفلاحهم، قد تم حكمه وانقضى، فلم يكن ليناسبه ما يفهم القهر، وإنما المناسب ما يفهمه اسمه الحميد",
         "source_id": "milak",
         "summary": "في الحج إخبار عن فوزٍ قد تمّ حكمه، فناسب الاقتصار على اسم الحميد."
-      }
-    ]
-  },
-  {
-    "id": "milak-ibrahim-counting-favors",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 287-288, item 3; Shamela 1419 page 281-282"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "14:34",
-        "ranges": [
-          [
-            6,
-            15
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            12,
-            15
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 pages 281-282 (vol. 2, pp. 287-288): the author explicitly contrasts the closing description of human wrongdoing and ingratitude with the divine forgiveness and mercy clause."
-      },
-      {
-        "ayah": "16:18",
-        "ranges": [
-          [
-            1,
-            10
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            7,
-            10
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Shamela 1419 pages 281-282 (vol. 2, pp. 287-288): the author explicitly contrasts the closing description of human wrongdoing and ingratitude with the divine forgiveness and mercy clause."
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "14:34"
-        ],
-        "quote": "فناسب ما ذكره تعالى من توالي إنعامه ودرور إحسانه ومقابلة ذلك من العبيد بالتبديل وجعل الأنداد وصف الإنسان بأنه ظلوم كفار.",
-        "source_id": "milak",
-        "summary": "والله أعلم، ناسب وصف الإنسان بالظلم والكفر سياق توالي النعم ومقابلتها بالتبديل واتخاذ الأنداد."
-      },
-      {
-        "ayahs": [
-          "16:18"
-        ],
-        "quote": "فذكر تعالى بعضاً وعشرين من أمهات النعم إلى قوله منبهاً وموقظاً من الغفلة والنسيان: (أَفَمَنْ يَخْلُقُ كَمَنْ لَا يَخْلُقُ أَفَلَا تَذَكَّرُونَ) (النحل: ١٧)، ثم أتبع بقوله سبحانه: (وَإِنْ تَعُدُّوا نِعْمَةَ اللَّهِ لَا تُحْصُوهَا) (النحل: ١٨)، فناسب ختام هذا قوله: (إِنَّ اللَّهَ لَغَفُورٌ رَحِيمٌ) (النحل: ١٨) فجاء كل على ما يناسب، والله أعلم.",
-        "source_id": "milak",
-        "summary": "ناسب تعداد النعم والتنبيه من الغفلة في النحل الختم بالمغفرة والرحمة، والله أعلم."
       }
     ]
   },
@@ -519,6 +479,170 @@
         "quote": "أن قصة موسى عليه السلام مضت وعرفت نبوته فلا حاجة إلى توكيدها بذلك. ونبوة النبى - صلى الله عليه وسلم - باقية، وكذلك دعاؤه إلى الله تعالى فناسب التوكيد لرسالته ونبوته بقوله تعالى: (بِإِذْنِ رَبِّهِمْ)",
         "source_id": "kashf-al-maani",
         "summary": "مضت قصة موسى وعُرفت نبوته، وبقيت نبوة محمد ودعوته فناسب توكيد رسالته بذكر إذن الله."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 119-120, 14:21, 40:47; Shamela 10901 page 105-106"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "14:21",
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 119-120، اختلاف مطلع المشهد وصيغة القول قبل ذكر الضعفاء."
+      },
+      {
+        "ayah": "40:47",
+        "ranges": [
+          [
+            1,
+            19
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 119-120، اختلاف مطلع المشهد وصيغة القول قبل ذكر الضعفاء."
+      }
+    ],
+    "id": "ayat-abbad-410b1c3123c48eca14b8d481a1df292c"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 120, 14:34, 16:18; Shamela 10901 page 106"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 287-288, item 3; Shamela 1419 page 281-282"
+      },
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 24, ٢-٣, Shamela 935 page 23"
+      },
+      {
+        "id": "tawjih-buhairi-f070b57d51ac",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "ص 216–217، اختلاف الإمامين، المسألة 11 (Shamela 935 page 215-216)"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "14:34",
+        "ranges": [
+          [
+            6,
+            15
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "milak",
+          "tawjih-buhairi",
+          "tawjih-buhairi-f070b57d51ac"
+        ],
+        "diff": [
+          [
+            12,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "milak",
+          "tawjih-buhairi",
+          "tawjih-buhairi-f070b57d51ac"
+        ],
+        "diff_evidence": "[milak] Shamela 1419 pages 281-282 (vol. 2, pp. 287-288): the author explicitly contrasts the closing description of human wrongdoing and ingratitude with the divine forgiveness and mercy clause.\n\n[tawjih-buhairi-f070b57d51ac] ص 216–217، بعد إن يختلف اسمها والخبران في ختامي إبراهيم والنحل.\n\n[tawjih-buhairi] ص 24، ٢-٣، موضع الفرق الإنسان لظلوم كفار"
+      },
+      {
+        "ayah": "16:18",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "milak",
+          "tawjih-buhairi",
+          "tawjih-buhairi-f070b57d51ac"
+        ],
+        "diff": [
+          [
+            7,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "milak",
+          "tawjih-buhairi",
+          "tawjih-buhairi-f070b57d51ac"
+        ],
+        "diff_evidence": "[milak] Shamela 1419 pages 281-282 (vol. 2, pp. 287-288): the author explicitly contrasts the closing description of human wrongdoing and ingratitude with the divine forgiveness and mercy clause.\n\n[tawjih-buhairi-f070b57d51ac] ص 216–217، بعد إن يختلف اسمها والخبران في ختامي إبراهيم والنحل.\n\n[tawjih-buhairi] ص 24، ٢-٣، موضع الفرق الله لغفور رحيم"
+      }
+    ],
+    "id": "ayat-abbad-7977334d40a68382864f899be0332c24",
+    "explanations": [
+      {
+        "ayahs": [
+          "14:34"
+        ],
+        "quote": "فناسب ما ذكره تعالى من توالي إنعامه ودرور إحسانه ومقابلة ذلك من العبيد بالتبديل وجعل الأنداد وصف الإنسان بأنه ظلوم كفار.",
+        "source_id": "milak",
+        "summary": "والله أعلم، ناسب وصف الإنسان بالظلم والكفر سياق توالي النعم ومقابلتها بالتبديل واتخاذ الأنداد."
+      },
+      {
+        "ayahs": [
+          "16:18"
+        ],
+        "quote": "فذكر تعالى بعضاً وعشرين من أمهات النعم إلى قوله منبهاً وموقظاً من الغفلة والنسيان: (أَفَمَنْ يَخْلُقُ كَمَنْ لَا يَخْلُقُ أَفَلَا تَذَكَّرُونَ) (النحل: ١٧)، ثم أتبع بقوله سبحانه: (وَإِنْ تَعُدُّوا نِعْمَةَ اللَّهِ لَا تُحْصُوهَا) (النحل: ١٨)، فناسب ختام هذا قوله: (إِنَّ اللَّهَ لَغَفُورٌ رَحِيمٌ) (النحل: ١٨) فجاء كل على ما يناسب، والله أعلم.",
+        "source_id": "milak",
+        "summary": "ناسب تعداد النعم والتنبيه من الغفلة في النحل الختم بالمغفرة والرحمة، والله أعلم."
       }
     ]
   }

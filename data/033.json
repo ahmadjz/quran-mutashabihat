@@ -306,10 +306,134 @@
     ]
   },
   {
-    "id": "burhan-ahzab-divine-precedent",
+    "id": "burhan-shura-hour-near",
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 224, item 466; Shamela 3580 page 162"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "33:63",
+        "ranges": [
+          [
+            12,
+            15
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ],
+        "diff": [
+          [
+            14,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "P. 224 (Shamela 3580 page 162), item 466: The author explicitly names the additional takunu in Ahzab."
+      },
+      {
+        "ayah": "42:17",
+        "ranges": [
+          [
+            9,
+            11
+          ]
+        ],
+        "source_ids": [
+          "burhan"
+        ]
+      }
+    ],
+    "explanations": [
+      {
+        "ayahs": [
+          "33:63",
+          "42:17"
+        ],
+        "quote": "زيد مَعَه {تكون} مُرَاعَاة للفواصل",
+        "source_id": "burhan",
+        "summary": "زيدت «تكون» في الأحزاب مراعاة للفواصل."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 79, القسم الثالث (33:19), Shamela 10901 page 70"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "33:19",
+        "ranges": [
+          [
+            7,
+            15
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            9,
+            12
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 79، صيغة تشبيه النظر."
+      },
+      {
+        "ayah": "47:20",
+        "ranges": [
+          [
+            19,
+            25
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            21,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 79، صيغة تشبيه النظر."
+      }
+    ],
+    "id": "ayat-abbad-052af3fbf5cc2338011842cd8a175b53"
+  },
+  {
     "kind": "family",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 31-32, القسم الأول، 33:38، 33:62، 40:85، 48:23 (Shamela 10901 page 27-28)"
+      },
       {
         "id": "burhan",
         "type": "book",
@@ -333,6 +457,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "milak"
         ],
@@ -343,10 +468,11 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "burhan",
           "milak"
         ],
-        "diff_evidence": "[burhan] P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed.\n\n[milak] Vol. 2, p. 405 (Shamela 1419 page 399): the author names the different endings about a decreed command and the unchanging divine practice."
+        "diff_evidence": "[ayat-abbad] ص 31-32، موضع الاختلاف في المقارنة في 33:38 هو في الذين خلوا.\n\n[burhan] P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed.\n\n[milak] Vol. 2, p. 405 (Shamela 1419 page 399): the author names the different endings about a decreed command and the unchanging divine practice."
       },
       {
         "ayah": "33:62",
@@ -357,6 +483,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "milak"
         ],
@@ -367,10 +494,11 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "burhan",
           "milak"
         ],
-        "diff_evidence": "[burhan] P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed.\n\n[milak] Vol. 2, p. 405 (Shamela 1419 page 399): the author names the different endings about a decreed command and the unchanging divine practice."
+        "diff_evidence": "[ayat-abbad] ص 31-32، موضع الاختلاف في المقارنة في 33:62 هو في الذين خلوا.\n\n[burhan] P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed.\n\n[milak] Vol. 2, p. 405 (Shamela 1419 page 399): the author names the different endings about a decreed command and the unchanging divine practice."
       },
       {
         "ayah": "40:85",
@@ -381,6 +509,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan"
         ],
         "diff": [
@@ -390,9 +519,10 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "burhan"
         ],
-        "diff_evidence": "P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed."
+        "diff_evidence": "[ayat-abbad] ص 31-32، موضع الاختلاف في المقارنة في 40:85 هو التي قد خلت.\n\n[burhan] P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed."
       },
       {
         "ayah": "48:23",
@@ -403,6 +533,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan"
         ],
         "diff": [
@@ -412,11 +543,13 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "burhan"
         ],
-        "diff_evidence": "P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed."
+        "diff_evidence": "[ayat-abbad] ص 31-32، موضع الاختلاف في المقارنة في 48:23 هو التي قد خلت.\n\n[burhan] P. 207 (Shamela 3580 page 145), item 404: The author contrasts the clauses about those who passed before with the relative clause stating that the divine precedent has passed."
       }
     ],
+    "id": "ayat-abbad-aa6ce3077a7c7702a95a08a1d03c7ac3",
     "explanations": [
       {
         "ayahs": [
@@ -479,63 +612,91 @@
     ]
   },
   {
-    "id": "burhan-shura-hour-near",
     "kind": "pair",
     "status": "verified",
     "sources": [
       {
-        "id": "burhan",
+        "id": "fath-al-rahman",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 224, item 466; Shamela 3580 page 162"
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 458–459، المسألة 3، Shamela 9086 page 456-457"
+      },
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "unlabelled, p. 159, الأنصاري، نوح (Shamela 935 page 158)"
       }
     ],
     "members": [
       {
-        "ayah": "33:63",
+        "ayah": "33:7",
         "ranges": [
           [
-            12,
-            15
+            6,
+            13
           ]
         ],
         "source_ids": [
-          "burhan"
+          "fath-al-rahman",
+          "tawjih-buhairi"
         ],
         "diff": [
           [
-            14,
-            14
+            6,
+            6
+          ],
+          [
+            8,
+            8
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "fath-al-rahman",
+          "tawjih-buhairi"
         ],
-        "diff_evidence": "P. 224 (Shamela 3580 page 162), item 466: The author explicitly names the additional takunu in Ahzab."
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن ص 458–459، قدم خطاب النبي على نوح في الأحزاب وعكس الترتيب في الشورى.\n\n[tawjih-buhairi] ص 159، تقديم نوح وتأخيره"
       },
       {
-        "ayah": "42:17",
+        "ayah": "42:13",
         "ranges": [
           [
-            9,
-            11
+            5,
+            17
           ]
         ],
         "source_ids": [
-          "burhan"
-        ]
+          "fath-al-rahman",
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman",
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن ص 458–459، قدم خطاب النبي على نوح في الأحزاب وعكس الترتيب في الشورى.\n\n[tawjih-buhairi] ص 159، تقديم نوح وتأخيره"
       }
     ],
     "explanations": [
       {
+        "source_id": "fath-al-rahman",
         "ayahs": [
-          "33:63",
-          "42:17"
+          "33:7",
+          "42:13"
         ],
-        "quote": "زيد مَعَه {تكون} مُرَاعَاة للفواصل",
-        "source_id": "burhan",
-        "summary": "زيدت «تكون» في الأحزاب مراعاة للفواصل."
+        "quote": "وقُدِّمَ النبيُّ - صلى الله عليه وسلم - في الذكر، على مشاهير الأنبياء، لبيان شرفه وفضله عليهم، صلَّى الله وسلم عليهم أجمعين، وإِنما قُدِّم نوحٌ في آية (شَرَعَ لَكُمْ مِنَ الدِّينِ ما وصَّى به نُوحاً) لأنها سيقت لوصف ما بُعث به نوح من العهد القديم، وما بُعث به نبيُّنا من العهد الحديث، وما بُعث به من توسَّطهما من الأنبياء المشاهير، فكان تقديم نوحٍ فيها أشدَّ مناسبةً للمقصود.",
+        "summary": "تقديم النبي في الأحزاب لبيان فضله، وتقديم نوح في الشورى لمناسبة الحديث عن العهد القديم والحديث وما بينهما."
       }
-    ]
+    ],
+    "id": "fath-al-rahman-512cde331404cff43ab316003fa76a60"
   }
 ]

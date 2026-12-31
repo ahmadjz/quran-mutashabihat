@@ -5,6 +5,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 4, p. 105, 27:10, 28:31; Shamela 10901 page 94"
+      },
+      {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
@@ -15,6 +21,18 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 975-978; Shamela 1340 page 960-963"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 418-419، مسألة 4، Shamela 9086 page 416-417"
+      },
+      {
+        "id": "fath-al-rahman-8db2696e0cd9",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 419، مسألة 5، Shamela 9086 page 417"
       },
       {
         "id": "milak",
@@ -33,8 +51,11 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
+          "fath-al-rahman-8db2696e0cd9",
           "milak"
         ],
         "diff": [
@@ -82,8 +103,11 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
+          "fath-al-rahman-8db2696e0cd9",
           "milak"
         ],
         "diff": [
@@ -103,9 +127,11 @@
         "diff_source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
+          "fath-al-rahman-8db2696e0cd9",
           "milak"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 191, item 356: The author explicitly names the additional an before the command to throw the staff. Al-Karmani, pp. 191-192, item 357: The author singles out the additional command to approach before the reassurance.\n\n[durra] Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas.\n\n[milak] Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
+        "diff_evidence": "[burhan] Al-Karmani, p. 191, item 356: The author explicitly names the additional an before the command to throw the staff. Al-Karmani, pp. 191-192, item 357: The author singles out the additional command to approach before the reassurance.\n\n[durra] Vol. 1, pp. 975-976 (Shamela 1340 pages 960-961): the author identifies the distinct reassurance clauses in Naml and Qasas, alongside the Naml exception and the added approach and hand commands in Qasas.\n\n[fath-al-rahman-8db2696e0cd9] ص 419، نص على زيادة أقبل في القصص.\n\n[fath-al-rahman] ص 418-419، ذكر أن قبل ألق في القصص دون النمل.\n\n[milak] Vol. 2, pp. 379-380 (Shamela 1419 pages 373-374): the author contrasts the detailed assurance about messengers and the repentant with the concise assurance that Moses is among the secure."
       },
       {
         "ayah": "28:32",
@@ -189,6 +215,24 @@
         "summary": "على هذا الوجه يفسّر «إنك من الآمنين» بأنه من المرسلين الذين لا يخافون."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "27:10",
+          "28:31"
+        ],
+        "quote": "لأن ما هنا تقدَّمه فعل بعد \" أنْ \" وهو \" بورك \" فحسُنَ عطفُ الفعل عليه، وما هناكَ لم يتقدمه فعلٌ بعد \" أنْ \" فذكرتْ \" أنْ \" لتكون جملة \" أن ألقِ عصاكَ \" معطوفةً على جملة \" أن يا موسى إنني أنا اللهُ \".",
+        "summary": "في النمل عُطف الفعل على بورك بعد أن، وفي القصص ذُكرت أن لعطف الجملة على الجملة."
+      },
+      {
+        "source_id": "fath-al-rahman-8db2696e0cd9",
+        "ayahs": [
+          "27:10",
+          "28:31"
+        ],
+        "quote": "لأنَّ ما هنا بُني عليه كلامٌ يناسبه وهو \" إني لا يخافُ لديَّ المرسلونَ \" فناسبه الحذفُ، وما هناك لم يُبنَ عليه شيءٌ، فناسبه زيادة \" أقبِلْ \" جبراً له، وليكون في مقابلة \" مدبراً \" أي أقبلْ آمناً غير مدبرٍ، ولا تخفْ.",
+        "summary": "حُذف «أقبل» في النمل لمناسبة ما بُني على النهي، وزيد في القصص إذ لم يُبنَ عليه شيء، جبرًا لذلك ومقابلةً لـ«مدبرًا»."
+      },
+      {
         "ayahs": [
           "27:10",
           "27:11",
@@ -240,16 +284,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 193, item 362; Shamela 3580 page 131"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 979-986; Shamela 1340 page 964-971"
       },
       {
-        "id": "burhan",
+        "id": "fath-al-rahman",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 193, item 362; Shamela 3580 page 131"
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 424-425، مسألة 16، Shamela 9086 page 422-423"
       },
       {
         "id": "milak",
@@ -268,8 +318,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -279,9 +330,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+        "diff_evidence": "[durra] Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah.\n\n[fath-al-rahman] ص 424-425، عيّن الخواتيم الخمس بعد أإله مع الله من العدول إلى طلب البرهان."
       },
       {
         "ayah": "27:61",
@@ -292,8 +344,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -303,9 +356,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+        "diff_evidence": "[durra] Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah.\n\n[fath-al-rahman] ص 424-425، عيّن الخواتيم الخمس بعد أإله مع الله من العدول إلى طلب البرهان."
       },
       {
         "ayah": "27:62",
@@ -316,8 +370,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -327,9 +382,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+        "diff_evidence": "[durra] Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah.\n\n[fath-al-rahman] ص 424-425، عيّن الخواتيم الخمس بعد أإله مع الله من العدول إلى طلب البرهان."
       },
       {
         "ayah": "27:63",
@@ -340,8 +396,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -351,9 +408,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+        "diff_evidence": "[durra] Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah.\n\n[fath-al-rahman] ص 424-425، عيّن الخواتيم الخمس بعد أإله مع الله من العدول إلى طلب البرهان."
       },
       {
         "ayah": "27:64",
@@ -364,8 +422,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -375,9 +434,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah."
+        "diff_evidence": "[durra] Vol. 1, pp. 979-986 (Shamela 1340 pages 964-971): the author explicitly compares the five distinct conclusions after the repeated question about a god beside Allah.\n\n[fath-al-rahman] ص 424-425، عيّن الخواتيم الخمس بعد أإله مع الله من العدول إلى طلب البرهان."
       }
     ],
     "explanations": [
@@ -435,6 +495,18 @@
         "summary": "بعد ذكر الخلق والبعث وحفظ الحياة بالرزق، تحدّاهم أن يأتوا ببرهان على دعواهم، ولا يقدرون إلا على ما يدل على بطلانها. والله أعلم."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "27:60",
+          "27:61",
+          "27:62",
+          "27:63",
+          "27:64"
+        ],
+        "quote": "أي عدلوا، وأوَّلُ الذنوبِ العدولُ عن الحقِّ، ثُمَّ لم يعلموا ولو علموا ما عدلوا، ثم لم يتذكَّروا فيعلموا بالنظر والاستدلال، فأشركوا من غير حجةٍ وبرهانٍ، قل لهم يا محمد: هاتوا برهانكم إن كنتم صادقين.",
+        "summary": "بدأ بالعدول عن الحق ثم عدم العلم وعدم التذكر، فوقع الشرك بلا حجة وطولبوا بالبرهان."
+      },
+      {
         "ayahs": [
           "27:60"
         ],
@@ -473,261 +545,6 @@
         "quote": "سبحانه المنفرد بالخلق والأمر والمالك للدارين، أعقب بطلب المعاند بالبرهان على ما يديعه، فقيل: (قُلْ هَاتُوا بُرْهَانَكُمْ إِنْ كُنْتُمْ صَادِقِينَ)",
         "source_id": "milak",
         "summary": "والله أعلم، لما تمّ الاستدلال على انفراد الله بالخلق والأمر والدارين، طُولب المعاند بالبرهان على دعوى الشريك."
-      }
-    ]
-  },
-  {
-    "id": "burhan-naml-hand-and-commission",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 192, items 358, 359; Shamela 3580 page 130"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "27:12",
-        "ranges": [
-          [
-            1,
-            9
-          ],
-          [
-            13,
-            19
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ],
-          [
-            15,
-            15
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 192, item 358: The author contrasts the verbs commanding Moses to put his hand into his garment. Al-Karmani, p. 192, item 359: The author contrasts Pharaoh and his people with Pharaoh and his chiefs."
-      },
-      {
-        "ayah": "28:32",
-        "ranges": [
-          [
-            1,
-            9
-          ],
-          [
-            19,
-            25
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ],
-          [
-            21,
-            21
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, p. 192, item 358: The author contrasts the verbs commanding Moses to put his hand into his garment. Al-Karmani, p. 192, item 359: The author contrasts Pharaoh and his people with Pharaoh and his chiefs."
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "27:12",
-          "28:32"
-        ],
-        "quote": "خصت هَذِه السُّورَة بأدخل لِأَنَّهُ أبلغ من قَوْله {اسلك} لِأَن {اسلك} يَأْتِي لَازِما ومتعديا {وَأدْخل} مُتَعَدٍّ لَا غير وَلِأَن فِي هَذِه السُّورَة {فِي تسع آيَات} أَي مَعَ تسع آيَات مُرْسلا إِلَى فِرْعَوْن وخصت الْقَصَص بقوله {اسلك} مُوَافقَة لقَوْله {اضمم} ثمَّ قَالَ {فذانك برهانان من رَبك} فَكَانَ دون الأول فَخص بالأدنى وَالْأَقْرَب من اللَّفْظَيْنِ",
-        "source_id": "burhan",
-        "summary": "«أدخل» أبلغ للزومه التعدي وناسب الآيات التسع، ووافق «اسلك» لفظ «اضمم» وذكر البرهانين."
-      },
-      {
-        "ayahs": [
-          "27:12",
-          "28:32"
-        ],
-        "quote": "لِأَن الْمَلأ أَشْرَاف الْقَوْم وَكَانُوا فِي هَذِه السُّورَة موصوفين بِمَا وَصفهم الله بِهِ من قَوْله {فَلَمَّا جَاءَتْهُم آيَاتنَا مبصرة قَالُوا هَذَا سحر مُبين} {وجحدوا بهَا} الْآيَة فَلم يسمهم مَلأ بل سماهم قوما وَفِي الْقَصَص لم يَكُونُوا موصوفين بِتِلْكَ الصِّفَات فسماهم مَلأ",
-        "source_id": "burhan",
-        "summary": "الملأ أشراف القوم، فعدل عن تسميتهم بذلك في النمل لوصفهم بالجحود، وسماهم ملأ في القصص."
-      }
-    ]
-  },
-  {
-    "id": "burhan-naml-saved-believers",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 192-193, item 360; Shamela 3580 page 130-131"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "27:53",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, pp. 192-193, item 360: The author names the two forms of the saving verb."
-      },
-      {
-        "ayah": "41:18",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "Al-Karmani, pp. 192-193, item 360: The author names the two forms of the saving verb."
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "27:53",
-          "41:18"
-        ],
-        "quote": "نجينا وأنجينا بِمَعْنى وَاحِد وخصت هَذِه السُّورَة بأنجينا لموافقته لما بعده وَهُوَ {فأنجيناه وَأَهله} وَبعده {وأمطرنا} {وَأنزل} {فَأَنْبَتْنَا} كُله على لفظ أفعل وَخص حم فصلت بنجينا لموافقته مَا قبله {وزينا} وَبعده {قيضنا لَهُم} وَكله على لفظ فعلنَا",
-        "source_id": "burhan",
-        "summary": "اتفق المعنى وناسب «أنجينا» وزن أفعل في النمل و«نجينا» وزن فعّل في فصلت."
-      }
-    ]
-  },
-  {
-    "id": "burhan-naml-trumpet-response",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 193, item 363; Shamela 3580 page 131"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 283، مسألة 321؛ Shamela 1403 page 202",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "27:87",
-        "ranges": [
-          [
-            1,
-            15
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "kashf-al-maani"
-        ],
-        "diff": [
-          [
-            5,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 193, item 363: The author contrasts terror with falling dead at the trumpet blast.\n\n[kashf-al-maani] يقابل ففزع بفصعق، ويستشهد بما بعد العبارة لتمييز نفخة البعث من نفخة الموت. (ص 283، Shamela 1403 page 202)."
-      },
-      {
-        "ayah": "39:68",
-        "ranges": [
-          [
-            1,
-            14
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "kashf-al-maani"
-        ],
-        "diff": [
-          [
-            4,
-            4
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[burhan] Al-Karmani, p. 193, item 363: The author contrasts terror with falling dead at the trumpet blast.\n\n[kashf-al-maani] يقابل ففزع بفصعق، ويستشهد بما بعد العبارة لتمييز نفخة البعث من نفخة الموت. (ص 283، Shamela 1403 page 202)."
-      }
-    ],
-    "note": "يفسر اختلاف النفختين: نفخة البعث في النمل ونفخة الموت في الزمر.",
-    "explanations": [
-      {
-        "ayahs": [
-          "27:87",
-          "39:68"
-        ],
-        "quote": "خصت هَذِه السُّورَة بقوله {فَفَزعَ} مُوَافقَة لقَوْله {وهم من فزع يَوْمئِذٍ آمنون} وخصت الزمر بقوله {فَصعِقَ} مُوَافقَة لقَوْله {وَإِنَّهُم ميتون} لِأَن مَعْنَاهُ مَاتَ",
-        "source_id": "burhan",
-        "summary": "ناسب الفزع ذكر الأمن منه في النمل، وناسب الصعق ذكر الموت في الزمر لأنه بمعناه."
-      },
-      {
-        "ayahs": [
-          "27:87",
-          "39:68"
-        ],
-        "quote": "أن آية النمل في نفخة البعث، ولذلك قال تعالى: (وَكُلٌّ أَتَوْهُ دَاخِرِينَ) وآية الزمر في نفخة الموت، ولذلك قال تعالى: (ثُمَّ نُفِخَ فِيهِ أُخْرَى)",
-        "source_id": "kashf-al-maani",
-        "summary": "الفزع في النمل عند نفخة البعث، والصعق في الزمر عند نفخة الموت."
       }
     ]
   },
@@ -792,6 +609,145 @@
   },
   {
     "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 123-124, 27:19, 46:15; Shamela 10901 page 109-110"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:19",
+        "ranges": [
+          [
+            5,
+            24
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "46:15",
+        "ranges": [
+          [
+            21,
+            45
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-4d00d3d1de1fe2f019f0fbe185835057"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 30-31, القسم الأول، 27:53، 41:18 (Shamela 10901 page 26-27)"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 192-193, item 360; Shamela 3580 page 130-131"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 424، مسألة 15، Shamela 9086 page 422"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:53",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 30-31، موضع الاختلاف في المقارنة في 27:53 هو وأنجينا.\n\n[burhan] Al-Karmani, pp. 192-193, item 360: The author names the two forms of the saving verb.\n\n[fath-al-rahman] ص 424، قابل أنجينا في النمل بنجينا في فصلت."
+      },
+      {
+        "ayah": "41:18",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 30-31، موضع الاختلاف في المقارنة في 41:18 هو ونجينا.\n\n[burhan] Al-Karmani, pp. 192-193, item 360: The author names the two forms of the saving verb.\n\n[fath-al-rahman] ص 424، قابل أنجينا في النمل بنجينا في فصلت."
+      }
+    ],
+    "id": "ayat-abbad-d1c651851947e17b9219fbb9b0fc46cc",
+    "explanations": [
+      {
+        "ayahs": [
+          "27:53",
+          "41:18"
+        ],
+        "quote": "نجينا وأنجينا بِمَعْنى وَاحِد وخصت هَذِه السُّورَة بأنجينا لموافقته لما بعده وَهُوَ {فأنجيناه وَأَهله} وَبعده {وأمطرنا} {وَأنزل} {فَأَنْبَتْنَا} كُله على لفظ أفعل وَخص حم فصلت بنجينا لموافقته مَا قبله {وزينا} وَبعده {قيضنا لَهُم} وَكله على لفظ فعلنَا",
+        "source_id": "burhan",
+        "summary": "اتفق المعنى وناسب «أنجينا» وزن أفعل في النمل و«نجينا» وزن فعّل في فصلت."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "27:53",
+          "41:18"
+        ],
+        "quote": "موافقةً لما بعده هنا، ولما قبله وبعده ثَمَّ، فيما وزنُه \" أفعل \" و \" فعل \" ثَمَّ، حيث قال هنا بعده \" فأنجيناه وأهلَه. . وأمطرنا \" وقال ثَمَّ قبله \" وزيَّنَّا \" وبعده \" وقَيَّضْنَا \".",
+        "summary": "جاء الفعلان موافقين لأوزان الأفعال اللاحقة في النمل والسابقة واللاحقة في فصلت."
+      }
+    ]
+  },
+  {
+    "kind": "family",
+    "status": "verified",
     "members": [
       {
         "ayah": "27:84",
@@ -802,21 +758,77 @@
           ]
         ],
         "source_ids": [
-          "kashf-al-maani"
+          "fath-al-rahman",
+          "kashf-al-maani-04daa5a6ac46"
         ]
       },
       {
-        "ayah": "41:20",
-        "diff": [
+        "ayah": "39:71",
+        "ranges": [
           [
-            3,
-            3
+            1,
+            18
           ]
         ],
-        "diff_evidence": "يعلل زيادة ما في شرط فصلت وغيابها في النمل (ص 327؛ Shamela 1403 page 246).",
+        "source_ids": [
+          "ayat-abbad",
+          "burhan-e0d1cbf074c8",
+          "durra",
+          "durra-de11f62a91fd",
+          "fath-al-rahman",
+          "fath-al-rahman-62033eb03a63",
+          "hidayat-al-murtab",
+          "kashf-al-maani",
+          "milak",
+          "milak-2ea324d10865"
+        ],
+        "diff": [
+          [
+            10,
+            10
+          ]
+        ],
         "diff_source_ids": [
+          "durra-de11f62a91fd",
           "kashf-al-maani"
         ],
+        "diff_evidence": "[durra-de11f62a91fd] Vol. 1, p. 1119 (Shamela 1340 page 1104): The author explicitly contrasts futihat with wa-futihat, naming the added waw for the gates of Paradise.\n\n[kashf-al-maani] يقابل فتحت بوفتحت ويفسر الواو بالحال وسبق فتح أبواب الجنة؛ ص 50 شاهد في الجواب. (ص 316–317، Shamela 1403 page 235–236)."
+      },
+      {
+        "ayah": "39:73",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan-e0d1cbf074c8",
+          "durra",
+          "durra-de11f62a91fd",
+          "fath-al-rahman",
+          "fath-al-rahman-62033eb03a63",
+          "hidayat-al-murtab",
+          "kashf-al-maani",
+          "milak",
+          "milak-2ea324d10865"
+        ],
+        "diff": [
+          [
+            11,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "durra-de11f62a91fd",
+          "fath-al-rahman-62033eb03a63",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[durra-de11f62a91fd] Vol. 1, p. 1119 (Shamela 1340 page 1104): The author explicitly contrasts futihat with wa-futihat, naming the added waw for the gates of Paradise.\n\n[fath-al-rahman-62033eb03a63] فتح الرحمن، ص 497-499، المسألة 13، خص فتح أبواب الجنة بالواو دون أبواب النار.\n\n[kashf-al-maani] يقابل فتحت بوفتحت ويفسر الواو بالحال وسبق فتح أبواب الجنة؛ ص 50 شاهد في الجواب. (ص 316–317، Shamela 1403 page 235–236)."
+      },
+      {
+        "ayah": "41:20",
         "ranges": [
           [
             1,
@@ -824,31 +836,365 @@
           ]
         ],
         "source_ids": [
-          "kashf-al-maani"
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani-04daa5a6ac46",
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "kashf-al-maani-04daa5a6ac46"
+        ],
+        "diff_evidence": "[burhan] P. 222 (Shamela 3580 page 160), item 457: The author names the additional ma in Fussilat and quotes the Zukhruf form without it.\n\n[durra] Vol. 1, p. 1142 (Shamela 1340 page 1127): The author explicitly names the added ma after idha in Fussilat and its absence in the other three arrival clauses.\n\n[fath-al-rahman] فتح الرحمن، ص 505-506، المسألة 3، ذكر ما بعد إذا في فصلت دون النمل والزمر والزخرف.\n\n[hidayat-al-murtab] ص 94، الأبيات 129، حذف ما في موضعي الزمر من حتى إذا ما جاءوها\n\n[kashf-al-maani-04daa5a6ac46] يعلل زيادة ما في شرط فصلت وغيابها في النمل (ص 327؛ Shamela 1403 page 246)."
+      },
+      {
+        "ayah": "43:38",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "milak"
         ]
       }
     ],
-    "note": "رقم ٣٩٢ مكرر في المصدر؛ هذه المسألة الثانية في الصفحة.",
     "sources": [
       {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 4, p. 106, 39:71, 39:73; Shamela 10901 page 95"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 222, item 457; Shamela 3580 page 160"
+      },
+      {
+        "id": "burhan-e0d1cbf074c8",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 219, item 445; Shamela 3580 page 157"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1142-1144; Shamela 1340 page 1127-1129"
+      },
+      {
+        "id": "durra-de11f62a91fd",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 1119-1124; Shamela 1340 page 1104-1109"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 505-506، المسألة 3، Shamela 9086 page 503-504"
+      },
+      {
+        "id": "fath-al-rahman-62033eb03a63",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 497-499، المسألة 13، Shamela 9086 page 495-497"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "ص 94، 129، Shamela 9831 page 31"
+      },
+      {
         "id": "kashf-al-maani",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 316–317، مسألة 375؛ Shamela 1403 page 235–236",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-04daa5a6ac46",
         "locator": "ج 1، ص 327، مسألة ٣٩٢ الثانية: حتى إذا ما جاءوها؛ Shamela 1403 page 246؛ تتمة ص 328؛ Shamela 1403 page 247",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
         "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, p. 434, item 2; Shamela 1419 page 428"
+      },
+      {
+        "id": "milak-2ea324d10865",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 428-430, item 5; Shamela 1419 page 422-424"
       }
     ],
-    "status": "verified",
-    "id": "kashf-al-maani-0a440c1017e9e74ef6a85ec626b63371",
     "explanations": [
+      {
+        "ayahs": [
+          "41:20",
+          "43:38"
+        ],
+        "quote": "لِأَن حَتَّى هَهُنَا هِيَ الَّتِي تجْرِي مجْرى وَاو الْعَطف نَحْو قَوْلك أكلت السَّمَكَة حَتَّى رَأسهَا أَي ورأسها وَتَقْدِير الْآيَة فهم يُوزعُونَ إِذا جاءوها و {مَا} هِيَ الَّتِي تزاد مَعَ الشُّرُوط نَحْو أَيْنَمَا وحيثما و {حَتَّى} فِي غَيرهَا من السُّور للغاية",
+        "source_id": "burhan",
+        "summary": "جرت «حتى» في فصلت مجرى واو العطف وزيدت «ما» مع الشرط، وفي غيرها «حتى» للغاية."
+      },
+      {
+        "ayahs": [
+          "39:73"
+        ],
+        "quote": "بِالْوَاو للْحَال أَي جاءوها وَقد فتحت أَبْوَابهَا",
+        "source_id": "burhan-e0d1cbf074c8",
+        "summary": "الواو للحال أي جاؤوها وأبوابها قد فُتحت."
+      },
+      {
+        "ayahs": [
+          "39:73"
+        ],
+        "quote": "وَقيل الْوَاو فِي {وَقَالَ لَهُم خزنتها} زَائِدَة وَهُوَ الْجَواب",
+        "source_id": "burhan-e0d1cbf074c8",
+        "summary": "وقيل إن الواو في «وقال لهم خزنتها» زائدة وإن هذه الجملة هي الجواب."
+      },
+      {
+        "ayahs": [
+          "39:73"
+        ],
+        "quote": "وَقيل الْوَاو وَاو الثَّمَانِية",
+        "source_id": "burhan-e0d1cbf074c8",
+        "summary": "وقيل هي واو الثمانية."
+      },
+      {
+        "ayahs": [
+          "39:71"
+        ],
+        "quote": "لأن المجيء يقتضي فتح الأبواب",
+        "source_id": "durra",
+        "summary": "لم يحتج الشرط إلى «ما» عند مجيء أهل النار لأن المجيء يقتضي فتح الأبواب."
+      },
+      {
+        "ayahs": [
+          "39:71",
+          "39:73",
+          "41:20",
+          "43:38"
+        ],
+        "quote": "إنه إذ قصد توكيد معنى الشرط الذي تتضمنه \"إذا\" لقوة معنى الجزاء استعملت \"ما\" بعدها، وإذا لم يقصد ذلك لقرب معنى الجزاء من الشرط لم تستعمل، (ما) بعدها",
+        "source_id": "durra",
+        "summary": "تُزاد «ما» بعد «إذا» عند قصد توكيد معنى الشرط لقوة الجزاء، وتُترك عند قرب الجزاء من الشرط وانتفاء قصد التوكيد."
+      },
+      {
+        "ayahs": [
+          "39:73"
+        ],
+        "quote": "وإن أضمِر في الثاني الجزاء على معنى: حتى إذا جاءوها نالوا المُنى عندها وأدركوا مطلوبهم وموعودهم فيها، فقد صار المكان مكان اختصار وحذف لما لا بد للكلام منه، فكيف يزاد فيه ما يستغني عنه؟",
+        "source_id": "durra",
+        "summary": "إن قُدّر جواب الشرط في آية أهل الجنة بنيلهم ما وُعدوا به، فالمقام مقام اختصار، فلا تناسبه زيادة «ما»."
+      },
+      {
+        "ayahs": [
+          "41:20"
+        ],
+        "quote": "شهادة السمع وسائر الجوارح من المعاني القوية التي لا يقتضيها الشرط الذي هو المجيء",
+        "source_id": "durra",
+        "summary": "أُكّد الشرط في فصلت لأن شهادة السمع وسائر الجوارح أمر عظيم لا يقتضيه المجيء."
+      },
+      {
+        "ayahs": [
+          "43:38"
+        ],
+        "quote": "وهذا أيضا مما يتوقع كونه منهما، ثم يتبرّي بعض من بعض، فليس في الجزاء ما يوجب قوة الشرط من المعنى الذي لا يتوقع ولا يستفاد إلا به ومنه",
+        "source_id": "durra",
+        "summary": "تبرؤ أحد القرينين من الآخر متوقّع، فلم يحتج الشرط إلى توكيد."
+      },
+      {
+        "ayahs": [
+          "39:71"
+        ],
+        "quote": "وأمّا حكم المعنى فإن جهنم لمّا كانت أشدّ المحابس ومن عادة الناس إذا شدّدوا أمرها أن لا يفتحوا أبوابها إلاّ لداخل وخارج، وكانت جهنم أهولها أمراً، وأبلغها عقابا أخبر عنها الإخبار عمّا شوهد من أحوال الحبوس التى تضيّق على محبوسها، فوقع الفتح عقيب مجيئهم ليتطابق لذلك اللفظ والمعنى، ولم يكن هناك حذف.",
+        "source_id": "durra-de11f62a91fd",
+        "summary": "جاء فتح أبواب جهنم عقب مجيئهم على عادة أشدّ السجون، إذ لا تُفتح إلا لداخل أو خارج، فوافق اللفظ المعنى."
+      },
+      {
+        "ayahs": [
+          "39:71",
+          "39:73"
+        ],
+        "quote": "يختلف بأن الفتح يقع عند مجيء أهل النار، لأن قوله: (فتحت) جزاء للشرط، وحقه إذا كان فعلا أن لا تدخله \"واو\" ولا \"فاء\"، ويكون عقيب الشرط، وإذا حذف الجزاء وعطف فعل عليه فقيل: حتى إذا جاءوها وفتحت ، كان التقدير: حتى إذا جاءوها جاءوها وأبوابها مفتّحة",
+        "source_id": "durra-de11f62a91fd",
+        "summary": "في خبر أهل النار «فتحت» جواب الشرط فوقع الفتح عقب المجيء. وفي خبر أهل الجنة قدّر المؤلف جوابًا محذوفًا عُطف عليه بالواو، فالمعنى أنهم جاؤوها وأبوابها مفتّحة."
+      },
+      {
+        "ayahs": [
+          "39:73"
+        ],
+        "quote": "فإن أراد المتكلم إضمار الجزاء، واكتفى بدلالة الشرط عليه وذلك إذا كان لفظاهما واحداً جاز حذفه وعطف ما بعده عليه، فيكون المعنى حتى إذا جاءوها جاءوها وفتحت أبوابها فتحذف \"جاءوها\" الثانية",
+        "source_id": "durra-de11f62a91fd",
+        "summary": "يجوز حذف جواب «إذا» والعطف عليه إذا دلّ عليه الشرط باتحاد لفظهما. وقدّر المؤلف هنا «حتى إذا جاؤوها جاؤوها وفتحت أبوابها»."
+      },
+      {
+        "ayahs": [
+          "39:73"
+        ],
+        "quote": "وأما الجنة فلأنّ من فيها يتشوّقون للقاء أهلها، ومن رسم المنازل إذ بشِّر مَن فيها بإياب أربابها إليها أن تفتح أبوابها استبشارا بهم، وتطلّعا إليهم، ويكون ذلك قبل مجيئهم، فأخبر عن المؤمنين وحالهم على ما جرت به عادة الدنيا فى أمثالهم، فيكون حذف الجزاء وإدخال \"الواو\" على الفعل المعطوف عليه لذلك.",
+        "source_id": "durra-de11f62a91fd",
+        "summary": "سبق فتح أبواب الجنة مجيءَ أهلها استبشارًا بهم كما تُفتح المنازل قبل عودة أهلها، فناسب ذلك حذف الجواب وإدخال الواو على الفعل المعطوف."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "27:84",
+          "39:71",
+          "39:73",
+          "41:20",
+          "43:38"
+        ],
+        "quote": "لأن الكلام هنا في أعداء الله، أبسط وآكدُ منه في البقيَّة، فناسبَ ذكرُ \" ما \" للتأكيد هنا دون البقيَّة.",
+        "summary": "ناسب ذكر ما للتأكيد بسط الكلام في أعداء الله وتوكيده في فصلت."
+      },
+      {
+        "source_id": "fath-al-rahman-62033eb03a63",
+        "ayahs": [
+          "39:71",
+          "39:73"
+        ],
+        "quote": "أو أنَّ الوقوف على الباب المغلق نوعُ ذلٍّ وهوان، فصِينَ أهل الجنة عنه. أو أن الكريم يُعجِّل المثوبة وُيؤخّر العقوبة، أو اعتبر في ذلِكَ عادةُ دارِ الدنيا، لأن عادة مَنْ في منازلها من الخدم، إذا بُشّروا بقدوم أهل المنازل، فُتح أبوابها قبل مجيئهم، استبشاراً وتطلعاً إليهم، وعادةُ أهل الحبوس إذا شُدِّد في أمرها، ألَّا تفتح أبوابُها إلا عند الدخول إليها أو الخروج.",
+        "summary": "أو صين أهل الجنة عن ذل الوقوف على باب مغلق، أو عجلت المثوبة وأخرت العقوبة، أو روعيت عادة استقبال أهل المنازل وإغلاق الحبوس المشددة إلا لدخول أو خروج."
+      },
+      {
+        "source_id": "fath-al-rahman-62033eb03a63",
+        "ayahs": [
+          "39:71",
+          "39:73"
+        ],
+        "quote": "قلتُ: المرادُ بسوق \" أهلِ النَّارِ \" طردُهم إليها بالهوانِ والعنفِ، كما يُفعل بالأسرى الخارجين على السلطان، إذا سيقوا إلى حبسٍ أو قتل. وبسوقِ \" أهل الجنَّةِ \" سوق مراكبهم، حَثّاً وإسراعاً بهم إلى دار الكرامةِ والرضوان، كما يُفعل بمن يُشرَّفُ وُيكرَّمُ من الوافدين على السلطان.",
+        "summary": "سوق أهل النار طرد بعنف وهوان، وسوق أهل الجنة حث لمراكبهم إكراما لهم."
+      },
+      {
+        "source_id": "fath-al-rahman-62033eb03a63",
+        "ayahs": [
+          "39:71",
+          "39:73"
+        ],
+        "quote": "قلتُ: هي زائدة، أو هي واوُ الثمانية لأن أبواب الجنة ثمانيةٌ، أو واوُ الحال أي جاءوها وقد فُتِحَتْ أبوابُها قبل مجيئهم، بخلاف أبواب النَّارِ فإنها إنما فُتحت عند مجيئهم، والسرُّ في ذلك أن يتعجلوا الفرح والسرور، إذا رأوا الأبواب مفتَّحةً. وأهلُ النار يأتونها وأبوابُها مغلقةٌ ليكون أشدَّ لحرِّها",
+        "summary": "الواو زائدة، أو للثمانية لعدد أبواب الجنة، أو للحال فتكون قد فتحت قبل وصولهم لتعجيل سرورهم، وأغلقت أبواب النار حتى مجيئهم ليشتد حرها."
+      },
+      {
+        "ayahs": [
+          "39:71",
+          "39:73"
+        ],
+        "quote": "الأحسن ما قيل: أن،، الواو،، واو الحال، وذلك أن الأكابر الأجلاء الأعزاء تفتح لهم أبواب الأماكن التي يقصدونها قبل وصولهم إليها إكراما لهم وتبجيلا، وصيانة من وقوفهم منتظرين فتحها، والمهان لا يفتح له الباب إلا بعد وقوفه وامتهانه. فذكر أهل الجنة بما يليق بهم، وذكر أهل النار بما يليق بهم",
+        "source_id": "kashf-al-maani",
+        "summary": "رجّح أن الواو في آية الجنة للحال، فأبوابها تُفتح قبل وصول أهلها إكرامًا لهم، وتُفتح أبواب النار بعد وقوف أهلها إهانة لهم."
+      },
       {
         "ayahs": [
           "27:84",
           "41:20"
         ],
         "quote": "ولفظ \"المجىء\" لا يعقل منه، ولا يفهم شهادة السمع والبصر فاحتاج إلى تأكيد الشرط ب (ما) وسؤال الخلق عند مجيئهم في القيامة مفهوم منه لعلمهم أن الحشر لذلك فلم يحتج إلى توكيد.",
-        "source_id": "kashf-al-maani",
+        "source_id": "kashf-al-maani-04daa5a6ac46",
         "summary": "أُكّد الشرط بـ«ما» في فصلت لأن المجيء لا يدل بنفسه على شهادة السمع والبصر، وحذفت في النمل لأن سؤال المحشورين مفهوم من مجيئهم للحشر."
+      },
+      {
+        "ayahs": [
+          "39:71",
+          "39:73",
+          "41:20",
+          "43:38"
+        ],
+        "quote": "فزيدت - ما - في آي السجدة مناسبة لما انجر في ذلك المقصود بها من الإطناب والالستيفاء، ولم تزد في البواقي لما بنيت عليه من الإيجاز، فجاء كل منها على ما يلائم ويناسب، ولم يكن ليناسب عكس الوارد على ما تمهد، والله أعلم.",
+        "source_id": "milak",
+        "summary": "زيدت «ما» بعد «إذا» في فصلت لإطنابها في وصف حال أهل النار، ولم تُزد في موضعي الزمر وفي الزخرف لإيجاز سياقاتها، والله أعلم."
+      },
+      {
+        "ayahs": [
+          "39:71",
+          "39:73"
+        ],
+        "quote": "فوقع جوابها في الآية الأولى منطوقاً به وهو قوله: (فُتِحَتْ أَبْوَابُهَا)، فلا مدخل. وأما الآية الثانية فجوابها محذوف مقدر، وقوله: (وَفُتِحَتْ أَبْوَابُهَا) كلام معطوف على ما قبله كما عطف عليه ما بعده، ولو كان جواباً لكان مقتضاه أنها لا تفتح إلا عند مجيئهم، كالحال في أهل النار، وليس كذلك، والله أعلم.",
+        "source_id": "milak-2ea324d10865",
+        "summary": "فتح أبواب النار جواب «إذا»، وفتح أبواب الجنة معطوف وجواب «إذا» مقدّر، إذ لا يتوقف فتحها على مجيئهم، والله أعلم."
+      },
+      {
+        "ayahs": [
+          "39:73"
+        ],
+        "quote": "الجواب - والله أعلم - مقدر بعد، يفسره المعنى، كأن قد قيل: حتى إذا جاؤوها وفتحت أبوابها وقال لهم خزنتها سلام عليكم طبتم فادخلوها خالدين أنسوا وأمنوا أو ما يرجع إلى هذا المعنى ويحرزه،",
+        "source_id": "milak-2ea324d10865",
+        "summary": "الجواب المقدّر في آية الجنة يفهم من السياق، نحو الأنس والأمن أو ما في معناهما، والله أعلم."
       }
-    ]
+    ],
+    "id": "fath-al-rahman-0551e9acf47d00a7005bb50ded3e4cba",
+    "note": "رقم ٣٩٢ مكرر في المصدر؛ هذه المسألة الثانية في الصفحة.\n\nيفسر واو وفتحت بالحال وسبق فتح أبواب الجنة. آية ص 50 شاهد في الجواب وليست عضوا في المقارنة."
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 421، مسألة 9، Shamela 9086 page 419"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "27:16",
+        "ranges": [
+          [
+            10,
+            13
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "27:23",
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "27:16",
+          "27:23"
+        ],
+        "quote": "الفرقُ بينهما أنها أوتيتْ من كلِّ شىء من أسباب الدنيا فقط، لعطف ذلك على \" تمْلِكُهم \" وسْليمان أوتي من كل شيءٍ من أسباب الدين والدنيا، لعطف ذلك على المعجزة وهي \" منطقُ الطير \".",
+        "summary": "دلّ ذكر الملك على أسباب الدنيا لبلقيس، وذكر معجزة منطق الطير على أسباب الدين والدنيا لسليمان."
+      }
+    ],
+    "id": "fath-al-rahman-e52e436ac76e2bdd00852ab7193e8d60"
   }
 ]

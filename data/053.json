@@ -1,9 +1,14 @@
 [
   {
-    "id": "durra-najm-following-conjecture",
     "kind": "pair",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 127, 53:23, 53:28; Shamela 10901 page 113"
+      },
       {
         "id": "burhan",
         "type": "book",
@@ -15,6 +20,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1222-1224; Shamela 1340 page 1207-1209"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 540، النجم 4؛ Shamela 9086 page 538"
       },
       {
         "id": "kashf-al-maani",
@@ -39,8 +50,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -65,8 +78,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -83,6 +98,7 @@
         "diff_evidence": "[durra] Vol. 1, p. 1223 (Shamela 1340 page 1208): the author distinguishes the appended desire of the selves from the later statement that conjecture cannot replace truth.\n\n[kashf-al-maani] يقابل التعقيب بهوى الأنفس بالتعقيب بأن الظن لا يغني من الحق (ص 344؛ Shamela 1403 page 263)."
       }
     ],
+    "id": "ayat-abbad-682e3ec72de44a4b3dc58d609fd69db4",
     "explanations": [
       {
         "ayahs": [
@@ -101,6 +117,15 @@
         "quote": "ففى الآية الأولى ذكر صارفهم عن الحق، وداعيهمْ إلى الباطل فبين ما هو؟ وفي الثانية: طعن على هذا الصارف والداعي إلى الباطل. وإثبات الشىء أوّل في العقل، ووصفه بأنه صحيح أو سقيم ثان في الرتبة، فلذلك اختصت الأولى بما اختصت، والثانية. بما تبعها. والله أعلم.",
         "source_id": "durra",
         "summary": "ذكرت الأولى الظن والهوى صارفين عن الحق، وطعنت الثانية في الاعتماد على الظن، لأن بيان الشيء يسبق الحكم عليه. والله أعلم."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "53:23",
+          "53:28"
+        ],
+        "quote": "قاله هنا وبعدُ، وليس بتكرار، لأن الأول متَّصلٌ بعبادتهم اللَّات والعُزَّى ومناة، والثاني بعبادتهم الملائكة",
+        "summary": "الأول في عبادة اللات والعزى ومناة، والثاني في عبادة الملائكة."
       },
       {
         "ayahs": [

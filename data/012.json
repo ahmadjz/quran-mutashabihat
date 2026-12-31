@@ -40,343 +40,22 @@
     "note": "No differing words were named by the source; no highlight is asserted."
   },
   {
-    "id": "durra-yusuf-maturity",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 148, item 223; Shamela 3580 page 86 / p. 194, item 364; Shamela 3580 page 132"
-      },
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 2, pp. 795-798; Shamela 1340 page 780-783"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 215، المسألة 211؛ Shamela 1403 page 134",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      },
-      {
-        "id": "kashf-al-maani-af79e8cd1e6d",
-        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 284، مسألة 323؛ Shamela 1403 page 203",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 267-268, item 2; Shamela 1419 page 261-262"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "12:22",
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "kashf-al-maani-af79e8cd1e6d",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "28:14",
-        "ranges": [
-          [
-            1,
-            10
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "kashf-al-maani-af79e8cd1e6d",
-          "milak"
-        ],
-        "diff": [
-          [
-            4,
-            4
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "kashf-al-maani",
-          "kashf-al-maani-af79e8cd1e6d"
-        ],
-        "diff_evidence": "[durra] vol. 2, pp. 795-798; Shamela 1340 page 780-783: The author explicitly names the addition of wa-stawa in the account of Moses.\n\n[kashf-al-maani-af79e8cd1e6d] الإحالة إلى مسألة يوسف 211 في ص 215، Shamela 1403 page 134، تعيّن زيادة واستوى في القصص عند ذكر بلوغ الأشد. (ص 284، Shamela 1403 page 203).\n\n[kashf-al-maani] ص 215 (Shamela 1403 page 134)، المسألة 211. عيّن زيادة واستوى في قصة موسى، وعللها بما تقدم ليوسف من التنبيه على شأنه. اللفظ المعيّن في 28:14: «وَٱسْتَوَىٰٓ»."
-      }
-    ],
-    "note": "إحالة صريحة إلى مسألة يوسف 211، وقد فحص نصها في Shamela 1403 page 134 (ص 215): اختلاف وقت التنبيه على الرسالة.\n\nزيادة واستوى في موسى لبلوغ كمال العقل، بخلاف ما تقدم ليوسف من التنبيه على شأنه.",
-    "explanations": [
-      {
-        "ayahs": [
-          "12:22",
-          "28:14"
-        ],
-        "quote": "لِأَن يُوسُف عَلَيْهِ السَّلَام أوحى إِلَيْهِ وَهُوَ فِي الْبِئْر ومُوسَى عَلَيْهِ السَّلَام أوحى إِلَيْهِ بعد أَرْبَعِينَ سنة وَقَوله {واستوى} إِشَارَة إِلَى تِلْكَ الزِّيَادَة",
-        "source_id": "burhan",
-        "summary": "جعل زيادة «واستوى» إشارة إلى أن الوحي إلى موسى كان بعد أربعين سنة، وذكر أن يوسف أوحي إليه وهو في البئر."
-      },
-      {
-        "ayahs": [
-          "28:14"
-        ],
-        "quote": "وَقيل خرجت لحيته",
-        "source_id": "burhan",
-        "summary": "وقيل إن الاستواء ظهور اللحية."
-      },
-      {
-        "ayahs": [
-          "12:22",
-          "28:14"
-        ],
-        "quote": "وأراه عز وجل الرؤيا التي قصها على أبيه، موسى عليه السلام لم يفعل به شيء من ذلك إلى أن بلغ الأشد واستوى، لأنه لم يعلم ما أريد به إلا بعد أن استأجره شعيب عليه السلام، ومضت سنو 'إجازته وسار بأهله، فهناك آتاه ما آتاه من كرامة الله تعالى وقيل: إنه بعد الأربعين، فلم ينتظر بيوسف في إيتاء الحكم والعلم والتشريف بالوحي ما انتظر به موسى",
-        "source_id": "durra",
-        "summary": "سبق ليوسف التشريف بالرؤيا والوحي، وتأخر إيتاء موسى إلى أن بلغ أشده واستوى، بعد انقضاء مدة عمله عند شعيب وسيره بأهله، وقيل إن ذلك كان بعد الأربعين."
-      },
-      {
-        "ayahs": [
-          "12:22",
-          "28:14"
-        ],
-        "quote": "أن يوسف عليه السلام: نبه على ما يراد منه قبل بلوغ الأربعين برؤياه الكواكب والوحي حين ألقى في الجب، وإلهامه علم التعبير، وغير ذلك مما كان في زمان حداثته، وهو تعريضه بما يراد منه. وموسى عليه السلام: لم يعلم المراد منه ولا نبه عليه قبل بلوغ الأربعين وقبل مفارقة شعيب، فناسب قوله فيه: (وَاسْتَوَى) لاسيما على قول الأكثر أن الاستواء: بلوغ الأربعين، لأنها كمال العقل والنظر. والخلاف في الأشد، والاستواء مشهور ولم يقل أحد أنه دون البلوغ.",
-        "source_id": "kashf-al-maani",
-        "summary": "نُبّه يوسف إلى ما يراد منه قبل الأربعين، بخلاف موسى، فناسب ذكر الاستواء لموسى، ولا سيما على قول الأكثر إنه بلوغ الأربعين. ومعنى الأشد والاستواء فيه خلاف."
-      },
-      {
-        "ayahs": [
-          "12:22",
-          "28:14"
-        ],
-        "quote": "أي استكمل وانتهى إلى أحسن الحالات في السن، وأما يوسف، عليه السلام، في الوحي إليه في الجب فحاله وإن بلغ ما يسمى أشداً غير حالة الاستواء، فامتنع مجيء الاستواء في قصته وورد في قصة موسى، وكلام المفسرين إذا تؤمل وإن لم يكن إفصاحاً مشعر بهذا، فجاء كل على ما يجب، والله أعلم.",
-        "source_id": "milak",
-        "summary": "الاستواء في قصة موسى استكمال الأشد، وبلوغ يوسف الأشد عند الوحي إليه في الجب دون الاستواء. ويرى المؤلف أن كلام المفسرين يشعر بهذا وإن لم يصرّح، والله أعلم."
-      }
-    ]
-  },
-  {
-    "id": "durra-yusuf-messengers-before",
-    "kind": "family",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 150, item 230; Shamela 3580 page 88"
-      },
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 2, pp. 799-802; Shamela 1340 page 784-787"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 268-269, item 3; Shamela 1419 page 262-263"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "12:109",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "durra",
-          "milak"
-        ],
-        "diff_evidence": "[burhan] p. 150, item 230; Shamela 3580 page 88: The author explicitly contrasts the presence and absence of min before qablaka.\n\n[durra] vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj.\n\n[milak] Shamela 1419 pages 262-263 (vol. 2, pp. 268-269): the author names the added min before qablika in Yusuf and Nahl and its absence in Anbiya and Furqan."
-      },
-      {
-        "ayah": "16:43",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "milak"
-        ],
-        "diff_evidence": "[durra] vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj.\n\n[milak] Shamela 1419 pages 262-263 (vol. 2, pp. 268-269): the author names the added min before qablika in Yusuf and Nahl and its absence in Anbiya and Furqan."
-      },
-      {
-        "ayah": "21:7",
-        "ranges": [
-          [
-            1,
-            7
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "milak"
-        ]
-      },
-      {
-        "ayah": "22:52",
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "durra"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "durra"
-        ],
-        "diff_evidence": "vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj."
-      },
-      {
-        "ayah": "25:20",
-        "ranges": [
-          [
-            1,
-            12
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "milak"
-        ]
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "12:109",
-          "21:7"
-        ],
-        "quote": "لِأَن {قبل} اسْم للزمان السَّابِق على مَا أضيف إِلَيْهِ و {من} تفِيد اسْتِيعَاب الطَّرفَيْنِ وَمَا فِي هَذِه السُّورَة للاستيعاب وَقد يَقع {قبل} على بعض مَا تقدم كَمَا فِي الْأَنْبِيَاء فِي قَوْله {مَا آمَنت قبلهم من قَرْيَة} ثمَّ وَقع عقيبها {وَمَا أرسلنَا قبلك} بِحَذْف {من}",
-        "source_id": "burhan",
-        "summary": "أفادت «من» في يوسف الاستيعاب، وجاء «قبلك» في الأنبياء على نحو «قبلهم» المتقدم."
-      },
-      {
-        "ayahs": [
-          "12:109",
-          "16:43",
-          "21:7"
-        ],
-        "quote": "فهو في الاستيعاب كالأول إلا أن الأول أوكد للحصر بين الحدين، وضبطه بذكر الطرفين",
-        "source_id": "durra",
-        "summary": "تستوعب «قبلك» الزمان المتقدم كما تستوعبه «من قبلك»، وتزيد «من» الحصر توكيدا بذكر طرفي الزمان."
-      },
-      {
-        "ayahs": [
-          "21:7"
-        ],
-        "quote": "فلما كان الزمان الذي تقدمهم هو الزمان الذي تقدم النبي المذكور في قوله: (وما أرسلنا قبلك) وكانت قبل إذا عريت من من موضوعة للزمان المتقدم كله، صار بناءه على ما قبل مذكورا كالتوكيد الواقع ب من في سائر المواضع",
-        "source_id": "durra",
-        "summary": "اتحد الزمن في «قبلهم» و«قبلك»، فقام بناء الثانية على الأولى مقام التوكيد بمن."
-      },
-      {
-        "ayahs": [
-          "22:52"
-        ],
-        "quote": "فلما كان المكانان معتمدين بالخبر صح التوكيد وكان المقصود والله أعلم",
-        "source_id": "durra",
-        "summary": "جاء التوكيد بمن في الحج لأن المقصود ذكر الرسول وحاله معا، والله أعلم."
-      },
-      {
-        "ayahs": [
-          "25:20"
-        ],
-        "quote": "فأما قوله تعالى: (وما أرسلنا قبلك من المرسلين) فإنما لم يؤكد ب من، لان المعتمد بالخبر إنما هو الحال التي للمرسلين، وهي أنهم يأكلون الطعام وليسوا من الملائكة الذين طلب الكفار أن يبعثوا إليهم",
-        "source_id": "durra",
-        "summary": "حذفت «من» لأن المقصود بيان حال المرسلين في أكل الطعام وأنهم ليسوا ملائكة."
-      },
-      {
-        "ayahs": [
-          "12:109"
-        ],
-        "quote": "وقوة السياق في هذه الآي يدل على معنى القسم ويعطيه، فناسب ذلك زيادة ((من)) المقتضية الاستغراق",
-        "source_id": "milak",
-        "summary": "أفاد سياق يوسف معنى القسم فناسبته «من» للاستغراق."
-      },
-      {
-        "ayahs": [
-          "16:43"
-        ],
-        "quote": "يؤكد ذلك المعنى، فناسبه زيادة ((من)) لاستغراق ما تقدم من الزمان.",
-        "source_id": "milak",
-        "summary": "ناسب توكيد معنى القسم في النحل زيادة «من» لاستغراق الزمن السابق."
-      },
-      {
-        "ayahs": [
-          "21:7"
-        ],
-        "quote": "فقيل هنا: (قبلك) كما قيل في نظيرتها: (ما ءامنت قبلهم)، فلم تدخل هنا ((من)) كما لم تدخل في النظير",
-        "source_id": "milak",
-        "summary": "وافق «قبلك» في الأنبياء نظيره في جواب اقتراح الآيات فحذفت «من» في الموضعين."
-      },
-      {
-        "ayahs": [
-          "25:20"
-        ],
-        "quote": "ولا داعي في هذا للقسم إذ هو جواب لقولهم، فلا داعي لورود ((من))",
-        "source_id": "milak",
-        "summary": "وردت آية الفرقان جوابًا لقولهم فلم تدع حاجة إلى القسم ولا إلى «من» قبل «قبلك»."
-      }
-    ]
-  },
-  {
     "id": "durra-yusuf-travel-conjunction",
     "kind": "family",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 4, p. 105-106, 30:9, 35:44, 40:21, 40:82; Shamela 10901 page 94-95"
+      },
+      {
+        "id": "ayat-abbad-ec147c520002",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 119, 12:109, 47:10, 30:9, 35:44, 40:21, 40:82; Shamela 10901 page 105"
+      },
       {
         "id": "burhan",
         "type": "book",
@@ -406,6 +85,36 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1034-1040; Shamela 1340 page 1019-1025"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 441، مسألة 1، Shamela 9086 page 439"
+      },
+      {
+        "id": "fath-al-rahman-61f8b96c949d",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 441-442، مسألة 2، Shamela 9086 page 439-440"
+      },
+      {
+        "id": "fath-al-rahman-bd8fc801e21c",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 284–285، سورة يوسف، المسألة 17، Shamela 9086 page 282-283"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "p. 133-134, نظم 254-258, Shamela 9831 page 70-71"
+      },
+      {
+        "id": "hidayat-al-murtab-ea72ab1cdf5b",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "p. 124-125, نظم 220-222, Shamela 9831 page 61-62"
       },
       {
         "id": "kashf-al-maani",
@@ -444,13 +153,16 @@
         "ranges": [
           [
             12,
-            22
+            29
           ]
         ],
         "source_ids": [
+          "ayat-abbad-ec147c520002",
           "burhan",
           "burhan-86b1a68c5926",
           "durra",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani",
           "milak"
         ],
@@ -463,9 +175,11 @@
         "diff_source_ids": [
           "burhan-86b1a68c5926",
           "durra",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 12:109: «أَفَلَمْ»."
+        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[fath-al-rahman-bd8fc801e21c] فتح الرحمن ص 284–285، قابل فاء أفلم في يوسف والحج وآخر غافر بواو أولم في الروم وفاطر وأول غافر.\n\n[hidayat-al-murtab-ea72ab1cdf5b] ص 124، نظم 220-222، الفاء في يوسف والحج وآخر غافر ومحمد والواو في أول غافر وفاطر والروم\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 12:109: «أَفَلَمْ»."
       },
       {
         "ayah": "22:46",
@@ -478,6 +192,8 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani",
           "milak"
         ],
@@ -489,9 +205,11 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 22:46: «أَفَلَمْ»."
+        "diff_evidence": "[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[fath-al-rahman-bd8fc801e21c] فتح الرحمن ص 284–285، قابل فاء أفلم في يوسف والحج وآخر غافر بواو أولم في الروم وفاطر وأول غافر.\n\n[hidayat-al-murtab-ea72ab1cdf5b] ص 124، نظم 220-222، الفاء في يوسف والحج وآخر غافر ومحمد والواو في أول غافر وفاطر والروم\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 22:46: «أَفَلَمْ»."
       },
       {
         "ayah": "30:9",
@@ -502,11 +220,18 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-ec147c520002",
           "burhan",
           "burhan-86b1a68c5926",
           "burhan-8a8ee803942c",
           "durra",
           "durra-bf8a75c9be3a",
+          "fath-al-rahman",
+          "fath-al-rahman-61f8b96c949d",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani",
           "kashf-al-maani-0e69e856f2ce",
           "kashf-al-maani-1daf40ca06bb",
@@ -524,13 +249,17 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad-ec147c520002",
           "burhan-86b1a68c5926",
           "durra",
           "durra-bf8a75c9be3a",
+          "fath-al-rahman",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani",
           "kashf-al-maani-0e69e856f2ce"
         ],
-        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 30:9: «أَوَلَمْ»."
+        "diff_evidence": "[ayat-abbad-ec147c520002] ص 119، اختلاف الفاء والواو في المواضع الأربعة المحال عليها من الروم وفاطر وغافر.\n\n[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[fath-al-rahman-bd8fc801e21c] فتح الرحمن ص 284–285، قابل فاء أفلم في يوسف والحج وآخر غافر بواو أولم في الروم وفاطر وأول غافر.\n\n[fath-al-rahman] ص 441، قابل واو أولم في الثلاثة بفاء أفلم في آخر غافر.\n\n[hidayat-al-murtab-ea72ab1cdf5b] ص 124، نظم 220-222، الفاء في يوسف والحج وآخر غافر ومحمد والواو في أول غافر وفاطر والروم\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 30:9: «أَوَلَمْ»."
       },
       {
         "ayah": "35:44",
@@ -541,11 +270,18 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-ec147c520002",
           "burhan",
           "burhan-86b1a68c5926",
           "burhan-8a8ee803942c",
           "durra",
           "durra-bf8a75c9be3a",
+          "fath-al-rahman",
+          "fath-al-rahman-61f8b96c949d",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani",
           "kashf-al-maani-0e69e856f2ce",
           "kashf-al-maani-1daf40ca06bb",
@@ -563,13 +299,19 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad-ec147c520002",
           "burhan-86b1a68c5926",
           "durra",
           "durra-bf8a75c9be3a",
+          "fath-al-rahman",
+          "fath-al-rahman-61f8b96c949d",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani",
           "kashf-al-maani-0e69e856f2ce"
         ],
-        "diff_evidence": "[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 35:44: «أَوَلَمْ»."
+        "diff_evidence": "[ayat-abbad-ec147c520002] ص 119، اختلاف الفاء والواو في المواضع الأربعة المحال عليها من الروم وفاطر وغافر.\n\n[burhan-86b1a68c5926] p. 150; Shamela 3580 page 88: The author contrasts fa in Yusuf with waw in al-Rum and Fatir.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[fath-al-rahman-61f8b96c949d] ص 441-442، خص فاطر بالواو بعد قبلهم وأول غافر بكانوا قبل من قبلهم وبضمير هم.\n\n[fath-al-rahman-bd8fc801e21c] فتح الرحمن ص 284–285، قابل فاء أفلم في يوسف والحج وآخر غافر بواو أولم في الروم وفاطر وأول غافر.\n\n[fath-al-rahman] ص 441، قابل واو أولم في الثلاثة بفاء أفلم في آخر غافر.\n\n[hidayat-al-murtab-ea72ab1cdf5b] ص 124، نظم 220-222، الفاء في يوسف والحج وآخر غافر ومحمد والواو في أول غافر وفاطر والروم\n\n[hidayat-al-murtab] ص 133، نظم 254-258، واو فاطر وكانوا قبل من وهم في أول غافر وأكثر منهم وأشد في آخرها\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 35:44: «أَوَلَمْ»."
       },
       {
         "ayah": "40:21",
@@ -580,10 +322,17 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-ec147c520002",
           "burhan",
           "burhan-8a8ee803942c",
           "durra",
           "durra-bf8a75c9be3a",
+          "fath-al-rahman",
+          "fath-al-rahman-61f8b96c949d",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani",
           "kashf-al-maani-0e69e856f2ce",
           "kashf-al-maani-1daf40ca06bb",
@@ -605,12 +354,18 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad-ec147c520002",
           "durra",
           "durra-bf8a75c9be3a",
+          "fath-al-rahman",
+          "fath-al-rahman-61f8b96c949d",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani",
           "kashf-al-maani-0e69e856f2ce"
         ],
-        "diff_evidence": "[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 40:21: «أَوَلَمْ»."
+        "diff_evidence": "[ayat-abbad-ec147c520002] ص 119، اختلاف الفاء والواو في المواضع الأربعة المحال عليها من الروم وفاطر وغافر.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[fath-al-rahman-61f8b96c949d] ص 441-442، خص فاطر بالواو بعد قبلهم وأول غافر بكانوا قبل من قبلهم وبضمير هم.\n\n[fath-al-rahman-bd8fc801e21c] فتح الرحمن ص 284–285، قابل فاء أفلم في يوسف والحج وآخر غافر بواو أولم في الروم وفاطر وأول غافر.\n\n[fath-al-rahman] ص 441، قابل واو أولم في الثلاثة بفاء أفلم في آخر غافر.\n\n[hidayat-al-murtab-ea72ab1cdf5b] ص 124، نظم 220-222، الفاء في يوسف والحج وآخر غافر ومحمد والواو في أول غافر وفاطر والروم\n\n[hidayat-al-murtab] ص 133، نظم 254-258، واو فاطر وكانوا قبل من وهم في أول غافر وأكثر منهم وأشد في آخرها\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani] ص 216 (Shamela 1403 page 135)؛ قرينة مواضع الواو في المسألة 338، ص 293–294 (Shamela 1403 page 212؛ Shamela 1403 page 213)، المسألة 212. عيّن الفاء في يوسف والحج ونصّ على صيغة أولم يسيروا في الأرض في المواضع الأخرى. للصيغة ثلاثة مطابقات في النص المثبّت، ويجمعها أيضا في المسألة 338. اللفظ المعيّن في 40:21: «أَوَلَمْ»."
       },
       {
         "ayah": "40:82",
@@ -621,10 +376,17 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-ec147c520002",
           "burhan",
           "burhan-8a8ee803942c",
           "durra",
           "durra-bf8a75c9be3a",
+          "fath-al-rahman",
+          "fath-al-rahman-61f8b96c949d",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani-0e69e856f2ce",
           "kashf-al-maani-1daf40ca06bb",
           "milak",
@@ -638,27 +400,39 @@
           [
             12,
             13
+          ],
+          [
+            15,
+            15
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-ec147c520002",
           "durra",
           "durra-bf8a75c9be3a",
+          "fath-al-rahman",
+          "fath-al-rahman-bd8fc801e21c",
+          "hidayat-al-murtab",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "kashf-al-maani-0e69e856f2ce",
           "kashf-al-maani-1daf40ca06bb"
         ],
-        "diff_evidence": "[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani-1daf40ca06bb] سمّى الكثرة زائدة مع الشدة والآثار؛ منهم مشتركة مع المواضع الأخرى (ص 323؛ Shamela 1403 page 242)."
+        "diff_evidence": "[ayat-abbad-ec147c520002] ص 119، اختلاف الفاء والواو في المواضع الأربعة المحال عليها من الروم وفاطر وغافر.\n\n[ayat-abbad] ص 105-106، الفاء في أول الموضع الثاني من غافر ولفظ أكثر، ومنهم مشتركة.\n\n[durra-bf8a75c9be3a] Vol. 1, pp. 1036-1040 (Shamela 1340 pages 1021-1025): The author names waw versus fa in the opening, the presence or absence of waw on kanu, the extra kanu before min qablihim, and the emphatic hum.\n\n[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[fath-al-rahman-bd8fc801e21c] فتح الرحمن ص 284–285، قابل فاء أفلم في يوسف والحج وآخر غافر بواو أولم في الروم وفاطر وأول غافر.\n\n[fath-al-rahman] ص 441، قابل واو أولم في الثلاثة بفاء أفلم في آخر غافر.\n\n[hidayat-al-murtab-ea72ab1cdf5b] ص 124، نظم 220-222، الفاء في يوسف والحج وآخر غافر ومحمد والواو في أول غافر وفاطر والروم\n\n[hidayat-al-murtab] ص 133، نظم 254-258، واو فاطر وكانوا قبل من وهم في أول غافر وأكثر منهم وأشد في آخرها\n\n[kashf-al-maani-0e69e856f2ce] يسمي زيادة الواو في وكانوا بفاطر، وتكرار كانوا وإدخال هم في أول المؤمن، ويقابل صيغة القوة بصيغة أكثر في آخر المؤمن؛ كانوا في صدر جملة وصف الشدة والكثرة مشتركة، وآثارا في الأرض ذيل مقتبس في آيتي المؤمن. (ص 293–294، Shamela 1403 page 212–213).\n\n[kashf-al-maani-1daf40ca06bb] سمّى الكثرة زائدة مع الشدة والآثار؛ منهم مشتركة مع المواضع الأخرى (ص 323؛ Shamela 1403 page 242)."
       },
       {
         "ayah": "47:10",
         "ranges": [
           [
             1,
-            11
+            16
           ]
         ],
         "source_ids": [
-          "durra",
+          "ayat-abbad-ec147c520002",
           "burhan",
+          "durra",
+          "hidayat-al-murtab-ea72ab1cdf5b",
           "milak"
         ],
         "diff": [
@@ -668,9 +442,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "hidayat-al-murtab-ea72ab1cdf5b"
         ],
-        "diff_evidence": "vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel."
+        "diff_evidence": "[durra] vol. 2, pp. 803-807; Shamela 1340 page 788-792: The author explicitly compares fa and waw in a-fa-lam and a-wa-lam across all seven listed calls to travel.\n\n[hidayat-al-murtab-ea72ab1cdf5b] ص 124، نظم 220-222، الفاء في يوسف والحج وآخر غافر ومحمد والواو في أول غافر وفاطر والروم"
       }
     ],
     "note": "Unnumbered discussion between items 230 and 232; no item number is supplied in the source.\n\nالفاء للسببية والواو للعطف. عين المؤلف يوسف والحج في شق الفاء، وعمّم صيغة أولم يسيروا في الأرض، ولها ثلاثة مواضع مطابقة يجمعها أيضا في مسألة الروم 338.\n\nالمواضع الأربعة المسماة في السؤال وجوابه. ذيل ص 293 في الجاثية 45:4–5 يتصل لفظه بإحياء الأرض المذكور في المسألة 336.\n\nالمواضع الأربعة مسماة في السؤال. وصف النص لبقية المواضع بأنها حالان لا يطابق تفصيل فاطر التي تذكر القوة وحدها؛ حُفظت المقارنة الصريحة دون تعميم ذلك العدد.",
@@ -856,6 +631,41 @@
         "summary": "بُنيت الآية على الإيجاز كما في الروم، وحُذفت الواو قبل «كانوا» لاستئناف الأخبار عن كثرتهم وقوتهم وآثارهم."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "30:9",
+          "35:44",
+          "40:21",
+          "40:82"
+        ],
+        "quote": "لأنَّ ما هنا موافقٌ لما قبله وهو \" أولم يتفكَّرُوا \" ولما بعده وهو \" وأثاروا الأرضَ \" وما في فاطر موافقٌ أيضاًِ لما قبلَه وهو \" ولنْ تَجِدَ لسُنَّةِ الله تحويلًا \" ولما بعده وهو \" وما كانَ الله ليعجزه \" وما في أول المؤمن موافقٌ لما قبلَه وهو \" والّذينَ تَدْعُونَ من دُونهِ \" وما في آخرها موافقٌ لما قبله وهو \" فأيَّ آياتِ الله تُنْكِرونَ \" وما بعده وهو \" فما أَغْنَى عنهمْ ما كَانُوا يَكْسِبُونَ \" فناسبَ فيه الفاء، وفي الثلاثةِ قبلَه الواوُ.",
+        "summary": "وافقت الواو سياق الروم وفاطر وأول غافر، ووافقت الفاء ما قبل الموضع الأخير في غافر وما بعده."
+      },
+      {
+        "source_id": "fath-al-rahman-61f8b96c949d",
+        "ayahs": [
+          "30:9",
+          "35:44",
+          "40:21",
+          "40:82"
+        ],
+        "quote": "لأن ما في أوائلها، وقع فيه قصةُ نوح وهي مبسوطة فيه، فناسب فيه البسطُ، وحذفَ الجميع في أواخرها اختصاراً، لدلالة ذلكَ عليه، وما هنا وفي فاطر موافقةً لذكرها قبلُ وبعدُ.",
+        "summary": "ناسب بسط قصة نوح البسط في أول غافر، واختُصر في آخرها لدلالة السابق، وروعي في الروم وفاطر ما ذُكر قبل الموضع وبعده."
+      },
+      {
+        "source_id": "fath-al-rahman-bd8fc801e21c",
+        "ayahs": [
+          "12:109",
+          "22:46",
+          "30:9",
+          "35:44",
+          "40:21",
+          "40:82"
+        ],
+        "quote": "لأن ما في الثلاثة الأول، تقدّمه التعبير في الِإنكار بالفاء في قوله هنا \" أفامنوا أن تأتيهم غاشية \" وفي الحج \" فهي خاوية على عروشها \" وفي آخر غافر \" فَأيَّ آيَاتِ اللَّهِ تُنْكِرُونَ \"؟ وما في الثلاثة الأخيرة، تقدَّمه التعبيرُ بالواو",
+        "summary": "جاءت الفاء بعد تقدمها في سياق الإنكار في ثلاثة مواضع، والواو بعد تقدمها في الثلاثة الأخرى."
+      },
+      {
         "ayahs": [
           "12:109",
           "22:46",
@@ -993,56 +803,6 @@
         "quote": "ولرعي ما تقدم من السبب الأول وردت الآية الأخيرة من قوله في آخر السورة",
         "source_id": "milak-6014f75ead61",
         "summary": "ناسب التنبيه في آخر غافر ما سبق في السورة من جدال المكذبين وهمّهم بأخذ رسلهم، كما ناسب الآية الأولى منها تعجيل ذكر أخذهم."
-      }
-    ]
-  },
-  {
-    "id": "burhan-yusuf-beautiful-patience",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 148, item 222; Shamela 3580 page 86"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "12:18",
-        "ranges": [
-          [
-            7,
-            13
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "12:83",
-        "ranges": [
-          [
-            2,
-            8
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "12:18",
-          "12:83"
-        ],
-        "quote": "لَيْسَ بتكرار لِأَنَّهُ ذكر الأول حِين نعى إِلَيْهِ يُوسُف وَالثَّانِي لما رفع إِلَيْهِ مَا جرى على بنيامين",
-        "source_id": "burhan",
-        "summary": "قالها يعقوب أولا عند نعي يوسف إليه وثانيا عند إخباره بما جرى لبنيامين."
       }
     ]
   },
@@ -1373,10 +1133,15 @@
     ]
   },
   {
-    "id": "milak-yusuf-arabic-quran",
     "kind": "pair",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 26, القسم الأول، 12:2، 43:3 (Shamela 10901 page 22)"
+      },
       {
         "id": "milak",
         "type": "book",
@@ -1394,6 +1159,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "milak"
         ],
         "diff": [
@@ -1403,9 +1169,10 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "milak"
         ],
-        "diff_evidence": "Shamela 1419 pages 260-261 (vol. 2, pp. 266-267): the author explicitly contrasts anzalnahu with jaalnahu."
+        "diff_evidence": "[ayat-abbad] ص 26، موضع الاختلاف في المقارنة في 12:2 هو أنزلناه.\n\n[milak] Shamela 1419 pages 260-261 (vol. 2, pp. 266-267): the author explicitly contrasts anzalnahu with jaalnahu."
       },
       {
         "ayah": "43:3",
@@ -1416,6 +1183,7 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "milak"
         ],
         "diff": [
@@ -1425,11 +1193,13 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "milak"
         ],
-        "diff_evidence": "Shamela 1419 pages 260-261 (vol. 2, pp. 266-267): the author explicitly contrasts anzalnahu with jaalnahu."
+        "diff_evidence": "[ayat-abbad] ص 26، موضع الاختلاف في المقارنة في 43:3 هو جعلناه.\n\n[milak] Shamela 1419 pages 260-261 (vol. 2, pp. 266-267): the author explicitly contrasts anzalnahu with jaalnahu."
       }
     ],
+    "id": "ayat-abbad-5686bdc42258b5a1579c49f60916629d",
     "explanations": [
       {
         "ayahs": [
@@ -1456,5 +1226,1171 @@
         "summary": "أعقب آية الزخرف الاعتبار والتنبيه والتذكار، وهو ما يلائم الجعل بمعنى التصيير هدىً ونورًا في هذا السياق."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 118, 12:18, 12:83; Shamela 10901 page 104"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 148, item 222; Shamela 3580 page 86"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:18",
+        "ranges": [
+          [
+            7,
+            18
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan"
+        ]
+      },
+      {
+        "ayah": "12:83",
+        "ranges": [
+          [
+            2,
+            14
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-6bf693b7c2cf7d364395fe7d797b6d99",
+    "explanations": [
+      {
+        "ayahs": [
+          "12:18",
+          "12:83"
+        ],
+        "quote": "لَيْسَ بتكرار لِأَنَّهُ ذكر الأول حِين نعى إِلَيْهِ يُوسُف وَالثَّانِي لما رفع إِلَيْهِ مَا جرى على بنيامين",
+        "source_id": "burhan",
+        "summary": "قالها يعقوب أولا عند نعي يوسف إليه وثانيا عند إخباره بما جرى لبنيامين."
+      }
+    ]
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 49-50, القسم الثاني (سورة يوسف، 1-11), Shamela 10901 page 42-43"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 279, item 9, Shamela 9086 page 277"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:59",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر.\n\n[fath-al-rahman] ج 1 ص 279، المسألة 9، الواو في ولما أولا والفاء في فلما بعد."
+      },
+      {
+        "ayah": "12:63",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر."
+      },
+      {
+        "ayah": "12:65",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر."
+      },
+      {
+        "ayah": "12:68",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر."
+      },
+      {
+        "ayah": "12:69",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر."
+      },
+      {
+        "ayah": "12:70",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر.\n\n[fath-al-rahman] ج 1 ص 279، المسألة 9، الواو في ولما أولا والفاء في فلما بعد."
+      },
+      {
+        "ayah": "12:80",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر."
+      },
+      {
+        "ayah": "12:88",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر."
+      },
+      {
+        "ayah": "12:94",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر."
+      },
+      {
+        "ayah": "12:96",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر."
+      },
+      {
+        "ayah": "12:99",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 49-50، الواو والفاء في مطالع المواضع الأحد عشر."
+      }
+    ],
+    "id": "ayat-abbad-8b9ad16dcf19ab6d36cc354ad498e97e",
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "12:59",
+          "12:70"
+        ],
+        "quote": "قاله هنا بالواو، وقاله بعدُ بالفاء، لأنه ذكر هنا أول مجيئهم إلى يوسف، فناسبته الواو، الدَّالةُ على الاستئناف. وذُكر بعدُ عند انصرافهم عنه، عطفاً على \" لمَّا دخلوا \" فناسبته الفاء الدَّالةُ على الترتيب والتعقيب.",
+        "summary": "الواو للاستئناف عند أول مجيئهم، والفاء للترتيب والتعقيب عند الانصراف عطفا على دخولهم."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 119, 12:21, 12:56; Shamela 10901 page 105"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:21",
+        "ranges": [
+          [
+            15,
+            23
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "12:56",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-abf901fd6495908aa55e234ad09b218e"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 4, p. 98, 12:22, 28:14; Shamela 10901 page 87"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 148, item 223; Shamela 3580 page 86 / p. 194, item 364; Shamela 3580 page 132"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 795-798; Shamela 1340 page 780-783"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 277-278, item 5, Shamela 9086 page 275-276"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة ذات الجزء الواحد)، ص 215، المسألة 211؛ Shamela 1403 page 134",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "kashf-al-maani-af79e8cd1e6d",
+        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 284، مسألة 323؛ Shamela 1403 page 203",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 267-268, item 2; Shamela 1419 page 261-262"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:22",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "kashf-al-maani-af79e8cd1e6d",
+          "milak"
+        ]
+      },
+      {
+        "ayah": "28:14",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "kashf-al-maani-af79e8cd1e6d",
+          "milak"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "kashf-al-maani-af79e8cd1e6d"
+        ],
+        "diff_evidence": "[durra] vol. 2, pp. 795-798; Shamela 1340 page 780-783: The author explicitly names the addition of wa-stawa in the account of Moses.\n\n[fath-al-rahman] ج 1 ص 277–278، المسألة 5، زيادة واستوى في القصص.\n\n[kashf-al-maani-af79e8cd1e6d] الإحالة إلى مسألة يوسف 211 في ص 215، Shamela 1403 page 134، تعيّن زيادة واستوى في القصص عند ذكر بلوغ الأشد. (ص 284، Shamela 1403 page 203).\n\n[kashf-al-maani] ص 215 (Shamela 1403 page 134)، المسألة 211. عيّن زيادة واستوى في قصة موسى، وعللها بما تقدم ليوسف من التنبيه على شأنه. اللفظ المعيّن في 28:14: «وَٱسْتَوَىٰٓ»."
+      }
+    ],
+    "id": "ayat-abbad-fa46633c0825bdfbffe4e86a6c0e79f1",
+    "explanations": [
+      {
+        "ayahs": [
+          "12:22",
+          "28:14"
+        ],
+        "quote": "لِأَن يُوسُف عَلَيْهِ السَّلَام أوحى إِلَيْهِ وَهُوَ فِي الْبِئْر ومُوسَى عَلَيْهِ السَّلَام أوحى إِلَيْهِ بعد أَرْبَعِينَ سنة وَقَوله {واستوى} إِشَارَة إِلَى تِلْكَ الزِّيَادَة",
+        "source_id": "burhan",
+        "summary": "جعل زيادة «واستوى» إشارة إلى أن الوحي إلى موسى كان بعد أربعين سنة، وذكر أن يوسف أوحي إليه وهو في البئر."
+      },
+      {
+        "ayahs": [
+          "28:14"
+        ],
+        "quote": "وَقيل خرجت لحيته",
+        "source_id": "burhan",
+        "summary": "وقيل إن الاستواء ظهور اللحية."
+      },
+      {
+        "ayahs": [
+          "12:22",
+          "28:14"
+        ],
+        "quote": "وأراه عز وجل الرؤيا التي قصها على أبيه، موسى عليه السلام لم يفعل به شيء من ذلك إلى أن بلغ الأشد واستوى، لأنه لم يعلم ما أريد به إلا بعد أن استأجره شعيب عليه السلام، ومضت سنو 'إجازته وسار بأهله، فهناك آتاه ما آتاه من كرامة الله تعالى وقيل: إنه بعد الأربعين، فلم ينتظر بيوسف في إيتاء الحكم والعلم والتشريف بالوحي ما انتظر به موسى",
+        "source_id": "durra",
+        "summary": "سبق ليوسف التشريف بالرؤيا والوحي، وتأخر إيتاء موسى إلى أن بلغ أشده واستوى، بعد انقضاء مدة عمله عند شعيب وسيره بأهله، وقيل إن ذلك كان بعد الأربعين."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "12:22",
+          "28:14"
+        ],
+        "quote": "قاله هنا بدون \" واستوى \" وقال في القصص به، لأن يوسف أوحيَ إليه في الصغر، و \" موسى \" أوحي إليه بعد أربعين سنة، فقولُه \" واستَوَى \" إشارة إلى تلك الزِّيادة.",
+        "summary": "أوحي إلى يوسف صغيرا وإلى موسى بعد أربعين سنة، فأشارت «واستوى» إلى الزيادة."
+      },
+      {
+        "ayahs": [
+          "12:22",
+          "28:14"
+        ],
+        "quote": "أن يوسف عليه السلام: نبه على ما يراد منه قبل بلوغ الأربعين برؤياه الكواكب والوحي حين ألقى في الجب، وإلهامه علم التعبير، وغير ذلك مما كان في زمان حداثته، وهو تعريضه بما يراد منه. وموسى عليه السلام: لم يعلم المراد منه ولا نبه عليه قبل بلوغ الأربعين وقبل مفارقة شعيب، فناسب قوله فيه: (وَاسْتَوَى) لاسيما على قول الأكثر أن الاستواء: بلوغ الأربعين، لأنها كمال العقل والنظر. والخلاف في الأشد، والاستواء مشهور ولم يقل أحد أنه دون البلوغ.",
+        "source_id": "kashf-al-maani",
+        "summary": "نُبّه يوسف إلى ما يراد منه قبل الأربعين، بخلاف موسى، فناسب ذكر الاستواء لموسى، ولا سيما على قول الأكثر إنه بلوغ الأربعين. ومعنى الأشد والاستواء فيه خلاف."
+      },
+      {
+        "ayahs": [
+          "12:22",
+          "28:14"
+        ],
+        "quote": "أي استكمل وانتهى إلى أحسن الحالات في السن، وأما يوسف، عليه السلام، في الوحي إليه في الجب فحاله وإن بلغ ما يسمى أشداً غير حالة الاستواء، فامتنع مجيء الاستواء في قصته وورد في قصة موسى، وكلام المفسرين إذا تؤمل وإن لم يكن إفصاحاً مشعر بهذا، فجاء كل على ما يجب، والله أعلم.",
+        "source_id": "milak",
+        "summary": "الاستواء في قصة موسى استكمال الأشد، وبلوغ يوسف الأشد عند الوحي إليه في الجب دون الاستواء. ويرى المؤلف أن كلام المفسرين يشعر بهذا وإن لم يصرّح، والله أعلم."
+      }
+    ],
+    "note": "إحالة صريحة إلى مسألة يوسف 211، وقد فحص نصها في Shamela 1403 page 134 (ص 215): اختلاف وقت التنبيه على الرسالة.\n\nزيادة واستوى في موسى لبلوغ كمال العقل، بخلاف ما تقدم ليوسف من التنبيه على شأنه."
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "p. 116, نظم 189-191, Shamela 9831 page 53"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:6",
+        "ranges": [
+          [
+            22,
+            25
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            24,
+            25
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 116، نظم 189-191، عليم حكيم بعد إن ربك أولا وفي الموضعين الآخرين هو العليم الحكيم"
+      },
+      {
+        "ayah": "12:83",
+        "ranges": [
+          [
+            15,
+            18
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            16,
+            18
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 116، نظم 189-191، عليم حكيم بعد إن ربك أولا وفي الموضعين الآخرين هو العليم الحكيم"
+      },
+      {
+        "ayah": "12:100",
+        "ranges": [
+          [
+            43,
+            46
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            44,
+            46
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 116، نظم 189-191، عليم حكيم بعد إن ربك أولا وفي الموضعين الآخرين هو العليم الحكيم"
+      }
+    ],
+    "id": "hidayat-al-murtab-5704e995fd27661f0cd36f90d386ab8e"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 73, القسم الثالث (12:109), Shamela 10901 page 64"
+      },
+      {
+        "id": "ayat-abbad-68cdf22ed64b",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 74, القسم الثالث (16:43), Shamela 10901 page 65"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 177, item 306; Shamela 3580 page 115"
+      },
+      {
+        "id": "burhan-a766eaece06d",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 150, item 230; Shamela 3580 page 88"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 2, pp. 799-802; Shamela 1340 page 784-787"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 373، سورة الأنبياء، المسألة 4 (Shamela 9086 page 371)"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "p. 129-130, نظم 235-238, Shamela 9831 page 66-67"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 268-269, item 3; Shamela 1419 page 262-263"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:109",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan-a766eaece06d",
+          "durra",
+          "hidayat-al-murtab",
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan-a766eaece06d",
+          "durra",
+          "hidayat-al-murtab",
+          "milak"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 73، ذكر أهل القرى.\n\n[burhan-a766eaece06d] p. 150, item 230; Shamela 3580 page 88: The author explicitly contrasts the presence and absence of min before qablaka.\n\n[durra] vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj.\n\n[hidayat-al-murtab] ص 129، نظم 235-238، حذف من قبل قبلك في الإسراء وأول الأنبياء والفرقان وسبأ وإثباتها في الباقي\n\n[milak] Shamela 1419 pages 262-263 (vol. 2, pp. 268-269): the author names the added min before qablika in Yusuf and Nahl and its absence in Anbiya and Furqan."
+      },
+      {
+        "ayah": "15:10",
+        "ranges": [
+          [
+            2,
+            4
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 129، نظم 235-238، حذف من قبل قبلك في الإسراء وأول الأنبياء والفرقان وسبأ وإثباتها في الباقي"
+      },
+      {
+        "ayah": "16:43",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "ayat-abbad-68cdf22ed64b",
+          "durra",
+          "hidayat-al-murtab",
+          "milak"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad-68cdf22ed64b",
+          "durra",
+          "hidayat-al-murtab",
+          "milak"
+        ],
+        "diff_evidence": "[ayat-abbad-68cdf22ed64b] ص 74، زيادة من قبل قبلك.\n\n[durra] vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj.\n\n[hidayat-al-murtab] ص 129، نظم 235-238، حذف من قبل قبلك في الإسراء وأول الأنبياء والفرقان وسبأ وإثباتها في الباقي\n\n[milak] Shamela 1419 pages 262-263 (vol. 2, pp. 268-269): the author names the added min before qablika in Yusuf and Nahl and its absence in Anbiya and Furqan."
+      },
+      {
+        "ayah": "17:77",
+        "ranges": [
+          [
+            4,
+            5
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ]
+      },
+      {
+        "ayah": "21:7",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad-68cdf22ed64b",
+          "burhan",
+          "burhan-a766eaece06d",
+          "durra",
+          "fath-al-rahman",
+          "hidayat-al-murtab",
+          "milak"
+        ]
+      },
+      {
+        "ayah": "21:25",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[burhan] Al-Karmani, p. 177, item 306: The author discusses the presence and position of the preposition before the time expression and before the messengers.\n\n[fath-al-rahman] ص 373، حذف من قبل قبلك أولا وأثبتها بعد.\n\n[hidayat-al-murtab] ص 129، نظم 235-238، حذف من قبل قبلك في الإسراء وأول الأنبياء والفرقان وسبأ وإثباتها في الباقي"
+      },
+      {
+        "ayah": "22:52",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "durra",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "durra",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[durra] vol. 2, pp. 799-802; Shamela 1340 page 784-787: The author compares min qablika with bare qablika, explicitly extending the discussion to Furqan and Hajj.\n\n[hidayat-al-murtab] ص 129، نظم 235-238، حذف من قبل قبلك في الإسراء وأول الأنبياء والفرقان وسبأ وإثباتها في الباقي"
+      },
+      {
+        "ayah": "25:20",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "burhan",
+          "durra",
+          "hidayat-al-murtab",
+          "milak"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan"
+        ],
+        "diff_evidence": "[burhan] Al-Karmani, p. 177, item 306: The author discusses the presence and position of the preposition before the time expression and before the messengers."
+      },
+      {
+        "ayah": "30:47",
+        "ranges": [
+          [
+            2,
+            4
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 129، نظم 235-238، حذف من قبل قبلك في الإسراء وأول الأنبياء والفرقان وسبأ وإثباتها في الباقي"
+      },
+      {
+        "ayah": "34:44",
+        "ranges": [
+          [
+            7,
+            9
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ]
+      },
+      {
+        "ayah": "43:23",
+        "ranges": [
+          [
+            3,
+            5
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 129، نظم 235-238، حذف من قبل قبلك في الإسراء وأول الأنبياء والفرقان وسبأ وإثباتها في الباقي"
+      },
+      {
+        "ayah": "43:45",
+        "ranges": [
+          [
+            3,
+            5
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 129، نظم 235-238، حذف من قبل قبلك في الإسراء وأول الأنبياء والفرقان وسبأ وإثباتها في الباقي"
+      }
+    ],
+    "id": "hidayat-al-murtab-8de24f6db427c541969b01d95308e7a5",
+    "explanations": [
+      {
+        "ayahs": [
+          "21:7",
+          "21:25",
+          "25:20"
+        ],
+        "quote": "كِلَاهُمَا لاستيعاب الزَّمَان الْمُتَقَدّم إِلَّا أَن {من} إِذا دخل دلّ على الْحصْر بَين الحدين وَضَبطه بِذكر الطَّرفَيْنِ وَلم يَأْتِ {وَمَا أرسلنَا قبلك} إِلَّا هَذِه وخصت بالحذف لِأَن قبلهَا {مَا آمَنت قبلهم من قَرْيَة} فبناه عَلَيْهِ لِأَنَّهُ هُوَ وَأخر {من} فِي الْفرْقَان {وَمَا أرسلنَا قبلك من الْمُرْسلين إِلَّا إِنَّهُم} وَزَاد فِي الثَّانِي {من قبلك من رَسُول} على الأَصْل للحصر",
+        "source_id": "burhan",
+        "summary": "جاء الموضعان في الأنبياء لاستيعاب الزمان المتقدم، وتضبط «من» طرفيه. وحذفت من أول السورة موافقةً لـ«قبلهم» وأثبتت في الثاني للحصر، وفي الفرقان جاءت بعد «قبلك»."
+      },
+      {
+        "ayahs": [
+          "12:109",
+          "21:7"
+        ],
+        "quote": "لِأَن {قبل} اسْم للزمان السَّابِق على مَا أضيف إِلَيْهِ و {من} تفِيد اسْتِيعَاب الطَّرفَيْنِ وَمَا فِي هَذِه السُّورَة للاستيعاب وَقد يَقع {قبل} على بعض مَا تقدم كَمَا فِي الْأَنْبِيَاء فِي قَوْله {مَا آمَنت قبلهم من قَرْيَة} ثمَّ وَقع عقيبها {وَمَا أرسلنَا قبلك} بِحَذْف {من}",
+        "source_id": "burhan-a766eaece06d",
+        "summary": "أفادت «من» في يوسف الاستيعاب، وجاء «قبلك» في الأنبياء على نحو «قبلهم» المتقدم."
+      },
+      {
+        "ayahs": [
+          "12:109",
+          "16:43",
+          "21:7"
+        ],
+        "quote": "فهو في الاستيعاب كالأول إلا أن الأول أوكد للحصر بين الحدين، وضبطه بذكر الطرفين",
+        "source_id": "durra",
+        "summary": "تستوعب «قبلك» الزمان المتقدم كما تستوعبه «من قبلك»، وتزيد «من» الحصر توكيدا بذكر طرفي الزمان."
+      },
+      {
+        "ayahs": [
+          "21:7"
+        ],
+        "quote": "فلما كان الزمان الذي تقدمهم هو الزمان الذي تقدم النبي المذكور في قوله: (وما أرسلنا قبلك) وكانت قبل إذا عريت من من موضوعة للزمان المتقدم كله، صار بناءه على ما قبل مذكورا كالتوكيد الواقع ب من في سائر المواضع",
+        "source_id": "durra",
+        "summary": "اتحد الزمن في «قبلهم» و«قبلك»، فقام بناء الثانية على الأولى مقام التوكيد بمن."
+      },
+      {
+        "ayahs": [
+          "22:52"
+        ],
+        "quote": "فلما كان المكانان معتمدين بالخبر صح التوكيد وكان المقصود والله أعلم",
+        "source_id": "durra",
+        "summary": "جاء التوكيد بمن في الحج لأن المقصود ذكر الرسول وحاله معا، والله أعلم."
+      },
+      {
+        "ayahs": [
+          "25:20"
+        ],
+        "quote": "فأما قوله تعالى: (وما أرسلنا قبلك من المرسلين) فإنما لم يؤكد ب من، لان المعتمد بالخبر إنما هو الحال التي للمرسلين، وهي أنهم يأكلون الطعام وليسوا من الملائكة الذين طلب الكفار أن يبعثوا إليهم",
+        "source_id": "durra",
+        "summary": "حذفت «من» لأن المقصود بيان حال المرسلين في أكل الطعام وأنهم ليسوا ملائكة."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "21:7",
+          "21:25"
+        ],
+        "quote": "قاله هنا: بحذف \" مِنْ \" تَبَعاً لحذفها من قوله قبلُ \" ما آمنتْ قبلَهم منْ قريةٍ \" وقاله بعدُ بذكرها، جرياً على الأصل.",
+        "summary": "تبع حذف من حذفها في ما آمنت قبلهم، وجاء ذكرها بعد على الأصل."
+      },
+      {
+        "ayahs": [
+          "12:109"
+        ],
+        "quote": "وقوة السياق في هذه الآي يدل على معنى القسم ويعطيه، فناسب ذلك زيادة ((من)) المقتضية الاستغراق",
+        "source_id": "milak",
+        "summary": "أفاد سياق يوسف معنى القسم فناسبته «من» للاستغراق."
+      },
+      {
+        "ayahs": [
+          "16:43"
+        ],
+        "quote": "يؤكد ذلك المعنى، فناسبه زيادة ((من)) لاستغراق ما تقدم من الزمان.",
+        "source_id": "milak",
+        "summary": "ناسب توكيد معنى القسم في النحل زيادة «من» لاستغراق الزمن السابق."
+      },
+      {
+        "ayahs": [
+          "21:7"
+        ],
+        "quote": "فقيل هنا: (قبلك) كما قيل في نظيرتها: (ما ءامنت قبلهم)، فلم تدخل هنا ((من)) كما لم تدخل في النظير",
+        "source_id": "milak",
+        "summary": "وافق «قبلك» في الأنبياء نظيره في جواب اقتراح الآيات فحذفت «من» في الموضعين."
+      },
+      {
+        "ayahs": [
+          "25:20"
+        ],
+        "quote": "ولا داعي في هذا للقسم إذ هو جواب لقولهم، فلا داعي لورود ((من))",
+        "source_id": "milak",
+        "summary": "وردت آية الفرقان جوابًا لقولهم فلم تدع حاجة إلى القسم ولا إلى «من» قبل «قبلك»."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 278, item 6, Shamela 9086 page 276"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:23",
+        "ranges": [
+          [
+            8,
+            9
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "ج 1 ص 278، المسألة 6، إفراد الباب عند الاستباق وجمعه عند الإغلاق."
+      },
+      {
+        "ayah": "12:25",
+        "ranges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "ج 1 ص 278، المسألة 6، إفراد الباب عند الاستباق وجمعه عند الإغلاق."
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "12:23",
+          "12:25"
+        ],
+        "quote": "وحَّد الباب هنا، وجمعه قبلُ في قوله \" وَغَلَّقَتِ الأبْوَابَ \" لأن إغلاقَ الباب للاحتياط لا يتمُّ إلَّا بإغلاق الجميِع، وأمَّا هروبه منها فلا يكون إلَّا إلى باب واحد، حتى لو تعدَّدت أمامه لم يقصد منها أوَّلًا إلّا لأول، فلهذا وحَّد البابَ هنا وجَمَعه ثَمَّ.",
+        "summary": "الاحتياط يقتضي إغلاق جميع الأبواب، أما الهارب فيقصد أولا بابا واحدا ولو تعددت أمامه."
+      }
+    ],
+    "id": "fath-al-rahman-9eccea178de40ba81bff9ca12abb8655"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 196, مثال (لا ولن مع أبرح) — Shamela 935 page 195"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "12:80",
+        "ranges": [
+          [
+            24,
+            30
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            24,
+            24
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "Shamela 935 page 195 — لا ولن مع أبرح"
+      },
+      {
+        "ayah": "18:60",
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            5,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "Shamela 935 page 195 — لا ولن مع أبرح"
+      }
+    ],
+    "id": "tawjih-buhairi-4c6ea0c0c54a2c5a8e0d1b880712db3f"
   }
 ]

@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 202-203, item 388-390; Shamela 3580 page 140-141"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1041-1047; Shamela 1340 page 1026-1032"
       },
       {
-        "id": "burhan",
+        "id": "fath-al-rahman",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 202-203, item 388-390; Shamela 3580 page 140-141"
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 442-443، مسألة 3، Shamela 9086 page 440-441"
       },
       {
         "id": "milak",
@@ -28,13 +34,14 @@
         "ayah": "30:21",
         "ranges": [
           [
-            15,
+            1,
             20
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -44,21 +51,23 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun."
+        "diff_evidence": "[durra] Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun.\n\n[fath-al-rahman] ص 442-443، قابل خواتيم آيات الأزواج والخلق والمنام والبرق بالتفكر والعالمين والسمع والعقل."
       },
       {
         "ayah": "30:22",
         "ranges": [
           [
-            9,
+            1,
             13
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -68,21 +77,23 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun."
+        "diff_evidence": "[durra] Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun.\n\n[fath-al-rahman] ص 442-443، قابل خواتيم آيات الأزواج والخلق والمنام والبرق بالتفكر والعالمين والسمع والعقل."
       },
       {
         "ayah": "30:23",
         "ranges": [
           [
-            9,
+            1,
             14
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -92,21 +103,23 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun."
+        "diff_evidence": "[durra] Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun.\n\n[fath-al-rahman] ص 442-443، قابل خواتيم آيات الأزواج والخلق والمنام والبرق بالتفكر والعالمين والسمع والعقل."
       },
       {
         "ayah": "30:24",
         "ranges": [
           [
-            16,
+            1,
             21
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -116,9 +129,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun."
+        "diff_evidence": "[durra] Vol. 1, p. 1041 (Shamela 1340 page 1026): The author explicitly contrasts the four endings: yatafakkarun, li-l-alamin, yasmaun, and yaqilun.\n\n[fath-al-rahman] ص 442-443، قابل خواتيم آيات الأزواج والخلق والمنام والبرق بالتفكر والعالمين والسمع والعقل."
       }
     ],
     "explanations": [
@@ -211,6 +225,38 @@
         "summary": "من سمع هذا عرف عجيب فضل الله في النوم وحاجة الإنسان إلى السعي نهارًا في طلب معاشه."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "30:21"
+        ],
+        "quote": "لأن الفكر يؤدّي إلى الوقوف على المعاني المطَلوبة، من التَّوانسِ والتّجانسِ بين الأشياء كالزوجين.",
+        "summary": "التفكر يدل على التآنس والتجانس بين الزوجين."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "30:22"
+        ],
+        "quote": "لأن الكل يُظلّهم السماء، وُيقلِّهم الأرضُ، وكُلّ منهم متميِّزٌ بلطيفة يمتاز بها عن غيره، وهذا يشترك في معرفته جميع العالمين.",
+        "summary": "يشترك العالمون في معرفة ما يظلهم ويقلهم وما يتميز به كل منهم."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "30:23"
+        ],
+        "quote": "لأن من يسمع سماع تدبّرٍ، أن النوم من صنع الله الحكيم، لا يقدر على اجتلابه إذا امتنع، ولا على رفعه إذا ورد، يعلم أنَ له صانعاً مدبّراً.",
+        "summary": "يدل سماع التدبر في عجز الإنسان عن جلب النوم ودفعه على صانع مدبر."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "30:24"
+        ],
+        "quote": "لأن العقل مِلاكُ الأمر، وهو المؤدي إلى العلم - فيما ذُكر - وغيره.",
+        "summary": "العقل ملاك الأمر وبه يحصل العلم بما ذُكر وغيره."
+      },
+      {
         "ayahs": [
           "30:21"
         ],
@@ -245,152 +291,6 @@
     ]
   },
   {
-    "id": "durra-rum-seeing-knowing-provision",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 203, item 392; Shamela 3580 page 141"
-      },
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1048-1053; Shamela 1340 page 1033-1038"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 294–295، مسألة 339؛ Shamela 1403 page 213–214",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 399-400, item 3; Shamela 1419 page 393-394"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "30:37",
-        "ranges": [
-          [
-            1,
-            15
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            2,
-            2
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[durra] Vol. 1, p. 1048 (Shamela 1340 page 1033): The author explicitly contrasts yaraw with yalamu in the opening question.\n\n[kashf-al-maani] يقابل يروا بيعلموا ويربط يعلموا بذكر العلم في سياق الزمر. (ص 294–295، Shamela 1403 page 213–214)."
-      },
-      {
-        "ayah": "39:52",
-        "ranges": [
-          [
-            1,
-            15
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            2,
-            2
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[durra] Vol. 1, p. 1048 (Shamela 1340 page 1033): The author explicitly contrasts yaraw with yalamu in the opening question.\n\n[kashf-al-maani] يقابل يروا بيعلموا ويربط يعلموا بذكر العلم في سياق الزمر. (ص 294–295، Shamela 1403 page 213–214)."
-      }
-    ],
-    "note": "يربط يعلموا بذكر العلم في سياق الزمر.",
-    "explanations": [
-      {
-        "ayahs": [
-          "30:37",
-          "39:52"
-        ],
-        "quote": "لِأَن بسط الرزق مِمَّا يُشَاهد وَيرى فجَاء فِي هَذِه السُّورَة على مَا يَقْتَضِيهِ اللَّفْظ وَالْمعْنَى وَفِي الزمر اتَّصل بقوله {أُوتِيتهُ على علم} وَبعده {وَلَكِن أَكْثَرهم لَا يعلمُونَ} فَحسن {أولم يعلمُوا}",
-        "source_id": "burhan",
-        "summary": "بسط الرزق مشاهد فناسب الرؤية، وناسب العلم في الزمر تكرر لفظه قبل الآية وبعدها."
-      },
-      {
-        "ayahs": [
-          "30:37"
-        ],
-        "quote": "وكلتا الحالتين مرئيتان عندهم مشاهدتان لديهم، فإنّ من بُسط له الرزق رُئي ماله، ولم يَخْف على المشاهد حاله، ومن انقلب أمره وانقطع خيره أدركت العين منه خلاف ما كان قبل، فلما جاءت هذه الآية بعد ذكر النعمة إذا وُهبت، وحالِ الإنسان فيها إذا سُلبت، والنعمة مرئية لاق بهذا المكان (أو لم يروا)",
-        "source_id": "durra",
-        "summary": "ناسب «أولم يروا» أن بسط الرزق وزواله مشاهدان، وقد جاءت الآية عقب ذكر حال الإنسان عند حصول النعمة وسلبها."
-      },
-      {
-        "ayahs": [
-          "39:52"
-        ],
-        "quote": "فقابل ما ادّعوه من العلم كما قال كافرهم: (إنما أوتيته على علم) بأن قال: هلاّ علمتم ما هو أوضح من أحوالكم، فتعلموا أن الخصب والجدب ليْسا بأيديكم، وكذلك المرض والشفاء ليْسا إليكم، وإنما ذلك ما تعلمونه عن بسط الله الرزق إذا أرسل السماء عليكم مدراراً، وما تتألمون منه إذا ضَنّ السحاب بقطره، وابتلي أحدكم بفقره، فكان (أولم يعلموا) أولى بهذا المكان من قوله: (أولم يروا) كما كانت (أو لم يروا) في سورة الروم أولى. والله أعلم.",
-        "source_id": "durra",
-        "summary": "ناسب «أولم يعلموا» أن يقابل دعواهم أنهم أوتوا النعمة على علم بما يعلمونه من أن الخصب والجدب والمرض والشفاء ليست بأيديهم، والله أعلم."
-      },
-      {
-        "ayahs": [
-          "30:37",
-          "39:52"
-        ],
-        "quote": "أن بسط الرزق وقبضه مما يرى ويشاهد، فجاء هنا عليه. وأية الزمر جاءت بعد قوله تعالى: (قَالَ إِنَّمَا أُوتِيتُهُ عَلَى عِلْمٍ) فناسب (أَوَلَمْ يَعْلَمُوا) مع فصاحة التفنن.",
-        "source_id": "kashf-al-maani",
-        "summary": "ناسب «يروا» في الروم أن بسط الرزق وقبضه أمر مشاهد، وناسب «يعلموا» في الزمر سبق قول «على علم»، وفيه تنويع في العبارة."
-      },
-      {
-        "ayahs": [
-          "30:37"
-        ],
-        "quote": "ولفظ رأى يصلح في الحالين، ويقع بالاشتراك على المعنيين وعلى الإبصار، فناسب لتردد لفظه بين هذه المعاني، وإن كان في سورة الروم يراد به العلم، ما تقدم في السورتين قوله: (أَوَلَمْ يَتَفَكَّرُوا) وقوله: (أَوَلَمْ يَسِيرُوا فِي الْأَرْضِ) لجامع التردد حاصل في المتواطئ بلحظ التشخص، فوضح التناسب.",
-        "source_id": "milak",
-        "summary": "والله أعلم، ناسب اشتراك لفظ الرؤية بين النظر المؤدي إلى الظن أو العلم وبين الإبصار ما سبق من التفكر والسير، مع إرادة العلم هنا."
-      },
-      {
-        "ayahs": [
-          "39:52"
-        ],
-        "quote": "فجيء بقوله: (أَوَلَمْ يَعْلَمُوا)، فطوبق باللفظ المعنى من حيث لا تردد فيهما ولا اشتراك",
-        "source_id": "milak",
-        "summary": "والله أعلم، اختير لفظ العلم الصريح في الزمر إذ لم يسبق فيها ما يستدعي مناسبة الرؤية لما قبلها كما في الروم."
-      },
-      {
-        "ayahs": [
-          "39:52"
-        ],
-        "quote": "والإخلاص مسبب عن العلم، وهو ثمرته، أعني ثمرة العلم، فناسب هذا قوله: (أَوَلَمْ يَعْلَمُوا أَنَّ اللَّهَ يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ وَيَقْدِرُ) (الزمر: ٥٢)، فإنهم تسبب عن علمهم الإخلاص إن سبقت سابقة سعادة، فناسب هذا أتم مناسبة، فهذا وجه ثان من الجواب",
-        "source_id": "milak",
-        "summary": "في الوجه الثاني ناسب ذكرُ العلم الإخلاصَ المتقدم في الزمر لأنه ثمرة العلم لمن سبقت له السعادة."
-      }
-    ]
-  },
-  {
     "id": "durra-rum-ships-therein",
     "kind": "pair",
     "status": "verified",
@@ -406,6 +306,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1054-1055; Shamela 1340 page 1039-1040"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 444، المسألة 6، Shamela 9086 page 442"
       },
       {
         "id": "kashf-al-maani",
@@ -432,6 +338,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ]
@@ -447,6 +354,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -458,9 +366,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1054 (Shamela 1340 page 1039): The author explicitly names the added fihi in Jathiyah, referring to the sea.\n\n[kashf-al-maani] يقارن غياب فيه في الروم ووجودها في لفظ الجاثية المعيّن في السؤال؛ تسمية فاطر في الجواب لا تعيّن لفظ سؤال ثالثا. (ص 295، Shamela 1403 page 214)."
+        "diff_evidence": "[durra] Vol. 1, p. 1054 (Shamela 1340 page 1039): The author explicitly names the added fihi in Jathiyah, referring to the sea.\n\n[fath-al-rahman] فتح الرحمن ص 444، زاد فيه في الجاثية.\n\n[kashf-al-maani] يقارن غياب فيه في الروم ووجودها في لفظ الجاثية المعيّن في السؤال؛ تسمية فاطر في الجواب لا تعيّن لفظ سؤال ثالثا. (ص 295، Shamela 1403 page 214)."
       }
     ],
     "note": "السؤال يسمي الجاثية واللفظ يطابق 45:12؛ ورد في الجواب فاطر، وهو اضطراب في اسم السورة، فلا يضاف منه عضو.",
@@ -482,6 +391,15 @@
         "quote": "أن الهاء في قوله: (فيه) عائدة إلى البحر، وقد ذكر في سورة الجاثية فعاد إليه الضمير، وهو قوله: ((اللَّهُ الَّذِي سَخَّرَ لَكُمُ الْبَحْرَ لِتَجْرِيَ الْفُلْكُ فِيهِ بِأَمْرِهِ) ولم يتقدم للبحر ذكر في الآية التي ذكر فيها جري الفلك في سورة الروم",
         "source_id": "durra",
         "summary": "عاد ضمير «فيه» إلى البحر لتقدّم ذكره في الجاثية، ولم يتقدّم له ذكر في آية الروم."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "30:46",
+          "45:12"
+        ],
+        "quote": "قال ذلك هنا، وقال في الجاثية بزيادة \" فيه \"، لأنَّ ما هنا لم يتقدّمه مرجعُ الضميرِ، وثَمَّ تقدَّم له مرجعٌ وهو البحر، حيث قال (الله الذي سخَّر لكم البحْرَ) .",
+        "summary": "سبق ذكر البحر في الجاثية فعاد عليه الضمير في «فيه»، ولم يتقدم له مرجع في الروم."
       },
       {
         "ayahs": [
@@ -602,5 +520,246 @@
         "summary": "والله أعلم، جاء نفي الملجأ والنكير بعد نفي الأولياء والسبيل إلى التخلص، تحذيراً ودعوةً إلى الاستجابة قبل انقطاع الرجاء."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 31, القسم الأول، 30:30، 30:43 (Shamela 10901 page 27)"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "30:30",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 31، موضع الاختلاف في المقارنة في 30:30 هو حنيفا."
+      },
+      {
+        "ayah": "30:43",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 31، موضع الاختلاف في المقارنة في 30:43 هو القيم."
+      }
+    ],
+    "id": "ayat-abbad-92b0c7b30cff974fb9253799f7ac56b4"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 445، المسألة 15، Shamela 9086 page 443"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "30:57",
+        "ranges": [
+          [
+            7,
+            9
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            9,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن ص 445، قابل طلب الإعتاب منهم بطلبهم إياه."
+      },
+      {
+        "ayah": "41:24",
+        "ranges": [
+          [
+            6,
+            11
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن ص 445، قابل طلب الإعتاب منهم بطلبهم إياه."
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "30:57",
+          "41:24"
+        ],
+        "quote": "قلت: معنى قوله (وَلَا هُمْ يُسْتَعْتبونَ) أي ولا هم يُقالون عثَراتِهم، بالردِّ إلى الدنيا، ومعنى قوله \" وإِن يَسْتعتِبُوا فَمَا هم من المُعْتَبينَ \" أي إن يستقيلوا فما هم من المُقَالين، فلا تنافي.",
+        "summary": "لا تُقال عثراتهم بالرد إلى الدنيا، وإن طلبوا الإقالة لم يُقالوا."
+      }
+    ],
+    "id": "fath-al-rahman-05b9e3f55ad773f21a7f2e42241d0605"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 191, مسألة 14 (ترتيب وقتي التسبيح) — Shamela 935 page 190"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "30:17",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "Shamela 935 page 190 — ترتيب وقتي التسبيح"
+      },
+      {
+        "ayah": "33:42",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "Shamela 935 page 190 — ترتيب وقتي التسبيح"
+      }
+    ],
+    "id": "tawjih-buhairi-6663e0a25b324a1713242ca4a7042e6e"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 101, السامرائي، الروم; Shamela 935 page 100"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "30:20",
+        "ranges": [
+          [
+            7,
+            11
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "ص 101، ثم قبل إذا أنتم في آية الخلق"
+      },
+      {
+        "ayah": "30:25",
+        "ranges": [
+          [
+            14,
+            16
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ]
+      }
+    ],
+    "id": "tawjih-buhairi-9b5ce1958deff73b2c4c6b09293fb025"
   }
 ]

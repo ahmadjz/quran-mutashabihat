@@ -15,6 +15,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1341-1348; Shamela 1340 page 1326-1333"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 603, المطففين ١١، وما أدراك, Shamela 9086 page 601"
       }
     ],
     "members": [
@@ -53,7 +59,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -62,9 +69,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 247 (Shamela 3580 page 185): The author contrasts the records of the wicked and righteous, their locations, and the two expressly named conclusions."
+        "diff_evidence": "[burhan] P. 247 (Shamela 3580 page 185): The author contrasts the records of the wicked and righteous, their locations, and the two expressly named conclusions.\n\n[fath-al-rahman] ص 603، الشاملة 601، يقابل سجينا بعليين ويسأل عن وصف الكتاب في الموضعين."
       },
       {
         "ayah": "83:9",
@@ -76,7 +84,8 @@
         ],
         "source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ]
       },
       {
@@ -138,7 +147,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
         "diff": [
           [
@@ -147,9 +157,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 247 (Shamela 3580 page 185): The author contrasts the records of the wicked and righteous, their locations, and the two expressly named conclusions."
+        "diff_evidence": "[burhan] P. 247 (Shamela 3580 page 185): The author contrasts the records of the wicked and righteous, their locations, and the two expressly named conclusions.\n\n[fath-al-rahman] ص 603، الشاملة 601، يقابل سجينا بعليين ويسأل عن وصف الكتاب في الموضعين."
       },
       {
         "ayah": "83:20",
@@ -161,7 +172,8 @@
         ],
         "source_ids": [
           "burhan",
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ]
       },
       {
@@ -224,7 +236,92 @@
         "quote": "فكان رقم كتاب الفجار ممّا يوحب المصير إلى النار فانقطع إلى ما يوجب لهم الويل، ورقم كتاب الأبرار ممّا يوجبِ المصير إلى غرف الجنان، ورضى الرحمن فانقطع إلى ذكر مشاهدة المقرّبين، وتبشيره بدوام نعيم صاحبه",
         "source_id": "durra",
         "summary": "دلّ رقم كتاب الفجار على مصيرهم إلى النار فأتبعه بالويل، ودلّ رقم كتاب الأبرار على الجنان ورضوان الله فأتبعه بمشاهدة المقرّبين والبشارة بدوام النعيم."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "83:8",
+          "83:9",
+          "83:19",
+          "83:20"
+        ],
+        "quote": "قلتُ: كِتَابٌ مَرْقُومٌ \" وصفٌ معنويٌّ لكتاب الفُجَّار ولكتاب الأبرار، لا تفسيرٌ لسجِّين ولعلّيين، والتقديرُ: وهو كتابٌ مرقومٌ.",
+        "summary": "كتاب مرقوم وصف لكتاب الفجار وكتاب الأبرار، وليس تفسيرا لسجين وعليين."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 602، المطففين ١؛ Shamela 9086 page 600"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "83:2",
+        "ranges": [
+          [
+            2,
+            6
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن، ج 1، ص 602، سأل عن الاقتصار على الاكتيال عند الأخذ وذكر الكيل والوزن عند الإعطاء."
+      },
+      {
+        "ayah": "83:3",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن، ج 1، ص 602، سأل عن الاقتصار على الاكتيال عند الأخذ وذكر الكيل والوزن عند الإعطاء."
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "83:2",
+          "83:3"
+        ],
+        "quote": "قلتُ: لأن المطفّفين كانت عادتُهم، ألاَّ يأخذوا ما يُكال وما يُوزن، إلّاَ بالمكيال، لأن استيفاء الزيادة بالمكيال أمكنُ لهم، وأهونُ عليهم منه بالميزان، وإذا أَعْطَوْا كالوا ووزنوا، لتمكنهم من البخس فيهما.",
+        "summary": "كان استيفاء الزيادة بالمكيال أيسر لهم عند الأخذ، وعند الإعطاء أمكنهم البخس بالكيل والوزن."
+      }
+    ],
+    "id": "fath-al-rahman-effdc9e50a2b97c307097fbdc8b3bf1f"
   }
 ]

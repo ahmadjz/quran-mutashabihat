@@ -17,6 +17,12 @@
         "locator": "vol. 1, pp. 1132-1134; Shamela 1340 page 1117-1119"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 502-503، المسألة 8، Shamela 9086 page 500-501"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1، ص 322، مسألة ٣٨٥؛ Shamela 1403 page 241",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -41,6 +47,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -52,9 +59,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking.\n\n[kashf-al-maani] يقابل خواتيم العلم والإيمان والشكر بحسب سياق كل آية (ص 322؛ Shamela 1403 page 241)."
+        "diff_evidence": "[durra] Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking.\n\n[fath-al-rahman] فتح الرحمن، ص 502-503، المسألة 8، اختلفت الخواتيم بين يعلمون ويؤمنون ويشكرون.\n\n[kashf-al-maani] يقابل خواتيم العلم والإيمان والشكر بحسب سياق كل آية (ص 322؛ Shamela 1403 page 241)."
       },
       {
         "ayah": "40:59",
@@ -67,6 +75,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -78,9 +87,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking.\n\n[kashf-al-maani] يقابل خواتيم العلم والإيمان والشكر بحسب سياق كل آية (ص 322؛ Shamela 1403 page 241)."
+        "diff_evidence": "[durra] Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking.\n\n[fath-al-rahman] فتح الرحمن، ص 502-503، المسألة 8، اختلفت الخواتيم بين يعلمون ويؤمنون ويشكرون.\n\n[kashf-al-maani] يقابل خواتيم العلم والإيمان والشكر بحسب سياق كل آية (ص 322؛ Shamela 1403 page 241)."
       },
       {
         "ayah": "40:61",
@@ -93,6 +103,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -104,9 +115,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking.\n\n[kashf-al-maani] يقابل خواتيم العلم والإيمان والشكر بحسب سياق كل آية (ص 322؛ Shamela 1403 page 241)."
+        "diff_evidence": "[durra] Vol. 1, p. 1132 (Shamela 1340 page 1117): The author explicitly compares the three concluding verbs: knowing, believing, and thanking.\n\n[fath-al-rahman] فتح الرحمن، ص 502-503، المسألة 8، اختلفت الخواتيم بين يعلمون ويؤمنون ويشكرون.\n\n[kashf-al-maani] يقابل خواتيم العلم والإيمان والشكر بحسب سياق كل آية (ص 322؛ Shamela 1403 page 241)."
       }
     ],
     "explanations": [
@@ -144,6 +156,16 @@
         "summary": "ناسب نفي الشكر ذكرَ فضل الله على الناس، فالشكر أداء لحق النعمة وبه يدوم الفضل."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "40:57",
+          "40:59",
+          "40:61"
+        ],
+        "quote": "أي: أنَّ خلق الأصغر أسهلُ من خلق الأكبر، ثم قال \" لا يؤمنون \" أي بالبعث، ثم قال \" لا يشكرون \" أي الله على فضله، فختم كل آيةٍ بما اقتضاه أولها.",
+        "summary": "اقتضى أول كل آية خاتمتها، فالعلم بتفاوت الخلق، والإيمان بالبعث، والشكر على الفضل."
+      },
+      {
         "ayahs": [
           "40:57",
           "40:59",
@@ -176,76 +198,6 @@
         "quote": "ثم أعقب من ذكر نعمه بجعل الليل سكنا لراحة الحيوان وسكونه والنهار مبصرا - أى يبصر فيه - لتصرف الخلق فى معائشهم، إلى ما ينجر فى الليل والنهار مما لا يحصى، وأوضحها ما نصت عليه الآيه، فحق لهذه أن يكون ختامها: (وَلَكِنَّ أَكْثَرَ النَّاسِ لَا يَشْكُرُونَ) (غافر: ٦١)، فقد تبين مناسبة هذه الخواتم لما ختم به، والله سبحانه أعلم.",
         "source_id": "milak",
         "summary": "ناسب ذكر نعمة سكون الليل والتصرف في النهار ختام الآية بنفي الشكر، والله أعلم."
-      }
-    ]
-  },
-  {
-    "id": "burhan-ghafir-messenger-pronoun",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 219-220, item 448; Shamela 3580 page 157-158"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "40:22",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            2,
-            2
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 219-220 (Shamela 3580 page 157-158), item 448: The author contrasts the plural referring pronoun in bi-annahum with the singular introductory pronoun in bi-annahu."
-      },
-      {
-        "ayah": "64:6",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            2,
-            2
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 219-220 (Shamela 3580 page 157-158), item 448: The author contrasts the plural referring pronoun in bi-annahum with the singular introductory pronoun in bi-annahu."
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "40:22",
-          "64:6"
-        ],
-        "quote": "فخصت هَذِه السُّورَة بكناية الْمُتَقَدّم ذكرهم مُوَافقَة لقَوْله {كَانُوا هم أَشد مِنْهُم قُوَّة} وخصت سُورَة التغابن بضمير الْأَمر والشأن توصلا إِلَى كَانَ",
-        "source_id": "burhan",
-        "summary": "عاد الضمير في غافر على المذكورين موافقة لما سبق، وجاء ضمير الشأن في التغابن للتوصل إلى «كان»."
       }
     ]
   },
@@ -297,153 +249,6 @@
         "source_ids": [
           "burhan"
         ]
-      }
-    ]
-  },
-  {
-    "id": "burhan-ghafir-losers",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 221, item 455; Shamela 3580 page 159"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "40:78",
-        "ranges": [
-          [
-            30,
-            32
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            32,
-            32
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 221 (Shamela 3580 page 159), item 455: The author contrasts the concluding mubtilun and kafirun."
-      },
-      {
-        "ayah": "40:85",
-        "ranges": [
-          [
-            15,
-            17
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            17,
-            17
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 221 (Shamela 3580 page 159), item 455: The author contrasts the concluding mubtilun and kafirun."
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "40:78",
-          "40:85"
-        ],
-        "quote": "لِأَن الأول مُتَّصِل بقوله {قضي بِالْحَقِّ} ونقيض الْحق الْبَاطِل وَالثَّانِي مُتَّصِل بِإِيمَان غير مجد ونقيض الْإِيمَان الْكفْر",
-        "source_id": "burhan",
-        "summary": "قوبل القضاء بالحق بالباطل، وقوبل الإيمان الذي لا ينفع بالكفر."
-      }
-    ]
-  },
-  {
-    "id": "milak-mumin-angels-intercession",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 431-432, item 1; Shamela 1419 page 425-426"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "40:7",
-        "ranges": [
-          [
-            6,
-            13
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            12,
-            13
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 431 (Shamela 1419 page 425): The author contrasts forgiveness requested for believers with forgiveness requested for those on earth."
-      },
-      {
-        "ayah": "42:5",
-        "ranges": [
-          [
-            7,
-            13
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            11,
-            13
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 431 (Shamela 1419 page 425): The author contrasts forgiveness requested for believers with forgiveness requested for those on earth."
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "40:7"
-        ],
-        "quote": "ثم تبع ذلك قوله تعالى في مطلع سورة المؤمن: (غَافِرِ الذَّنْبِ وَقَابِلِ التَّوْبِ شَدِيدِ الْعِقَابِ ذِي الطَّوْلِ) (غافر: ٣)، ناسب هذا استغفار الملائكة للمتصفين بصفات المذكورين، ويشهد لهذا ما ورد بعده من قوله تعالى مخبراً عن ملائكته بقولهم داعين: (فَاغْفِرْ لِلَّذِينَ تَابُوا وَاتَّبَعُوا سَبِيلَكَ)",
-        "source_id": "milak",
-        "summary": "ناسب تخصيص الاستغفار بالمؤمنين ما تقدم من ذكر أهل التقوى والمغفرة والتوبة، ويؤيده دعاء الملائكة للتائبين المتبعين سبيل الله."
-      },
-      {
-        "ayahs": [
-          "42:5"
-        ],
-        "quote": "فناسب هذا استغفارهم لمن في الأرض لعظيم ما تقدم منهم مما أشار إليه قوله: (تَكَادُ السَّمَاوَاتُ يَتَفَطَّرْنَ)، فلولا حلمه تعالى لتعجل هلاكهم، فاستغافر الملائكة إبقاء سبحانه عليهم إذ لا يفوتونه، وقد يؤمن من سبقت له السعادة منهم",
-        "source_id": "milak",
-        "summary": "عمّ الاستغفار أهل الأرض إمهالًا لهم على عظم ما صنعوا، فقد يؤمن من سبقت له السعادة."
       }
     ]
   },
@@ -517,5 +322,415 @@
         "summary": "ناسب «كذاب» ما سبق من ذكر الكذب، وناسب «مرتاب» ما سبق من ذكر الشك."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 125, 40:35, 40:56; Shamela 10901 page 111"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "40:35",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "40:56",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-07b8c431d1b5954eb77abdc16d824f55"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 32, القسم الأول، 40:7، 42:5 (Shamela 10901 page 28)"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "ص 167، الأبيات 394، Shamela 9831 page 104"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 431-432, item 1; Shamela 1419 page 425-426"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "40:7",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab",
+          "milak"
+        ],
+        "diff": [
+          [
+            9,
+            10
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab",
+          "milak"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 32، موضع الاختلاف في المقارنة في 40:7 هو ويؤمنون به، للذين.\n\n[hidayat-al-murtab] ص 167، الأبيات 394، أثبت ويؤمنون به في غافر دون الشورى.\n\n[milak] Vol. 2, p. 431 (Shamela 1419 page 425): The author contrasts forgiveness requested for believers with forgiveness requested for those on earth."
+      },
+      {
+        "ayah": "42:5",
+        "ranges": [
+          [
+            6,
+            13
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab",
+          "milak"
+        ],
+        "diff": [
+          [
+            11,
+            13
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "milak"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 32، موضع الاختلاف في المقارنة في 42:5 هو لمن.\n\n[milak] Vol. 2, p. 431 (Shamela 1419 page 425): The author contrasts forgiveness requested for believers with forgiveness requested for those on earth."
+      }
+    ],
+    "id": "ayat-abbad-8522697913a99f8a03886448f623a158",
+    "explanations": [
+      {
+        "ayahs": [
+          "40:7"
+        ],
+        "quote": "ثم تبع ذلك قوله تعالى في مطلع سورة المؤمن: (غَافِرِ الذَّنْبِ وَقَابِلِ التَّوْبِ شَدِيدِ الْعِقَابِ ذِي الطَّوْلِ) (غافر: ٣)، ناسب هذا استغفار الملائكة للمتصفين بصفات المذكورين، ويشهد لهذا ما ورد بعده من قوله تعالى مخبراً عن ملائكته بقولهم داعين: (فَاغْفِرْ لِلَّذِينَ تَابُوا وَاتَّبَعُوا سَبِيلَكَ)",
+        "source_id": "milak",
+        "summary": "ناسب تخصيص الاستغفار بالمؤمنين ما تقدم من ذكر أهل التقوى والمغفرة والتوبة، ويؤيده دعاء الملائكة للتائبين المتبعين سبيل الله."
+      },
+      {
+        "ayahs": [
+          "42:5"
+        ],
+        "quote": "فناسب هذا استغفارهم لمن في الأرض لعظيم ما تقدم منهم مما أشار إليه قوله: (تَكَادُ السَّمَاوَاتُ يَتَفَطَّرْنَ)، فلولا حلمه تعالى لتعجل هلاكهم، فاستغافر الملائكة إبقاء سبحانه عليهم إذ لا يفوتونه، وقد يؤمن من سبقت له السعادة منهم",
+        "source_id": "milak",
+        "summary": "عمّ الاستغفار أهل الأرض إمهالًا لهم على عظم ما صنعوا، فقد يؤمن من سبقت له السعادة."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 79, القسم الثالث (40:22), Shamela 10901 page 70"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 219-220, item 448; Shamela 3580 page 157-158"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 501، المسألة 5، Shamela 9086 page 499"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "ص 151، الأبيات 331، Shamela 9831 page 88"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "40:22",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 79، عدد الضمير بعد الباء.\n\n[burhan] P. 219-220 (Shamela 3580 page 157-158), item 448: The author contrasts the plural referring pronoun in bi-annahum with the singular introductory pronoun in bi-annahu.\n\n[fath-al-rahman] فتح الرحمن، ص 501، المسألة 5، جمع الضمير في بأنهم بغافر وأفرده في بأنه بالتغابن.\n\n[hidayat-al-murtab] ص 151، الأبيات 331، أثبت ميم بأنهم في غافر دون التغابن."
+      },
+      {
+        "ayah": "64:6",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 79، عدد الضمير بعد الباء.\n\n[burhan] P. 219-220 (Shamela 3580 page 157-158), item 448: The author contrasts the plural referring pronoun in bi-annahum with the singular introductory pronoun in bi-annahu.\n\n[fath-al-rahman] فتح الرحمن، ص 501، المسألة 5، جمع الضمير في بأنهم بغافر وأفرده في بأنه بالتغابن.\n\n[hidayat-al-murtab] ص 151، الأبيات 331، أثبت ميم بأنهم في غافر دون التغابن."
+      }
+    ],
+    "id": "ayat-abbad-97d4ad30d78757e02c2df90e7470f964",
+    "explanations": [
+      {
+        "ayahs": [
+          "40:22",
+          "64:6"
+        ],
+        "quote": "فخصت هَذِه السُّورَة بكناية الْمُتَقَدّم ذكرهم مُوَافقَة لقَوْله {كَانُوا هم أَشد مِنْهُم قُوَّة} وخصت سُورَة التغابن بضمير الْأَمر والشأن توصلا إِلَى كَانَ",
+        "source_id": "burhan",
+        "summary": "عاد الضمير في غافر على المذكورين موافقة لما سبق، وجاء ضمير الشأن في التغابن للتوصل إلى «كان»."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "40:22",
+          "64:6"
+        ],
+        "quote": "قاله هنا بجمع الضمير، وفي التغابن بإفراده، موافقة هنا لما قبله في قوله \" كانوا هم أشدَّ منهم قُوَّةً \" إلى آخره، وأفرده ثَمَّ لأنه ضميرُ الشأن، زيد توصلاً إلى دخول \" إن على \" كان \".",
+        "summary": "وافق الجمع ما سبق في غافر، والمفرد في التغابن ضمير الشأن لإدخال إن على كان."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 57, القسم الثاني (40:78), Shamela 10901 page 50"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 221, item 455; Shamela 3580 page 159"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 503، المسألة 9، Shamela 9086 page 501"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "40:78",
+        "ranges": [
+          [
+            30,
+            32
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            32,
+            32
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 57، المبطلون والكافرون.\n\n[burhan] P. 221 (Shamela 3580 page 159), item 455: The author contrasts the concluding mubtilun and kafirun.\n\n[fath-al-rahman] فتح الرحمن، ص 503، المسألة 9، ختم الأولى بالمبطلون وآخر السورة بالكافرون."
+      },
+      {
+        "ayah": "40:85",
+        "ranges": [
+          [
+            15,
+            17
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            17,
+            17
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 57، المبطلون والكافرون.\n\n[burhan] P. 221 (Shamela 3580 page 159), item 455: The author contrasts the concluding mubtilun and kafirun.\n\n[fath-al-rahman] فتح الرحمن، ص 503، المسألة 9، ختم الأولى بالمبطلون وآخر السورة بالكافرون."
+      }
+    ],
+    "id": "ayat-abbad-b8076bdd53f91bc521ed9239a7b1af8f",
+    "explanations": [
+      {
+        "ayahs": [
+          "40:78",
+          "40:85"
+        ],
+        "quote": "لِأَن الأول مُتَّصِل بقوله {قضي بِالْحَقِّ} ونقيض الْحق الْبَاطِل وَالثَّانِي مُتَّصِل بِإِيمَان غير مجد ونقيض الْإِيمَان الْكفْر",
+        "source_id": "burhan",
+        "summary": "قوبل القضاء بالحق بالباطل، وقوبل الإيمان الذي لا ينفع بالكفر."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "40:78",
+          "40:85"
+        ],
+        "quote": "ختمها بقوله \" المبطلون \" وختم السُّورة بقوله \" وخسر هنالكَ الكافرون \" لأن الأول متَّصل بقوله \" قُضِيَ بالحَقِّ \" ونقيضُ الحقِّ الباطلُ، والثاني متَّصل بإيمانٍ غير نافعٍ، ونقيضُ الِإيمان الكفرُ.",
+        "summary": "ناسب الباطل مقابلة الحق في الأولى، والكفر مقابلة الإيمان غير النافع في الثانية."
+      }
+    ]
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 593-594، المرسلات ٢؛ Shamela 9086 page 591-592"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "40:52",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "77:35",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "77:36",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "40:52",
+          "77:35",
+          "77:36"
+        ],
+        "quote": "قلت: لا يُنافيه لأن يوم القيامة يومٌ طويلٌ، فيعتذرون في وقتٍ، ولا يعتذرون في آخر، والجوابُ بأن المراد بتلك الآية \" الظالمونَ \" من المسلمين، وبما هنا \" الكافرونَ \" ضعيفٌ، لتعقيب تلك الآية بقوله تعالى \" ولهُمُ اللَّعْنَةُ ولهمْ سُوءُ الدَّارِ \".",
+        "summary": "لطول يوم القيامة يعتذرون في وقت دون آخر، وضعّف التفريق بين المسلمين والكافرين لذكر اللعنة وسوء الدار."
+      }
+    ],
+    "id": "fath-al-rahman-f99f3650af802427e8c2e3a669466609"
   }
 ]

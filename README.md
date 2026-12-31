@@ -1,17 +1,17 @@
 # Quran mutashabihat
 
 Mutashabihat are Quran passages with similar wording that can be confused during memorization.
-This independently curated dataset gives 591 reviewed entries from four classical books and a
+This independently curated dataset gives 839 reviewed entries from eight works and a
 memorizer, with Quran coordinates, full ayah text, selected words, and precise source citations.
 It is not exhaustive.
 
 ## Download
 
-- **[Download folder](export/)** — version **10** of the portable dataset, usable without QUL.
+- **[Download folder](export/)** — version **11** of the portable dataset, usable without QUL.
 - **[Browse tables by surah](export/csv/)** — small CSV files that open as tables on GitHub.
   An entry is filed under its lowest member surah, so its rows may include other surahs too.
   Read any numbered parts in order.
-- **[Combined spreadsheet CSV](export/mutashabihat.csv)** — all 1,837 passage rows. Use GitHub's
+- **[Combined spreadsheet CSV](export/mutashabihat.csv)** — all 2,655 passage rows. Use GitHub's
   **Download raw file** button; the combined file is too large for GitHub's table preview.
 - **[Portable JSON](export/mutashabihat.json)** and its **[schema](export/schema.json)** — full
   ayahs, word IDs, exact selected tokens, citations, evidence for differing-word claims, and
@@ -24,12 +24,12 @@ Read the [licence split](#licence) before redistributing it.
 
 ## A spreadsheet example
 
-One row represents one ayah within an entry. These selected columns describe a passage in
+One row represents one ayah within an entry. The source citations are shortened here. These selected columns describe a passage in
 [surah table 112](export/csv/112.csv):
 
 | entry_id | surah | ayah | ayah_text_uthmani | similar_words | differing_words | sources |
 | --- | ---: | ---: | --- | --- | --- | --- |
-| burhan-ikhlas-divine-name | 112 | 2 | ٱللَّهُ ٱلصَّمَدُ | ٱللَّهُ ٱلصَّمَدُ | | البرهان — p. 257, item 588; Shamela 3580 page 195 |
+| burhan-ikhlas-divine-name | 112 | 2 | ٱللَّهُ ٱلصَّمَدُ | ٱللَّهُ ٱلصَّمَدُ | | البرهان — p. 257, item 588, Shamela 3580 page 195 · فتح الرحمن — p. 632, Shamela 9086 page 630 |
 
 `similar_words` identifies the passage included in the relationship. It can include differing
 words too. An empty `differing_words` cell means **no differing-word claim is recorded**; it does
@@ -62,18 +62,28 @@ it does not mean that an independent scholar has endorsed the dataset. The datas
 
 | Source | Surviving IDs introduced | Total entries citing source |
 | --- | ---: | ---: |
-| درة التنزيل وغرة التأويل — al-Khatib al-Iskafi | 194 | 264 |
-| البرهان في توجيه متشابه القرآن — al-Karmani | 234 | 422 |
-| ملاك التأويل — Ibn al-Zubayr al-Gharnati | 101 | 363 |
-| كشف المعاني في المتشابه من المثاني — Badr al-Din Ibn Jama'a | 55 | 286 |
-| Memorizer seed entries | 7 | 7 |
+| درة التنزيل وغرة التأويل — al-Khatib al-Iskafi | 98 | 259 |
+| البرهان في توجيه متشابه القرآن — al-Karmani | 166 | 417 |
+| ملاك التأويل — Ibn al-Zubayr al-Gharnati | 66 | 360 |
+| كشف المعاني في المتشابه من المثاني — Badr al-Din Ibn Jama'a | 31 | 279 |
+| آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها — al-Abbad | 294 | 393 |
+| هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب — al-Sakhawi | 28 | 93 |
+| فتح الرحمن بكشف ما يلتبس في القرآن — Zakariyya al-Ansari | 105 | 423 |
+| توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين — Reem al-Buhairi | 47 | 126 |
+| Memorizer seed entries | 4 | 7 |
 
-Totals count each entry once per cited book, including citations retained from equal or contained
-entries. Version 10 adds 2,817 independently checked explanations from the four books, with cited
-author excerpts and short Arabic summaries. All 591 entries, ayah ranges, and highlights carry
-forward from version 9. The [version 10 report](reports/merge-release-10.json) records the citation
-counts and exclusions by book. The [release notes](docs/release-10.md) record the
-provenance update and exact quotation corrections.
+Each entry counts once per cited work. A comparison may keep another work’s ID when its ayahs
+match or fit within a larger group. The [version 11 merge report](reports/merge-release-11.json)
+maps 1,012 retired IDs, including 226 from version 10, to their surviving entries. It also lists
+87 partial overlaps that remain separate.
+
+Version 11 adds four works and brings the total to 3,353 explanations, including 527 from
+فتح الرحمن. Each explanation is attached to the ayahs it covers. When a comparison belongs to
+several larger groups, the same explanation can appear in more than one entry. The three other
+new works contribute comparisons and citations only.
+
+The [version 10 report](reports/merge-release-10.json) and [release notes](docs/release-10.md)
+document the first four books’ explanation coverage, exclusions and quotation corrections.
 
 Release 9 folds 290 IDs into final targets, including 10 IDs from release 8. The merge
 reports for [release 9](reports/merge-release-9.json) and [release 8](reports/merge-release-8.json)
@@ -93,6 +103,15 @@ distinct notes from every contributing entry are retained.
 - **كشف المعاني في المتشابه من المثاني**، بدر الدين محمد بن إبراهيم بن جماعة،
   تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م.
   Citations include printed pages and [Shamela book 1403](https://shamela.ws/book/1403) page IDs.
+- **آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها**، عبد المحسن بن حمد العباد البدر،
+  دار الفضيلة، الرياض، الطبعة الأولى، ١٤٢٣ هـ / ٢٠٠٢ م. [Shamela 10901](https://shamela.ws/book/10901).
+- **هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب**، علم الدين السخاوي،
+  تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر. [Shamela 9831](https://shamela.ws/book/9831).
+- **فتح الرحمن بكشف ما يلتبس في القرآن**، زكريا الأنصاري، تحقيق محمد علي الصابوني،
+  دار القرآن الكريم، بيروت، الطبعة الأولى، ١٤٠٣ هـ / ١٩٨٣ م. [Shamela 9086](https://shamela.ws/book/9086).
+- **توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي**،
+  ريم عبد الفتاح مصطفى البحيري، رسالة ماجستير، كلية الآداب، جامعة المنوفية.
+  [Shamela 935](https://shamela.ws/book/935).
 
 Other references used for comparison and tooling:
 

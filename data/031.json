@@ -1,163 +1,15 @@
 [
   {
-    "id": "durra-luqman-appointed-term",
-    "kind": "family",
+    "id": "durra-jathiyah-arrogant-hearer",
+    "kind": "pair",
     "status": "verified",
     "sources": [
       {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 204, item 395; Shamela 3580 page 142"
+        "locator": "p. 204, item 394; Shamela 3580 page 142"
       },
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 1056-1059; Shamela 1340 page 1041-1044"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 296–297، مسألة 344؛ Shamela 1403 page 215–216",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, p. 403, item 3; Shamela 1419 page 397"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "31:29",
-        "ranges": [
-          [
-            13,
-            20
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            18,
-            18
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[burhan] P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions.\n\n[kashf-al-maani] يقابل حرف الغاية إلى باللام المتصلة في لأجل؛ أجل نفسها مشتركة، وموضعها مستقل في لقمان. (ص 296–297، Shamela 1403 page 215–216)."
-      },
-      {
-        "ayah": "35:13",
-        "ranges": [
-          [
-            9,
-            15
-          ]
-        ],
-        "source_ids": [
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            14,
-            14
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions.\n\n[kashf-al-maani] يقابل حرف الغاية إلى باللام المتصلة في لأجل؛ أجل نفسها مشتركة، وموضعها مستقل في لقمان. (ص 296–297، Shamela 1403 page 215–216)."
-      },
-      {
-        "ayah": "39:5",
-        "ranges": [
-          [
-            13,
-            19
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            18,
-            18
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[burhan] P. 204 (Shamela 3580 page 142), item 395: The author contrasts ila with the prefixed lam in li-ajalin.\n\n[durra] Vol. 1, pp. 1056-1057 (Shamela 1340 pages 1041-1042): The author contrasts ila ajal with li-ajal, naming the different prepositions.\n\n[kashf-al-maani] يقابل حرف الغاية إلى باللام المتصلة في لأجل؛ أجل نفسها مشتركة، وموضعها مستقل في لقمان. (ص 296–297، Shamela 1403 page 215–216)."
-      }
-    ],
-    "note": "يقارن إلى أجل في لقمان ولأجل في فاطر والزمر.",
-    "explanations": [
-      {
-        "ayahs": [
-          "31:29",
-          "39:5"
-        ],
-        "quote": "أَن {إِلَى} مُتَّصِل بآخر الْكَلَام ودال على الِانْتِهَاء وَاللَّام مُتَّصِل بِأول الْكَلَام ودال على الصِّلَة",
-        "source_id": "burhan",
-        "summary": "دلّت «إلى» على الانتهاء لتعلقها بآخر الكلام، ودلّت اللام على الصلة لتعلقها بأوله."
-      },
-      {
-        "ayahs": [
-          "31:29",
-          "35:13",
-          "39:5"
-        ],
-        "quote": "فاختص ما عند ذكر النهاية بحرفها، واختص ما عند الابتداء بالحرف الدال على العلة التي يقع الفعل من أجلها",
-        "source_id": "durra",
-        "summary": "ناسب حرف الانتهاء «إلى» سياق البعث والنهاية في لقمان، وناسبت لام التعليل سياق الابتداء في فاطر والزمر، فالجري لبلوغ الأجل."
-      },
-      {
-        "ayahs": [
-          "31:29",
-          "35:13",
-          "39:5"
-        ],
-        "quote": "لما تقدم هنا ذكر البعث والنشور بقوله تعالى: (مَا خَلْقُكُمْ وَلَا بَعْثُكُمْ) الآية وبعدها: (وَاخْشَوْا يَوْمًا) ناسب مجىء (إلى) الدالة على انتهاء الغاية، لأن القيامة غاية جريان ذلك. وفاطر والزمر تقدمها ذكر نعم الله تعالى بما خلق لمصالح الخلق، فناسب المجىء \" باللام \" بمعنى: لأجل، والله أعلم.",
-        "source_id": "kashf-al-maani",
-        "summary": "دلّت «إلى» على انتهاء الجريان بالقيامة في سياق البعث، وجاءت اللام للتعليل في سياق النعم ومصالح الخلق في فاطر والزمر، والله أعلم."
-      },
-      {
-        "ayahs": [
-          "31:29",
-          "35:13",
-          "39:5"
-        ],
-        "quote": "فدخل هذا مع ما قبله تحت حكم التنبيه بقوله: (أَلَمْ تَرَ)، وحكم التنبيه بالاعتبار منسحب على المجموع للاشتراك في اللفظ والمعنى، فطال الكلام بحسب ما اتقضاه مقصوده، فناسب طوله الجر بما يناسبه مما لا يخرج عن معنى اللام الجارة وهو إلى، فانجر الأجل بها. ولما بنيت الآيتان بعد على إيجاز ليس في آية لقمان ناسبه الجر باللام اكتفاء بما يحرز المعنى المقصود ويناسب التركيب، وورد كل على ما يناسب أتم مناسبة، والله أعلم.",
-        "source_id": "milak",
-        "summary": "لما شمل التنبيه في لقمان إيلاج الليل والنهار وتسخير الشمس والقمر طال اللفظ فناسب الجر بإلى، وناسب إيجاز فاطر والزمر الجر باللام المؤدية للمعنى، والله أعلم."
-      }
-    ]
-  },
-  {
-    "id": "durra-jathiyah-arrogant-hearer",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
       {
         "id": "durra",
         "type": "book",
@@ -165,10 +17,10 @@
         "locator": "vol. 1, pp. 1184-1185; Shamela 1340 page 1169-1170"
       },
       {
-        "id": "burhan",
+        "id": "fath-al-rahman",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 204, item 394; Shamela 3580 page 142"
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 446، المسألة 1، Shamela 9086 page 444"
       },
       {
         "id": "milak",
@@ -187,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -202,9 +55,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, pp. 1184-1185 (Shamela 1340 pages 1169-1170): The author names the added deafness clause in Luqman and contrasts turning away there with persisting in Jathiyah."
+        "diff_evidence": "[durra] Vol. 1, pp. 1184-1185 (Shamela 1340 pages 1169-1170): The author names the added deafness clause in Luqman and contrasts turning away there with persisting in Jathiyah.\n\n[fath-al-rahman] فتح الرحمن ص 446، انفردت لقمان بزيادة كأن في أذنيه وقرا."
       },
       {
         "ayah": "45:8",
@@ -215,8 +69,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -228,7 +83,7 @@
         "diff_source_ids": [
           "durra"
         ],
-        "diff_evidence": "Vol. 1, pp. 1184-1185 (Shamela 1340 pages 1169-1170): The author names the added deafness clause in Luqman and contrasts turning away there with persisting in Jathiyah."
+        "diff_evidence": "[durra] Vol. 1, pp. 1184-1185 (Shamela 1340 pages 1169-1170): The author names the added deafness clause in Luqman and contrasts turning away there with persisting in Jathiyah."
       }
     ],
     "explanations": [
@@ -249,6 +104,15 @@
         "quote": "وقوله في الجاثية: (ثم يصرّ مستكبرا كأن لم يسمعها) يدل على ما دل عليه: (كأن في أذنيه وقراً) لأن الإصرار عزم لا يتهم معه بإقلاع، فإذا أصر على التصام فهو كمن في أذنيه وقر، فصار أحد اللفظين يغني عن الآخر، ويقوم مقامه، ويؤدي من المعنى أداءه، فلذلك لم يجمع بينهما",
         "source_id": "durra",
         "summary": "أغنى الإصرار على ترك الاستماع في الجاثية عن تشبيه المعرض بمن في أذنيه وقر، فجاء التشبيه في لقمان حيث ذُكر التولّي."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "31:7",
+          "45:8"
+        ],
+        "quote": "قال هنا بزيادة \" كأنَّ في أُذُنَيْهِ وَقْراً \" وفي الجاثية بحذفه، مع أنهما نزلا في \" النضرِ بن الحارث \" حيث كان يعدل عن سماع القرآن، إلى اللهو وسماعِ الغناء، لأنه تعالى بالغ في ذمِّه هنا، فناسبَ زيادةُ ذلك، بخلاف ما في الجاثية.",
+        "summary": "ناسبت زيادة «كأن في أذنيه وقرا» المبالغة في الذم في لقمان."
       },
       {
         "ayahs": [

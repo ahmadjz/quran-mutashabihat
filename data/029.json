@@ -5,6 +5,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 56, القسم الثاني (29:8), Shamela 10901 page 49"
+      },
+      {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
@@ -21,6 +27,18 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 995-1004; Shamela 1340 page 980-989"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 435-436، مسألة 2، Shamela 9086 page 433-434"
+      },
+      {
+        "id": "fath-al-rahman-fc85f38b21b8",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 435، مسألة 1، Shamela 9086 page 433"
       },
       {
         "id": "kashf-al-maani",
@@ -57,9 +75,12 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "burhan-f1069c67b799",
           "durra",
+          "fath-al-rahman",
+          "fath-al-rahman-fc85f38b21b8",
           "kashf-al-maani",
           "kashf-al-maani-7a09cd67f3cb",
           "kashf-al-maani-9fe8660f0a46",
@@ -76,13 +97,16 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "burhan",
           "burhan-f1069c67b799",
+          "fath-al-rahman",
+          "fath-al-rahman-fc85f38b21b8",
           "kashf-al-maani",
           "kashf-al-maani-7a09cd67f3cb",
           "kashf-al-maani-9fe8660f0a46"
         ],
-        "diff_evidence": "[burhan-f1069c67b799] Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God.\n\n[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut.\n\n[kashf-al-maani-7a09cd67f3cb] الإحالة السابقة تقابل ذكر الإحسان في العنكبوت والأحقاف بتركه في لقمان (ص 338؛ Shamela 1403 page 257).\n\n[kashf-al-maani-9fe8660f0a46] يسمي حسنا في العنكبوت والأحقاف وحذف وصف الإحسان في لقمان؛ لفظ حفص في الأحقاف إحسانا. (ص 288–289، Shamela 1403 page 207–208).\n\n[kashf-al-maani] الإحالة إلى مسألة 330 في ص 288–289، Shamela 1403 page 207–208، تعيّن الوصية بحسنا أو إحسانا وحذف وصف الإحسان في لقمان. (ص 296، Shamela 1403 page 215)."
+        "diff_evidence": "[ayat-abbad] ص 56، الحسن والإحسان بعد الوصية.\n\n[ayat-abbad] ص 56، اللام وعلى أن قبل فعل الشرك.\n\n[burhan-f1069c67b799] Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God.\n\n[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut.\n\n[fath-al-rahman-fc85f38b21b8] ص 435، ذكر حسناً في العنكبوت وإحساناً في الأحقاف وحذفهما في لقمان.\n\n[fath-al-rahman] ص 435-436، قابل لام لتشرك بعبارة على أن في لقمان.\n\n[kashf-al-maani-7a09cd67f3cb] الإحالة السابقة تقابل ذكر الإحسان في العنكبوت والأحقاف بتركه في لقمان (ص 338؛ Shamela 1403 page 257).\n\n[kashf-al-maani-9fe8660f0a46] يسمي حسنا في العنكبوت والأحقاف وحذف وصف الإحسان في لقمان؛ لفظ حفص في الأحقاف إحسانا. (ص 288–289، Shamela 1403 page 207–208).\n\n[kashf-al-maani] الإحالة إلى مسألة 330 في ص 288–289، Shamela 1403 page 207–208، تعيّن الوصية بحسنا أو إحسانا وحذف وصف الإحسان في لقمان. (ص 296، Shamela 1403 page 215)."
       },
       {
         "ayah": "31:14",
@@ -93,8 +117,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman-fc85f38b21b8",
           "kashf-al-maani",
           "kashf-al-maani-7a09cd67f3cb",
           "kashf-al-maani-9fe8660f0a46",
@@ -124,8 +150,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan-f1069c67b799",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -135,9 +163,11 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan-f1069c67b799"
+          "ayat-abbad",
+          "burhan-f1069c67b799",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "[burhan-f1069c67b799] Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God."
+        "diff_evidence": "[ayat-abbad] ص 56، اللام وعلى أن قبل فعل الشرك.\n\n[burhan-f1069c67b799] Al-Karmani, p. 198, item 375: The author names the contrasting constructions introducing association with God.\n\n[fath-al-rahman] ص 435-436، قابل لام لتشرك بعبارة على أن في لقمان."
       },
       {
         "ayah": "46:15",
@@ -148,8 +178,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman-fc85f38b21b8",
           "kashf-al-maani",
           "kashf-al-maani-7a09cd67f3cb",
           "kashf-al-maani-9fe8660f0a46",
@@ -166,12 +198,14 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "burhan",
+          "fath-al-rahman-fc85f38b21b8",
           "kashf-al-maani",
           "kashf-al-maani-7a09cd67f3cb",
           "kashf-al-maani-9fe8660f0a46"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut.\n\n[kashf-al-maani-7a09cd67f3cb] الإحالة السابقة تقابل ذكر الإحسان في العنكبوت والأحقاف بتركه في لقمان (ص 338؛ Shamela 1403 page 257).\n\n[kashf-al-maani-9fe8660f0a46] يسمي حسنا في العنكبوت والأحقاف وحذف وصف الإحسان في لقمان؛ لفظ حفص في الأحقاف إحسانا. (ص 288–289، Shamela 1403 page 207–208).\n\n[kashf-al-maani] الإحالة إلى مسألة 330 في ص 288–289، Shamela 1403 page 207–208، تعيّن الوصية بحسنا أو إحسانا وحذف وصف الإحسان في لقمان. (ص 296، Shamela 1403 page 215)."
+        "diff_evidence": "[ayat-abbad] ص 56، الحسن والإحسان بعد الوصية.\n\n[burhan] Al-Karmani, pp. 197-198, item 374: The author contrasts the explicit goodness expressions and the thanks clause, and names the carrying and birth descriptions absent in Ankabut.\n\n[fath-al-rahman-fc85f38b21b8] ص 435، ذكر حسناً في العنكبوت وإحساناً في الأحقاف وحذفهما في لقمان.\n\n[kashf-al-maani-7a09cd67f3cb] الإحالة السابقة تقابل ذكر الإحسان في العنكبوت والأحقاف بتركه في لقمان (ص 338؛ Shamela 1403 page 257).\n\n[kashf-al-maani-9fe8660f0a46] يسمي حسنا في العنكبوت والأحقاف وحذف وصف الإحسان في لقمان؛ لفظ حفص في الأحقاف إحسانا. (ص 288–289، Shamela 1403 page 207–208).\n\n[kashf-al-maani] الإحالة إلى مسألة 330 في ص 288–289، Shamela 1403 page 207–208، تعيّن الوصية بحسنا أو إحسانا وحذف وصف الإحسان في لقمان. (ص 296، Shamela 1403 page 215)."
       }
     ],
     "note": "Discussion 1 compares the three counsels concerning parents, one of which spans 31:14-15. The author explains their different scope and context without isolating individual lexical contrasts for highlights. The citation of 2:233 supports the explanation of nursing duration, not an additional counsel passage.\n\nإحالة مستقلة إلى المسألة 330 في العنكبوت، وقد تحقق نصها في ص 288–289، Shamela 1403 pages 207–208.\n\nحُلّت إحالة تقدم بالرجوع إلى مسألة ٣٣٠ في ص 288، Shamela 1403 page 207. لفظ الأحقاف في حفص إحسانا؛ لا ينقل الرسم غير الدقيق في الإحالة إلى خلايا المصحف.\n\nيقارن زيادة وصف الإحسان في العنكبوت والأحقاف بحذفه في لقمان. لفظ الأحقاف في النص المنقول حسنا، وأثبت نطاق حفص إحسانا دون تغيير المصحف.",
@@ -254,6 +288,25 @@
         "quote": "فأما قوله: (وَحَمْلُهُ وَفِصَالُهُ ثَلَاثُونَ شَهْرًا) ، فإن المراد أقلّ حمله، وهو ستة أشهر",
         "source_id": "durra",
         "summary": "أُريد بالحمل في مجموع الثلاثين شهرًا أقل مدّته، وهي ستة أشهر."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "29:8",
+          "31:15"
+        ],
+        "quote": "موافقةً هنا لفظاً، للفظِ اللام في قوله \" ومنْ جاهَدَ فإِنَّما يُجَاهِدُ لنفسِهِ \" وحملَاَ للمعنى بطريق التضمين في لقمان، إذِ التقديرُ: وإِن حملاك على أن تشرك بي.",
+        "summary": "وافقت اللام لفظ لنفسه، وفي لقمان ضُمّن جاهداك معنى حملاك على أن تشرك."
+      },
+      {
+        "source_id": "fath-al-rahman-fc85f38b21b8",
+        "ayahs": [
+          "29:8",
+          "31:14",
+          "46:15"
+        ],
+        "quote": "لأن الوصية هنا وفي الأحقاف جاءت في سياق الِإجمال، وفي لقمان جاءت مفصَّلة لما تقدَّمها من تفصيل كلام لقمان لابنه، ولأن قوله بعدها \" أَنِ اشكُرْ لي ولوالِدَيْكَ \" قائم مقامه، فحسُن حذفُه.",
+        "summary": "أُجملت الوصية في العنكبوت والأحقاف وفُصّلت في لقمان بعد تفصيل كلامه لابنه، وقام الأمر بالشكر مقام المحذوف."
       },
       {
         "ayahs": [
@@ -397,6 +450,12 @@
         "locator": "vol. 1, pp. 1010-1011; Shamela 1340 page 995-996"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 438، مسألة 7، Shamela 9086 page 436"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1 (وفق بيان عدد الأجزاء)، ص 289–290، مسألة 332؛ Shamela 1403 page 208–209",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -421,6 +480,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -432,9 +492,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1010-1011 (Shamela 1340 pages 995-996): the author contrasts plural signs for a people who believe with a singular sign for the believers, explicitly relating the two audience expressions to the number of signs.\n\n[kashf-al-maani] يسمي جمع لآيات وإفراد لآية ويشرح تنكير لقوم يؤمنون وتعريف للمؤمنين. (ص 289–290، Shamela 1403 page 208–209)."
+        "diff_evidence": "[durra] Vol. 1, pp. 1010-1011 (Shamela 1340 pages 995-996): the author contrasts plural signs for a people who believe with a singular sign for the believers, explicitly relating the two audience expressions to the number of signs.\n\n[fath-al-rahman] ص 438، قابل جمع آيات بإفراد آية.\n\n[kashf-al-maani] يسمي جمع لآيات وإفراد لآية ويشرح تنكير لقوم يؤمنون وتعريف للمؤمنين. (ص 289–290، Shamela 1403 page 208–209)."
       },
       {
         "ayah": "29:44",
@@ -447,6 +508,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -458,9 +520,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1010-1011 (Shamela 1340 pages 995-996): the author contrasts plural signs for a people who believe with a singular sign for the believers, explicitly relating the two audience expressions to the number of signs.\n\n[kashf-al-maani] يسمي جمع لآيات وإفراد لآية ويشرح تنكير لقوم يؤمنون وتعريف للمؤمنين. (ص 289–290، Shamela 1403 page 208–209)."
+        "diff_evidence": "[durra] Vol. 1, pp. 1010-1011 (Shamela 1340 pages 995-996): the author contrasts plural signs for a people who believe with a singular sign for the believers, explicitly relating the two audience expressions to the number of signs.\n\n[fath-al-rahman] ص 438، قابل جمع آيات بإفراد آية.\n\n[kashf-al-maani] يسمي جمع لآيات وإفراد لآية ويشرح تنكير لقوم يؤمنون وتعريف للمؤمنين. (ص 289–290، Shamela 1403 page 208–209)."
       }
     ],
     "note": "يفرق بين تفاصيل قصة إبراهيم وخلق السماوات والأرض، وبين تنكير قوم يؤمنون وتعريف المؤمنين.",
@@ -489,6 +552,15 @@
         "quote": "ولمّا قال في خلق السموات والأرض: (لآية للمؤمنين) وهم جماعة واحدة محصور عددهم، والآية الواحدة تجمعهم",
         "source_id": "durra",
         "summary": "أُفردت الآية لاجتماع المؤمنين المخاطَب عنهم في جماعة محصورة تكفيها آية واحدة."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "29:24",
+          "29:44"
+        ],
+        "quote": "لأنَّ ما هنا إشارةٌ إلى إثبات النبوَّة القائمة بالنبيين، وهم كثيرون فناسب الجمع، وما بعدُ إشارةٌ إلى التوحيد القائم بواحدٍ، وهو الله لا شريك له.",
+        "summary": "ناسب الجمع كثرة النبيين في إثبات النبوة، والإفراد وحدانية الله."
       },
       {
         "ayahs": [
@@ -620,6 +692,12 @@
     "status": "verified",
     "sources": [
       {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 78, القسم الثالث (29:22), Shamela 10901 page 69"
+      },
+      {
         "id": "burhan",
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
@@ -630,6 +708,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1005-1009; Shamela 1340 page 990-994"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 437-438، مسألة 6، Shamela 9086 page 435-436"
       },
       {
         "id": "kashf-al-maani",
@@ -654,8 +738,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -666,11 +752,13 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location.\n\n[durra] Vol. 1, p. 1005 (Shamela 1340 page 990): the author names the added phrase extending the denial of escape to the sky.\n\n[kashf-al-maani] ينص على زيادة ولا في السماء في العنكبوت وغيابها في الشورى. (ص 289، Shamela 1403 page 208)."
+        "diff_evidence": "[ayat-abbad] ص 78، ذكر السماء.\n\n[burhan] Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location.\n\n[durra] Vol. 1, p. 1005 (Shamela 1340 page 990): the author names the added phrase extending the denial of escape to the sky.\n\n[fath-al-rahman] ص 437-438، ذُكرت الأرض والسماء في العنكبوت والأرض وحدها في الشورى وحذفتا في الزمر.\n\n[kashf-al-maani] ينص على زيادة ولا في السماء في العنكبوت وغيابها في الشورى. (ص 289، Shamela 1403 page 208)."
       },
       {
         "ayah": "39:51",
@@ -681,7 +769,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -693,8 +782,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -705,9 +796,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location."
+        "diff_evidence": "[burhan] Al-Karmani, pp. 198-199, item 377: The author explicitly compares mention of earth and heaven, earth alone, and neither location.\n\n[fath-al-rahman] ص 437-438، ذُكرت الأرض والسماء في العنكبوت والأرض وحدها في الشورى وحذفتا في الزمر."
       }
     ],
     "note": "يفرق بين المخاطبين في العنكبوت والشورى في تفسير ذكر السماء.",
@@ -767,6 +859,16 @@
         "quote": "وإذا صح أن هذا الخطاب متوجّه على المسلمين، وتبعه قوله: (وَمَا أَنْتُمْ بِمُعْجِزِينَ فِي الْأَرْضِ وَمَا لَكُمْ مِنْ دُونِ اللَّهِ مِنْ وَلِيٍّ وَلَا نَصِيرٍ (٣١) علم أنه وعيد لهم، وليسوا من القوم الذين يخاطبون بقوله: (ولا في السماء) ومعناه: لا تسلكون مسلكا تلتجئون إليه من عقاب الله تعالى إذا وجب عليكم",
         "source_id": "durra",
         "summary": "إذا صحّ أن الخطاب للمسلمين، فهو وعيدٌ لهم بأنهم لا يجدون ملجأً من العقاب إن وجب عليهم، وهم غير القوم الذين خوطبوا بذكر السماء."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "29:22",
+          "39:51",
+          "42:31"
+        ],
+        "quote": "لأنَّ ما هنا خطابٌ لقومٍ فيهم \" النمرود \" الذي حاول الصعود إلى السماء، فأخبرهم بعجزهم وأنهم لا يفوتون الله، لا في الأرضِ، ولا في السماء، وما في الشورى خطابٌ لمن لم يحاول الصعود إلى السماء، وقيل: خطابٌ للمؤمنين بقرينة قوله \" وما أصابكم من مصيبةٍ فبما كسبتْ أيديكُمْ ويعفو عن كثيرٍ \"، وقد حُذفا معاً للاختصار، في قوله في الزمر \" وما هم بمعجزين \".",
+        "summary": "ذُكرت السماء لمحاولة النمرود الصعود إليها، وخوطب في الشورى من لم يحاول ذلك وقيل المؤمنون، وحذف الموضعان في الزمر اختصاراً."
       },
       {
         "ayahs": [
@@ -1040,5 +1142,64 @@
         "summary": "قُدّم قارون في سياق الاستبصار لأنه أشدهم بصيرة في تعليل المؤلف، وأُخّر في غافر لأن سياقها سياق الرسالة، ويرى المؤلف أن دعوته وعداوته تأخرتا عن فرعون وهلاكه."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 110, النوع الثاني، السفينة; Shamela 935 page 109"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "29:15",
+        "ranges": [
+          [
+            4,
+            5
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "ص 110، تركناها مقابل وجعلناها"
+      },
+      {
+        "ayah": "54:15",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "ص 110، تركناها مقابل وجعلناها"
+      }
+    ],
+    "id": "tawjih-buhairi-33091468a7a2aa61106b9acb87cedb4b"
   }
 ]

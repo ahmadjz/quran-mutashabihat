@@ -196,5 +196,134 @@
         "summary": "والله أعلم، أشار أول التعقيبين في قصة عاد إلى منع المطر وشدة السنين، وأشار الثاني إلى استئصالهم بالريح العقيم."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 543، القمر 4؛ Shamela 9086 page 541"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "54:20",
+        "ranges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن ص 543، ذكّر وصف النخل بمنقعر وأنّثه بخاوية."
+      },
+      {
+        "ayah": "69:7",
+        "ranges": [
+          [
+            12,
+            15
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن ص 543، ذكّر وصف النخل بمنقعر وأنّثه بخاوية."
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "54:20",
+          "69:7"
+        ],
+        "quote": "رعايةً للفواصل فيهما، وجاز فيه الأمر نظراً إلى \" لفظ \" النخل تارةً فيُذكَّر، وإِلى \" معناه \" أخرى فيُؤنَّث.",
+        "summary": "روعيت الفواصل، ويجوز التذكير بالنظر إلى لفظ النخل والتأنيث بالنظر إلى معناه."
+      }
+    ],
+    "id": "fath-al-rahman-4063aacd8c0c225b1fdc65b743bb764a"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 115, النوع العاشر، البطش; Shamela 935 page 114"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "54:36",
+        "ranges": [
+          [
+            3,
+            3
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "ص 115، بطشتنا مقابل بطش ربك"
+      },
+      {
+        "ayah": "85:12",
+        "ranges": [
+          [
+            2,
+            3
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            2,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "ص 115، بطشتنا مقابل بطش ربك"
+      }
+    ],
+    "id": "tawjih-buhairi-241cb0e62742cbbad610595720e4832a"
   }
 ]

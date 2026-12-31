@@ -1,330 +1,5 @@
 [
   {
-    "id": "durra-hajj-escape-distress",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 181, items 321, 322; Shamela 3580 page 119"
-      },
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 921-925; Shamela 1340 page 906-910"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 261–262، مسألة 286؛ Shamela 1403 page 180–181",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 358-359, item 2; Shamela 1419 page 352-353"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "22:22",
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            6,
-            7
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[durra] Vol. 1, p. 921 (Shamela 1340 page 906): the author names the added min gham in the Hajj passage.\n\n[kashf-al-maani] ص 261–262 (Shamela 1403 page 180): نص على زيادة من غم في الحج دون السجدة."
-      },
-      {
-        "ayah": "32:20",
-        "ranges": [
-          [
-            6,
-            12
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ]
-      }
-    ],
-    "note": "زيادة من غم تلائم تفصيل العذاب في الحج.",
-    "explanations": [
-      {
-        "ayahs": [
-          "22:22",
-          "32:20"
-        ],
-        "quote": "القَوْل هَهُنَا مُضْمر وَخص بالإضمار لطول الْكَلَام بِوَصْف الْعَذَاب وخصت السَّجْدَة بالإظهار مُوَافقَة لِلْقَوْلِ قبله فِي مَوَاضِع",
-        "source_id": "burhan",
-        "summary": "أضمر القول في الحج لطول وصف العذاب وأظهره في السجدة لموافقة تكرر القول قبلها."
-      },
-      {
-        "ayahs": [
-          "22:22",
-          "32:20"
-        ],
-        "quote": "لِأَن المُرَاد بالغم الكرب وَالْأَخْذ بِالنَّفسِ حَتَّى لَا يجد صَاحبه متنفسا وَمَا قبله من الْآيَات يَقْتَضِي ذَلِك وَهُوَ {قطعت لَهُم ثِيَاب من نَار} إِلَى قَوْله {من حَدِيد} فَمن كَانَ فِي ثِيَاب من نَار وَفَوق رَأسه حميم يذوب من حره أحشاء بَطْنه حَتَّى يذوب ظَاهر جلده وَعَلِيهِ موكلون يضربونه بمقامع من حَدِيد كَيفَ يجد سُرُورًا أَو يجد متنفسا من تِلْكَ الكرب الَّتِي عَلَيْهِ وَلَيْسَ فِي السَّجْدَة من هَذَا ذكر",
-        "source_id": "burhan",
-        "summary": "ناسب الغم ما سبق في الحج من وصف شدة الكرب وضيق النفس، ولم يتقدم مثله في السجدة."
-      },
-      {
-        "ayahs": [
-          "22:22"
-        ],
-        "quote": "فلما وصفهم بأن العذاب من جميع الجوانب اكتنفهم صاروا بإحاطة ذلك بهم، وبسدّ أنفاسهم عليهم بمنزلة البعير المغموم بالغمامة التي تسدّ متنفّسه فلا يجد فرجة",
-        "source_id": "durra",
-        "summary": "ناسب ذكر الغم في الحج وصف العذاب محيطاً بهم من كل جهة حتى يسدّ عليهم أنفاسهم، كالغمامة التي تسدّ متنفس البعير."
-      },
-      {
-        "ayahs": [
-          "22:22"
-        ],
-        "quote": "وليس الغم هاهنا الحزن، وإن كان أصله من ذلك، لكنه تغطية بالعذاب",
-        "source_id": "durra",
-        "summary": "الغم في آية الحج تغطية بالعذاب، وإن كان الحزن أصل معناه."
-      },
-      {
-        "ayahs": [
-          "22:22",
-          "32:20"
-        ],
-        "quote": "والآية التي في سورة السجدة لم تشتمل من إحاطة العذاب من ذكر الثياب من النار، وصبّ الحميم، وإذابة الشحوم على ما ذكر في هذه الآية، لأنه قال: (وَأَمَّا الَّذِينَ فَسَقُوا فَمَأْوَاهُمُ النَّارُ كُلَّمَا أَرَادُوا أَنْ يَخْرُجُوا مِنْهَا أُعِيدُوا فِيهَا) فلما لم يتقدم ذكر ما يُطيف بهم ويغمهم ويصير كما يسدّ مخارج أنفاسهم لم يذكر أنهم يحاولون الخروج من أجل الغم الذي اقتضت الآية في الحج ذكره، ولم يقع مثله في سورة السجدة من مقتض، فلم يقع المقتضى كذلك",
-        "source_id": "durra",
-        "summary": "تقدّم في الحج وصف الثياب من النار وصبّ الحميم وإذابة الشحوم بما يفيد إحاطة العذاب وسدّ الأنفاس، فاقتضى ذكر الغم، ولم يسبق نظير ذلك في السجدة."
-      },
-      {
-        "ayahs": [
-          "22:22"
-        ],
-        "quote": "لما تقدم تفاصيل أنواع العذاب ناسب قوله: (مِنْ غَمٍّ)",
-        "source_id": "kashf-al-maani",
-        "summary": "ناسب ذكر الغم في الحج تفصيل أنواع العذاب قبل الآية."
-      },
-      {
-        "ayahs": [
-          "32:20"
-        ],
-        "quote": "ولم يذكر في السجدة سوى (مَأْوَاهُمُ النَّارُ) فناسب سقوط (مِنْ غَمٍّ) واقتصر على (منها)",
-        "source_id": "kashf-al-maani",
-        "summary": "اقتصر في السجدة على ذكر النار مأوى لهم فناسب حذف «من غم»."
-      },
-      {
-        "ayahs": [
-          "22:22"
-        ],
-        "quote": "أما آية الحج فتقدم قبل ذكر الإفصاح بكفرهم في قوله: (فَالَّذِينَ كَفَرُوا)",
-        "source_id": "milak",
-        "summary": "أغنى التصريح بالكفر في الحج عن بيان التكذيب."
-      },
-      {
-        "ayahs": [
-          "22:22"
-        ],
-        "quote": "أن زيادة قوله: (من غم) في الآية الأولى مناسب لما ورد قبله وبعده من تفصيل الجزاء في الطرفين بعد ذكر الحالين من نعيم أو عذاب",
-        "source_id": "milak",
-        "summary": "ناسبت زيادة «من غم» تفصيل النعيم والعذاب في الحج."
-      },
-      {
-        "ayahs": [
-          "22:22",
-          "32:20"
-        ],
-        "quote": "وللإطناب في التفصيل زيد في آية الحج ما حذف للإيجاز في آية السجدة",
-        "source_id": "milak",
-        "summary": "ناسب تفصيل الجزاء في الحج الزيادة وإيجازه في السجدة الحذف."
-      },
-      {
-        "ayahs": [
-          "32:20"
-        ],
-        "quote": "أن آية السجدة لما قيل فيها: (وَأَمَّا الَّذِينَ فَسَقُوا)، والفسق الخروج، وقد يكون إلى معصية دون الكفر، ويكون إلى الكفر حين كذبوا بالوعد والوعيد الاخراوي، فقيل لهم: (ذُوقُوا عَذَابَ النَّارِ الَّذِي كُنْتُمْ بِهِ تُكَذِّبُونَ)",
-        "source_id": "milak",
-        "summary": "لما احتمل الفسق ما دون الكفر بُيّن في السجدة أنهم كذبوا بالجزاء."
-      }
-    ]
-  },
-  {
-    "id": "durra-hajj-towns-destroyed-respite",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 182, item 326; Shamela 3580 page 120"
-      },
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 1, pp. 926-927; Shamela 1340 page 911-912"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 263–264، مسألة 289؛ Shamela 1403 page 182–183",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 359-360, item 3; Shamela 1419 page 353-354"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "22:45",
-        "ranges": [
-          [
-            1,
-            6
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ],
-          [
-            4,
-            4
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[durra] Vol. 1, p. 926 (Shamela 1340 page 911): the author explicitly contrasts ahlaknaha with amlaytu laha.\n\n[kashf-al-maani] ص 263–264 (Shamela 1403 page 182): قابل فكأين بوكأين وأهلكناها بأمليت لها."
-      },
-      {
-        "ayah": "22:48",
-        "ranges": [
-          [
-            1,
-            7
-          ]
-        ],
-        "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
-        ],
-        "diff": [
-          [
-            1,
-            1
-          ],
-          [
-            4,
-            5
-          ]
-        ],
-        "diff_source_ids": [
-          "durra",
-          "kashf-al-maani"
-        ],
-        "diff_evidence": "[durra] Vol. 1, p. 926 (Shamela 1340 page 911): the author explicitly contrasts ahlaknaha with amlaytu laha.\n\n[kashf-al-maani] ص 263–264 (Shamela 1403 page 182): قابل فكأين بوكأين وأهلكناها بأمليت لها."
-      }
-    ],
-    "note": "علل الفاء بتفسير النكير والواو بالعطف، والإهلاك والإملاء بحسب السابق.",
-    "explanations": [
-      {
-        "ayahs": [
-          "22:45",
-          "22:48"
-        ],
-        "quote": "خص الأول بِذكر الإهلاك لاتصاله بقوله {فأمليت للَّذين كفرُوا ثمَّ أخذتهم} أَي أهلكتهم وَالثَّانِي بالإملاء لِأَن قبله {ويستعجلونك بِالْعَذَابِ} فَحسن ذكر الْإِمْلَاء",
-        "source_id": "burhan",
-        "summary": "ناسب الإهلاك ما تقدم من الأخذ، وناسب الإملاء استعجالهم العذاب."
-      },
-      {
-        "ayahs": [
-          "22:45",
-          "22:48"
-        ],
-        "quote": "فلما جاء عقيب ما وصف من إهلاكهم وصفهم بذلك. والثانية بعد قوله: (ويستعجلونك بالعذاب ولن يخلف الله وعده وإنّ يوماً عند ربك كألفِ سنةٍ مما تعدّون) ، فذكر عقيب استعجالهم العذاب: والله يريد غيره من الإملاء لهم، وتأكيد الحجة عليهم",
-        "source_id": "durra",
-        "summary": "جاءت «أهلكناها» بعد وصف إهلاك المكذّبين، وجاءت «أمليت لها» عقب استعجال العذاب، والله يريد إمهالهم وتأكيد الحجّة عليهم."
-      },
-      {
-        "ayahs": [
-          "22:45",
-          "22:48"
-        ],
-        "quote": "أن \"الفاء\" في الأولى: بدل من قوله تعالى: (فَكَيْفَ كَانَ نَكِيرِ (٤٤) فهو كالتفسير للنكرة. و\"الواو\" في الثانية: عطف على الجمل قبلها.",
-        "source_id": "kashf-al-maani",
-        "summary": "جاءت الفاء في الأولى على البدل مما قبلها كالتفسير للنكير، وجاءت الواو في الثانية للعطف على الجمل السابقة."
-      },
-      {
-        "ayahs": [
-          "22:45",
-          "22:48"
-        ],
-        "quote": "ولما قال قبل الأولى: فأمليت للكافرين، ثم أغنى ذكر الإملاء فيما بعد، ولأن الإهلاك إنما هو كان بعد الإملاء المذكور. ولما تقدم في الثانية: (ويستعجلونك) ناسب (أَمْلَيْتُ لَهَا) أي لم أعجل عليهم عند استعجالهم العذاب.",
-        "source_id": "kashf-al-maani",
-        "summary": "سبق ذكر الإملاء قبل الإهلاك في الأولى، وناسب الإملاء في الثانية استعجالهم العذاب."
-      },
-      {
-        "ayahs": [
-          "22:45"
-        ],
-        "quote": "أن الآية الأولى تنزلت على ما ذكر قبلها ممن أهلك من القرون والأمم السالفة بتكذيبهم للرسل",
-        "source_id": "milak",
-        "summary": "ناسب ذكر الإهلاك ما تقدم من هلاك الأمم المكذبة."
-      },
-      {
-        "ayahs": [
-          "22:48"
-        ],
-        "quote": "فاستعجالهم العذاب أوجب تعريفهم بحال غيرهم ممن ناسب حالهم لعلهم يتذكرون",
-        "source_id": "milak",
-        "summary": "استعجالهم العذاب اقتضى تذكيرهم بمن أُمهل ثم أُخذ."
-      },
-      {
-        "ayahs": [
-          "22:48"
-        ],
-        "quote": "فعرفوا بأن تأخيره عنهم إملاء للمكذبين به",
-        "source_id": "milak",
-        "summary": "جاء ذكر الإملاء جوابًا لمن استعجلوا العذاب، فعرفوا أن تأخيره عنهم إمهال للمكذبين."
-      }
-    ]
-  },
-  {
     "id": "durra-hajj-believers-reward",
     "kind": "pair",
     "status": "verified",
@@ -456,6 +131,12 @@
         "locator": "vol. 1, pp. 1060-1064; Shamela 1340 page 1045-1049"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 451–452، المسألة 1، Shamela 9086 page 449-450"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1 (وفق بيانات الجزء الواحد)، ط 1، ص 363، مسألة 446؛ Shamela 1403 page 282؛ بيان الإحالة: ص 297–298 (Shamela 1403 page 216–217)، مسألة 345",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -511,6 +192,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "kashf-al-maani-e7596c954f1f",
           "milak"
@@ -537,6 +219,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "kashf-al-maani-e7596c954f1f",
           "milak"
@@ -550,10 +233,11 @@
         "diff_source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "kashf-al-maani-e7596c954f1f"
         ],
-        "diff_evidence": "[burhan] P. 204-205 (Shamela 3580 page 142-143), item 396: The author distinguishes one thousand years from fifty thousand years; only the additional khamsina cell differs.\n\n[durra] Vol. 1, p. 1060 (Shamela 1340 page 1045): The author explicitly compares a thousand years with fifty thousand years, also naming the thousand-year measure in Hajj.\n\n[kashf-al-maani-e7596c954f1f] يقابل مقدار ألف سنة بخمسين ألف سنة؛ خمسين هي الزيادة العددية، وألف وسنة مشتركتان. الكلام عن سياق الحج يفسر المقدار ولا يعالج الكاف بوصفها فرقا لفظيا. (ص 297–298، Shamela 1403 page 216–217).\n\n[kashf-al-maani] ص 363 (Shamela 1403 page 282). خمسين هي الزيادة في مقدار اليوم على ألف سنة المعروضة في سؤال الإحالة، ص 297–298 (Shamela 1403 page 216–217)."
+        "diff_evidence": "[burhan] P. 204-205 (Shamela 3580 page 142-143), item 396: The author distinguishes one thousand years from fifty thousand years; only the additional khamsina cell differs.\n\n[durra] Vol. 1, p. 1060 (Shamela 1340 page 1045): The author explicitly compares a thousand years with fifty thousand years, also naming the thousand-year measure in Hajj.\n\n[fath-al-rahman] فتح الرحمن ص 451–452، زاد في المعارج خمسين قبل ألف سنة.\n\n[kashf-al-maani-e7596c954f1f] يقابل مقدار ألف سنة بخمسين ألف سنة؛ خمسين هي الزيادة العددية، وألف وسنة مشتركتان. الكلام عن سياق الحج يفسر المقدار ولا يعالج الكاف بوصفها فرقا لفظيا. (ص 297–298، Shamela 1403 page 216–217).\n\n[kashf-al-maani] ص 363 (Shamela 1403 page 282). خمسين هي الزيادة في مقدار اليوم على ألف سنة المعروضة في سؤال الإحالة، ص 297–298 (Shamela 1403 page 216–217)."
       }
     ],
     "note": "يحيل إلى مسألة السجدة 345 التي تقارن السجدة والحج والمعارج، وتفرق بين عروج الملك ومقدار العذاب ويوم القيامة.\n\nيفرق بين يوم عروج الأمر واليوم في سياق العذاب ويوم القيامة، ويسوق وجها آخر مع التحفظ عليه.",
@@ -640,6 +324,15 @@
         "quote": "وإن ذلك في يوم هو يوم القيامة، ويفعل الله تعالى فيه من محاسبة عباده، وتبليغ كل منهم حقّه ما لا يكون مثله في الدنيا إلا في خمسين ألف سنة",
         "source_id": "durra",
         "summary": "في الوجه الأول يقع يوم القيامة من الحساب وإيصال الحقوق ما يستغرق مثله في الدنيا خمسين ألف سنة."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "32:5",
+          "70:4"
+        ],
+        "quote": "قلتُ: المرادُ باليوم هنا، مدَّةُ عروج الله تعالى - أي عروج تدبيره وأمره - من الأرض إلى السماء الدنيا، وبه تَمَّ عروجُ الملائكةِ من الأرض إلى العرش. أو المرادُ به في الموضعين: \" يومُ القيامةِ \" ومقدارُه ألف سنةٍ من حساب أهل الدنيا، إذا تولَّى الحسابَ فيه الله تعالى، وخمسينَ أَلف سنةٍ لو تولَّى فيه الحسابَ غيرُ الله تعالى. أو المرادُ: أنه كألفِ سنةٍ في حقِّ خواصِّ المؤمنين، وخمسين ألفَ سنة في حق عوامِّهم. أو المرادُ: أنه كألفِ سنةٍ في حقِّ المؤمنِ، وخمسين ألف سنةٍ. في حقِّ الكافر.",
+        "summary": "ذكر عروج التدبير إلى السماء الدنيا وعروج الملائكة إلى العرش، أو يوم القيامة بألف سنة إذا تولى الله الحساب وخمسين ألفًا لو تولاه غيره، أو كألف للخواص وخمسين ألفًا للعوام من المؤمنين، أو كألف للمؤمن وخمسين ألفًا للكافر."
       },
       {
         "ayahs": [
@@ -772,6 +465,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 181, item 323; Shamela 3580 page 119"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 382، سورة الحج، المسألة 4 (Shamela 9086 page 380)"
       }
     ],
     "members": [
@@ -784,7 +483,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -796,7 +496,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       }
     ],
@@ -809,56 +510,15 @@
         "quote": "وَمُوجب هَذَا التّكْرَار قَوْله {هَذَانِ خصمان} لِأَنَّهُ لما ذكر أحد الْخَصْمَيْنِ وَهُوَ {فَالَّذِينَ كفرُوا قطعت لَهُم ثِيَاب من نَار} لم يكن بُد من ذكر الْخصم الآخر فَقَالَ {إِن الله يدْخل الَّذين آمنُوا وَعمِلُوا الصَّالِحَات} الْآيَة",
         "source_id": "burhan",
         "summary": "أعيد ذكر جزاء المؤمنين بعد عقاب الكافرين استيفاءً لذكر الخصمين."
-      }
-    ]
-  },
-  {
-    "id": "burhan-hajj-eat-and-feed",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 182, item 325; Shamela 3580 page 120"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "22:28",
-        "ranges": [
-          [
-            16,
-            20
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
       },
       {
-        "ayah": "22:36",
-        "ranges": [
-          [
-            18,
-            22
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      }
-    ],
-    "explanations": [
-      {
+        "source_id": "fath-al-rahman",
         "ayahs": [
-          "22:28",
-          "22:36"
+          "22:14",
+          "22:23"
         ],
-        "quote": "كرر لِأَن الأول مُتَّصِل بِكَلَام إِبْرَاهِيم وَهُوَ اعْتِرَاض ثمَّ أَعَادَهُ مَعَ قَوْله {وَالْبدن جعلناها لكم}",
-        "source_id": "burhan",
-        "summary": "جاء الأمر بالأكل والإطعام أولا اعتراضًا متصلًا بكلام إبراهيم، ثم أعيد في سياق ذكر البدن."
+        "quote": "كرره لأنه لما ذكَرَ حكم أحدَ الخصمين، وهو \" فالذِينَ كَفَرُوا قُطِّعَتْ لهمْ ثيابٌ من نَارٍ \" لم يكن بُدٌّ من ذكر حكم الخصم الآخر، لمقارنته له، وإن تقدَّم ذكره.",
+        "summary": "أعيد حكم المؤمنين لمقابلته بحكم الخصم الآخر بعد ذكر الكافرين."
       }
     ]
   },
@@ -867,6 +527,18 @@
     "kind": "family",
     "status": "verified",
     "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 76-77, القسم الثالث (22:62), Shamela 10901 page 67-68"
+      },
+      {
+        "id": "ayat-abbad-26177251d8eb",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 77, القسم الثالث (22:64), Shamela 10901 page 68"
+      },
       {
         "id": "burhan",
         "type": "book",
@@ -884,6 +556,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 932-933; Shamela 1340 page 917-918"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 386–387، سورة الحج، المسألة 13 (Shamela 9086 page 384-385)"
       },
       {
         "id": "kashf-al-maani",
@@ -920,8 +598,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "kashf-al-maani-8fc044cd74fc",
           "milak"
@@ -933,12 +613,14 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "kashf-al-maani-8fc044cd74fc"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, pp. 182-183, item 327: The author names the extra pronoun in the falsehood clause and the emphatic lam in the rich and praiseworthy clause.\n\n[durra] Vol. 1, pp. 930-931 (Shamela 1340 pages 915-916): the author names the added emphatic huwa before al-batil in Hajj.\n\n[kashf-al-maani-8fc044cd74fc] الإحالة إلى مسألة 291 في ص 264–265، Shamela 1403 page 183–184، تعيّن هو الزائدة قبل الباطل في الحج. (ص 296، Shamela 1403 page 215).\n\n[kashf-al-maani] ص 264–265 (Shamela 1403 page 183): نص على زيادة هو قبل الباطل في الحج."
+        "diff_evidence": "[ayat-abbad] ص 76-77، الضمير قبل الباطل.\n\n[burhan] Al-Karmani, pp. 182-183, item 327: The author names the extra pronoun in the falsehood clause and the emphatic lam in the rich and praiseworthy clause.\n\n[durra] Vol. 1, pp. 930-931 (Shamela 1340 pages 915-916): the author names the added emphatic huwa before al-batil in Hajj.\n\n[fath-al-rahman] ص 386–387، زيد هو قبل الباطل في الحج.\n\n[kashf-al-maani-8fc044cd74fc] الإحالة إلى مسألة 291 في ص 264–265، Shamela 1403 page 183–184، تعيّن هو الزائدة قبل الباطل في الحج. (ص 296، Shamela 1403 page 215).\n\n[kashf-al-maani] ص 264–265 (Shamela 1403 page 183): نص على زيادة هو قبل الباطل في الحج."
       },
       {
         "ayah": "22:64",
@@ -949,15 +631,17 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad-26177251d8eb",
           "burhan",
           "durra-9edaf65fa437",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak-4b54bc6b26a5"
         ],
         "diff": [
           [
             5,
-            5
+            6
           ],
           [
             10,
@@ -965,10 +649,12 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad-26177251d8eb",
           "burhan",
-          "durra-9edaf65fa437"
+          "durra-9edaf65fa437",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "[burhan] Al-Karmani, pp. 182-183, item 327: The author names the extra pronoun in the falsehood clause and the emphatic lam in the rich and praiseworthy clause.\n\n[durra-9edaf65fa437] Vol. 1, p. 932 (Shamela 1340 page 917): the author names the repeated ma before the earth and contrasts la-huwa with huwa in the concluding description."
+        "diff_evidence": "[ayat-abbad-26177251d8eb] ص 77، تكرار ما في واللام في لهو.\n\n[burhan] Al-Karmani, pp. 182-183, item 327: The author names the extra pronoun in the falsehood clause and the emphatic lam in the rich and praiseworthy clause.\n\n[durra-9edaf65fa437] Vol. 1, p. 932 (Shamela 1340 page 917): the author names the repeated ma before the earth and contrasts la-huwa with huwa in the concluding description.\n\n[fath-al-rahman] ص 386–387، قابل لهو في الحج بهو في لقمان تبعا للسياق المؤكد."
       },
       {
         "ayah": "31:26",
@@ -979,8 +665,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad-26177251d8eb",
           "burhan",
           "durra-9edaf65fa437",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak-4b54bc6b26a5"
         ],
@@ -1005,8 +693,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "kashf-al-maani-8fc044cd74fc",
           "milak"
@@ -1054,6 +744,24 @@
         "summary": "حُملت آية الحج في التوكيد على نظائرها المتقدمة، فناسبها تكرير «ما» وإدخال اللام على «هو»، واختلف موقع آية لقمان فلم تؤكّد مثْلها."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "22:62",
+          "31:30"
+        ],
+        "quote": "لموافقةِ كلٍّ منهما ما قبله وما بعده، لأن ما هنا تقدَّمه تأكيداتٌ، بعضها ب \" أَنَّ \" وبعضها باللّاَم، وبعضُها بهما، بخلافه ثَمَّ،",
+        "summary": "وافق كل موضع ما قبله وما بعده، وسبق «هو» في الحج توكيد بأن أو باللام أو بهما، بخلاف لقمان."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "22:64",
+          "31:26"
+        ],
+        "quote": "لأن ما هنا تقدَّمه تأكيداتٌ، بعضها ب \" أَنَّ \" وبعضها باللّاَم، وبعضُها بهما، بخلافه ثَمَّ، ولهذا قال هنا: \" وَإنَّ اللَّهَ لَهُوَ الغَنِيُّ الحميدُ \" وقال ثَمَّ: \" إِنَّ اللَّهَ هو الغنيُّ الحميد \".",
+        "summary": "جاءت اللام في لهو بالحج تبعا للتوكيدات السابقة، بخلاف لقمان."
+      },
+      {
         "ayahs": [
           "22:62",
           "31:30"
@@ -1091,73 +799,6 @@
     ]
   },
   {
-    "id": "milak-hajj-creation-stages",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 2, pp. 357-358, item 1; Shamela 1419 page 351-352"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "22:5",
-        "ranges": [
-          [
-            9,
-            49
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ],
-        "diff": [
-          [
-            19,
-            34
-          ]
-        ],
-        "diff_source_ids": [
-          "milak"
-        ],
-        "diff_evidence": "Vol. 2, p. 357 (Shamela 1419 page 351): the author names the added stages from the lump of flesh through remaining in the womb until an appointed term in Hajj."
-      },
-      {
-        "ayah": "40:67",
-        "ranges": [
-          [
-            1,
-            30
-          ]
-        ],
-        "source_ids": [
-          "milak"
-        ]
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "22:5"
-        ],
-        "quote": "والجواب، والله أعلم: أن آية سورة الحج مقصود فيها إقامة البرهان على البعث الأخراوي وبسط الدلالات على كيفية وإرغام منكرية، ألا ترى أن هذه الأحوال والانتقالات على ما وضح من التدريج لا تكون إلا من فاعل قادر مختار عليم حكيم",
-        "source_id": "milak",
-        "summary": "بُسطت أطوار الخلق في الحج للاستدلال بتدرجها على القدرة على البعث، والله أعلم."
-      },
-      {
-        "ayahs": [
-          "40:67"
-        ],
-        "quote": "أما آية سورة المؤمن فلم تتجرد لهذا الغرض وإن تضمنت ذلك بالإيجاز، وإنما بناؤها على تذكير الخلق وتنبيههم على وحدانيته سبحانه وانفراده بالخلق والأمر وتنزيهه عن الشركاء والأنداد ونفي ما عبد من دونه تعالى",
-        "source_id": "milak",
-        "summary": "أُوجز في غافر لأن المقصود التذكير بالوحدانية والانفراد بالخلق والأمر."
-      }
-    ]
-  },
-  {
     "id": "milak-sad-denying-nations-order",
     "kind": "family",
     "status": "verified",
@@ -1173,6 +814,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1102-1104; Shamela 1340 page 1087-1089"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 487، المسألة 4، Shamela 9086 page 485"
       },
       {
         "id": "milak",
@@ -1259,6 +906,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -1269,9 +917,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid.\n\n[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+        "diff_evidence": "[durra] Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid.\n\n[fath-al-rahman] فتح الرحمن، ص 487، المسألة 4، قابل فواصل المقطع في ص بألف قبل الآخر بفواصل ق ذات الياء أو الواو.\n\n[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
       },
       {
         "ayah": "38:13",
@@ -1284,18 +933,24 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
           [
             1,
             5
+          ],
+          [
+            7,
+            7
           ]
         ],
         "diff_source_ids": [
+          "fath-al-rahman",
           "milak"
         ],
-        "diff_evidence": "[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن، ص 487، المسألة 4، قابل فواصل المقطع في ص بألف قبل الآخر بفواصل ق ذات الياء أو الواو.\n\n[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
       },
       {
         "ayah": "38:14",
@@ -1308,6 +963,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -1318,9 +974,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid.\n\n[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+        "diff_evidence": "[durra] Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid.\n\n[fath-al-rahman] فتح الرحمن، ص 487، المسألة 4، قابل فواصل المقطع في ص بألف قبل الآخر بفواصل ق ذات الياء أو الواو.\n\n[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
       },
       {
         "ayah": "50:12",
@@ -1333,6 +990,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -1343,9 +1001,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid.\n\n[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+        "diff_evidence": "[durra] Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid.\n\n[fath-al-rahman] فتح الرحمن، ص 487، المسألة 4، قابل فواصل المقطع في ص بألف قبل الآخر بفواصل ق ذات الياء أو الواو.\n\n[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
       },
       {
         "ayah": "50:13",
@@ -1358,6 +1017,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -1367,9 +1027,10 @@
           ]
         ],
         "diff_source_ids": [
+          "fath-al-rahman",
           "milak"
         ],
-        "diff_evidence": "[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+        "diff_evidence": "[fath-al-rahman] فتح الرحمن، ص 487، المسألة 4، قابل فواصل المقطع في ص بألف قبل الآخر بفواصل ق ذات الياء أو الواو.\n\n[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
       },
       {
         "ayah": "50:14",
@@ -1382,6 +1043,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -1396,9 +1058,10 @@
         ],
         "diff_source_ids": [
           "durra",
+          "fath-al-rahman",
           "milak"
         ],
-        "diff_evidence": "[durra] Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid.\n\n[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
+        "diff_evidence": "[durra] Vol. 1, pp. 1102-1103 (Shamela 1340 pages 1087-1088): The author explicitly contrasts the line endings dhu al-awtad and ashab al-rass wa-Thamud, and iqab versus waid.\n\n[fath-al-rahman] فتح الرحمن، ص 487، المسألة 4، قابل فواصل المقطع في ص بألف قبل الآخر بفواصل ق ذات الياء أو الواو.\n\n[milak] Vol. 2, pp. 415-418 (Shamela 1419 pages 409-412): the author contrasts the ordering and named nations in Sad and Qaf with the chronological list in Hajj. Pages 418-419 (Shamela 412-413) explicitly contrast iqab and waid."
       }
     ],
     "note": "Hajj 22:42-44 is an explicit additional comparison in the objection and answer. General references to the long prophet narratives in Araf, Hud and Shuara do not define additional phrase members.",
@@ -1427,6 +1090,19 @@
         "quote": "إن سورة \"ص\" مبنيّة فواصلها على أن تُرْدَف أواخرها بالألف، فكانت الآية التي من هذه العشر مختومةَ الفاصلة بوصف فرعون بِذى الأوتاد وبعدها: (أولئك الأحزاب) وبعدها: (فحقّ عقاب) وجاء بإزاء ذلك فى سورة \"ق\": (وأصحاب الرّسّ وثم ود، ومكان: (فحقّ عقاب) قوله تعالى، (فحقّ وعيد) .",
         "source_id": "durra",
         "summary": "راعى اختلاف ترتيب ذكر المكذّبين واختيار الخواتيم فواصل السورتين. فناسب فواصلَ ص ختم الآيات بالأوتاد والأحزاب وعقاب، وذكر المؤلف في مقابلها من ق أصحاب الرس وثمود وخاتمة «فحقّ وعيد»."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "38:12",
+          "38:13",
+          "38:14",
+          "50:12",
+          "50:13",
+          "50:14"
+        ],
+        "quote": "ختم أواخر آياته هنا بما قبل آخره ألفٌ، وآيات قوله في (ق) \" كذَّبتْ قَبْلَهُمْ قَوْمُ نُوحٍ. . إلى قوله: فَحَقَّ وَعِيدِ \" بما قبل آخره ياءٌ أو واوٌ، موافقة لبقية فواصل السورتين،",
+        "summary": "جاء قبل الحرف الأخير ألف في ص وياء أو واو في ق لموافقة سائر فواصل كل سورة."
       },
       {
         "ayahs": [
@@ -1507,67 +1183,6 @@
         "quote": "وورد أيضاً في الفواصل بعدها: (أَفَعَيِينَا بِالْخَلْقِ الْأَوَّلِ بَلْ هُمْ فِي لَبْسٍ مِنْ خَلْقٍ جَدِيدٍ) (ق: ١٥)، إلى بضع عشرة آية جارية في مقاطعها على ما ذكر، فناسب ذلك قوله: (كُلٌّ كَذَّبَ الرُّسُلَ فَحَقَّ وَعِيدِ) (ق: ١٤)",
         "source_id": "milak",
         "summary": "ناسب «فحق وعيد» مقاطع آيات ق، ومنها «جديد» بعد الآية."
-      }
-    ]
-  },
-  {
-    "kind": "pair",
-    "members": [
-      {
-        "ayah": "22:34",
-        "diff": [
-          [
-            1,
-            1
-          ]
-        ],
-        "diff_evidence": "ص 262 (Shamela 1403 page 181): نص على الواو في ولكل دون لكل.",
-        "diff_source_ids": [
-          "kashf-al-maani"
-        ],
-        "ranges": [
-          [
-            1,
-            8
-          ]
-        ],
-        "source_ids": [
-          "kashf-al-maani"
-        ]
-      },
-      {
-        "ayah": "22:67",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "kashf-al-maani"
-        ]
-      }
-    ],
-    "note": "الأولى معطوفة على ذكر الحج والمناسك والثانية ابتدائية.",
-    "sources": [
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 262، مسألة 287؛ Shamela 1403 page 181",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      }
-    ],
-    "status": "verified",
-    "id": "kashf-al-maani-815d53dc34c30a44f475a0956a37a4fe",
-    "explanations": [
-      {
-        "ayahs": [
-          "22:34",
-          "22:67"
-        ],
-        "quote": "أن الأولى: تقدمها ما هو من جنسها وهو ذكر الحج والمناسك فحسن فيه العطف عليه، بخلاف الثانية: فإنه لم يتقدمها ما يناسبها فجاءت ابتدائية",
-        "source_id": "kashf-al-maani",
-        "summary": "عُطفت الأولى على ما سبق من ذكر الحج والمناسك، واستؤنفت الثانية إذ لم يسبقها ما يناسبها."
       }
     ]
   },
@@ -1668,5 +1283,1077 @@
         "summary": "التراب والطين والصلصال مراحل خلق آدم، والنطفة مبدأ خلق ذريته."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 122, 22:34, 22:67; Shamela 10901 page 108"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 262، مسألة 287؛ Shamela 1403 page 181",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:34",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "kashf-al-maani"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 122، انفراد الموضع الأول بالواو.\n\n[kashf-al-maani] ص 262 (Shamela 1403 page 181): نص على الواو في ولكل دون لكل."
+      },
+      {
+        "ayah": "22:67",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "kashf-al-maani"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-3cd5f784149aa767820116fba1072a80",
+    "explanations": [
+      {
+        "ayahs": [
+          "22:34",
+          "22:67"
+        ],
+        "quote": "أن الأولى: تقدمها ما هو من جنسها وهو ذكر الحج والمناسك فحسن فيه العطف عليه، بخلاف الثانية: فإنه لم يتقدمها ما يناسبها فجاءت ابتدائية",
+        "source_id": "kashf-al-maani",
+        "summary": "عُطفت الأولى على ما سبق من ذكر الحج والمناسك، واستؤنفت الثانية إذ لم يسبقها ما يناسبها."
+      }
+    ],
+    "note": "الأولى معطوفة على ذكر الحج والمناسك والثانية ابتدائية."
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 76, القسم الثالث (22:5), Shamela 10901 page 67"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 357-358, item 1; Shamela 1419 page 351-352"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:5",
+        "ranges": [
+          [
+            1,
+            55
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "milak"
+        ],
+        "diff": [
+          [
+            19,
+            34
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "milak"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 76، تفصيل المضغة والإقرار في الأرحام.\n\n[milak] Vol. 2, p. 357 (Shamela 1419 page 351): the author names the added stages from the lump of flesh through remaining in the womb until an appointed term in Hajj."
+      },
+      {
+        "ayah": "40:67",
+        "ranges": [
+          [
+            1,
+            30
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "milak"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-46f7daa4ec02ebb4ff2d1c9b05862cdd",
+    "explanations": [
+      {
+        "ayahs": [
+          "22:5"
+        ],
+        "quote": "والجواب، والله أعلم: أن آية سورة الحج مقصود فيها إقامة البرهان على البعث الأخراوي وبسط الدلالات على كيفية وإرغام منكرية، ألا ترى أن هذه الأحوال والانتقالات على ما وضح من التدريج لا تكون إلا من فاعل قادر مختار عليم حكيم",
+        "source_id": "milak",
+        "summary": "بُسطت أطوار الخلق في الحج للاستدلال بتدرجها على القدرة على البعث، والله أعلم."
+      },
+      {
+        "ayahs": [
+          "40:67"
+        ],
+        "quote": "أما آية سورة المؤمن فلم تتجرد لهذا الغرض وإن تضمنت ذلك بالإيجاز، وإنما بناؤها على تذكير الخلق وتنبيههم على وحدانيته سبحانه وانفراده بالخلق والأمر وتنزيهه عن الشركاء والأنداد ونفي ما عبد من دونه تعالى",
+        "source_id": "milak",
+        "summary": "أُوجز في غافر لأن المقصود التذكير بالوحدانية والانفراد بالخلق والأمر."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 4, p. 103, 22:44, 35:26; Shamela 10901 page 92"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:44",
+        "ranges": [
+          [
+            7,
+            11
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "35:26",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-636a45119fed24f9224408281ea8dd9e"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 123, 22:51, 34:5, 34:38; Shamela 10901 page 109"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:51",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "34:5",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "34:38",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            2,
+            2
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 123، اختصاص الموضع الأخير بصيغة المضارع."
+      }
+    ],
+    "id": "ayat-abbad-6d6b7235bdcfc4e8c62ebc00885ab3d7"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 55, القسم الثاني (22:5), Shamela 10901 page 48"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:5",
+        "ranges": [
+          [
+            56,
+            69
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            58,
+            58
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 55، وصف الأرض."
+      },
+      {
+        "ayah": "41:39",
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 55، وصف الأرض."
+      }
+    ],
+    "id": "ayat-abbad-6da2ae3589a8c578c2f2958140939a8e"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 29, القسم الأول، 22:28، 22:36 (Shamela 10901 page 25)"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 182, item 325; Shamela 3580 page 120"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 382–383، سورة الحج، المسألة 5 (Shamela 9086 page 380-381)"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:28",
+        "ranges": [
+          [
+            16,
+            20
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            19,
+            20
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 29، موضع الاختلاف في المقارنة في 22:28 هو البائس الفقير."
+      },
+      {
+        "ayah": "22:36",
+        "ranges": [
+          [
+            18,
+            22
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            21,
+            22
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 29، موضع الاختلاف في المقارنة في 22:36 هو القانع والمعتر."
+      }
+    ],
+    "id": "ayat-abbad-7ea7a8bf2ae26c2591c1bdfa96230153",
+    "explanations": [
+      {
+        "ayahs": [
+          "22:28",
+          "22:36"
+        ],
+        "quote": "كرر لِأَن الأول مُتَّصِل بِكَلَام إِبْرَاهِيم وَهُوَ اعْتِرَاض ثمَّ أَعَادَهُ مَعَ قَوْله {وَالْبدن جعلناها لكم}",
+        "source_id": "burhan",
+        "summary": "جاء الأمر بالأكل والإطعام أولا اعتراضًا متصلًا بكلام إبراهيم، ثم أعيد في سياق ذكر البدن."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "22:28",
+          "22:36"
+        ],
+        "quote": "كرَّره لأن الأول مرتَّب على ذبح بهيمة الأنعام، الشاملة للبُدْنِ، والبقر، والغنم، والثاني مرتَّبٌ على ذبح البُدْنِ خاصَّة، وإن وافقه في حكم ذبح الآخرين.",
+        "summary": "تعلق الأمر الأول بذبح بهيمة الأنعام عامة والثاني بذبح البدن خاصة مع اتفاق الحكم."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 122, 22:3, 22:8; Shamela 10901 page 108"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:3",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "22:8",
+        "ranges": [
+          [
+            1,
+            13
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-96da3075b29d104ea7005f5ae100552b"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 55, القسم الثاني (22:45), Shamela 10901 page 48"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 182, item 326; Shamela 3580 page 120"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 926-927; Shamela 1340 page 911-912"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 384–385، سورة الحج، المسألة 15 (Shamela 9086 page 382-383)"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 263–264، مسألة 289؛ Shamela 1403 page 182–183",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 359-360, item 3; Shamela 1419 page 353-354"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:45",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 55، الفاء والواو والإهلاك والإملاء.\n\n[durra] Vol. 1, p. 926 (Shamela 1340 page 911): the author explicitly contrasts ahlaknaha with amlaytu laha.\n\n[fath-al-rahman] ص 384–385، قابل الإهلاك بالإملاء.\n\n[kashf-al-maani] ص 263–264 (Shamela 1403 page 182): قابل فكأين بوكأين وأهلكناها بأمليت لها."
+      },
+      {
+        "ayah": "22:48",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "durra",
+          "fath-al-rahman",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 55، الفاء والواو والإهلاك والإملاء.\n\n[durra] Vol. 1, p. 926 (Shamela 1340 page 911): the author explicitly contrasts ahlaknaha with amlaytu laha.\n\n[fath-al-rahman] ص 384–385، قابل الإهلاك بالإملاء.\n\n[kashf-al-maani] ص 263–264 (Shamela 1403 page 182): قابل فكأين بوكأين وأهلكناها بأمليت لها."
+      }
+    ],
+    "id": "ayat-abbad-a641f6833050927c33e5f52a43eb458b",
+    "explanations": [
+      {
+        "ayahs": [
+          "22:45",
+          "22:48"
+        ],
+        "quote": "خص الأول بِذكر الإهلاك لاتصاله بقوله {فأمليت للَّذين كفرُوا ثمَّ أخذتهم} أَي أهلكتهم وَالثَّانِي بالإملاء لِأَن قبله {ويستعجلونك بِالْعَذَابِ} فَحسن ذكر الْإِمْلَاء",
+        "source_id": "burhan",
+        "summary": "ناسب الإهلاك ما تقدم من الأخذ، وناسب الإملاء استعجالهم العذاب."
+      },
+      {
+        "ayahs": [
+          "22:45",
+          "22:48"
+        ],
+        "quote": "فلما جاء عقيب ما وصف من إهلاكهم وصفهم بذلك. والثانية بعد قوله: (ويستعجلونك بالعذاب ولن يخلف الله وعده وإنّ يوماً عند ربك كألفِ سنةٍ مما تعدّون) ، فذكر عقيب استعجالهم العذاب: والله يريد غيره من الإملاء لهم، وتأكيد الحجة عليهم",
+        "source_id": "durra",
+        "summary": "جاءت «أهلكناها» بعد وصف إهلاك المكذّبين، وجاءت «أمليت لها» عقب استعجال العذاب، والله يريد إمهالهم وتأكيد الحجّة عليهم."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "22:45",
+          "22:48"
+        ],
+        "quote": "وما بعدُ تقدَّمه \" ويَسْتَعْجِلُونَكَ بالعذابِ \" وهو يدلُّ على أن العذاب لم يأتهم في الوقت، فحسُن ذكر الإهلاك في الأول، والِإملاء - أي التأخير - في الثاني.",
+        "summary": "دل استعجال العذاب على أنه لم يأتهم في الوقت، فناسب الإملاء بمعنى التأخير في الموضع الثاني مقابل الإهلاك في الأول."
+      },
+      {
+        "ayahs": [
+          "22:45",
+          "22:48"
+        ],
+        "quote": "أن \"الفاء\" في الأولى: بدل من قوله تعالى: (فَكَيْفَ كَانَ نَكِيرِ (٤٤) فهو كالتفسير للنكرة. و\"الواو\" في الثانية: عطف على الجمل قبلها.",
+        "source_id": "kashf-al-maani",
+        "summary": "جاءت الفاء في الأولى على البدل مما قبلها كالتفسير للنكير، وجاءت الواو في الثانية للعطف على الجمل السابقة."
+      },
+      {
+        "ayahs": [
+          "22:45",
+          "22:48"
+        ],
+        "quote": "ولما قال قبل الأولى: فأمليت للكافرين، ثم أغنى ذكر الإملاء فيما بعد، ولأن الإهلاك إنما هو كان بعد الإملاء المذكور. ولما تقدم في الثانية: (ويستعجلونك) ناسب (أَمْلَيْتُ لَهَا) أي لم أعجل عليهم عند استعجالهم العذاب.",
+        "source_id": "kashf-al-maani",
+        "summary": "سبق ذكر الإملاء قبل الإهلاك في الأولى، وناسب الإملاء في الثانية استعجالهم العذاب."
+      },
+      {
+        "ayahs": [
+          "22:45"
+        ],
+        "quote": "أن الآية الأولى تنزلت على ما ذكر قبلها ممن أهلك من القرون والأمم السالفة بتكذيبهم للرسل",
+        "source_id": "milak",
+        "summary": "ناسب ذكر الإهلاك ما تقدم من هلاك الأمم المكذبة."
+      },
+      {
+        "ayahs": [
+          "22:48"
+        ],
+        "quote": "فاستعجالهم العذاب أوجب تعريفهم بحال غيرهم ممن ناسب حالهم لعلهم يتذكرون",
+        "source_id": "milak",
+        "summary": "استعجالهم العذاب اقتضى تذكيرهم بمن أُمهل ثم أُخذ."
+      },
+      {
+        "ayahs": [
+          "22:48"
+        ],
+        "quote": "فعرفوا بأن تأخيره عنهم إملاء للمكذبين به",
+        "source_id": "milak",
+        "summary": "جاء ذكر الإملاء جوابًا لمن استعجلوا العذاب، فعرفوا أن تأخيره عنهم إمهال للمكذبين."
+      }
+    ],
+    "note": "علل الفاء بتفسير النكير والواو بالعطف، والإهلاك والإملاء بحسب السابق."
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 76, القسم الثالث (22:22), Shamela 10901 page 67"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 181, items 321, 322; Shamela 3580 page 119"
+      },
+      {
+        "id": "durra",
+        "type": "book",
+        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
+        "locator": "vol. 1, pp. 921-925; Shamela 1340 page 906-910"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 382، سورة الحج، المسألة 3 (Shamela 9086 page 380)"
+      },
+      {
+        "id": "fath-al-rahman-deccfba4ceda",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 381–382، سورة الحج، المسألة 2 (Shamela 9086 page 379-380)"
+      },
+      {
+        "id": "kashf-al-maani",
+        "locator": "ج 1 (بحسب بيانات الطبعة المراجعة)، ص 261–262، مسألة 286؛ Shamela 1403 page 180–181",
+        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
+        "type": "book"
+      },
+      {
+        "id": "milak",
+        "type": "book",
+        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
+        "locator": "vol. 2, pp. 358-359, item 2; Shamela 1419 page 352-353"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:22",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "fath-al-rahman-deccfba4ceda",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            6,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "durra",
+          "fath-al-rahman-deccfba4ceda",
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 76، ذكر الغم.\n\n[durra] Vol. 1, p. 921 (Shamela 1340 page 906): the author names the added min gham in the Hajj passage.\n\n[fath-al-rahman-deccfba4ceda] ص 381–382، اختص الحج بزيادة من غم.\n\n[kashf-al-maani] ص 261–262 (Shamela 1403 page 180): نص على زيادة من غم في الحج دون السجدة."
+      },
+      {
+        "ayah": "32:20",
+        "ranges": [
+          [
+            6,
+            21
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "durra",
+          "fath-al-rahman",
+          "fath-al-rahman-deccfba4ceda",
+          "kashf-al-maani",
+          "milak"
+        ],
+        "diff": [
+          [
+            13,
+            14
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] ص 382، أضمر وقيل لهم في الحج وصرح به في السجدة."
+      }
+    ],
+    "id": "ayat-abbad-dc7fa89efdcf2d252717b73ef1c2a2aa",
+    "explanations": [
+      {
+        "ayahs": [
+          "22:22",
+          "32:20"
+        ],
+        "quote": "القَوْل هَهُنَا مُضْمر وَخص بالإضمار لطول الْكَلَام بِوَصْف الْعَذَاب وخصت السَّجْدَة بالإظهار مُوَافقَة لِلْقَوْلِ قبله فِي مَوَاضِع",
+        "source_id": "burhan",
+        "summary": "أضمر القول في الحج لطول وصف العذاب وأظهره في السجدة لموافقة تكرر القول قبلها."
+      },
+      {
+        "ayahs": [
+          "22:22",
+          "32:20"
+        ],
+        "quote": "لِأَن المُرَاد بالغم الكرب وَالْأَخْذ بِالنَّفسِ حَتَّى لَا يجد صَاحبه متنفسا وَمَا قبله من الْآيَات يَقْتَضِي ذَلِك وَهُوَ {قطعت لَهُم ثِيَاب من نَار} إِلَى قَوْله {من حَدِيد} فَمن كَانَ فِي ثِيَاب من نَار وَفَوق رَأسه حميم يذوب من حره أحشاء بَطْنه حَتَّى يذوب ظَاهر جلده وَعَلِيهِ موكلون يضربونه بمقامع من حَدِيد كَيفَ يجد سُرُورًا أَو يجد متنفسا من تِلْكَ الكرب الَّتِي عَلَيْهِ وَلَيْسَ فِي السَّجْدَة من هَذَا ذكر",
+        "source_id": "burhan",
+        "summary": "ناسب الغم ما سبق في الحج من وصف شدة الكرب وضيق النفس، ولم يتقدم مثله في السجدة."
+      },
+      {
+        "ayahs": [
+          "22:22"
+        ],
+        "quote": "فلما وصفهم بأن العذاب من جميع الجوانب اكتنفهم صاروا بإحاطة ذلك بهم، وبسدّ أنفاسهم عليهم بمنزلة البعير المغموم بالغمامة التي تسدّ متنفّسه فلا يجد فرجة",
+        "source_id": "durra",
+        "summary": "ناسب ذكر الغم في الحج وصف العذاب محيطاً بهم من كل جهة حتى يسدّ عليهم أنفاسهم، كالغمامة التي تسدّ متنفس البعير."
+      },
+      {
+        "ayahs": [
+          "22:22"
+        ],
+        "quote": "وليس الغم هاهنا الحزن، وإن كان أصله من ذلك، لكنه تغطية بالعذاب",
+        "source_id": "durra",
+        "summary": "الغم في آية الحج تغطية بالعذاب، وإن كان الحزن أصل معناه."
+      },
+      {
+        "ayahs": [
+          "22:22",
+          "32:20"
+        ],
+        "quote": "والآية التي في سورة السجدة لم تشتمل من إحاطة العذاب من ذكر الثياب من النار، وصبّ الحميم، وإذابة الشحوم على ما ذكر في هذه الآية، لأنه قال: (وَأَمَّا الَّذِينَ فَسَقُوا فَمَأْوَاهُمُ النَّارُ كُلَّمَا أَرَادُوا أَنْ يَخْرُجُوا مِنْهَا أُعِيدُوا فِيهَا) فلما لم يتقدم ذكر ما يُطيف بهم ويغمهم ويصير كما يسدّ مخارج أنفاسهم لم يذكر أنهم يحاولون الخروج من أجل الغم الذي اقتضت الآية في الحج ذكره، ولم يقع مثله في سورة السجدة من مقتض، فلم يقع المقتضى كذلك",
+        "source_id": "durra",
+        "summary": "تقدّم في الحج وصف الثياب من النار وصبّ الحميم وإذابة الشحوم بما يفيد إحاطة العذاب وسدّ الأنفاس، فاقتضى ذكر الغم، ولم يسبق نظير ذلك في السجدة."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "22:22",
+          "32:20"
+        ],
+        "quote": "تقديره: وقيل لهم ذوقوا، كما في السجدة، وخصَّ ما هنا بالحذف لطول الكلام، وما في السجدة بالذِّكر لقصره، وموافقةً لذكر القول قبله كقوله \" أم يقولونَ افتراه \" وقوله \" وقالُوا أَئِذَا ضَلَلْنَا \" و \" قُلْ يَتَوَفَّاكُمْ \".",
+        "summary": "حذف القول لطول الكلام في الحج وأثبت لقصره في السجدة وموافقة ذكر القول قبل ذلك."
+      },
+      {
+        "source_id": "fath-al-rahman-deccfba4ceda",
+        "ayahs": [
+          "22:22",
+          "32:20"
+        ],
+        "quote": "قال ذلك: هنا بذكر \" مِنْ غَمٍّ \" وفي السَّجدة بدونه، موافقةً لما قبلهما. إذْ ما هنا تقدمه قوله تعالى \" قُطِّعَتْ لهمْ ثِيَابٌ مِنْ نَارٍ \" الآية. وما هناك لم يتقدَّمه إلا قوله \" فَمَأْوَاهُمُ النَّارُ \".",
+        "summary": "ناسب ذكر «من غم» سبق وصف تقطيع ثياب من نار في الحج، واقتصر ما قبله في السجدة على أن مأواهم النار."
+      },
+      {
+        "ayahs": [
+          "22:22"
+        ],
+        "quote": "لما تقدم تفاصيل أنواع العذاب ناسب قوله: (مِنْ غَمٍّ)",
+        "source_id": "kashf-al-maani",
+        "summary": "ناسب ذكر الغم في الحج تفصيل أنواع العذاب قبل الآية."
+      },
+      {
+        "ayahs": [
+          "32:20"
+        ],
+        "quote": "ولم يذكر في السجدة سوى (مَأْوَاهُمُ النَّارُ) فناسب سقوط (مِنْ غَمٍّ) واقتصر على (منها)",
+        "source_id": "kashf-al-maani",
+        "summary": "اقتصر في السجدة على ذكر النار مأوى لهم فناسب حذف «من غم»."
+      },
+      {
+        "ayahs": [
+          "22:22"
+        ],
+        "quote": "أما آية الحج فتقدم قبل ذكر الإفصاح بكفرهم في قوله: (فَالَّذِينَ كَفَرُوا)",
+        "source_id": "milak",
+        "summary": "أغنى التصريح بالكفر في الحج عن بيان التكذيب."
+      },
+      {
+        "ayahs": [
+          "22:22"
+        ],
+        "quote": "أن زيادة قوله: (من غم) في الآية الأولى مناسب لما ورد قبله وبعده من تفصيل الجزاء في الطرفين بعد ذكر الحالين من نعيم أو عذاب",
+        "source_id": "milak",
+        "summary": "ناسبت زيادة «من غم» تفصيل النعيم والعذاب في الحج."
+      },
+      {
+        "ayahs": [
+          "22:22",
+          "32:20"
+        ],
+        "quote": "وللإطناب في التفصيل زيد في آية الحج ما حذف للإيجاز في آية السجدة",
+        "source_id": "milak",
+        "summary": "ناسب تفصيل الجزاء في الحج الزيادة وإيجازه في السجدة الحذف."
+      },
+      {
+        "ayahs": [
+          "32:20"
+        ],
+        "quote": "أن آية السجدة لما قيل فيها: (وَأَمَّا الَّذِينَ فَسَقُوا)، والفسق الخروج، وقد يكون إلى معصية دون الكفر، ويكون إلى الكفر حين كذبوا بالوعد والوعيد الاخراوي، فقيل لهم: (ذُوقُوا عَذَابَ النَّارِ الَّذِي كُنْتُمْ بِهِ تُكَذِّبُونَ)",
+        "source_id": "milak",
+        "summary": "لما احتمل الفسق ما دون الكفر بُيّن في السجدة أنهم كذبوا بالجزاء."
+      }
+    ],
+    "note": "زيادة من غم تلائم تفصيل العذاب في الحج."
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 122, 22:47, 29:53, 29:54; Shamela 10901 page 108"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:47",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "29:53",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "29:54",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-dff4bd51799a177f89b0659be9599893"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 76, القسم الثالث (22:40), Shamela 10901 page 67"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "p. 130, نظم 240-241, Shamela 9831 page 67"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "22:40",
+        "ranges": [
+          [
+            28,
+            35
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            34,
+            34
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 76، اللام في وصف القوة.\n\n[hidayat-al-murtab] ص 130، نظم 240-241، اللام في موضعي الحج دون الحديد والمجادلة"
+      },
+      {
+        "ayah": "22:74",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 76، اللام في وصف القوة.\n\n[hidayat-al-murtab] ص 130، نظم 240-241، اللام في موضعي الحج دون الحديد والمجادلة"
+      },
+      {
+        "ayah": "57:25",
+        "ranges": [
+          [
+            25,
+            28
+          ]
+        ],
+        "source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            27,
+            27
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "ص 130، نظم 240-241، اللام في موضعي الحج دون الحديد والمجادلة"
+      },
+      {
+        "ayah": "58:21",
+        "ranges": [
+          [
+            6,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[hidayat-al-murtab] ص 130، نظم 240-241، اللام في موضعي الحج دون الحديد والمجادلة"
+      }
+    ],
+    "id": "hidayat-al-murtab-cab68d9bcf59f8173bae8542ce891c60"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "members": [
+      {
+        "ayah": "22:19",
+        "ranges": [
+          [
+            13,
+            17
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "44:48",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن، ص 517، المسألة 4، أسند الصب إلى عذاب الحميم في الدخان وإلى الحميم في الحج."
+      }
+    ],
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 517، المسألة 4، Shamela 9086 page 515"
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "22:19",
+          "44:48"
+        ],
+        "quote": "كيف قال ذلك، مع أن العذاب لا يُصبُّ وإنما يُصبُّ الحميمُ، كما قال في محل آخر \" يصبُّ من فوقِ رُءُوسهم الحَمِيمُ \"؟ قلتُ: هو استعارةٌ ليكون الوعيدُ أهيبَ وأعظم.",
+        "summary": "استعير صب العذاب لتعظيم الوعيد وزيادة هيبته."
+      }
+    ],
+    "id": "fath-al-rahman-313750c42f5dfef4c201f00bea0024a8"
   }
 ]

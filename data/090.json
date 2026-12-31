@@ -5,16 +5,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 249-250, item 563; Shamela 3580 page 187-188"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1355-1357; Shamela 1340 page 1340-1342"
       },
       {
-        "id": "burhan",
+        "id": "fath-al-rahman",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 249-250, item 563; Shamela 3580 page 187-188"
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 612, البلد ١, Shamela 9086 page 610"
       },
       {
         "id": "milak",
@@ -33,8 +39,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ]
       },
@@ -47,8 +54,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ]
       }
@@ -82,6 +90,15 @@
         "summary": "وُصف البلد أولًا بالحرمة تعظيمًا له، وثانيًا بأنه أُحلّ للنبي إكرامًا له مع بقاء حرمته على غيره."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "90:1",
+          "90:2"
+        ],
+        "quote": "فالمرادُ بالبلد الأول الباقي على تحريمه، وبالثاني الذي أحلَّ للنبي - صلى الله عليه وسلم - إكراماً له، وتعظيماً لمنزلته.",
+        "summary": "الأول البلد الباقي على تحريمه، والثاني ما أحل للنبي إكراما له."
+      },
+      {
         "ayahs": [
           "90:1",
           "90:2"
@@ -98,16 +115,22 @@
     "status": "verified",
     "sources": [
       {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 251, item 568; Shamela 3580 page 189"
+      },
+      {
         "id": "durra",
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1358-1363; Shamela 1340 page 1343-1348"
       },
       {
-        "id": "burhan",
+        "id": "fath-al-rahman",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 251, item 568; Shamela 3580 page 189"
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 618, التين ١, Shamela 9086 page 616"
       },
       {
         "id": "milak",
@@ -126,8 +149,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -137,9 +161,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, p. 1358 (Shamela 1340 page 1343): the author explicitly contrasts fi kabad with fi ahsani taqwim after the shared creation clause."
+        "diff_evidence": "[durra] Vol. 1, p. 1358 (Shamela 1340 page 1343): the author explicitly contrasts fi kabad with fi ahsani taqwim after the shared creation clause.\n\n[fath-al-rahman] ص 618، الشاملة 616، قابل أحسن تقويم في التين بكبد في البلد."
       },
       {
         "ayah": "95:4",
@@ -150,8 +175,9 @@
           ]
         ],
         "source_ids": [
-          "durra",
           "burhan",
+          "durra",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -161,9 +187,10 @@
           ]
         ],
         "diff_source_ids": [
-          "durra"
+          "durra",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "Vol. 1, p. 1358 (Shamela 1340 page 1343): the author explicitly contrasts fi kabad with fi ahsani taqwim after the shared creation clause."
+        "diff_evidence": "[durra] Vol. 1, p. 1358 (Shamela 1340 page 1343): the author explicitly contrasts fi kabad with fi ahsani taqwim after the shared creation clause.\n\n[fath-al-rahman] ص 618، الشاملة 616، قابل أحسن تقويم في التين بكبد في البلد."
       }
     ],
     "explanations": [
@@ -200,6 +227,15 @@
         "quote": "فالقَسَم واقع بأشياء مخصوصة من بقاع أو غيرها، فعُلِّق بجواب وقع فيه تخصيص بالاستثناء",
         "source_id": "durra",
         "summary": "ناسب القسم بأشياء مخصوصة جوابًا ورد فيه تخصيص بالاستثناء في تتمة الكلام."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "90:4",
+          "95:4"
+        ],
+        "quote": "قال ذلك هنا: وقال في سورة البلد \" لقدْ خَلقْنَا الإِنسانَ في كَبَدٍ)) ولا منافاة بينهما، لمراعاة الفواصل في السورتين، ولأنَّ معناه هنا - عند كثير من المفسرين - منتصب القامة، معتدلَها، فيكون في المعنىَ أحسن تقويم، وذلك لا ينافي كونه في كَبَد.",
+        "summary": "روعيت فواصل السورتين، وعند كثير من المفسرين لا ينافي اعتدال القامة أن يكون الإنسان في كبد."
       }
     ]
   }

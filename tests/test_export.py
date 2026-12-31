@@ -151,13 +151,18 @@ def test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release):
         assert all(row['text_source'] == ATTRIBUTION for row in parsed[1:]), file
 
 
-def test_build_rejects_app_payload_over_schema_one_limit(release, tmp_path):
-    _, entries, corpus = release
-    entry = copy.deepcopy(next(e for e in entries if e['id'] == 'burhan-baqarah-slaughter-conjunction'))
+@pytest.fixture
+def slaughter_comparison(release8_snapshot):
+    return copy.deepcopy(next(e for e in release8_snapshot['after']
+                              if e['id'] == 'burhan-baqarah-slaughter-conjunction'))
+
+
+def test_build_rejects_app_payload_over_schema_one_limit(slaughter_comparison, tmp_path):
+    entry = slaughter_comparison
     entry['explanations'] = [{'source_id': 'burhan', 'ayahs': ['2:49', '14:6'],
                               'quote': 'a' * 10_000_001, 'summary': 'تفسير موجز.'}]
     with pytest.raises(ValueError, match='App payload exceeds the schema-1 reader limit'):
-        dataset.build([entry], None, 10, tmp_path / 'dist', tmp_path / 'export', corpus=corpus)
+        dataset.build([entry], None, 10, tmp_path / 'dist', tmp_path / 'export')
     assert not (tmp_path / 'dist').exists()
     assert not (tmp_path / 'export').exists()
 
@@ -281,9 +286,8 @@ def test_future_imports_keep_current_export_coverage(tmp_path):
     test_every_csv_embeds_both_unchanged_notices_in_first_data_row(release)
 
 
-def test_explanations_export_only_on_covered_rows(release, tmp_path):
-    _, entries, _ = release
-    entry = copy.deepcopy(next(e for e in entries if e['id'] == 'burhan-baqarah-slaughter-conjunction'))
+def test_explanations_export_only_on_covered_rows(slaughter_comparison, tmp_path):
+    entry = slaughter_comparison
     entry['explanations'] = [{'source_id': 'milak-2a6656a64a0c', 'ayahs': ['2:49', '7:141'],
                               'quote': 'نص، "مقتبس"\nثانٍ', 'summary': 'يحتمل هذا الوجه.'}]
     dataset.build([entry], None, 10, tmp_path / 'dist', tmp_path / 'export')

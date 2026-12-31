@@ -1,55 +1,5 @@
 [
   {
-    "id": "burhan-yasin-single-cry",
-    "kind": "pair",
-    "status": "verified",
-    "sources": [
-      {
-        "id": "burhan",
-        "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "pp. 211-212, item 422; Shamela 3580 page 149-150"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "36:29",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      },
-      {
-        "ayah": "36:53",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "36:29",
-          "36:53"
-        ],
-        "quote": "لَيْسَ بتكرار لِأَن الأولى هِيَ النفخة الَّتِي يَمُوت بهَا الْخلق وَالثَّانيَِة هِيَ الَّتِي يحيا بهَا الْخلق",
-        "source_id": "burhan",
-        "summary": "الصيحة الأولى للموت والثانية للإحياء."
-      }
-    ]
-  },
-  {
     "id": "burhan-yasin-messengers-confirmed",
     "kind": "pair",
     "status": "verified",
@@ -107,5 +57,140 @@
         "diff_evidence": "P. 212 (Shamela 3580 page 150), item 424: The author places the two differently inflected messenger nouns side by side and classifies their distinction as grammatical."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 124, 36:29, 36:53; Shamela 10901 page 110"
+      },
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "pp. 211-212, item 422; Shamela 3580 page 149-150"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 472، المسألة 3، Shamela 9086 page 470"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "36:29",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "36:53",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "burhan",
+          "fath-al-rahman"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-e109ba509a18b0764b9b41e5635ebfba",
+    "explanations": [
+      {
+        "ayahs": [
+          "36:29",
+          "36:53"
+        ],
+        "quote": "لَيْسَ بتكرار لِأَن الأولى هِيَ النفخة الَّتِي يَمُوت بهَا الْخلق وَالثَّانيَِة هِيَ الَّتِي يحيا بهَا الْخلق",
+        "source_id": "burhan",
+        "summary": "الصيحة الأولى للموت والثانية للإحياء."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "36:29",
+          "36:53"
+        ],
+        "quote": "ذُكرِ هنا مرتين، وليس بتكرار، لأن الأول هي النفخةُ التي يموت بها الخلق، والثانية هي النفخة التي يحيا بها الخلْقُ.",
+        "summary": "حمل الأولى على نفخة الموت والثانية على نفخة الإحياء."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 471، المسألة 1، Shamela 9086 page 469"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "36:14",
+        "ranges": [
+          [
+            9,
+            11
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "36:16",
+        "ranges": [
+          [
+            4,
+            6
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن ص 471، أكد مرسلون باللام في الجواب الثاني."
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "36:14",
+          "36:16"
+        ],
+        "quote": "قاله هنا بغير تأكيد باللَّام، ولأنه ابتداءُ إخبارٍ، وقاله بعد بالتأكيد بها لأنه جوابٌ بعد إنكارٍ وتكذيبٍ، فاحتيج إلى التأكيد.",
+        "summary": "الأول ابتداء إخبار، والثاني جواب بعد إنكار فاحتاج إلى التأكيد باللام."
+      }
+    ],
+    "id": "fath-al-rahman-9070095c17e978428cc4e635336d4b78"
   }
 ]

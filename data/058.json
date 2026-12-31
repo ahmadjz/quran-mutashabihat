@@ -1,9 +1,101 @@
 [
   {
-    "id": "durra-mujadilah-punishment",
+    "id": "burhan-mujadilah-zihar",
     "kind": "pair",
     "status": "verified",
     "sources": [
+      {
+        "id": "burhan",
+        "type": "book",
+        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
+        "locator": "p. 234, item 510; Shamela 3580 page 172"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 554، المجادلة 1؛ Shamela 9086 page 552"
+      },
+      {
+        "id": "hidayat-al-murtab",
+        "type": "book",
+        "ref": "علم الدين السخاوي، هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب، تحقيق وشرح عبد القادر الخطيب الحسني، دار الغوثاني ودار الفكر",
+        "locator": "ص 152، الأبيات 332، Shamela 9831 page 89"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "58:2",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ],
+        "diff_evidence": "[burhan] P. 234 (Shamela 3580 page 172): The author explicitly names minkum in the first occurrence and its omission from the general rule.\n\n[fath-al-rahman] فتح الرحمن ص 554، قابل تخصيص الخطاب بمنكم بعمومه في الآية التالية.\n\n[hidayat-al-murtab] ص 152، الأبيات 332، أثبت منكم بعد يظاهرون في الموضع الأول وحذفها في الثاني."
+      },
+      {
+        "ayah": "58:3",
+        "ranges": [
+          [
+            1,
+            4
+          ]
+        ],
+        "source_ids": [
+          "burhan",
+          "fath-al-rahman",
+          "hidayat-al-murtab"
+        ]
+      }
+    ],
+    "explanations": [
+      {
+        "ayahs": [
+          "58:2",
+          "58:3"
+        ],
+        "quote": "لِأَن الأول خطاب للْعَرَب وَكَانَ طلاقهم فِي الْجَاهِلِيَّة الظِّهَار فقيده بقوله {مِنْكُم} وَبِقَوْلِهِ {وَإِنَّهُم ليقولون مُنْكرا من القَوْل وزورا} ثمَّ بَين أَحْكَام الظِّهَار للنَّاس عَامَّة فعطف عَلَيْهِ فَقَالَ {وَالَّذين يظاهرون من نِسَائِهِم} فجَاء فِي كل آيَة مَا اقْتَضَاهُ مَعْنَاهُ",
+        "source_id": "burhan",
+        "summary": "قيد الأول بالعرب لأن الظهار كان طلاقهم ثم عطف عليه حكم الظهار العام."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "58:2",
+          "58:3"
+        ],
+        "quote": "لأن الأول خطابٌ للعرب خاصة، وكان طلاقهم في الجاهلية الظهار، والثاني بيان أحكام الظهار للنَّاسِ عامة.",
+        "summary": "خُصّ العرب بالخطاب الأول لأن الظهار كان طلاقهم، وعمّ الثاني الناس لبيان أحكامه."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 33, القسم الأول، 58:4، 58:5 (Shamela 10901 page 29)"
+      },
       {
         "id": "burhan",
         "type": "book",
@@ -15,6 +107,12 @@
         "type": "book",
         "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
         "locator": "vol. 1, pp. 1257-1259; Shamela 1340 page 1242-1244"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 554، المجادلة 2؛ Shamela 9086 page 552"
       },
       {
         "id": "kashf-al-maani",
@@ -39,8 +137,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -51,10 +151,12 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1257 (Shamela 1340 page 1242): the author contrasts the endings adhabun alim and adhabun muhin.\n\n[kashf-al-maani] السؤال يقابل عذاب أليم بعذاب مهين (ص 353؛ Shamela 1403 page 272)."
+        "diff_evidence": "[ayat-abbad] ص 33، موضع الاختلاف في المقارنة في 58:4 هو أليم.\n\n[durra] Vol. 1, p. 1257 (Shamela 1340 page 1242): the author contrasts the endings adhabun alim and adhabun muhin.\n\n[fath-al-rahman] فتح الرحمن ص 554، قابل وصف العذاب بأليم بوصفه بمهين.\n\n[kashf-al-maani] السؤال يقابل عذاب أليم بعذاب مهين (ص 353؛ Shamela 1403 page 272)."
       },
       {
         "ayah": "58:5",
@@ -65,8 +167,10 @@
           ]
         ],
         "source_ids": [
+          "ayat-abbad",
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -77,13 +181,15 @@
           ]
         ],
         "diff_source_ids": [
+          "ayat-abbad",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[durra] Vol. 1, p. 1257 (Shamela 1340 page 1242): the author contrasts the endings adhabun alim and adhabun muhin.\n\n[kashf-al-maani] السؤال يقابل عذاب أليم بعذاب مهين (ص 353؛ Shamela 1403 page 272)."
+        "diff_evidence": "[ayat-abbad] ص 33، موضع الاختلاف في المقارنة في 58:5 هو مهين.\n\n[durra] Vol. 1, p. 1257 (Shamela 1340 page 1242): the author contrasts the endings adhabun alim and adhabun muhin.\n\n[fath-al-rahman] فتح الرحمن ص 554، قابل وصف العذاب بأليم بوصفه بمهين.\n\n[kashf-al-maani] السؤال يقابل عذاب أليم بعذاب مهين (ص 353؛ Shamela 1403 page 272)."
       }
     ],
-    "note": "58:16 and 58:20 support the contextual explanation; the question compares 58:4 and 58:5.\n\nالسؤال يثبت أليم ومهين صحيحين؛ في الجواب تكرر مهين مكان أليم في تفسير الأولى، فلم يعتمد هذا الخلل لإعادة نص الآية.",
+    "id": "ayat-abbad-18ce8500b6a814e9d80626e583365370",
     "explanations": [
       {
         "ayahs": [
@@ -111,6 +217,15 @@
         "summary": "ناسب وصف العذاب بالإهانة ما سبق من الكبت، وهو الإذلال، وقيل الغلب والقهر والتخييب، وكلها متقاربة. وكل مؤلم مهين وكل مهين مؤلم."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "58:4",
+          "58:5"
+        ],
+        "quote": "لأن الأول متَّصل بضدِّه وهو الِإيمان، فتوعَّدهم على الكفر بالعذاب الأليم، الذي هو جزاء الكافرين، والثاني متصل بقوله \" كُبِتوا \" وهو الإِذلالُ والِإهانة، فوصف العذاب بمثل ذلك فقال \" مهين \".",
+        "summary": "ناسب الأليم وعيد الكفر في سياق الإيمان، وناسب المهين ما في الكبت من إذلال."
+      },
+      {
         "ayahs": [
           "58:5"
         ],
@@ -134,117 +249,19 @@
         "source_id": "milak",
         "summary": "والله أعلم، ناسب وصف العذاب بالإهانة إذ قابل إذلالُ المحادّين تعزّزَهم وعنادَهم."
       }
-    ]
+    ],
+    "note": "58:16 and 58:20 support the contextual explanation; the question compares 58:4 and 58:5.\n\nالسؤال يثبت أليم ومهين صحيحين؛ في الجواب تكرر مهين مكان أليم في تفسير الأولى، فلم يعتمد هذا الخلل لإعادة نص الآية."
   },
   {
-    "id": "burhan-mujadilah-zihar",
     "kind": "pair",
     "status": "verified",
     "sources": [
       {
-        "id": "burhan",
+        "id": "ayat-abbad",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 234, item 510; Shamela 3580 page 172"
-      }
-    ],
-    "members": [
-      {
-        "ayah": "58:2",
-        "ranges": [
-          [
-            1,
-            5
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ],
-        "diff": [
-          [
-            3,
-            3
-          ]
-        ],
-        "diff_source_ids": [
-          "burhan"
-        ],
-        "diff_evidence": "P. 234 (Shamela 3580 page 172): The author explicitly names minkum in the first occurrence and its omission from the general rule."
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 127, 58:6, 58:18; Shamela 10901 page 113"
       },
-      {
-        "ayah": "58:3",
-        "ranges": [
-          [
-            1,
-            4
-          ]
-        ],
-        "source_ids": [
-          "burhan"
-        ]
-      }
-    ],
-    "explanations": [
-      {
-        "ayahs": [
-          "58:2",
-          "58:3"
-        ],
-        "quote": "لِأَن الأول خطاب للْعَرَب وَكَانَ طلاقهم فِي الْجَاهِلِيَّة الظِّهَار فقيده بقوله {مِنْكُم} وَبِقَوْلِهِ {وَإِنَّهُم ليقولون مُنْكرا من القَوْل وزورا} ثمَّ بَين أَحْكَام الظِّهَار للنَّاس عَامَّة فعطف عَلَيْهِ فَقَالَ {وَالَّذين يظاهرون من نِسَائِهِم} فجَاء فِي كل آيَة مَا اقْتَضَاهُ مَعْنَاهُ",
-        "source_id": "burhan",
-        "summary": "قيد الأول بالعرب لأن الظهار كان طلاقهم ثم عطف عليه حكم الظهار العام."
-      }
-    ]
-  },
-  {
-    "kind": "pair",
-    "members": [
-      {
-        "ayah": "58:6",
-        "diff": [
-          [
-            5,
-            7
-          ]
-        ],
-        "diff_evidence": "يقابل الإنباء بالعمل بالحلف عند البعث (ص 353؛ Shamela 1403 page 272).",
-        "diff_source_ids": [
-          "kashf-al-maani"
-        ],
-        "ranges": [
-          [
-            1,
-            7
-          ]
-        ],
-        "source_ids": [
-          "kashf-al-maani"
-        ]
-      },
-      {
-        "ayah": "58:18",
-        "diff": [
-          [
-            5,
-            9
-          ]
-        ],
-        "diff_evidence": "يقابل الإنباء بالعمل بالحلف عند البعث (ص 353؛ Shamela 1403 page 272).",
-        "diff_source_ids": [
-          "kashf-al-maani"
-        ],
-        "ranges": [
-          [
-            1,
-            9
-          ]
-        ],
-        "source_ids": [
-          "kashf-al-maani"
-        ]
-      }
-    ],
-    "sources": [
       {
         "id": "kashf-al-maani",
         "locator": "ج 1، ص 353، مسألة ٤٣٣؛ Shamela 1403 page 272؛ الجواب ص 354؛ Shamela 1403 page 273",
@@ -252,8 +269,55 @@
         "type": "book"
       }
     ],
-    "status": "verified",
-    "id": "kashf-al-maani-ca306a958daa67f13c0948566a3282cc",
+    "members": [
+      {
+        "ayah": "58:6",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "kashf-al-maani"
+        ],
+        "diff": [
+          [
+            5,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] يقابل الإنباء بالعمل بالحلف عند البعث (ص 353؛ Shamela 1403 page 272)."
+      },
+      {
+        "ayah": "58:18",
+        "ranges": [
+          [
+            1,
+            9
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "kashf-al-maani"
+        ],
+        "diff": [
+          [
+            5,
+            9
+          ]
+        ],
+        "diff_source_ids": [
+          "kashf-al-maani"
+        ],
+        "diff_evidence": "[kashf-al-maani] يقابل الإنباء بالعمل بالحلف عند البعث (ص 353؛ Shamela 1403 page 272)."
+      }
+    ],
+    "id": "ayat-abbad-5867472f84c4c5de8ba3d90a8508a71d",
     "explanations": [
       {
         "ayahs": [
@@ -265,5 +329,83 @@
         "summary": "الإخبار بالأعمال في الأولى عام في المؤمن والكافر، والحلف في الثانية خاص بالمنافقين الذين كانوا يحلفون للنبي لنفي ما نُسب إليهم من النفاق."
       }
     ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 127-128, 58:16, 63:2; Shamela 10901 page 113-114"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "58:16",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "63:2",
+        "ranges": [
+          [
+            1,
+            12
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-bdfc1d03799f9310b95fe8f91a700a2a"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 5, p. 127, 58:5, 58:20; Shamela 10901 page 113"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "58:5",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "58:20",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-fc2b77c564580c8fff03722711e9294a"
   }
 ]

@@ -176,6 +176,12 @@
         "type": "book",
         "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
         "locator": "p. 229, item 492; Shamela 3580 page 167"
+      },
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 537-538، الطور 5؛ Shamela 9086 page 535-536"
       }
     ],
     "members": [
@@ -188,7 +194,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -200,7 +207,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -212,7 +220,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -224,7 +233,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -236,7 +246,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -248,7 +259,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -260,7 +272,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -272,7 +285,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -284,7 +298,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -296,7 +311,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -308,7 +324,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       },
       {
@@ -320,7 +337,8 @@
           ]
         ],
         "source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ]
       }
     ],
@@ -344,6 +362,25 @@
         "quote": "وَكلهَا إلزامات لَيْسَ للمخاطبين بهَا جَوَاب",
         "source_id": "burhan",
         "summary": "كل استفهام إلزام لا جواب للمخاطبين عنه."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "52:30",
+          "52:32",
+          "52:33",
+          "52:35",
+          "52:36",
+          "52:37",
+          "52:38",
+          "52:39",
+          "52:40",
+          "52:41",
+          "52:42",
+          "52:43"
+        ],
+        "quote": "ذكر \" أَمْ \" خمس عشرة مرة، وكلُّها إلزامات، ليس للمخاطَبِين بها عنها جوابٌ.",
+        "summary": "جاءت «أم» خمس عشرة مرة لإلزام المخاطبين بما لا جواب لهم عنه."
       }
     ]
   },
@@ -359,6 +396,12 @@
         "locator": "pp. 229-230, item 493; Shamela 3580 page 167-168"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 537، الطور 3؛ Shamela 9086 page 535"
+      },
+      {
         "id": "milak",
         "type": "book",
         "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
@@ -371,11 +414,12 @@
         "ranges": [
           [
             1,
-            2
+            4
           ]
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -385,20 +429,22 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 229-230 (Shamela 3580 page 167-168): The author contrasts the added waw in al-Tur and al-Insan with its absence in al-Waqiah."
+        "diff_evidence": "[burhan] P. 229-230 (Shamela 3580 page 167-168): The author contrasts the added waw in al-Tur and al-Insan with its absence in al-Waqiah.\n\n[fath-al-rahman] فتح الرحمن ص 537، أثبت واو «ويطوف» في الطور والإنسان دون الواقعة."
       },
       {
         "ayah": "56:17",
         "ranges": [
           [
             1,
-            2
+            4
           ]
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -410,18 +456,19 @@
         "diff_source_ids": [
           "burhan"
         ],
-        "diff_evidence": "P. 229-230 (Shamela 3580 page 167-168): The author contrasts the added waw in al-Tur and al-Insan with its absence in al-Waqiah."
+        "diff_evidence": "[burhan] P. 229-230 (Shamela 3580 page 167-168): The author contrasts the added waw in al-Tur and al-Insan with its absence in al-Waqiah."
       },
       {
         "ayah": "76:19",
         "ranges": [
           [
             1,
-            2
+            4
           ]
         ],
         "source_ids": [
           "burhan",
+          "fath-al-rahman",
           "milak"
         ],
         "diff": [
@@ -431,9 +478,10 @@
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "burhan",
+          "fath-al-rahman"
         ],
-        "diff_evidence": "P. 229-230 (Shamela 3580 page 167-168): The author contrasts the added waw in al-Tur and al-Insan with its absence in al-Waqiah."
+        "diff_evidence": "[burhan] P. 229-230 (Shamela 3580 page 167-168): The author contrasts the added waw in al-Tur and al-Insan with its absence in al-Waqiah.\n\n[fath-al-rahman] فتح الرحمن ص 537، أثبت واو «ويطوف» في الطور والإنسان دون الواقعة."
       }
     ],
     "note": "The references to amdadnahum, aqbala and yutafu explain syntactic attachment; they are not extra members of the circulating-servants comparison.",
@@ -461,6 +509,16 @@
         "quote": "وَفِي الْإِنْسَان {وَيَطوف} عطف على {وَيُطَاف}",
         "source_id": "burhan",
         "summary": "عُطف «ويطوف» على «ويطاف»."
+      },
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "52:24",
+          "56:17",
+          "76:19"
+        ],
+        "quote": "قاله هنا وفي الِإنسان بالواو، عطفاً على ما قبلَه، وقاله في الواقعة بغير واوٍ، لأنه حالٌ أو خبرٌ بعد خبر.",
+        "summary": "الواو للعطف في الطور والإنسان، وفي الواقعة الجملة حال أو خبر بعد خبر."
       },
       {
         "ayahs": [
@@ -505,5 +563,76 @@
         "summary": "والله أعلم، اقتصر في الواقعة والإنسان على الولدان لعدم ذكر اتباع الذرية فيهما، وخدمتهم بحسب سنهم دون خدمة الغلمان."
       }
     ]
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 33, القسم الأول، 52:20، 56:15، 56:16 (Shamela 10901 page 29)"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "52:20",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            4,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 33، موضع الاختلاف في المقارنة في 52:20 هو مصفوفة."
+      },
+      {
+        "ayah": "56:15",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 33، موضع الاختلاف في المقارنة في 56:15 هو موضونة."
+      },
+      {
+        "ayah": "56:16",
+        "ranges": [
+          [
+            1,
+            3
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-83f8ef8b567aa64ab01a188079a478b1"
   }
 ]

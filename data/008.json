@@ -157,6 +157,12 @@
         "locator": "vol. 2, pp. 696-698; Shamela 1340 page 681-683"
       },
       {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 223–224، سورة الأنفال، 19، Shamela 9086 page 221-222"
+      },
+      {
         "id": "kashf-al-maani",
         "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 192–193، مسألة ١٧٦؛ Shamela 1403 page 111–112",
         "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
@@ -181,6 +187,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -193,9 +200,10 @@
         "diff_source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah.\n\n[kashf-al-maani] ص 192–193 (Shamela 1403 page 111–112): يقارن تقديم الأموال «بأموالهم» وتأخيرها بالنسبة إلى «في سبيل الله»."
+        "diff_evidence": "[burhan] pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah.\n\n[fath-al-rahman] فتح الرحمن، ص 223–224، المسألة 19، عكس ترتيب بأموالهم وأنفسهم وفي سبيل الله بين الأنفال وبراءة.\n\n[kashf-al-maani] ص 192–193 (Shamela 1403 page 111–112): يقارن تقديم الأموال «بأموالهم» وتأخيرها بالنسبة إلى «في سبيل الله»."
       },
       {
         "ayah": "8:74",
@@ -242,6 +250,7 @@
         "source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani",
           "milak"
         ],
@@ -254,9 +263,10 @@
         "diff_source_ids": [
           "burhan",
           "durra",
+          "fath-al-rahman",
           "kashf-al-maani"
         ],
-        "diff_evidence": "[burhan] pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah.\n\n[kashf-al-maani] ص 192–193 (Shamela 1403 page 111–112): يقارن تقديم الأموال «بأموالهم» وتأخيرها بالنسبة إلى «في سبيل الله»."
+        "diff_evidence": "[burhan] pp. 132-133, item 164; Shamela 3580 page 70-71: The author names the reordered wealth-and-lives and in-Gods-way phrases, then their progressive omission in the later Anfal verses.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah.\n\n[fath-al-rahman] فتح الرحمن، ص 223–224، المسألة 19، عكس ترتيب بأموالهم وأنفسهم وفي سبيل الله بين الأنفال وبراءة.\n\n[kashf-al-maani] ص 192–193 (Shamela 1403 page 111–112): يقارن تقديم الأموال «بأموالهم» وتأخيرها بالنسبة إلى «في سبيل الله»."
       }
     ],
     "note": "يسمي المؤلف موضع المال بالنسبة إلى «في سبيل الله». لفظ «وأنفسهم» من تمام المقطع في الآيتين.",
@@ -297,6 +307,15 @@
         "summary": "قُدّم الجهاد في سبيل الله في مدح المستجيبين لأنه هو الذي سبق الندب إليه بعد الإيمان."
       },
       {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "8:72",
+          "9:20"
+        ],
+        "quote": "قدَّم هنا \" بأموالهم وأنفسِهم \" على قوله \" في سبيلِ اللهِ \" وَعَكَسَ في \" براءة \" لأنَّ ما هنا تقدَّمه ذكر المال والأنفس، في قوله تعالى \" تُريدون عَرَضَ الدُّنيا \" وقولِه \" لَوْلَا كتابٌ من اللهِ سَبَقَ لمَسَّكُمْ فيمَا أخذتُم \" أي من الفداء، وقوله \" فكلوا ممَّا غنمتم \" وما في براءة تقدَّمه ذكر \" في سبيل الله \" فناسب تقديم \" بأموالهم وأنفسهم \" وتقديم \" في سبيلِ اللهِ \" ثَمَ.",
+        "summary": "قُدّم المال والنفس في الأنفال لسبق ذكرهما، وقُدّم سبيل الله في براءة لسبق ذكره."
+      },
+      {
         "ayahs": [
           "8:72",
           "9:20"
@@ -324,38 +343,19 @@
     ]
   },
   {
-    "id": "burhan-tawbah-striving-order",
-    "kind": "family",
+    "kind": "pair",
     "status": "verified",
     "sources": [
       {
-        "id": "burhan",
+        "id": "ayat-abbad",
         "type": "book",
-        "ref": "الكرماني، البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)، تحقيق عبد القادر أحمد عطا، دار الفضيلة",
-        "locator": "p. 134, item 169; Shamela 3580 page 72"
-      },
-      {
-        "id": "durra",
-        "type": "book",
-        "ref": "الخطيب الإسكافي، درة التنزيل وغرة التأويل، تحقيق محمد مصطفى آيدن، جامعة أم القرى ١٤١٨ هـ",
-        "locator": "vol. 2, pp. 696-698; Shamela 1340 page 681-683"
-      },
-      {
-        "id": "kashf-al-maani",
-        "locator": "ج 1 (وفق بيانات الطبعة ذات الجزء الواحد)، ص 192–193، مسألة ١٧٦؛ Shamela 1403 page 111–112",
-        "ref": "بدر الدين محمد بن إبراهيم بن جماعة، كشف المعاني في المتشابه من المثاني، تحقيق د. عبد الجواد خلف، دار الوفاء، المنصورة، الطبعة الأولى، 1410هـ / 1990م",
-        "type": "book"
-      },
-      {
-        "id": "milak",
-        "type": "book",
-        "ref": "ابن الزبير الغرناطي، ملاك التأويل القاطع بذوي الإلحاد والتعطيل في توجيه المتشابه اللفظ من آي التنزيل، وضع حواشيه عبد الغني محمد علي الفاسي، دار الكتب العلمية",
-        "locator": "vol. 1, p. 225, item 1; Shamela 1419 page 219"
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 23, القسم الأول، 8:22، 8:55 (Shamela 10901 page 19)"
       }
     ],
     "members": [
       {
-        "ayah": "8:72",
+        "ayah": "8:22",
         "ranges": [
           [
             1,
@@ -363,150 +363,763 @@
           ]
         ],
         "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
+          "ayat-abbad"
         ],
         "diff": [
           [
-            6,
+            10,
             10
           ]
         ],
         "diff_source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani"
+          "ayat-abbad"
         ],
-        "diff_evidence": "[burhan] p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah.\n\n[kashf-al-maani] ص 192–193 (Shamela 1403 page 111–112): يقارن تقديم الأموال «بأموالهم» وتأخيرها بالنسبة إلى «في سبيل الله»."
+        "diff_evidence": "ص 23، موضع الاختلاف في المقارنة في 8:22 هو يعقلون."
       },
       {
-        "ayah": "9:20",
+        "ayah": "8:55",
         "ranges": [
           [
             1,
-            9
+            10
           ]
         ],
         "source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani",
-          "milak"
+          "ayat-abbad"
         ],
         "diff": [
           [
-            5,
-            9
+            10,
+            10
           ]
         ],
         "diff_source_ids": [
-          "burhan",
-          "durra",
-          "kashf-al-maani"
+          "ayat-abbad"
         ],
-        "diff_evidence": "[burhan] p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81.\n\n[durra] vol. 2, pp. 696-698; Shamela 1340 page 681-683: The author contrasts the placement of wealth and lives before or after fi sabil Allah.\n\n[kashf-al-maani] ص 192–193 (Shamela 1403 page 111–112): يقارن تقديم الأموال «بأموالهم» وتأخيرها بالنسبة إلى «في سبيل الله»."
+        "diff_evidence": "ص 23، موضع الاختلاف في المقارنة في 8:55 هو يؤمنون."
+      }
+    ],
+    "id": "ayat-abbad-0e6c2a2c2e7df54a68486a72583e20d2"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 70, القسم الثالث (8:7), Shamela 10901 page 61"
       },
       {
-        "ayah": "9:41",
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 216–217، سورة الأنفال، 4، Shamela 9086 page 214-215"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:7",
         "ranges": [
+          [
+            15,
+            23
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            21,
+            23
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 70، ذكر قطع الدابر وإبطال الباطل."
+      },
+      {
+        "ayah": "8:8",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            3,
+            4
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "[ayat-abbad] ص 70، ذكر قطع الدابر وإبطال الباطل."
+      },
+      {
+        "ayah": "10:82",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-2381f5cafe544e2864f93ac8523dbf21",
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "8:7",
+          "8:8"
+        ],
+        "quote": "قلتُ: فائدتُه أنه أُريد بالأول، ما وعدَ اللهُ به في هذه الواقعة، من النَّصر والظفر بالأعداء، بقرينة قوله عقِبه \" ويقطع دابرَ الكافرين \". وبالثاني تقوية الدّين، ونصرةُ الشريعة، بقرينة قوله عقبه \" وُيبطل الباطل \"",
+        "summary": "الأول وعد بالنصر على الأعداء في الواقعة، والثاني تقوية الدين ونصرة الشريعة."
+      }
+    ]
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 71, القسم الثالث (8:53), Shamela 10901 page 62"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:53",
+        "ranges": [
+          [
+            1,
+            14
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
           [
             4,
             9
           ]
         ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 71، صيغة نفي التغيير وذكر النعمة."
+      },
+      {
+        "ayah": "13:11",
+        "ranges": [
+          [
+            12,
+            21
+          ]
+        ],
         "source_ids": [
-          "burhan"
+          "ayat-abbad"
         ],
         "diff": [
           [
-            5,
-            6
-          ],
-          [
-            7,
-            9
+            14,
+            16
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "ayat-abbad"
         ],
-        "diff_evidence": "p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81."
+        "diff_evidence": "ص 71، صيغة نفي التغيير وذكر النعمة."
+      }
+    ],
+    "id": "ayat-abbad-5f661f939b98ab0daa3f092842c37d5a"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 4, p. 96, 8:40, 22:78; Shamela 10901 page 85"
       },
       {
-        "ayah": "9:81",
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "vol. 1, p. 98-99, item 42 (نظير الأنفال والحج); Shamela 9086 page 96-97"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:40",
         "ranges": [
           [
-            9,
-            14
+            1,
+            10
           ]
         ],
         "source_ids": [
-          "burhan"
+          "ayat-abbad",
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "22:78",
+        "ranges": [
+          [
+            37,
+            44
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad",
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            41,
+            41
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "[fath-al-rahman] ج١ ص٩٩، قابل نعم المولى في الأنفال بموضع الحج ونص على العطف بالفاء فيه."
+      }
+    ],
+    "id": "ayat-abbad-6f75ddc8ed75223348cf17468ef56aca"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 70-71, القسم الثالث (8:41), Shamela 10901 page 61-62"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:41",
+        "ranges": [
+          [
+            1,
+            15
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            6,
+            6
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 70-71، ذكر الخمس وأن قبل اللام."
+      },
+      {
+        "ayah": "59:7",
+        "ranges": [
+          [
+            1,
+            16
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-9689526af55908f9027629fbaba8bca0"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 70, القسم الثالث (8:28), Shamela 10901 page 61"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:28",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 70، الأمر بالعلم وحركة همزة أن وذكرها قبل اسم الله."
+      },
+      {
+        "ayah": "64:15",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            1,
+            1
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 70، الأمر بالعلم وحركة همزة أن وذكرها قبل اسم الله."
+      }
+    ],
+    "id": "ayat-abbad-d5dc794d0e3b30c426e3eb99bbb01f1c"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, section 4, p. 96, 8:31, 10:15, 19:73, 22:72, 34:43, 45:25, 46:7; Shamela 10901 page 85"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:31",
+        "ranges": [
+          [
+            1,
+            7
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "10:15",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "19:73",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "22:72",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "34:43",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "45:25",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      },
+      {
+        "ayah": "46:7",
+        "ranges": [
+          [
+            1,
+            5
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-e2de5ba4b803469903a96f4a0514938c"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "ayat-abbad",
+        "type": "book",
+        "ref": "عبد المحسن بن حمد العباد البدر، آيات متشابهات الألفاظ في القرآن الكريم وكيف التمييز بينها، دار الفضيلة الرياض، الأولى ١٤٢٣ هـ، ٢٠٠٢ م",
+        "locator": "Single volume, p. 70, القسم الثالث (8:4), Shamela 10901 page 61"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:4",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ],
+        "diff": [
+          [
+            6,
+            8
+          ]
+        ],
+        "diff_source_ids": [
+          "ayat-abbad"
+        ],
+        "diff_evidence": "ص 70، زيادة الدرجات."
+      },
+      {
+        "ayah": "8:74",
+        "ranges": [
+          [
+            11,
+            18
+          ]
+        ],
+        "source_ids": [
+          "ayat-abbad"
+        ]
+      }
+    ],
+    "id": "ayat-abbad-ea3f97212d83ba83fc4b19da59ae1bbc"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 223، سورة الأنفال، 17، Shamela 9086 page 221"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:65",
+        "ranges": [
+          [
+            7,
+            19
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
         ],
         "diff": [
           [
             10,
-            11
+            10
           ],
           [
-            12,
-            14
+            17,
+            17
+          ],
+          [
+            19,
+            19
           ]
         ],
         "diff_source_ids": [
-          "burhan"
+          "fath-al-rahman"
         ],
-        "diff_evidence": "p. 134, item 169; Shamela 3580 page 72: The author contrasts the position of in-Gods-way and wealth-and-lives, referring back to Anfal and forward to two later Tawbah striving passages. The two later passages are 9:41 and 9:81."
+        "diff_evidence": "فتح الرحمن، ص 223، المسألة 17، قابل العشرين بالمائتين والمائة بالألف، وبعد التخفيف المائة بالمائتين والألف بالألفين."
+      },
+      {
+        "ayah": "8:66",
+        "ranges": [
+          [
+            9,
+            21
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff": [
+          [
+            12,
+            12
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            21,
+            21
+          ]
+        ],
+        "diff_source_ids": [
+          "fath-al-rahman"
+        ],
+        "diff_evidence": "فتح الرحمن، ص 223، المسألة 17، قابل العشرين بالمائتين والمائة بالألف، وبعد التخفيف المائة بالمائتين والألف بالألفين."
       }
     ],
-    "note": "يسمي المؤلف موضع المال بالنسبة إلى «في سبيل الله». لفظ «وأنفسهم» من تمام المقطع في الآيتين.",
     "explanations": [
       {
+        "source_id": "fath-al-rahman",
         "ayahs": [
-          "9:20",
-          "9:41",
-          "9:81"
+          "8:65",
+          "8:66"
         ],
-        "quote": "إِنَّمَا قدم فِي سَبِيل الله فِي هَذِه السُّورَة لموافقة قَوْله قبله {وَجَاهدُوا فِي سَبِيل الله} وَقد سبق ذكره فِي الْأَنْفَال وَقد جَاءَ بعده فِي موضِعين {بِأَمْوَالِهِمْ وأنفسهم فِي سَبِيل الله} ليعلم أَن الأَصْل ذَلِك وَإِنَّمَا قدم هَهُنَا لموافقة مَا قبله فَحسب",
-        "source_id": "burhan",
-        "summary": "قُدّم «في سبيل الله» موافقة لما قبله وجاء الموضعان التاليان على الأصل."
-      },
-      {
-        "ayahs": [
-          "8:72"
-        ],
-        "quote": "فقدم (بأموالهم وأنفسهم) على قوله (في سبيل الله) ليعلموا أن ذلك يجب أن يكون أهم لهم، وأولى بتقديمه عندهم صرفا لهم عما حرصوا عليه من فائدة الفداء",
-        "source_id": "durra",
-        "summary": "قُدّم «بأموالهم وأنفسهم» على «في سبيل الله» للتنبيه إلى أهمية البذل وصرفهم عن الحرص على نفع الفداء."
-      },
-      {
-        "ayahs": [
-          "9:20"
-        ],
-        "quote": "فكان المندوب إليه في هذه الآية بعد الإيمان بالله الجهاد في سبيل الله، فقال بعده مادحا لمن تلقى بالطاعة أمره. (الذين آمنوا وهاجروا وجاهدوا في سبيل الله) ثم ذكر (بأموالهم وأنفسهم) لما قدم ذكر ما اقتضى الموضع تقديمه، وأن يجعل أهم إليهم من غيره",
-        "source_id": "durra",
-        "summary": "قُدّم «في سبيل الله» على ذكر الأموال والأنفس لأن الجهاد في سبيل الله هو الذي نُدبوا إليه بعد الإيمان."
-      },
-      {
-        "ayahs": [
-          "8:72",
-          "9:20"
-        ],
-        "quote": "أن آية الأنفال تقدمها ذكر الغنائم واختيارهم أخذ الفداء من الأسرى ببدر فناسب تقديم إنفاق المال في سبيل الله تعالى. وآية براءة: تقدمها ذكر افتخارهم بعمارة المسجد الحرام على المجاهدين فناسب تقديم الجهاد في سبيل الله على ذكر الأموال، وأنه أهم. والله أعلم.",
-        "source_id": "kashf-al-maani",
-        "summary": "قُدّم المال في الأنفال لسبق ذكر الغنائم والفداء، وقُدّم الجهاد في سبيل الله في براءة لسبق المفاخرة بعمارة المسجد على المجاهدين، والله أعلم."
-      },
-      {
-        "ayahs": [
-          "8:72",
-          "9:20"
-        ],
-        "quote": "والتخصيص مقصود فى آية الأنفال ولم يقصد ذلك فى براءة ولا وقع المجرور فيها خبرا فوجب بمقتضى اللسان أن يقدم فى آية الأنفال قوله: \"بأموالهم وأنفسهم \" ويؤخر فى سورة براءة",
-        "source_id": "milak",
-        "summary": "قُدّمت الأموال والأنفس في الأنفال لقصد التخصيص، وتأخرت في براءة لانتفاء هذا القصد ولأن المجرور فيها لم يقع خبرًا."
+        "quote": "وفائدةُ التكرارِ الدَّلالة على أن الحال مع الكثرة والقلة لا يختلف، فكما تَغلِبُ العشرون المائتين، تغلب المائةُ الألف، وكما تغلبُ المائةُ المائتين، يغلب الألفُ الألفين.",
+        "summary": "تكرار المثالين في كل حال يبيّن ثبات النسبة مع كثرة العدد وقلته."
       }
-    ]
+    ],
+    "id": "fath-al-rahman-47e362009d82307b39a308120d3366c8"
+  },
+  {
+    "kind": "pair",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "fath-al-rahman",
+        "type": "book",
+        "ref": "زكريا الأنصاري، فتح الرحمن بكشف ما يلتبس في القرآن، تحقيق محمد علي الصابوني، دار القرآن الكريم بيروت، الطبعة الأولى ١٤٠٣ هـ ١٩٨٣م",
+        "locator": "ج 1، ص 219–220، سورة الأنفال، 9، Shamela 9086 page 217-218"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:33",
+        "ranges": [
+          [
+            1,
+            6
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      },
+      {
+        "ayah": "8:34",
+        "ranges": [
+          [
+            1,
+            10
+          ]
+        ],
+        "source_ids": [
+          "fath-al-rahman"
+        ]
+      }
+    ],
+    "explanations": [
+      {
+        "source_id": "fath-al-rahman",
+        "ayahs": [
+          "8:33",
+          "8:34"
+        ],
+        "quote": "قلتُ: لا منافاة، لأن الأول مقيَّدٌ بكونه - صلى الله عليه وسلم - فيهم، والثاني بخروجه عنهم. أو المرادُ بالأول عذاب الدنيا، وبالثاني عذابُ الآخرة.",
+        "summary": "الأول حال وجود النبي فيهم والثاني بعد خروجه، أو الأول عذاب الدنيا والثاني عذاب الآخرة."
+      }
+    ],
+    "id": "fath-al-rahman-5335a8cc1628c9d69f022f2a9690e559"
+  },
+  {
+    "kind": "family",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "tawjih-buhairi",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 189-190, مسألة 11 (الوجل والاطمئنان ولين القلوب) — Shamela 935 page 188-189"
+      },
+      {
+        "id": "tawjih-buhairi-7e2b62a97a6e",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "unlabelled, p. 148, الجمع، القلوب (Shamela 935 page 147)"
+      },
+      {
+        "id": "tawjih-buhairi-a5127a549824",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "unlabelled, p. 151, النقل، القلوب (Shamela 935 page 150)"
+      },
+      {
+        "id": "tawjih-buhairi-d80ca85b6802",
+        "type": "book",
+        "ref": "ريم عبد الفتاح مصطفى البحيري، توجيه المتشابه اللفظي في القرآن الكريم عند المفسرين، دراسة في تفسيري الرازي والألوسي، رسالة ماجستير، كلية الآداب جامعة المنوفية",
+        "locator": "p. 97, ابن جماعة، ذكر الله; Shamela 935 page 96"
+      }
+    ],
+    "members": [
+      {
+        "ayah": "8:2",
+        "ranges": [
+          [
+            1,
+            8
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi",
+          "tawjih-buhairi-7e2b62a97a6e",
+          "tawjih-buhairi-a5127a549824",
+          "tawjih-buhairi-d80ca85b6802"
+        ],
+        "diff": [
+          [
+            7,
+            7
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi",
+          "tawjih-buhairi-7e2b62a97a6e",
+          "tawjih-buhairi-a5127a549824",
+          "tawjih-buhairi-d80ca85b6802"
+        ],
+        "diff_evidence": "[tawjih-buhairi-7e2b62a97a6e] ص 148، وجلت وتطمئن\n\n[tawjih-buhairi-a5127a549824] ص 151، وجلت وتطمئن\n\n[tawjih-buhairi-d80ca85b6802] ص 97، الوجل مقابل الاطمئنان\n\n[tawjih-buhairi] Shamela 935 page 188 — الوجل والاطمئنان ولين القلوب"
+      },
+      {
+        "ayah": "13:28",
+        "ranges": [
+          [
+            1,
+            11
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi",
+          "tawjih-buhairi-7e2b62a97a6e",
+          "tawjih-buhairi-a5127a549824",
+          "tawjih-buhairi-d80ca85b6802"
+        ],
+        "diff": [
+          [
+            3,
+            3
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi",
+          "tawjih-buhairi-7e2b62a97a6e",
+          "tawjih-buhairi-a5127a549824",
+          "tawjih-buhairi-d80ca85b6802"
+        ],
+        "diff_evidence": "[tawjih-buhairi-7e2b62a97a6e] ص 148، وجلت وتطمئن\n\n[tawjih-buhairi-a5127a549824] ص 151، وجلت وتطمئن\n\n[tawjih-buhairi-d80ca85b6802] ص 97، الوجل مقابل الاطمئنان\n\n[tawjih-buhairi] Shamela 935 page 188 — الوجل والاطمئنان ولين القلوب"
+      },
+      {
+        "ayah": "39:23",
+        "ranges": [
+          [
+            8,
+            20
+          ]
+        ],
+        "source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff": [
+          [
+            15,
+            15
+          ]
+        ],
+        "diff_source_ids": [
+          "tawjih-buhairi"
+        ],
+        "diff_evidence": "Shamela 935 page 188 — الوجل والاطمئنان ولين القلوب"
+      }
+    ],
+    "id": "tawjih-buhairi-441610645fbec4db878aaea53443bcf3"
   }
 ]
